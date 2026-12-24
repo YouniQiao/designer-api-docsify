@@ -4,8 +4,6 @@
 declare interface HoverEventParam
 ```
 
-FolderStack悬停事件参数，例如设备折叠状态、是否悬停态、应用旋转角度和窗口模式枚举。
-
 **起始版本：** 12
 
 <!--Device-unnamed-declare interface HoverEventParam--><!--Device-unnamed-declare interface HoverEventParam-End-->

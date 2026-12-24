@@ -92,6 +92,26 @@ Interrupt group id
 
 **System API:** This is a system API.
 
+## isSupportSplitCastMode
+
+```TypeScript
+readonly isSupportSplitCastMode?: boolean
+```
+
+Indicates whether the device supports the split playback mode. The value true indicates that this distributed playback mode is supported. The value false indicates that this distributed playback mode is not supported. The default value is false.
+
+**Type:** boolean
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-AudioDeviceDescriptor-readonly isSupportSplitCastMode?: boolean--><!--Device-AudioDeviceDescriptor-readonly isSupportSplitCastMode?: boolean-End-->
+
+**System capability:** SystemCapability.Multimedia.Audio.Device
+
+**System API:** This is a system API.
+
 ## networkId
 
 ```TypeScript

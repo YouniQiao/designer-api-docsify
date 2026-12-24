@@ -4,7 +4,7 @@
 interface RemoteUserAuthResults
 ```
 
-Remote user authorization results.
+Indicates the authorization result of a remote user.
 
 **Since:** 26.0.1
 
@@ -26,7 +26,7 @@ import { abilityToolAccessCtrl } from '@kit.AbilityKit';
 permissionQuery: PermissionQuery
 ```
 
-Permission query information.
+Permission query information, which is used to associate the authorization result with the query request.
 
 **Type:** [PermissionQuery](arkts-ability-abilitytoolaccessctrl-permissionquery-i-sys.md)
 
@@ -46,7 +46,7 @@ Permission query information.
 results: RemoteUserAuthItem[]
 ```
 
-Authorization result list.
+Authorization result list, including permission names and authorization results.
 
 **Type:** [RemoteUserAuthItem](arkts-ability-abilitytoolaccessctrl-remoteuserauthitem-i-sys.md)[]
 

@@ -4,7 +4,7 @@
 enum Role
 ```
 
-Device role.
+Indicates the enumeration of device roles.
 
 **Since:** 26.0.1
 
@@ -20,7 +20,7 @@ Device role.
 CONTROLLED = 0x02
 ```
 
-Charged equipment.
+A controlled device that receives remote control instructions.
 
 **Since:** 26.0.1
 
@@ -38,7 +38,7 @@ Charged equipment.
 CONTROLLER = 0x01
 ```
 
-Master device.
+Control device, which initiates remote control.
 
 **Since:** 26.0.1
 

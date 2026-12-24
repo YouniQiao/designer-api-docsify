@@ -30,7 +30,7 @@ The file declares the native APIs used for audio and video multiplexing.
 | [OH_AVErrCode OH_AVMuxer_SetRotation(OH_AVMuxer \*muxer, int32_t rotation)](#oh_avmuxer_setrotation) | Sets the rotation angle (clockwise), which must be 0, 90, 180, or 270, of an output video. This function must be called before [OH_AVMuxer_Start()](capi-native-avmuxer-h.md#oh_avmuxer_start). |
 | [OH_AVErrCode OH_AVMuxer_SetFormat(OH_AVMuxer \*muxer, OH_AVFormat \*format)](#oh_avmuxer_setformat) | Set format to the muxer. |
 | [OH_AVErrCode OH_AVMuxer_AddTrack(OH_AVMuxer \*muxer, int32_t \*trackIndex, OH_AVFormat \*trackFormat)](#oh_avmuxer_addtrack) | Adds an audio or video track to a muxer. Each time this function is called, an audio or video track is added to the muxer. This function must be called before [OH_AVMuxer_Start()](capi-native-avmuxer-h.md#oh_avmuxer_start). |
-| [OH_AVErrCode OH_AVMuxer_Start(OH_AVMuxer \*muxer)](#oh_avmuxer_start) | Starts a muxer. This function must be called after [OH_AVMuxer_AddTrack()](capi-native-avmuxer-h.md#oh_avmuxer_addtrack) and before [OH_AVMuxer_WriteSample()](capi-native-avmuxer-h.md#oh_avmuxer_writesample). |
+| [OH_AVErrCode OH_AVMuxer_Start(OH_AVMuxer \*muxer)](#oh_avmuxer_start) | Encapsulation starts. This API must be called after [OH_AVMuxer_AddTrack()](capi-native-avmuxer-h.md#oh_avmuxer_addtrack) and before [OH_AVMuxer_WriteSampleBuffer()](capi-native-avmuxer-h.md#oh_avmuxer_writesamplebuffer). |
 | [OH_AVErrCode OH_AVMuxer_WriteSample(OH_AVMuxer \*muxer, uint32_t trackIndex, OH_AVMemory \*sample, OH_AVCodecBufferAttr info)](#oh_avmuxer_writesample) | Writes a sample to a muxer. This function must be called after [OH_AVMuxer_Start()](capi-native-avmuxer-h.md#oh_avmuxer_start) and before [OH_AVMuxer_Stop()](capi-native-avmuxer-h.md#oh_avmuxer_stop). The caller must write the sample to the correct audio or video track based on the timing in **info**.(Deprecated) |
 | [OH_AVErrCode OH_AVMuxer_WriteSampleBuffer(OH_AVMuxer \*muxer, uint32_t trackIndex, const OH_AVBuffer \*sample)](#oh_avmuxer_writesamplebuffer) | Writes a sample to a muxer. This function must be called after [OH_AVMuxer_Start()](capi-native-avmuxer-h.md#oh_avmuxer_start) and before [OH_AVMuxer_Stop()](capi-native-avmuxer-h.md#oh_avmuxer_stop). The caller must write the sample to the correct audio or video track based on the timing in **sample**. |
 | [OH_AVErrCode OH_AVMuxer_Stop(OH_AVMuxer \*muxer)](#oh_avmuxer_stop) | Stops a muxer. Once the muxer is stopped, it cannot be restarted. |
@@ -146,7 +146,7 @@ Adds an audio or video track to a muxer. Each time this function is called, an a
 | Parameter | Description |
 | -- | -- |
 | [OH_AVMuxer](capi-avmuxer-oh-avmuxer.md) \*muxer | Pointer to an OH_AVMuxer instance. |
-| int32_t \*trackIndex | Pointer to the index of the media track. The index will be used in the [OH_AVMuxer_WriteSample()](capi-native-avmuxer-h.md#oh_avmuxer_writesample) function. If the media track is added, the index value is greater than or equal to 0; otherwise, the value is less than 0. |
+| int32_t \*trackIndex | Obtains the index of the track. The value is used in the [OH_AVMuxer_WriteSampleBuffer()](capi-native-avmuxer-h.md#oh_avmuxer_writesamplebuffer) interface. If the media track is successfully added, the value is greater than or equal to 0. Otherwise, the value is less than 0. |
 | OH_AVFormat \*trackFormat | Pointer to an OH_AVFormat instance. |
 
 **Returns**:
@@ -163,7 +163,7 @@ OH_AVErrCode OH_AVMuxer_Start(OH_AVMuxer *muxer)
 
 **Description**
 
-Starts a muxer. This function must be called after [OH_AVMuxer_AddTrack()](capi-native-avmuxer-h.md#oh_avmuxer_addtrack) and before [OH_AVMuxer_WriteSample()](capi-native-avmuxer-h.md#oh_avmuxer_writesample).
+Encapsulation starts. This API must be called after [OH_AVMuxer_AddTrack()](capi-native-avmuxer-h.md#oh_avmuxer_addtrack) and before [OH_AVMuxer_WriteSampleBuffer()](capi-native-avmuxer-h.md#oh_avmuxer_writesamplebuffer).
 
 <!--Device-OH_AVErrCode OH_AVMuxer_Start(OH_AVMuxer *muxer)--><!--Device-OH_AVErrCode OH_AVMuxer_Start(OH_AVMuxer *muxer)-End-->
 

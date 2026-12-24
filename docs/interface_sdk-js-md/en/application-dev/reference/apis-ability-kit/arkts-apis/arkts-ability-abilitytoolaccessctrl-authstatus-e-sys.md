@@ -4,7 +4,7 @@
 enum AuthStatus
 ```
 
-Authorization status.
+Enumerated authorization status.
 
 **Since:** 26.0.0
 
@@ -38,7 +38,7 @@ Authorized.
 FORBIDDEN = 1
 ```
 
-Forbidden.
+Authorization is prohibited.
 
 **Since:** 26.0.0
 
@@ -56,7 +56,7 @@ Forbidden.
 REMOTE_RESTRICTED = 4
 ```
 
-Remote authorization restricted by policy.
+Remote First, permissions cannot be granted in remote authorization scenarios.
 
 **Since:** 26.0.0
 
@@ -92,7 +92,7 @@ Requires authorization.
 RESTRICTED = 3
 ```
 
-Restricted by policy, authorization not allowed.
+The current authorization is denied due to system or policy restrictions.
 
 **Since:** 26.0.0
 

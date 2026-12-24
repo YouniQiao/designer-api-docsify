@@ -526,6 +526,22 @@ PACKET_FILTERING = 3
 
 **系统能力：** SystemCapability.Customization.EnterpriseDeviceManager
 
+## PAD_MODE
+
+```TypeScript
+PAD_MODE = 64
+```
+
+pad模式
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-FeatureForDevice-PAD_MODE = 64--><!--Device-FeatureForDevice-PAD_MODE = 64-End-->
+
+**系统能力：** SystemCapability.Customization.EnterpriseDeviceManager
+
 ## PARENT_CONTROL
 
 ```TypeScript

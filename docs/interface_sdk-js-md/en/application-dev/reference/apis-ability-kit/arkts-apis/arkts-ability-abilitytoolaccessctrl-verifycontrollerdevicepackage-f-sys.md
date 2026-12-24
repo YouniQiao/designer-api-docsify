@@ -13,7 +13,7 @@ export function verifyControllerDevicePackage(ticketInfo: RemoteAuthPackage[], r
     Promise<boolean[]>
 ```
 
-Verify the authorization package from the master device. Verify the remote authorization package sent by the master device. Validate ticket and remote device information to ensure that authorization is legitimate.
+Verify the remote authorization result packet sent by the control device, and check the message credential and remote device information to ensure that the authorization result is valid. Use Promise asynchronous callbacks.
 
 **Since:** 26.0.1
 
@@ -31,14 +31,14 @@ Verify the authorization package from the master device. Verify the remote autho
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| ticketInfo | [RemoteAuthPackage](arkts-ability-abilitytoolaccessctrl-remoteauthpackage-i-sys.md)[] | Yes | Remote authorization package list. |
-| remoteInfo | [RemoteInfo](arkts-ability-abilitytoolaccessctrl-remoteinfo-i-sys.md) | Yes | Remote device information. |
+| ticketInfo | [RemoteAuthPackage](arkts-ability-abilitytoolaccessctrl-remoteauthpackage-i-sys.md)[] | Yes | List of remote authorization result packages, including remote messages, anti-replay challenge values, and message integrity credentials. |
+| remoteInfo | [RemoteInfo](arkts-ability-abilitytoolaccessctrl-remoteinfo-i-sys.md) | Yes | Remote device information, including the device role, device ID, and domain ID. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;boolean[]&gt; | Promise object that returns ${boolean[]}. |
+| Promise&lt;boolean[]&gt; | Promise object. If true is returned, the verification is successful. If false is returned, the verification fails. |
 
 **Error codes:**
 

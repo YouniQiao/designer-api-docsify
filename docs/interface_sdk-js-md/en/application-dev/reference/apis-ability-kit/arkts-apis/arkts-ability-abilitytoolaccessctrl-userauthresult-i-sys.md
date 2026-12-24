@@ -4,7 +4,7 @@
 interface UserAuthResult
 ```
 
-User authorization result.
+Indicates the user authorization result.
 
 **Since:** 26.0.0
 
@@ -26,7 +26,7 @@ import { abilityToolAccessCtrl } from '@kit.AbilityKit';
 permissionInfo: PermissionInfo[]
 ```
 
-Permission information list.
+Permission information list, including the permission name and authorization status.
 
 **Type:** [PermissionInfo](arkts-ability-abilitytoolaccessctrl-permissioninfo-i.md)[]
 

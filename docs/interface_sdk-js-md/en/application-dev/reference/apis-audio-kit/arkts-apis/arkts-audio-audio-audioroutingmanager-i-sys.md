@@ -316,6 +316,44 @@ async function selectOutputDeviceByFilter(){
 
 <!--DelEnd-->
 
+## getPreferredOutputDeviceExtByFilter
+
+```TypeScript
+getPreferredOutputDeviceExtByFilter(filter: AudioRendererFilter): Array<AudioPreferredDeviceInfo>
+```
+
+Obtains the information about the preferred output device. This interface is used to query the preferred output device according to the filter criteria of the audio renderer, and return the device descriptor and audio distribution status information of the device.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-AudioRoutingManager-getPreferredOutputDeviceExtByFilter(filter: AudioRendererFilter): Array<AudioPreferredDeviceInfo>--><!--Device-AudioRoutingManager-getPreferredOutputDeviceExtByFilter(filter: AudioRendererFilter): Array<AudioPreferredDeviceInfo>-End-->
+
+**System capability:** SystemCapability.Multimedia.Audio.Device
+
+**System API:** This is a system API.
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| filter | [AudioRendererFilter](arkts-audio-audio-audiorendererfilter-i-sys.md) | Yes | Renderer filter criteria. |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| Array&lt;[AudioPreferredDeviceInfo](arkts-audio-audio-audiopreferreddeviceinfo-i-sys.md)&gt; | Information about the output device with the highest priority and the audio distribution status of the device is returned. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
+| [6800102](../errorcode-audio.md#6800102-memory-allocation-failure) | Memory allocation failed. |
+| [6800302](../errorcode-audio.md#6800302-system-service-process-terminated) | System service process terminated. |
+
 ## off('preferredOutputDeviceChangeByFilter')
 
 ```TypeScript
@@ -430,6 +468,37 @@ audioRoutingManager.offPreferredInputDeviceChangeByFilter(preferredInputDeviceCh
 
 <!--DelEnd-->
 
+## offPreferredOutputDeviceChangeExtByFilter
+
+```TypeScript
+offPreferredOutputDeviceChangeExtByFilter(callback?: Callback<Array<AudioPreferredDeviceInfo>>): void
+```
+
+Unsubscribes from the preferred output device change event.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-AudioRoutingManager-offPreferredOutputDeviceChangeExtByFilter(callback?: Callback<Array<AudioPreferredDeviceInfo>>): void--><!--Device-AudioRoutingManager-offPreferredOutputDeviceChangeExtByFilter(callback?: Callback<Array<AudioPreferredDeviceInfo>>): void-End-->
+
+**System capability:** SystemCapability.Multimedia.Audio.Device
+
+**System API:** This is a system API.
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;Array&lt;[AudioPreferredDeviceInfo](arkts-audio-audio-audiopreferreddeviceinfo-i-sys.md)&gt;&gt; | No | Callback function transferred during subscription. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
+| [6800302](../errorcode-audio.md#6800302-system-service-process-terminated) | System service process terminated. |
+
 ## on('preferredOutputDeviceChangeByFilter')
 
 ```TypeScript
@@ -531,6 +600,40 @@ audioRoutingManager.onPreferredInputDeviceChangeByFilter(inputAudioCapturerFilte
 ```
 
 <!--DelEnd-->
+
+## onPreferredOutputDeviceChangeExtByFilter
+
+```TypeScript
+onPreferredOutputDeviceChangeExtByFilter(filter: AudioRendererFilter,
+      callback: Callback<Array<AudioPreferredDeviceInfo>>): void
+```
+
+Subscribes to the change event of the preferred output device. Use the callback asynchronous callback. When the preferred device corresponding to the filter criteria of the target audio renderer changes, the registered client receives a callback.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-AudioRoutingManager-onPreferredOutputDeviceChangeExtByFilter(filter: AudioRendererFilter,      callback: Callback<Array<AudioPreferredDeviceInfo>>): void--><!--Device-AudioRoutingManager-onPreferredOutputDeviceChangeExtByFilter(filter: AudioRendererFilter,      callback: Callback<Array<AudioPreferredDeviceInfo>>): void-End-->
+
+**System capability:** SystemCapability.Multimedia.Audio.Device
+
+**System API:** This is a system API.
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| filter | [AudioRendererFilter](arkts-audio-audio-audiorendererfilter-i-sys.md) | Yes | Renderer filter criteria. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;Array&lt;[AudioPreferredDeviceInfo](arkts-audio-audio-audiopreferreddeviceinfo-i-sys.md)&gt;&gt; | Yes | Callback for receiving the change information of the preferred. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
+| [6800102](../errorcode-audio.md#6800102-memory-allocation-failure) | Memory allocation failed. |
+| [6800302](../errorcode-audio.md#6800302-system-service-process-terminated) | System service process terminated. |
 
 ## restoreOutputDeviceByFilter
 

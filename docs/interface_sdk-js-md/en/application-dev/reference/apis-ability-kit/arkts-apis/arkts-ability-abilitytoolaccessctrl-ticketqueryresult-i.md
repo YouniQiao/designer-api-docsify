@@ -4,7 +4,7 @@
 interface TicketQueryResult
 ```
 
-Ticket query result.
+Indicates the ticket query result.
 
 **Since:** 26.1.0
 
@@ -24,7 +24,7 @@ import { abilityToolAccessCtrl } from '@kit.AbilityKit';
 permissionResults: PermissionInfo[]
 ```
 
-Permission result list.
+Permission status result list. When the user has not granted the required permissions for the CLI tool, the list of permissions that need to be granted and their status are returned.
 
 **Type:** [PermissionInfo](arkts-ability-abilitytoolaccessctrl-permissioninfo-i.md)[]
 
@@ -42,7 +42,7 @@ Permission result list.
 ticket: string
 ```
 
-Ticket information.
+Ticket character string, which is used for permission verification. When the user has granted all required permissions, the authenticated ticket is returned. This item is an empty string when the user has not authorized the ownership limit.
 
 **Type:** string
 

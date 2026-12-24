@@ -66,7 +66,7 @@ Identity info of task attributes.
 taskAttributes: string
 ```
 
-Task attributes.
+Task attribute, which is a JSON character string, including the taskId, taskExpireTime, executeType, and allowScreenLockExecution fields.
 
 **Type:** string
 

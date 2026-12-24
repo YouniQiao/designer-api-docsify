@@ -784,8 +784,8 @@ putImageData(imageData: ImageData, dx: number | string, dy: number | string): vo
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | imageData | [ImageData](arkts-arkui-canvas-comp-imagedata-c.md) | 是 | 包含像素值的ImageData对象。<br>异常值undefined或null按无效值处理，不进行绘制。 |
-| dx | number &#124; string | 是 | 填充区域在x轴方向的偏移量。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
-| dy | number &#124; string | 是 | 填充区域在y轴方向的偏移量。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
+| dx | number &#124; string | 是 | 填充区域在x轴方向的偏移量。<br>异常值undefined、null、NaN和Infinity按0处理。<br> number类型默认单位为vp；string类型支持'px'、'vp'单位（如'10px'、'10vp'），未指定单位时默认单位为px。 |
+| dy | number &#124; string | 是 | 填充区域在y轴方向的偏移量。<br>异常值undefined、null、NaN和Infinity按0处理。<br> number类型默认单位为vp；string类型支持'px'、'vp'单位（如'10px'、'10vp'），未指定单位时默认单位为px。 |
 
 ## putImageData
 
@@ -820,12 +820,12 @@ putImageData(
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | imageData | [ImageData](arkts-arkui-canvas-comp-imagedata-c.md) | 是 | 包含像素值的ImageData对象。<br>异常值undefined或null按无效值处理，不进行绘制。 |
-| dx | number &#124; string | 是 | 填充区域在x轴方向的偏移量。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
-| dy | number &#124; string | 是 | 填充区域在y轴方向的偏移量。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
-| dirtyX | number &#124; string | 是 | 源图像数据矩形裁切范围左上角距离源图像左上角的x轴偏移量。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
-| dirtyY | number &#124; string | 是 | 源图像数据矩形裁切范围左上角距离源图像左上角的y轴偏移量。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
-| dirtyWidth | number &#124; string | 是 | 源图像数据矩形裁切范围的宽度。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
-| dirtyHeight | number &#124; string | 是 | 源图像数据矩形裁切范围的高度。<br>异常值undefined、null、NaN和Infinity按0处理。<br>默认单位：vp |
+| dx | number &#124; string | 是 | 填充区域在x轴方向的偏移量。<br>异常值undefined、null、NaN和Infinity按0处理。<br> number类型默认单位为vp；string类型支持'px'、'vp'单位（如'10px'、'10vp'），未指定单位时默认单位为px。 |
+| dy | number &#124; string | 是 | 填充区域在y轴方向的偏移量。<br>异常值undefined、null、NaN和Infinity按0处理。<br> number类型默认单位为vp；string类型支持'px'、'vp'单位（如'10px'、'10vp'），未指定单位时默认单位为px。 |
+| dirtyX | number &#124; string | 是 | 源图像数据矩形裁切范围左上角距离源图像左上角的x轴偏移量。<br>异常值undefined、null、NaN和Infinity按0处理。<br> number类型默认单位为vp；string类型支持'px'、'vp'单位（如'10px'、'10vp'），未指定单位时默认单位为px。 |
+| dirtyY | number &#124; string | 是 | 源图像数据矩形裁切范围左上角距离源图像左上角的y轴偏移量。<br>异常值undefined、null、NaN和Infinity按0处理。<br> number类型默认单位为vp；string类型支持'px'、'vp'单位（如'10px'、'10vp'），未指定单位时默认单位为px。 |
+| dirtyWidth | number &#124; string | 是 | 源图像数据矩形裁切范围的宽度。<br>异常值undefined、null、NaN和Infinity按0处理。<br> number类型默认单位为vp；string类型支持'px'、'vp'单位（如'10px'、'10vp'），未指定单位时默认单位为px。 |
+| dirtyHeight | number &#124; string | 是 | 源图像数据矩形裁切范围的高度。<br>异常值undefined、null、NaN和Infinity按0处理。<br> number类型默认单位为vp；string类型支持'px'、'vp'单位（如'10px'、'10vp'），未指定单位时默认单位为px。 |
 
 ## reset
 

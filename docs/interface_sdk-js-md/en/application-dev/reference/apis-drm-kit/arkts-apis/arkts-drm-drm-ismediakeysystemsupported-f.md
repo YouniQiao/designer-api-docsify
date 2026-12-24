@@ -26,9 +26,9 @@ Checks whether the device supports the combination of the DRM solution, MIME typ
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| name | string | Yes | DRM solution name. Before calling this API, ensure that the DRM solution name is supported by calling [isMediaKeySystemSupported](#ismediakeysystemsupported-3). |
-| mimeType | string | Yes | MIME type. The supported MIME types depend on the DRM solution. Before calling this API, ensure that the MIME type is supported by calling [isMediaKeySystemSupported](#ismediakeysystemsupported-2). |
-| level | [ContentProtectionLevel](arkts-drm-drm-contentprotectionlevel-e.md) | Yes | Content protection level. |
+| name | string | Yes | DRM solution name. You can invoke the [getMediaKeySystems](arkts-drm-drm-getmediakeysystems-f.md) interface to obtain the DRM solution name supported by the device, for example, com.clearplay.drm. The length of the name must be within the range of 1 to 256 bytes. If the length of the name exceeds the range, the 401 exception is thrown. |
+| mimeType | string | Yes | MIME type. The supported MIME types depend on the DRM solution. |
+| level | [ContentProtectionLevel](arkts-drm-drm-contentprotectionlevel-e.md) | Yes | Content protection level, which specifies the security protection level of DRM content. Different levels correspond to different decryption capabilities and security requirements. The value range is [0, 4]. If the value is out of the range, the 401 exception is thrown. |
 
 **Return value:**
 
@@ -74,7 +74,7 @@ Checks whether the device supports the combination of the DRM solution and MIME 
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| name | string | Yes | DRM solution name. Before calling this API, ensure that the DRM solution name is supported by calling [isMediaKeySystemSupported](#ismediakeysystemsupported-3). |
+| name | string | Yes | DRM solution name. In API version 12 and later versions, you can invoke the [getMediaKeySystems](arkts-drm-drm-getmediakeysystems-f.md) interface to obtain the DRM solution name supported by the device, for example, com.clearplay.drm. The length of the name must be within the range of 1 to 256 bytes. If the length of the name exceeds the range, the 401 exception is thrown. |
 | mimeType | string | Yes | MIME type. The supported MIME types depend on the DRM solution. For example, video/avc and video/hevc. |
 
 **Return value:**
@@ -121,7 +121,7 @@ Checks whether the device supports the specified DRM solution.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| name | string | Yes | DRM solution name, for example, **"com.clearplay.drm"**. |
+| name | string | Yes | DRM solution name. You can invoke the [getMediaKeySystems](arkts-drm-drm-getmediakeysystems-f.md) interface to obtain the DRM solution name supported by the device, for example, com.clearplay.drm. The length of the name must be in the range of 1 to 256 bytes. If the length of the name exceeds the range, the 401 exception is thrown. |
 
 **Return value:**
 
@@ -133,7 +133,7 @@ Checks whether the device supports the specified DRM solution.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | The parameter check failed. Possibly because: 1.Mandatory parameters are left unspecified. 2.Parameter verification failed, the param name's length is zero or too big(exceeds 4096 Bytes). |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | The parameter check failed. Possibly because: 1.Mandatory parameters are left unspecified. 2.Parameter verification failed, the param name's length is zero or too big(exceeds 256 Bytes). |
 | [24700101](../errorcode-drm.md#24700101-unknown-error) | All unknown errors. |
 | [24700201](../errorcode-drm.md#24700201-service-exception) | Fatal service error, for example, service died. |
 

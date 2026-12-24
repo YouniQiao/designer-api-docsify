@@ -34,6 +34,9 @@ constructor(elements: SegmentButtonItemTuple)
 
 构造函数。
 
+> **说明：** 
+> &gt;SegmentButtonItemOptionsArray仅支持保存2到5个按钮信息元素。
+
 **起始版本：** 11
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -57,6 +60,9 @@ static create(elements: SegmentButtonItemTuple): SegmentButtonItemOptionsArray
 ```
 
 创建一个SegmentButtonItemOptionsArray对象。与构造函数接受相同的参数，功能一致，可根据编码习惯选择使用。
+
+> **说明：** 
+> &gt;SegmentButtonItemOptionsArray仅支持保存2到5个按钮信息元素。
 
 **起始版本：** 11
 
@@ -88,6 +94,10 @@ pop(): SegmentButtonItemOptions | undefined
 
 移除数组末尾最后一个元素，返回被移除的元素。
 
+> **说明：** 
+> 
+> 分段按钮组件数组仅支持保存2到5个按钮信息。若移除后按钮数量少于2个，操作不执行并返回undefined，数组保持不变。
+
 **起始版本：** 11
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -111,6 +121,10 @@ push(...items: SegmentButtonItemArray): number
 ```
 
 在数组末尾添加新的元素，返回添加元素后数组的长度。
+
+> **说明：** 
+> 
+> 分段按钮组件数组仅支持保存2到5个按钮信息。当传入的元素数量导致数组超过5个，操作不执行并返回当前数组的长度。
 
 **起始版本：** 11
 
@@ -142,6 +156,10 @@ shift(): SegmentButtonItemOptions | undefined
 
 移除数组开头第一个元素，返回被移除的元素。
 
+> **说明：** 
+> 
+> 分段按钮组件数组仅支持保存2到5个按钮信息。若移除后按钮数量少于2个，操作不执行并返回undefined，数组保持不变。
+
 **起始版本：** 11
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -165,6 +183,11 @@ splice(start: number, deleteCount: number | undefined, ...items: SegmentButtonIt
 ```
 
 在数组中，删除从start位置开始的deleteCount数量的元素，并插入items中的元素，返回一个包含了被删除的元素的数组。
+
+> **说明：** 
+> 
+> 分段按钮组件数组仅保存2到5个按钮信息。若操作结果会导致按钮数量少于2个或多于5个，操作将不执行并返回空数组。
+> 若删除操作导致数量少于2个，或添加操作导致数量超过5个，整个splice操作将不会生效，数组保持原状态。
 
 **起始版本：** 11
 
@@ -197,6 +220,10 @@ unshift(...items: SegmentButtonItemArray): number
 ```
 
 在数组开头添加新的元素，返回添加元素后数组的长度。
+
+> **说明：** 
+> 
+> 分段按钮组件数组仅支持保存2到5个按钮信息。当传入的元素数量导致数组超过5个，操作不执行并返回当前数组的长度。
 
 **起始版本：** 11
 

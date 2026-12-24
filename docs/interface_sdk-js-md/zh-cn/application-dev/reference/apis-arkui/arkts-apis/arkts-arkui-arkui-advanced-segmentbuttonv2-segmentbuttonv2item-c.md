@@ -4,8 +4,6 @@
 export declare class SegmentButtonV2Item
 ```
 
-分段按钮选项类，用于定义单个分段按钮的文本、图标等属性。
-
 **起始版本：** 18
 
 **装饰器类型：** @ObservedV2
@@ -50,11 +48,7 @@ constructor(options: SegmentButtonV2ItemOptions)
 accessibilityDescription?: ResourceStr
 ```
 
-分段按钮选项无障碍说明[accessibilityDescription](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#accessibilitydescription-1)。
-
-默认值：""
-
-值为undefined时，按默认值处理。
+分段按钮选项的无障碍说明[accessibilityDescription](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#accessibilitydescription-1)。<br>默认值：""<br>值为undefined时，按默认值处理。
 
 **类型：** [ResourceStr](arkts-arkui-resourcestr-t.md)
 
@@ -76,11 +70,7 @@ accessibilityDescription?: ResourceStr
 accessibilityLevel?: string
 ```
 
-分段按钮选项无障碍重要性[accessibilityLevel](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#accessibilitylevel)。
-
-默认值："auto"
-
-值为undefined时，按默认值处理。
+分段按钮选项的无障碍重要性[accessibilityLevel](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#accessibilitylevel)。<br>默认值："auto"<br>值为undefined时，按默认值处理。
 
 **类型：** string
 
@@ -102,11 +92,7 @@ accessibilityLevel?: string
 accessibilityText?: ResourceStr
 ```
 
-分段按钮选项的无障碍文本[accessibilityText](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#accessibilitytext-1)。
-
-默认值：""
-
-值为undefined时，按默认值处理。
+分段按钮选项的无障碍文本[accessibilityText](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#accessibilitytext-1)。<br>默认值：""<br>值为undefined时，按默认值处理。
 
 **类型：** [ResourceStr](arkts-arkui-resourcestr-t.md)
 
@@ -128,13 +114,7 @@ accessibilityText?: ResourceStr
 enabled: boolean
 ```
 
-分段按钮选项是否可用。
-
-默认值：true
-
-true：可用；false：不可用。
-
-值为undefined时，按默认值处理。
+分段按钮选项是否可用。<br>默认值：true<br> true：可用；false：不可用。<br>值为undefined时，按默认值处理。
 
 **类型：** boolean
 
@@ -156,9 +136,7 @@ true：可用；false：不可用。
 icon?: ResourceStr
 ```
 
-分段按钮选项图片类型图标。
-
-默认值：undefined
+分段按钮选项图片类型图标。<br>默认值：undefined
 
 **类型：** [ResourceStr](arkts-arkui-resourcestr-t.md)
 
@@ -180,9 +158,7 @@ icon?: ResourceStr
 iconModifier?: ImageModifier
 ```
 
-分段按钮选项图片类型图标属性的样式修改器。
-
-默认值：undefined
+分段按钮选项图片类型图标属性的样式修改器。<br>默认值：undefined
 
 **类型：** [ImageModifier](../../apis-default/arkts-apis/arkts-default-arkui-modifier.md)
 
@@ -224,9 +200,7 @@ get isHybrid(): boolean
 symbol?: Resource
 ```
 
-分段按钮选项的HM Symbol类型图标。
-
-默认值：undefined
+分段按钮选项的HM Symbol类型图标。<br>默认值：undefined
 
 **类型：** [Resource](arkts-arkui-resource-t.md)
 
@@ -248,9 +222,7 @@ symbol?: Resource
 symbolModifier?: SymbolGlyphModifier
 ```
 
-分段按钮选项HM Symbol类型图标属性样式修改器。
-
-默认值：undefined
+分段按钮选项HM Symbol类型图标属性样式修改器。<br>默认值：undefined
 
 **类型：** [SymbolGlyphModifier](../../apis-default/arkts-apis/arkts-default-arkui-modifier.md)
 
@@ -272,9 +244,7 @@ symbolModifier?: SymbolGlyphModifier
 text?: ResourceStr
 ```
 
-分段按钮选项文本。
-
-默认值：undefined
+分段按钮选项文本。<br>默认值：undefined
 
 **类型：** [ResourceStr](arkts-arkui-resourcestr-t.md)
 
@@ -296,9 +266,7 @@ text?: ResourceStr
 textModifier?: TextModifier
 ```
 
-分段按钮选项文本属性样式修改器。
-
-默认值：undefined
+分段按钮选项文本属性样式修改器。<br>默认值：undefined
 
 **类型：** [TextModifier](../../apis-default/arkts-apis/arkts-default-arkui-modifier.md)
 

@@ -4,7 +4,7 @@
 interface TicketInfo
 ```
 
-Ticket information.
+Indicates the ticket information.
 
 **Since:** 26.0.0
 
@@ -26,7 +26,7 @@ import { abilityToolAccessCtrl } from '@kit.AbilityKit';
 challenge: string
 ```
 
-Challenge value.
+Challenge value, which is used to verify the validity of a ticket.
 
 **Type:** string
 
@@ -46,7 +46,7 @@ Challenge value.
 message: string
 ```
 
-Ticket message.
+Ticket message, which is used to transfer authorization information, prompt information, and status description.
 
 **Type:** string
 
@@ -66,7 +66,7 @@ Ticket message.
 ticket: string
 ```
 
-Ticket string.
+Ticket character string, which is used for permission verification.
 
 **Type:** string
 

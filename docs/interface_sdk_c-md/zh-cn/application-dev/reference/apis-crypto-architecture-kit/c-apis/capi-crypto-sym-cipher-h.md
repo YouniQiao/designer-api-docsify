@@ -34,14 +34,14 @@
 | 名称 | 描述 |
 | -- | -- |
 | [OH_Crypto_ErrCode OH_CryptoSymCipherParams_Create(OH_CryptoSymCipherParams \*\*params)](#oh_cryptosymcipherparams_create) | 创建对称密钥加解密参数。 |
-| [OH_Crypto_ErrCode OH_CryptoSymCipherParams_SetParam(OH_CryptoSymCipherParams \*params, CryptoSymCipher_ParamsType paramsType, Crypto_DataBlob \*value)](#oh_cryptosymcipherparams_setparam) | 设置加解密参数。 |
-| [void OH_CryptoSymCipherParams_Destroy(OH_CryptoSymCipherParams \*params)](#oh_cryptosymcipherparams_destroy) | 销毁加解密参数。 |
+| [OH_Crypto_ErrCode OH_CryptoSymCipherParams_SetParam(OH_CryptoSymCipherParams \*params, CryptoSymCipher_ParamsType paramsType, Crypto_DataBlob \*value)](#oh_cryptosymcipherparams_setparam) | 设置加解密参数。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoSymCipherParams对象上的调用串行化。 该接口只能在OH_CryptoSymCipherParams_Create之后、OH_CryptoSymCipherParams_Destroy之前调用。 该接口可在参数对象有效期内调用 0 次或多次。 不同OH_CryptoSymCipherParams对象可以并发使用。 |
+| [void OH_CryptoSymCipherParams_Destroy(OH_CryptoSymCipherParams \*params)](#oh_cryptosymcipherparams_destroy) | 销毁加解密参数。 该接口在同一对象上不具备并发安全性。当不再需要使用该对象时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，对象将被销毁，不能再使用。 |
 | [OH_Crypto_ErrCode OH_CryptoSymCipher_Create(const char \*algoName, OH_CryptoSymCipher \*\*ctx)](#oh_cryptosymcipher_create) | 根据给定的算法名称创建对称密钥加解密上下文。 |
-| [OH_Crypto_ErrCode OH_CryptoSymCipher_Init(OH_CryptoSymCipher \*ctx, Crypto_CipherMode mod, OH_CryptoSymKey \*key, OH_CryptoSymCipherParams \*params)](#oh_cryptosymcipher_init) | 使用给定的加解密模式、密钥和参数初始化加解密操作。 |
-| [OH_Crypto_ErrCode OH_CryptoSymCipher_Update(OH_CryptoSymCipher \*ctx, Crypto_DataBlob \*in, Crypto_DataBlob \*out)](#oh_cryptosymcipher_update) | 更新加解密数据，输出已加密或已解密的数据。 |
-| [OH_Crypto_ErrCode OH_CryptoSymCipher_Final(OH_CryptoSymCipher \*ctx, Crypto_DataBlob \*in, Crypto_DataBlob \*out)](#oh_cryptosymcipher_final) | 结束加解密操作，输出最终结果。 |
-| [const char \*OH_CryptoSymCipher_GetAlgoName(OH_CryptoSymCipher \*ctx)](#oh_cryptosymcipher_getalgoname) | 获取对称密钥加解密算法名称。 |
-| [void OH_CryptoSymCipher_Destroy(OH_CryptoSymCipher \*ctx)](#oh_cryptosymcipher_destroy) | 销毁对称密钥加解密上下文。 |
+| [OH_Crypto_ErrCode OH_CryptoSymCipher_Init(OH_CryptoSymCipher \*ctx, Crypto_CipherMode mod, OH_CryptoSymKey \*key, OH_CryptoSymCipherParams \*params)](#oh_cryptosymcipher_init) | 使用给定的加解密模式、密钥和参数初始化加解密操作。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoSymCipher上下文上的调用串行化。 调用顺序：先调用OH_CryptoSymCipher_Create创建对称加解密上下文。之后执行以下操作： 先调用OH_CryptoSymCipher_Init初始化加解密操作（1 次），再调用OH_CryptoSymCipher_Update更新加解密数据（0 次或多次）， 最后调用OH_CryptoSymCipher_Final结束加解密操作（1 次）；该组操作可在OH_CryptoSymCipher_Final后重复，以开始新操作。 全部完成后调用OH_CryptoSymCipher_Destroy销毁对称加解密上下文（1 次）。 不同OH_CryptoSymCipher上下文可以并发使用，但不得共享密钥对象或参数对象。 |
+| [OH_Crypto_ErrCode OH_CryptoSymCipher_Update(OH_CryptoSymCipher \*ctx, Crypto_DataBlob \*in, Crypto_DataBlob \*out)](#oh_cryptosymcipher_update) | 更新加解密数据，输出已加密或已解密的数据。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoSymCipher上下文上的调用串行化。 调用顺序：先调用OH_CryptoSymCipher_Create创建对称加解密上下文。之后执行以下操作： 先调用OH_CryptoSymCipher_Init初始化加解密操作（1 次），再调用OH_CryptoSymCipher_Update更新加解密数据（0 次或多次）， 最后调用OH_CryptoSymCipher_Final结束加解密操作（1 次）；该组操作可在OH_CryptoSymCipher_Final后重复，以开始新操作。 全部完成后调用OH_CryptoSymCipher_Destroy销毁对称加解密上下文（1 次）。 不同OH_CryptoSymCipher上下文可以并发使用，但不得共享密钥对象或参数对象。 |
+| [OH_Crypto_ErrCode OH_CryptoSymCipher_Final(OH_CryptoSymCipher \*ctx, Crypto_DataBlob \*in, Crypto_DataBlob \*out)](#oh_cryptosymcipher_final) | 结束加解密操作，输出最终结果。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoSymCipher上下文上的调用串行化。 调用顺序：先调用OH_CryptoSymCipher_Create创建对称加解密上下文。之后执行以下操作： 先调用OH_CryptoSymCipher_Init初始化加解密操作（1 次），再调用OH_CryptoSymCipher_Update更新加解密数据（0 次或多次）， 最后调用OH_CryptoSymCipher_Final结束加解密操作（1 次）；该组操作可在OH_CryptoSymCipher_Final后重复，以开始新操作。 全部完成后调用OH_CryptoSymCipher_Destroy销毁对称加解密上下文（1 次）。 不同OH_CryptoSymCipher上下文可以并发使用，但不得共享密钥对象或参数对象。 |
+| [const char \*OH_CryptoSymCipher_GetAlgoName(OH_CryptoSymCipher \*ctx)](#oh_cryptosymcipher_getalgoname) | 获取对称密钥加解密算法名称。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoSymCipher上下文上的调用串行化。 该接口只能在OH_CryptoSymCipher_Create之后、OH_CryptoSymCipher_Destroy之前调用。 该接口可在上下文有效期内调用 0 次或多次。 不同OH_CryptoSymCipher上下文可以并发使用。 |
+| [void OH_CryptoSymCipher_Destroy(OH_CryptoSymCipher \*ctx)](#oh_cryptosymcipher_destroy) | 销毁对称密钥加解密上下文。 该接口在同一上下文中不具备并发安全性。当不再需要使用该上下文时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，上下文将被销毁，不能再使用。 |
 
 ## 枚举类型说明
 
@@ -113,7 +113,7 @@ OH_Crypto_ErrCode OH_CryptoSymCipherParams_SetParam(OH_CryptoSymCipherParams *pa
 
 **描述：**
 
-设置加解密参数。
+设置加解密参数。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoSymCipherParams对象上的调用串行化。 该接口只能在OH_CryptoSymCipherParams_Create之后、OH_CryptoSymCipherParams_Destroy之前调用。 该接口可在参数对象有效期内调用 0 次或多次。 不同OH_CryptoSymCipherParams对象可以并发使用。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSymCipherParams_SetParam(OH_CryptoSymCipherParams *params, CryptoSymCipher_ParamsType paramsType, Crypto_DataBlob *value)--><!--Device-OH_Crypto_ErrCode OH_CryptoSymCipherParams_SetParam(OH_CryptoSymCipherParams *params, CryptoSymCipher_ParamsType paramsType, Crypto_DataBlob *value)-End-->
 
@@ -143,7 +143,7 @@ void OH_CryptoSymCipherParams_Destroy(OH_CryptoSymCipherParams *params)
 
 **描述：**
 
-销毁加解密参数。
+销毁加解密参数。 该接口在同一对象上不具备并发安全性。当不再需要使用该对象时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，对象将被销毁，不能再使用。
 
 <!--Device-void OH_CryptoSymCipherParams_Destroy(OH_CryptoSymCipherParams *params)--><!--Device-void OH_CryptoSymCipherParams_Destroy(OH_CryptoSymCipherParams *params)-End-->
 
@@ -179,7 +179,7 @@ OH_Crypto_ErrCode OH_CryptoSymCipher_Create(const char *algoName, OH_CryptoSymCi
 
 | 参数项 | 描述 |
 | -- | -- |
-| const char \*algoName | [in] 对称加解密算法名称，不能为NULL。格式为"算法\|模式\|填充"，各部分以"\|"分隔。 算法包括：AES128、AES192、AES256、AES128_WRAP、AES192_WRAP、AES256_WRAP、SM4_128、3DES192、 DES64、RC4、ChaCha20、RC2、Blowfish、CAST。 模式包括：ECB、CBC、CTR、OFB、CFB、CFB128、GCM、CCM、XTS。Poly1305不是独立模式， 仅支持"ChaCha20\|Poly1305"组合。 填充包括：NoPadding、PKCS5、PKCS7。 各算法支持情况如下： - 从API版本12开始支持AES系列：AES128、AES192、AES256算法，ECB、CBC、CTR、OFB、CFB、GCM、CCM模式，填充为NoPadding、 PKCS7。示例："AES128\|GCM"、"AES256\|CBC\|PKCS7"。 - 从API版本12开始支持3DES系列：3DES192算法，ECB、CBC、OFB、CFB模式，填充为NoPadding、PKCS5、PKCS7。 示例："3DES192\|CBC\|PKCS5"。 - 从API版本12开始支持SM4系列：SM4_128算法，ECB、CBC、CTR、OFB、CFB、CFB128、GCM模式，填充为NoPadding、PKCS7。 示例："SM4_128\|CBC\|PKCS7"、"SM4_128\|GCM\|NoPadding"。 - 从API版本20开始支持DES系列：DES64算法，ECB、CBC、OFB、CFB模式，填充为NoPadding、PKCS5、PKCS7。 示例："DES64\|CBC\|PKCS5"。 - 从API版本22开始支持AES128_WRAP、AES192_WRAP、AES256_WRAP算法。示例："AES128_WRAP"、"AES192_WRAP"、 "AES256_WRAP"。 - 从API版本22开始支持"ChaCha20"、"ChaCha20\|Poly1305"。示例："ChaCha20\|Poly1305"、"ChaCha20"。 - 从API版本26.0.0开始支持AES算法，XTS模式。示例："AES128\|XTS"、"AES256\|XTS"。注意不支持AES192。 - 从API版本26.0.0开始支持RC2算法，ECB、CBC、OFB、CFB模式，填充为NoPadding、PKCS5、PKCS7。示例："RC2\|CBC\|PKCS5"。 - 从API版本26.0.0开始支持"RC4"。示例："RC4"。 - 从API版本26.0.0开始支持Blowfish算法，ECB、CBC、OFB、CFB模式，填充为NoPadding、PKCS5、PKCS7。 示例："Blowfish\|CBC\|PKCS5"。 - 从API版本26.0.0开始支持CAST算法，ECB、CBC、OFB、CFB模式，填充为NoPadding、PKCS5、PKCS7。示例："CAST\|CBC\|PKCS5"。 填充说明： - ECB、CBC模式涉及填充：当明文长度不是算法分组大小的整数倍时，必须使用PKCS5或PKCS7填充；使用NoPadding时，输入数据 长度必须是算法分组大小的整数倍（AES和SM4为16字节，DES、3DES、RC2、Blowfish和CAST为8字节）。 - CTR、OFB、CFB、CFB128、GCM、CCM模式将分组密码转化为流模式，不需要填充，指定任意填充均按NoPadding处理。 - XTS模式不涉及填充，不需要指定填充字段，指定任意填充均按NoPadding处理。 - ChaCha20为流密码算法，不需要指定填充字段，指定任意填充均按NoPadding处理。 |
+| const char \*algoName | [in] 对称加解密算法名称，不能为NULL。格式为"算法\|模式\|填充"，各部分以"\|"分隔。 算法包括：AES128、AES192、AES256、AES128_WRAP、AES192_WRAP、AES256_WRAP、SM4_128、3DES192、 DES64、RC4、ChaCha20、RC2、Blowfish、CAST。 模式包括：ECB、CBC、CTR、OFB、CFB、CFB128、GCM、CCM、XTS。Poly1305不是独立模式， 仅支持"ChaCha20\|Poly1305"组合。 填充包括：NoPadding、PKCS5、PKCS7。 各算法支持情况如下： - 从API版本12开始支持AES系列：AES128、AES192、AES256算法，ECB、CBC、CTR、OFB、CFB、GCM、CCM模式，填充为NoPadding、 PKCS7。示例："AES128\|GCM"、"AES256\|CBC\|PKCS7"。 - 从API版本12开始支持3DES系列：3DES192算法，ECB、CBC、OFB、CFB模式，填充为NoPadding、PKCS5、PKCS7。 示例："3DES192\|CBC\|PKCS5"。 - 从API版本12开始支持SM4系列：SM4_128算法，ECB、CBC、CTR、OFB、CFB、CFB128、GCM模式，填充为NoPadding、PKCS7。 示例："SM4_128\|CBC\|PKCS7"、"SM4_128\|GCM\|NoPadding"。 - 从API版本20开始支持DES系列：DES64算法，ECB、CBC、OFB、CFB模式，填充为NoPadding、PKCS5、PKCS7。 示例："DES64\|CBC\|PKCS5"。 - 从API版本22开始支持AES128-WRAP、AES192-WRAP、AES256-WRAP算法。示例："AES128-WRAP"、"AES192-WRAP"、 "AES256-WRAP"。 - 从API版本22开始支持"ChaCha20"、"ChaCha20\|Poly1305"。示例："ChaCha20\|Poly1305"、"ChaCha20"。 - 从API版本26.0.0开始支持AES算法，XTS模式。示例："AES128\|XTS"、"AES256\|XTS"。注意不支持AES192。 - 从API版本26.0.0开始支持RC2算法，ECB、CBC、OFB、CFB模式，填充为NoPadding、PKCS5、PKCS7。示例："RC2\|CBC\|PKCS5"。 - 从API版本26.0.0开始支持"RC4"。示例："RC4"。 - 从API版本26.0.0开始支持Blowfish算法，ECB、CBC、OFB、CFB模式，填充为NoPadding、PKCS5、PKCS7。 示例："Blowfish\|CBC\|PKCS5"。 - 从API版本26.0.0开始支持CAST算法，ECB、CBC、OFB、CFB模式，填充为NoPadding、PKCS5、PKCS7。示例："CAST\|CBC\|PKCS5"。 填充说明： - ECB、CBC模式涉及填充：当明文长度不是算法分组大小的整数倍时，必须使用PKCS5或PKCS7填充；使用NoPadding时，输入数据 长度必须是算法分组大小的整数倍（AES和SM4为16字节，DES、3DES、RC2、Blowfish和CAST为8字节）。 - CTR、OFB、CFB、CFB128、GCM、CCM模式将分组密码转化为流模式，不需要填充，指定任意填充均按NoPadding处理。 - XTS模式不涉及填充，不需要指定填充字段，指定任意填充均按NoPadding处理。 - ChaCha20为流密码算法，不需要指定填充字段，指定任意填充均按NoPadding处理。 |
 | [OH_CryptoSymCipher](capi-cryptosymcipherapi-oh-cryptosymcipher.md) \*\*ctx | [out] 指向对称密钥加解密上下文指针的指针。ctx不能为NULL，*ctx必须为NULL。 |
 
 **返回值：**
@@ -201,7 +201,7 @@ OH_Crypto_ErrCode OH_CryptoSymCipher_Init(OH_CryptoSymCipher *ctx, Crypto_Cipher
 
 **描述：**
 
-使用给定的加解密模式、密钥和参数初始化加解密操作。
+使用给定的加解密模式、密钥和参数初始化加解密操作。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoSymCipher上下文上的调用串行化。 调用顺序：先调用OH_CryptoSymCipher_Create创建对称加解密上下文。之后执行以下操作： 先调用OH_CryptoSymCipher_Init初始化加解密操作（1 次），再调用OH_CryptoSymCipher_Update更新加解密数据（0 次或多次）， 最后调用OH_CryptoSymCipher_Final结束加解密操作（1 次）；该组操作可在OH_CryptoSymCipher_Final后重复，以开始新操作。 全部完成后调用OH_CryptoSymCipher_Destroy销毁对称加解密上下文（1 次）。 不同OH_CryptoSymCipher上下文可以并发使用，但不得共享密钥对象或参数对象。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSymCipher_Init(OH_CryptoSymCipher *ctx, Crypto_CipherMode mod, OH_CryptoSymKey *key, OH_CryptoSymCipherParams *params)--><!--Device-OH_Crypto_ErrCode OH_CryptoSymCipher_Init(OH_CryptoSymCipher *ctx, Crypto_CipherMode mod, OH_CryptoSymKey *key, OH_CryptoSymCipherParams *params)-End-->
 
@@ -216,7 +216,7 @@ OH_Crypto_ErrCode OH_CryptoSymCipher_Init(OH_CryptoSymCipher *ctx, Crypto_Cipher
 | [OH_CryptoSymCipher](capi-cryptosymcipherapi-oh-cryptosymcipher.md) \*ctx | [in] 对称密钥加解密上下文。不能为NULL。 |
 | [Crypto_CipherMode](capi-crypto-common-h.md#crypto_ciphermode) mod | [in] 加解密模式，加密或解密。 |
 | [OH_CryptoSymKey](capi-cryptosymkeyapi-oh-cryptosymkey.md) \*key | [in] 对称密钥。不能为NULL。 |
-| [OH_CryptoSymCipherParams](capi-cryptosymcipherapi-oh-cryptosymcipherparams.md) \*params | [in] 算法参数，例如IV。ECB模式和RC4必须为NULL；AES WRAP算法可以为NULL， 也可以传入8字节IV；需要IV/nonce的模式不能为NULL：CBC、CTR、OFB、CFB、CFB128、GCM、CCM、XTS、ChaCha20。 |
+| [OH_CryptoSymCipherParams](capi-cryptosymcipherapi-oh-cryptosymcipherparams.md) \*params | [in] 算法参数，例如IV。AES WRAP算法可以为NULL， 也可以传入8字节IV；需要IV/nonce的模式不能为NULL：CBC、CTR、OFB、CFB、CFB128、GCM、CCM、XTS、ChaCha20。 |
 
 **返回值：**
 
@@ -238,7 +238,7 @@ OH_Crypto_ErrCode OH_CryptoSymCipher_Update(OH_CryptoSymCipher *ctx, Crypto_Data
 
 **描述：**
 
-更新加解密数据，输出已加密或已解密的数据。
+更新加解密数据，输出已加密或已解密的数据。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoSymCipher上下文上的调用串行化。 调用顺序：先调用OH_CryptoSymCipher_Create创建对称加解密上下文。之后执行以下操作： 先调用OH_CryptoSymCipher_Init初始化加解密操作（1 次），再调用OH_CryptoSymCipher_Update更新加解密数据（0 次或多次）， 最后调用OH_CryptoSymCipher_Final结束加解密操作（1 次）；该组操作可在OH_CryptoSymCipher_Final后重复，以开始新操作。 全部完成后调用OH_CryptoSymCipher_Destroy销毁对称加解密上下文（1 次）。 不同OH_CryptoSymCipher上下文可以并发使用，但不得共享密钥对象或参数对象。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSymCipher_Update(OH_CryptoSymCipher *ctx, Crypto_DataBlob *in, Crypto_DataBlob *out)--><!--Device-OH_Crypto_ErrCode OH_CryptoSymCipher_Update(OH_CryptoSymCipher *ctx, Crypto_DataBlob *in, Crypto_DataBlob *out)-End-->
 
@@ -275,7 +275,7 @@ OH_Crypto_ErrCode OH_CryptoSymCipher_Final(OH_CryptoSymCipher *ctx, Crypto_DataB
 
 **描述：**
 
-结束加解密操作，输出最终结果。
+结束加解密操作，输出最终结果。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoSymCipher上下文上的调用串行化。 调用顺序：先调用OH_CryptoSymCipher_Create创建对称加解密上下文。之后执行以下操作： 先调用OH_CryptoSymCipher_Init初始化加解密操作（1 次），再调用OH_CryptoSymCipher_Update更新加解密数据（0 次或多次）， 最后调用OH_CryptoSymCipher_Final结束加解密操作（1 次）；该组操作可在OH_CryptoSymCipher_Final后重复，以开始新操作。 全部完成后调用OH_CryptoSymCipher_Destroy销毁对称加解密上下文（1 次）。 不同OH_CryptoSymCipher上下文可以并发使用，但不得共享密钥对象或参数对象。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSymCipher_Final(OH_CryptoSymCipher *ctx, Crypto_DataBlob *in, Crypto_DataBlob *out)--><!--Device-OH_Crypto_ErrCode OH_CryptoSymCipher_Final(OH_CryptoSymCipher *ctx, Crypto_DataBlob *in, Crypto_DataBlob *out)-End-->
 
@@ -307,7 +307,7 @@ const char *OH_CryptoSymCipher_GetAlgoName(OH_CryptoSymCipher *ctx)
 
 **描述：**
 
-获取对称密钥加解密算法名称。
+获取对称密钥加解密算法名称。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoSymCipher上下文上的调用串行化。 该接口只能在OH_CryptoSymCipher_Create之后、OH_CryptoSymCipher_Destroy之前调用。 该接口可在上下文有效期内调用 0 次或多次。 不同OH_CryptoSymCipher上下文可以并发使用。
 
 <!--Device-const char *OH_CryptoSymCipher_GetAlgoName(OH_CryptoSymCipher *ctx)--><!--Device-const char *OH_CryptoSymCipher_GetAlgoName(OH_CryptoSymCipher *ctx)-End-->
 
@@ -335,7 +335,7 @@ void OH_CryptoSymCipher_Destroy(OH_CryptoSymCipher *ctx)
 
 **描述：**
 
-销毁对称密钥加解密上下文。
+销毁对称密钥加解密上下文。 该接口在同一上下文中不具备并发安全性。当不再需要使用该上下文时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，上下文将被销毁，不能再使用。
 
 <!--Device-void OH_CryptoSymCipher_Destroy(OH_CryptoSymCipher *ctx)--><!--Device-void OH_CryptoSymCipher_Destroy(OH_CryptoSymCipher *ctx)-End-->
 

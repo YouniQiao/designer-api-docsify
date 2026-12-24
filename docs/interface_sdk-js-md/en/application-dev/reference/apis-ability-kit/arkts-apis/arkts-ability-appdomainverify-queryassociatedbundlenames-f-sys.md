@@ -44,7 +44,7 @@ query bundleNames associated with domain.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | System API accessed by non-system app. |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. |
 | [29900001](../errorcode-appDomainVerify-sys.md#29900001-internal-system-service-error) | Internal error. |
 
 <!--Del-->

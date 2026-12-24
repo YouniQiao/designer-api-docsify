@@ -15,7 +15,7 @@ Sets the nested mode of a nested scrollable component.
 ## PARALLEL
 
 ```TypeScript
-PARALLEL
+PARALLEL = 3
 ```
 
 The component and its parent component scroll at the same time. When both the component and its parent component hit the boundary, the edge effect of the component is displayed. If no edge effect is specified for the component, the edge effect of the parent component is displayed instead.
@@ -26,14 +26,14 @@ The component and its parent component scroll at the same time. When both the co
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
-<!--Device-NestedScrollMode-PARALLEL--><!--Device-NestedScrollMode-PARALLEL-End-->
+<!--Device-NestedScrollMode-PARALLEL = 3--><!--Device-NestedScrollMode-PARALLEL = 3-End-->
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
 
 ## PARENT_FIRST
 
 ```TypeScript
-PARENT_FIRST
+PARENT_FIRST = 2
 ```
 
 The parent component scrolls first, and when it hits the boundary, the component scrolls. When the component hits the boundary, its edge effect is displayed. If no edge effect is specified for the component, the edge effect of the parent component is displayed instead.
@@ -44,14 +44,14 @@ The parent component scrolls first, and when it hits the boundary, the component
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
-<!--Device-NestedScrollMode-PARENT_FIRST--><!--Device-NestedScrollMode-PARENT_FIRST-End-->
+<!--Device-NestedScrollMode-PARENT_FIRST = 2--><!--Device-NestedScrollMode-PARENT_FIRST = 2-End-->
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
 
 ## SELF_FIRST
 
 ```TypeScript
-SELF_FIRST
+SELF_FIRST = 1
 ```
 
 The component scrolls first, and when it hits the boundary, the parent component scrolls. When the parent component hits the boundary, its edge effect is displayed. If no edge effect is specified for the parent component, the edge effect of the child component is displayed instead.
@@ -62,14 +62,14 @@ The component scrolls first, and when it hits the boundary, the parent component
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
-<!--Device-NestedScrollMode-SELF_FIRST--><!--Device-NestedScrollMode-SELF_FIRST-End-->
+<!--Device-NestedScrollMode-SELF_FIRST = 1--><!--Device-NestedScrollMode-SELF_FIRST = 1-End-->
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
 
 ## SELF_ONLY
 
 ```TypeScript
-SELF_ONLY
+SELF_ONLY = 0
 ```
 
 The scrolling is contained within the component, and no scroll chaining occurs, that is, the parent component does not scroll when the component scrolling reaches the boundary.
@@ -80,6 +80,6 @@ The scrolling is contained within the component, and no scroll chaining occurs, 
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
-<!--Device-NestedScrollMode-SELF_ONLY--><!--Device-NestedScrollMode-SELF_ONLY-End-->
+<!--Device-NestedScrollMode-SELF_ONLY = 0--><!--Device-NestedScrollMode-SELF_ONLY = 0-End-->
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full

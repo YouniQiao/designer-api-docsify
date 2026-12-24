@@ -20,7 +20,7 @@ Task execute type.
 DELAYED = 0x02
 ```
 
-Delayed task.
+Delayed task: The task is delayed when specified conditions are met.
 
 **Since:** 26.1.0
 
@@ -38,7 +38,7 @@ Delayed task.
 INSTANT = 0x01
 ```
 
-Instant task.
+Immediate task: The task is executed immediately.
 
 **Since:** 26.1.0
 

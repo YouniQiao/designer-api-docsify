@@ -8,21 +8,13 @@ VideoControllerAsync是VideoController的异步版本，可以通过Promise获�
 
 > **说明：** 
 > 
-> VideoControllerAsync提供命令执行结果。与VideoController相比，[start](arkts-arkui-video-comp-videocontroller-c.md#start)、
-> [pause](arkts-arkui-video-comp-videocontroller-c.md#pause)、[stop](arkts-arkui-video-comp-videocontroller-c.md#stop)、[reset](#reset)等播
-> 放控制命令为异步执行，请求后立即返回不阻塞当前线程，可通过Promise的then和catch方法处理命令执行结果。
+> VideoControllerAsync提供命令执行结果。与VideoController相比，[start](arkts-arkui-video-comp-videocontroller-c.md#start)()、[pause](arkts-arkui-video-comp-videocontroller-c.md#pause)()、[stop](arkts-arkui-video-comp-videocontroller-c.md#stop)()、[reset](#reset)()等播放控制命令为异步执行，请求后立即返回不阻塞当前线程，可通过Promise的then和catch方法处理命令执行结果。
 
 **起始版本：** 26.0.0
 
 <!--Device-unnamed-declare class VideoControllerAsync--><!--Device-unnamed-declare class VideoControllerAsync-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
-
-## 导入对象
-
-```ts
-let controllerAsync: VideoControllerAsync = new VideoControllerAsync();
-```
 
 ## constructor
 
@@ -112,7 +104,7 @@ requestFullscreen(value: boolean)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | boolean | 是 | 是否全屏（填充满应用窗口）播放。<br>true：请求全屏播放；false：不请求全屏播放。 |
+| value | boolean | 是 | 是否全屏（填充满应用窗口）播放。<br> true：请求全屏播放；false：不请求全屏播放。 |
 
 ## reset
 

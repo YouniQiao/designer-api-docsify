@@ -54,7 +54,7 @@ PADDING = 1
 SAFEAREA_PADDING = 2
 ```
 
-通过安全区内边距使可交互内容避开工具栏区域，业务内容背景可通过对背景节点设置宽高LayoutPolicy.matchParent及ignoreLayoutSafeArea延伸至工具栏下方。
+通过安全区内边距使可交互内容避开工具栏区域，业务内容背景可通过对背景节点设置宽高LayoutPolicy.matchParent及ignoreLayoutSafeArea()延伸至工具栏下方。
 
 **起始版本：** 26.1.0
 

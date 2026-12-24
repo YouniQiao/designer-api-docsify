@@ -4,7 +4,7 @@
 interface CliCmdInfo
 ```
 
-CLI command information.
+Command line interface (CLI) command information.
 
 **Since:** 26.0.0
 
@@ -24,7 +24,7 @@ import { abilityToolAccessCtrl } from '@kit.AbilityKit';
 cliCmdName: string
 ```
 
-CLI main command name.
+Specifies the name of a CLI command. Enter the CLI command name supported by the system, for example, ohos-batteryManager. The value contains a maximum of 512 bytes and cannot be empty.
 
 **Type:** string
 
@@ -42,7 +42,7 @@ CLI main command name.
 subCliCmdName: string
 ```
 
-CLI subcommand name.
+Specifies the name of a CLI subcommand. Enter the name of the subcommand supported by the specified CLI command, for example,'total-energy'. The value contains a maximum of 512 bytes and can be an empty string.
 
 **Type:** string
 

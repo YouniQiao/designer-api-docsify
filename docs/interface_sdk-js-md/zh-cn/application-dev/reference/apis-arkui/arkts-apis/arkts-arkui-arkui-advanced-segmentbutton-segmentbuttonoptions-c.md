@@ -4,12 +4,11 @@
 declare class SegmentButtonOptions
 ```
 
-分段按钮选项类，用于提供初始数据和自定义属性。
-
 > **说明：** 
 > 
 > 不支持设置字体类型。
-> 分段按钮选项类用于提供初始数据和自定义属性。
+
+分段按钮选项类用于提供初始数据和自定义属性。
 
 **起始版本：** 11
 
@@ -115,11 +114,7 @@ static tab(options: TabSegmentButtonConstructionOptions): SegmentButtonOptions
 backgroundBlurStyle: BlurStyle
 ```
 
-背景模糊材质。
-
-默认值：BlurStyle.NONE
-
-值为undefined时，按默认值处理。
+分段按钮组件的背景模糊材质。<br>默认值：BlurStyle.NONE<br>值为undefined时，按默认值处理。
 
 **类型：** [BlurStyle](../arkts-components/arkts-arkui-common-comp-blurstyle-e.md)
 
@@ -139,19 +134,7 @@ backgroundBlurStyle: BlurStyle
 backgroundBorderRadius?: LengthMetrics
 ```
 
-分段按钮整体容器的边框圆角半径。
-
-**说明：** 
-
-此属性仅在borderRadiusMode为BorderRadiusMode.CUSTOM时生效。
-
-对于胶囊类多选分段按钮（type为"capsule"且multiply为true），此属性不生效，需要用itemBorderRadius配置圆角。
-
-圆角大小受组件尺寸限制，最大值为组件宽或高的一半，不支持百分比设置。超出最大值时自动修正为最大值，使用百分比时按默认值处理。
-
-默认值：`$r('sys.float.segmentbutton_container_shape')`
-
-值为undefined时，按默认值处理。
+分段按钮整体容器的边框圆角半径。<br> **说明：** <br>此属性仅在borderRadiusMode为BorderRadiusMode.CUSTOM时生效。<br>对于胶囊类多选分段按钮（type为"capsule"且multiply为true），此属性不生效，需要用itemBorderRadius配置圆角。<br>圆角大小受组件尺寸限制，最大值为组件宽或高的一半，不支持百分比设置。超出最大值时自动修正为最大值，使用百分比时按默认值处理。<br>默认值：`$r('sys.float.segmentbutton_container_shape')`<br>值为undefined时，按默认值处理。
 
 **类型：** [LengthMetrics](arkts-arkui-graphics-lengthmetrics-c.md)
 
@@ -171,9 +154,7 @@ backgroundBorderRadius?: LengthMetrics
 backgroundColor: ResourceColor
 ```
 
-分段按钮组件的背景板颜色。
-
-值为undefined时，背景板颜色为$r('sys.color.ohos_id_color_button_normal')。
+分段按钮组件的背景板颜色。<br>值为undefined时，背景板颜色为$r('sys.color.ohos_id_color_button_normal')。
 
 **类型：** [ResourceColor](arkts-arkui-resourcecolor-t.md)
 
@@ -193,13 +174,7 @@ backgroundColor: ResourceColor
 backgroundSystemMaterial?: uiMaterial.Material
 ```
 
-分段按钮组件的背景板的系统材质。不同系统材质具有不同的属性，产生不同的效果。传入材质后，SegmentButton的动效发生改变。
-
-对于胶囊类多选分段按钮（即type为"capsule"且multiply为true），该属性不生效。
-
-默认值：无材质效果。
-
-从API版本26.0.0开始，除胶囊类多选分段按钮（即type为"capsule"且multiply为true）外，backgroundSystemMaterial设置自动反色的系统材质时，fontColor和selectedFontColor使用支持反色的特殊系统资源，颜色自动适配到材质背景色的反色。
+分段按钮组件的背景板的系统材质。需要将组件放置在Navigation或NavDestination的标题栏，或横向Tabs的底部TabBar中，沉浸光感效果才会生效。不同系统材质具有不同的属性，产生不同的效果。传入材质后，SegmentButton的动效发生改变。<br>对于胶囊类多选分段按钮（即type为"capsule"且multiply为true），该属性不生效。<br>默认值：无材质效果。
 
 **类型：** [uiMaterial.Material](arkts-arkui-uimaterial-material-c.md)
 
@@ -219,11 +194,7 @@ backgroundSystemMaterial?: uiMaterial.Material
 borderRadiusMode?: BorderRadiusMode
 ```
 
-边框圆角模式，用于控制圆角计算方式。
-
-默认值：BorderRadiusMode.DEFAULT
-
-值为undefined时，按默认值处理。
+边框圆角模式，用于控制圆角计算方式。<br>默认值：BorderRadiusMode.DEFAULT<br>值为undefined时，按默认值处理。
 
 **类型：** [BorderRadiusMode](arkts-arkui-arkui-advanced-segmentbutton-borderradiusmode-e.md)
 
@@ -245,13 +216,7 @@ borderRadiusMode?: BorderRadiusMode
 buttonPadding: Padding | Dimension
 ```
 
-分段按钮组件的按钮内边距。
-
-值为undefined时，仅图标按钮和仅文字按钮内边距：`{ top: 4, right: 8, bottom: 4, left: 8 }`
-
-图标+文本按钮内边距：`{ top: 6, right: 8, bottom: 6, left: 8 }`
-
-单位：vp
+分段按钮组件的按钮内边距。<br>值为undefined时，仅图标按钮和仅文字按钮内边距：`{ top: 4, right: 8, bottom: 4, left: 8 }`<br>图标+文本按钮内边距：`{ top: 6, right: 8, bottom: 6, left: 8 }` <br>单位：vp
 
 **类型：** [Padding](arkts-arkui-padding-t.md) &#124; [Dimension](arkts-arkui-dimension-t.md)
 
@@ -291,11 +256,7 @@ buttons: SegmentButtonItemOptionsArray
 direction?: Direction
 ```
 
-布局方向。
-
-默认值：Direction.Auto
-
-值为undefined时，按默认值处理。
+分段按钮组件的布局方向。<br>默认值：Direction.Auto<br>值为undefined时，按默认值处理。
 
 **类型：** [Direction](arkts-arkui-direction-e.md)
 
@@ -315,11 +276,7 @@ direction?: Direction
 fontColor: ResourceColor
 ```
 
-按钮未选中态的文本颜色。
-
-默认值：$r('sys.color.ohos_id_color_text_secondary')
-
-值为undefined时，按默认值处理。
+分段按钮组件的按钮未选中态的文本颜色。<br>值为undefined时，颜色为$r('sys.color.ohos_id_color_text_secondary')。
 
 **类型：** [ResourceColor](arkts-arkui-resourcecolor-t.md)
 
@@ -339,11 +296,7 @@ fontColor: ResourceColor
 fontSize: DimensionNoPercentage
 ```
 
-分段按钮组件的按钮未选中态的字体大小，不支持百分比设置。
-
-单位：fp
-
-值为undefined时，字体大小为$r('sys.float.ohos_id_text_size_body2')。
+分段按钮组件的按钮未选中态的字体大小，不支持百分比设置。<br>单位：fp<br>值为undefined时，字体大小为$r('sys.float.ohos_id_text_size_body2')。
 
 **类型：** [DimensionNoPercentage](arkts-arkui-dimensionnopercentage-t.md)
 
@@ -363,9 +316,7 @@ fontSize: DimensionNoPercentage
 fontWeight: FontWeight
 ```
 
-分段按钮组件的按钮未选中态的字体粗细。
-
-值为undefined时，字体粗细为FontWeight.Regular。
+分段按钮组件的按钮未选中态的字体粗细。<br>值为undefined时，字体粗细为FontWeight.Regular。
 
 **类型：** [FontWeight](arkts-arkui-fontweight-e.md)
 
@@ -385,15 +336,7 @@ fontWeight: FontWeight
 imageSize: SizeOptions
 ```
 
-分段按钮组件的图片尺寸。
-
-值为undefined时，图片尺寸为{ width: 24, height: 24 }。
-
-单位：vp
-
-**说明：** 
-
-`imageSize`属性对仅图标按钮和图标+文本按钮生效，对纯文本按钮无效果。
+分段按钮组件的图片尺寸。<br>值为undefined时，图片尺寸为{ width: 24, height: 24 }。<br>单位：vp <br> **说明：** <br> `imageSize`属性对仅图标按钮和图标+文本按钮生效，对纯文本按钮无效果。
 
 **类型：** [SizeOptions](arkts-arkui-sizeoptions-i.md)
 
@@ -413,9 +356,7 @@ imageSize: SizeOptions
 interactionMode?: SegmentButtonInteractionMode
 ```
 
-设置分段按钮的拖拽交互模式。
-
-未配置时，启用系统材质的场景使用跟手拖拽，非系统材质场景使用普通拖拽，保持原有行为。非系统材质场景显式设置普通拖拽、系统材质场景显式设置跟手拖拽，均保持原有行为。非系统材质场景设置跟手拖拽时，不新增材质形变或点光源。系统材质场景设置普通拖拽时，仅改变拖拽位移和选中更新方式；材质外观、背板缩放、微量位移、选中项形变及已配置光效保持原有行为。未配置、undefined或非法值均使用默认模式。多选模式下该参数不生效。
+分段按钮的拖拽交互模式。<br>默认值：undefined<br>未设置、值为undefined或非法值时，配置了backgroundSystemMaterial则使用跟手拖拽，否则使用普通拖拽。<br>切换拖拽模式不改变原材质外观、背景板缩放和微量位移、选中项形变或配置的光源效果。未配置backgroundSystemMaterial时，跟手拖拽不会增加材质效果。<br>拖拽不触发onItemClicked。<br>该属性在胶囊类多选分段按钮（type为"capsule"且multiply为true）中不生效。
 
 **类型：** [SegmentButtonInteractionMode](arkts-arkui-arkui-advanced-segmentbutton-segmentbuttoninteractionmode-e.md)
 
@@ -435,19 +376,7 @@ interactionMode?: SegmentButtonInteractionMode
 itemBorderRadius?: LengthMetrics
 ```
 
-分段按钮中按钮项的边框圆角半径。
-
-**说明：** 
-
-此属性仅在borderRadiusMode为BorderRadiusMode.CUSTOM时生效。
-
-对于胶囊类多选分段按钮（type为"capsule"且multiply为true），只能控制两端的选项圆角。
-
-圆角大小受组件尺寸限制，最大值为组件宽或高的一半，不支持百分比设置。超出最大值时自动修正为最大值，使用百分比时按默认值处理。
-
-默认值：`$r('sys.float.segmentbutton_selected_background_shape')`
-
-值为undefined时，按默认值处理。
+分段按钮中按钮项的边框圆角半径。<br> **说明：** <br>此属性仅在borderRadiusMode为BorderRadiusMode.CUSTOM时生效。<br>对于胶囊类多选分段按钮（type为"capsule"且multiply为true），只能控制两端的选项圆角。<br>圆角大小受组件尺寸限制，最大值为组件宽或高的一半，不支持百分比设置。超出最大值时自动修正为最大值，使用百分比时按默认值处理。<br>默认值：`$r('sys.float.segmentbutton_selected_background_shape')`<br>值为undefined时，按默认值处理。
 
 **类型：** [LengthMetrics](arkts-arkui-graphics-lengthmetrics-c.md)
 
@@ -467,15 +396,7 @@ itemBorderRadius?: LengthMetrics
 localizedButtonPadding?: LocalizedPadding
 ```
 
-分段按钮组件的按钮内边距，支持随布局方向（LTR/RTL）自适应。
-
-默认值：
-
-仅图标按钮和仅文字按钮默认值：`{ top: LengthMetrics.vp(4), end: LengthMetrics.vp(8), bottom: LengthMetrics.vp(4), start: LengthMetrics.vp(8) }`
-
-图标+文本按钮默认值：`{ top: LengthMetrics.vp(6), end: LengthMetrics.vp(8), bottom: LengthMetrics.vp(6), start: LengthMetrics.vp(8) }`
-
-值为undefined时，按默认值处理。
+分段按钮组件的按钮内边距，支持随布局方向（LTR/RTL）自适应。<br>默认值：<br>仅图标按钮和仅文字按钮默认值：`{ top: LengthMetrics.vp(4), end: LengthMetrics.vp(8), bottom: LengthMetrics.vp(4), start: LengthMetrics.vp(8) }`<br>图标+文本按钮默认值：`{ top: LengthMetrics.vp(6), end: LengthMetrics.vp(8), bottom: LengthMetrics.vp(6), start: LengthMetrics.vp(8) }`<br>值为undefined时，按默认值处理。
 
 **类型：** [LocalizedPadding](arkts-arkui-localizedpadding-i.md)
 
@@ -495,13 +416,7 @@ localizedButtonPadding?: LocalizedPadding
 localizedTextPadding?: LocalizedPadding
 ```
 
-文本内边距，支持随布局方向（LTR/RTL）自适应。
-
-默认值：0
-
-单位：vp
-
-值为undefined时，按默认值处理。
+文本内边距，支持随布局方向（LTR/RTL）自适应。<br>默认值：0<br>单位：vp<br>值为undefined时，按默认值处理。
 
 **类型：** [LocalizedPadding](arkts-arkui-localizedpadding-i.md)
 
@@ -521,15 +436,7 @@ localizedTextPadding?: LocalizedPadding
 multiply: boolean
 ```
 
-分段按钮组件是否可以多选。
-
-true：可多选；false：不可多选。
-
-页签类分段按钮（type为"tab"）时，multiply强制为false，设置true不生效。
-
-默认值： false
-
-值为undefined时，按默认值处理。
+分段按钮组件是否可以多选。<br> true：可多选；false：不可多选。<br>页签类分段按钮（type为"tab"）时，multiply强制为false，设置true不生效。<br>默认值： false<br>值为undefined时，按默认值处理。
 
 **类型：** boolean
 
@@ -549,15 +456,7 @@ true：可多选；false：不可多选。
 selectedBackgroundColor: ResourceColor
 ```
 
-按钮选中态的背景板颜色。
-
-默认值：
-
-type为"tab"时，默认值为`$r('sys.color.segment_button_checked_foreground_color')`。
-
-type为"capsule"时，默认值为`$r('sys.color.ohos_id_color_emphasize')`。
-
-值为undefined时，按默认值处理。
+分段按钮组件的按钮选中态背景板颜色。<br>值为undefined时，type为"tab"时，背景板颜色为`$r('sys.color.segment_button_checked_foreground_color')`。<br> type为"capsule"时，背景板颜色为`$r('sys.color.ohos_id_color_emphasize')`。
 
 **类型：** [ResourceColor](arkts-arkui-resourcecolor-t.md)
 
@@ -577,15 +476,7 @@ type为"capsule"时，默认值为`$r('sys.color.ohos_id_color_emphasize')`。
 selectedFontColor: ResourceColor
 ```
 
-按钮选中态的文本颜色。
-
-默认值：
-
-type为"tab"时，默认值为`$r('sys.color.ohos_id_color_text_primary')`。
-
-type为"capsule"时，默认值为`$r('sys.color.ohos_id_color_foreground_contrary')`。
-
-值为undefined时，按默认值处理。
+分段按钮组件的按钮选中态的文本颜色。<br>值为undefined时，type为"tab"时，颜色为`$r('sys.color.ohos_id_color_text_primary')`。<br> type为"capsule"时，颜色为`$r('sys.color.ohos_id_color_foreground_contrary')`。
 
 **类型：** [ResourceColor](arkts-arkui-resourcecolor-t.md)
 
@@ -605,11 +496,7 @@ type为"capsule"时，默认值为`$r('sys.color.ohos_id_color_foreground_contra
 selectedFontSize: DimensionNoPercentage
 ```
 
-分段按钮组件的按钮选中态的字体大小，不支持百分比设置。
-
-单位：fp
-
-值为undefined时，字体大小为$r('sys.float.ohos_id_text_size_body2')。
+分段按钮组件的按钮选中态的字体大小，不支持百分比设置。<br>单位：fp<br>值为undefined时，字体大小为$r('sys.float.ohos_id_text_size_body2')。
 
 **类型：** [DimensionNoPercentage](arkts-arkui-dimensionnopercentage-t.md)
 
@@ -629,9 +516,7 @@ selectedFontSize: DimensionNoPercentage
 selectedFontWeight: FontWeight
 ```
 
-分段按钮组件的按钮选中态的字体粗细。
-
-值为undefined时，字体粗细为FontWeight.Medium。
+分段按钮组件的按钮选中态的字体粗细。<br>值为undefined时，字体粗细为FontWeight.Medium。
 
 **类型：** [FontWeight](arkts-arkui-fontweight-e.md)
 
@@ -651,11 +536,7 @@ selectedFontWeight: FontWeight
 textPadding: Padding | Dimension
 ```
 
-分段按钮组件的文本内边距。
-
-值为undefined时，文本内边距为0。
-
-单位：vp
+分段按钮组件的文本内边距。<br>值为undefined时，文本内边距为0。<br>单位：vp
 
 **类型：** [Padding](arkts-arkui-padding-t.md) &#124; [Dimension](arkts-arkui-dimension-t.md)
 
@@ -675,7 +556,7 @@ textPadding: Padding | Dimension
 type: "tab" | "capsule"
 ```
 
-类型为页签类分段按钮。
+分段按钮组件的类型。<br> **说明：** <br>"tab"：页签类分段按钮，适用于页面或内容区域的切换场景。<br>"capsule"：胶囊类分段按钮，适用于单选或多选的选择场景。
 
 **类型：** "tab" &#124; "capsule"
 

@@ -4,7 +4,7 @@
 interface PermissionQuery
 ```
 
-Permission query information.
+Indicates the permission query information.
 
 **Since:** 26.0.0
 
@@ -26,7 +26,7 @@ import { abilityToolAccessCtrl } from '@kit.AbilityKit';
 callerTokenId?: number
 ```
 
-Caller token ID. Value range: (-∞,+∞).
+TokenId of the invoking process. To query or authorize other processes, you can specify the tokenId of the target process. If this parameter is not transferred, the tokenId of the invoker process is obtained by default.
 
 **Type:** number
 
@@ -46,7 +46,7 @@ Caller token ID. Value range: (-∞,+∞).
 domainId?: string
 ```
 
-Domain ID.
+Domain ID. If this parameter is not transferred, the current domain ID of the caller is used by default.
 
 **Type:** string
 
@@ -66,7 +66,7 @@ Domain ID.
 needTicket?: boolean
 ```
 
-Whether a ticket is required.
+Indicates whether to generate a ticket for local or remote authorization. The value true indicates that a ticket needs to be generated, and the value false indicates that a ticket does not need to be generated. If this parameter is set to true, ticket information is returned only when the query is successful. Default value: false.
 
 **Type:** boolean
 
@@ -86,7 +86,7 @@ Whether a ticket is required.
 operationInfo: OperationInfo[]
 ```
 
-Operation information list.
+Indicates the operation information list, which specifies the CLI command or API to be queried.
 
 **Type:** [OperationInfo](arkts-ability-abilitytoolaccessctrl-operationinfo-i-sys.md)[]
 
@@ -106,7 +106,7 @@ Operation information list.
 remoteInfo?: RemoteInfo
 ```
 
-Remote device information.
+Remote device information, including the device role, device ID, and domain ID. Used in remote authorization scenarios.
 
 **Type:** [RemoteInfo](arkts-ability-abilitytoolaccessctrl-remoteinfo-i-sys.md)
 
@@ -126,7 +126,7 @@ Remote device information.
 taskIdentity?: TaskIdentity
 ```
 
-Task identity.
+Task ID, which is used for task authentication of agent commands. You can run the generateTaskIdentity command to obtain the value. Default value: null.
 
 **Type:** [TaskIdentity](arkts-ability-abilitytoolaccessctrl-taskidentity-i-sys.md)
 
@@ -146,7 +146,7 @@ Task identity.
 ticketExpireTimeMs?: number
 ```
 
-Credential expiration time, in milliseconds. The value must be greater than 0. Value restriction: The value must be greater than 0.
+Ticket expiration time, in milliseconds. This parameter is valid only when needTicket is set to true. The value ranges from 1 to 60000(60 seconds) in common authorization scenarios. The value ranges from 1 to 86400000(24 hours) in long-term remote authorization scenarios. If the value exceeds the maximum, the error code 24010000 is returned. The default value is 10000.
 
 **Type:** number
 

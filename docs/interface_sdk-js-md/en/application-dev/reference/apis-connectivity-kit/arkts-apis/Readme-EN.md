@@ -171,6 +171,8 @@
   - [getRemoteDeviceBatteryInfo](arkts-connectivity-connection-getremotedevicebatteryinfo-f.md)
   - [getRemoteDeviceClass](arkts-connectivity-connection-getremotedeviceclass-f.md)
   - [getRemoteDeviceName](arkts-connectivity-connection-getremotedevicename-f.md)
+  <!--Del-->
+  - [getRemoteDeviceSymbolName(system api)](arkts-connectivity-connection-getremotedevicesymbolname-f-sys.md)<!--DelEnd-->
   - [getRemoteDeviceTransport](arkts-connectivity-connection-getremotedevicetransport-f.md)
   <!--Del-->
   - [getRemoteDeviceType(system api)](arkts-connectivity-connection-getremotedevicetype-f-sys.md)<!--DelEnd-->

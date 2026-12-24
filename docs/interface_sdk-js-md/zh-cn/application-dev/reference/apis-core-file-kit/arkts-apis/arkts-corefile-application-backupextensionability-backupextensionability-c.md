@@ -74,7 +74,7 @@ onBackupEx(backupInfo: string): string | Promise<string>
 
 | 类型 | 说明 |
 | --- | --- |
-| string &#124; Promise&lt;string&gt; | 应用执行自定义备份操作的信息，返回值为JSON格式字符串，包含type、errorCode和errorInfo字段，支持同步返回或使用Promise异步返回。 |
+| string &#124; Promise&lt;string&gt; | 同步返回自定义备份结果的JSON格式字符串，异步返回Promise<string>。<br>**返回值示例** <br>`{"resultInfo": [{"type": "ErrorInfo", "errorCode": 0, "errorInfo": ""}]}` <br>**字段说明** <br>`resultInfo`为数组，每个元素表示一个结果项。框架根据`type`字段识别结果类型。当`type`为`"ErrorInfo"`时，该结果项用于上报应用的业务处理结果，包含以下三个字段：<br>`type`（string）：结果类型，取值为`"ErrorInfo"`，区分大小写。<br>`errorCode`（number）：业务码。<br>`errorInfo`（string）：错误描述。<br>示例中，`errorCode`为`0`且`errorInfo`为空字符串，表示业务成功。仅返回非零业务码不会使框架判定回调执行失败。<br>调用`JSON.stringify()`将顶层对象转换为字符串后返回。无需上报信息时，可返回`'{}'`。返回空字符串`''`时，框架会尝试调用onBackup。 |
 
 **示例**
 
@@ -382,7 +382,7 @@ Extension生命周期回调，在执行恢复数据时回调，由开发者实�
 
 | 类型 | 说明 |
 | --- | --- |
-| string &#124; Promise&lt;string&gt; | 应用执行自定义恢复操作的信息，返回值为JSON格式字符串，包含type、errorCode和errorInfo字段，支持同步返回或使用Promise异步返回。 |
+| string &#124; Promise&lt;string&gt; | 同步返回自定义恢复结果的JSON格式字符串，异步返回Promise<string>。<br>**返回值示例** <br>`{"resultInfo": [{"type": "ErrorInfo", "errorCode": 0, "errorInfo": ""}]}` <br>**字段说明** <br>`resultInfo`为数组，每个元素表示一个结果项。框架根据`type`字段识别结果类型。当`type`为`"ErrorInfo"`时，该结果项用于上报应用的业务处理结果，包含以下三个字段：<br>`type`（string）：结果类型，取值为`"ErrorInfo"`，区分大小写。<br>`errorCode`（number）：业务码。<br>`errorInfo`（string）：错误描述。<br>示例中，`errorCode`为`0`且`errorInfo`为空字符串，表示业务成功。仅返回非零业务码不会使框架判定回调执行失败。<br>调用`JSON.stringify()`将顶层对象转换为字符串后返回。无需上报信息时，可返回`'{}'`。返回空字符串`''`时，框架会尝试调用onRestore。 |
 
 **示例**
 

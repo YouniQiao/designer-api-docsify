@@ -34,14 +34,14 @@
 | 名称 | 描述 |
 | -- | -- |
 | [OH_Crypto_ErrCode OH_CryptoAsymCipher_Create(const char \*algoName, OH_CryptoAsymCipher \*\*ctx)](#oh_cryptoasymcipher_create) | 根据给定的算法名称创建非对称加解密上下文。 |
-| [OH_Crypto_ErrCode OH_CryptoAsymCipher_Init(OH_CryptoAsymCipher \*ctx, Crypto_CipherMode mode, OH_CryptoKeyPair \*key)](#oh_cryptoasymcipher_init) | 使用给定的加解密模式和密钥初始化非对称加解密上下文。 |
-| [OH_Crypto_ErrCode OH_CryptoAsymCipher_Final(OH_CryptoAsymCipher \*ctx, const Crypto_DataBlob \*in, Crypto_DataBlob \*out)](#oh_cryptoasymcipher_final) | 结束加解密操作。 |
-| [void OH_CryptoAsymCipher_Destroy(OH_CryptoAsymCipher \*ctx)](#oh_cryptoasymcipher_destroy) | 销毁非对称加解密上下文。 |
+| [OH_Crypto_ErrCode OH_CryptoAsymCipher_Init(OH_CryptoAsymCipher \*ctx, Crypto_CipherMode mode, OH_CryptoKeyPair \*key)](#oh_cryptoasymcipher_init) | 使用给定的加解密模式和密钥初始化非对称加解密上下文。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoAsymCipher上下文上的调用串行化。 调用顺序：先调用OH_CryptoAsymCipher_Create创建上下文（1 次），再调用OH_CryptoAsymCipher_Init初始化（1 次）， 随后调用OH_CryptoAsymCipher_Final完成加解密（1 次或多次），最后调用OH_CryptoAsymCipher_Destroy销毁上下文（1 次）。 不同OH_CryptoAsymCipher上下文可以并发使用，但不得共享密钥对对象。 |
+| [OH_Crypto_ErrCode OH_CryptoAsymCipher_Final(OH_CryptoAsymCipher \*ctx, const Crypto_DataBlob \*in, Crypto_DataBlob \*out)](#oh_cryptoasymcipher_final) | 结束加解密操作。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoAsymCipher上下文上的调用串行化。 调用顺序：先调用OH_CryptoAsymCipher_Create创建上下文（1 次），再调用OH_CryptoAsymCipher_Init初始化（1 次）， 随后调用OH_CryptoAsymCipher_Final完成加解密（1 次或多次），最后调用OH_CryptoAsymCipher_Destroy销毁上下文（1 次）。 不同OH_CryptoAsymCipher上下文可以并发使用，但不得共享密钥对对象。 |
+| [void OH_CryptoAsymCipher_Destroy(OH_CryptoAsymCipher \*ctx)](#oh_cryptoasymcipher_destroy) | 销毁非对称加解密上下文。 该接口在同一上下文中不具备并发安全性。当不再需要使用该上下文时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，上下文将被销毁，不能再使用。 |
 | [OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_Create(Crypto_DataBlob \*sm2Ciphertext, OH_CryptoSm2CiphertextSpec \*\*spec)](#oh_cryptosm2ciphertextspec_create) | 创建SM2密文规格。 |
-| [OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_GetItem(OH_CryptoSm2CiphertextSpec \*spec, CryptoSm2CiphertextSpec_item item, Crypto_DataBlob \*out)](#oh_cryptosm2ciphertextspec_getitem) | 获取SM2密文的指定项。 |
-| [OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_SetItem(OH_CryptoSm2CiphertextSpec \*spec, CryptoSm2CiphertextSpec_item item, Crypto_DataBlob \*in)](#oh_cryptosm2ciphertextspec_setitem) | 设置SM2密文规格的指定项。 |
-| [OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_Encode(OH_CryptoSm2CiphertextSpec \*spec, Crypto_DataBlob \*out)](#oh_cryptosm2ciphertextspec_encode) | 将SM2密文规格编码为DER格式密文。 |
-| [void OH_CryptoSm2CiphertextSpec_Destroy(OH_CryptoSm2CiphertextSpec \*spec)](#oh_cryptosm2ciphertextspec_destroy) | 销毁SM2密文规格。 |
+| [OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_GetItem(OH_CryptoSm2CiphertextSpec \*spec, CryptoSm2CiphertextSpec_item item, Crypto_DataBlob \*out)](#oh_cryptosm2ciphertextspec_getitem) | 获取SM2密文的指定项。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoSm2CiphertextSpec对象上的调用串行化。 该接口只能在OH_CryptoSm2CiphertextSpec_Create之后、OH_CryptoSm2CiphertextSpec_Destroy之前调用。 该接口可在对象有效期内调用 0 次或多次。 不同OH_CryptoSm2CiphertextSpec对象可以并发使用。 |
+| [OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_SetItem(OH_CryptoSm2CiphertextSpec \*spec, CryptoSm2CiphertextSpec_item item, Crypto_DataBlob \*in)](#oh_cryptosm2ciphertextspec_setitem) | 设置SM2密文规格的指定项。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoSm2CiphertextSpec对象上的调用串行化。 该接口只能在OH_CryptoSm2CiphertextSpec_Create之后、OH_CryptoSm2CiphertextSpec_Destroy之前调用。 该接口可在对象有效期内调用 0 次或多次。 不同OH_CryptoSm2CiphertextSpec对象可以并发使用。 |
+| [OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_Encode(OH_CryptoSm2CiphertextSpec \*spec, Crypto_DataBlob \*out)](#oh_cryptosm2ciphertextspec_encode) | 将SM2密文规格编码为DER格式密文。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoSm2CiphertextSpec对象上的调用串行化。 该接口只能在OH_CryptoSm2CiphertextSpec_Create之后、OH_CryptoSm2CiphertextSpec_Destroy之前调用。 该接口可在对象有效期内调用 0 次或多次。 不同OH_CryptoSm2CiphertextSpec对象可以并发使用。 |
+| [void OH_CryptoSm2CiphertextSpec_Destroy(OH_CryptoSm2CiphertextSpec \*spec)](#oh_cryptosm2ciphertextspec_destroy) | 销毁SM2密文规格。 该接口在同一对象上不具备并发安全性。当不再需要使用该对象时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，对象将被销毁，不能再使用。 |
 
 ## 枚举类型说明
 
@@ -115,7 +115,7 @@ OH_Crypto_ErrCode OH_CryptoAsymCipher_Init(OH_CryptoAsymCipher *ctx, Crypto_Ciph
 
 **描述：**
 
-使用给定的加解密模式和密钥初始化非对称加解密上下文。
+使用给定的加解密模式和密钥初始化非对称加解密上下文。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoAsymCipher上下文上的调用串行化。 调用顺序：先调用OH_CryptoAsymCipher_Create创建上下文（1 次），再调用OH_CryptoAsymCipher_Init初始化（1 次）， 随后调用OH_CryptoAsymCipher_Final完成加解密（1 次或多次），最后调用OH_CryptoAsymCipher_Destroy销毁上下文（1 次）。 不同OH_CryptoAsymCipher上下文可以并发使用，但不得共享密钥对对象。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoAsymCipher_Init(OH_CryptoAsymCipher *ctx, Crypto_CipherMode mode, OH_CryptoKeyPair *key)--><!--Device-OH_Crypto_ErrCode OH_CryptoAsymCipher_Init(OH_CryptoAsymCipher *ctx, Crypto_CipherMode mode, OH_CryptoKeyPair *key)-End-->
 
@@ -129,7 +129,7 @@ OH_Crypto_ErrCode OH_CryptoAsymCipher_Init(OH_CryptoAsymCipher *ctx, Crypto_Ciph
 | -- | -- |
 | [OH_CryptoAsymCipher](capi-cryptoasymcipherapi-oh-cryptoasymcipher.md) \*ctx | [in] 非对称加解密上下文。不能为NULL。 |
 | [Crypto_CipherMode](capi-crypto-common-h.md#crypto_ciphermode) mode | [in] 加解密模式，加密或解密。 |
-| [OH_CryptoKeyPair](capi-cryptoasymkeyapi-oh-cryptokeypair.md) \*key | [in] 非对称密钥。不能为NULL。 |
+| [OH_CryptoKeyPair](capi-cryptoasymkeyapi-oh-cryptokeypair.md) \*key | [in] 非对称密钥对。不能为NULL。 |
 
 **返回值：**
 
@@ -150,7 +150,7 @@ OH_Crypto_ErrCode OH_CryptoAsymCipher_Final(OH_CryptoAsymCipher *ctx, const Cryp
 
 **描述：**
 
-结束加解密操作。
+结束加解密操作。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoAsymCipher上下文上的调用串行化。 调用顺序：先调用OH_CryptoAsymCipher_Create创建上下文（1 次），再调用OH_CryptoAsymCipher_Init初始化（1 次）， 随后调用OH_CryptoAsymCipher_Final完成加解密（1 次或多次），最后调用OH_CryptoAsymCipher_Destroy销毁上下文（1 次）。 不同OH_CryptoAsymCipher上下文可以并发使用，但不得共享密钥对对象。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoAsymCipher_Final(OH_CryptoAsymCipher *ctx, const Crypto_DataBlob *in, Crypto_DataBlob *out)--><!--Device-OH_Crypto_ErrCode OH_CryptoAsymCipher_Final(OH_CryptoAsymCipher *ctx, const Crypto_DataBlob *in, Crypto_DataBlob *out)-End-->
 
@@ -182,7 +182,7 @@ void OH_CryptoAsymCipher_Destroy(OH_CryptoAsymCipher *ctx)
 
 **描述：**
 
-销毁非对称加解密上下文。
+销毁非对称加解密上下文。 该接口在同一上下文中不具备并发安全性。当不再需要使用该上下文时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，上下文将被销毁，不能再使用。
 
 <!--Device-void OH_CryptoAsymCipher_Destroy(OH_CryptoAsymCipher *ctx)--><!--Device-void OH_CryptoAsymCipher_Destroy(OH_CryptoAsymCipher *ctx)-End-->
 
@@ -241,7 +241,7 @@ OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_GetItem(OH_CryptoSm2CiphertextSpec 
 
 **描述：**
 
-获取SM2密文的指定项。
+获取SM2密文的指定项。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoSm2CiphertextSpec对象上的调用串行化。 该接口只能在OH_CryptoSm2CiphertextSpec_Create之后、OH_CryptoSm2CiphertextSpec_Destroy之前调用。 该接口可在对象有效期内调用 0 次或多次。 不同OH_CryptoSm2CiphertextSpec对象可以并发使用。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_GetItem(OH_CryptoSm2CiphertextSpec *spec, CryptoSm2CiphertextSpec_item item, Crypto_DataBlob *out)--><!--Device-OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_GetItem(OH_CryptoSm2CiphertextSpec *spec, CryptoSm2CiphertextSpec_item item, Crypto_DataBlob *out)-End-->
 
@@ -273,7 +273,7 @@ OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_SetItem(OH_CryptoSm2CiphertextSpec 
 
 **描述：**
 
-设置SM2密文规格的指定项。
+设置SM2密文规格的指定项。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoSm2CiphertextSpec对象上的调用串行化。 该接口只能在OH_CryptoSm2CiphertextSpec_Create之后、OH_CryptoSm2CiphertextSpec_Destroy之前调用。 该接口可在对象有效期内调用 0 次或多次。 不同OH_CryptoSm2CiphertextSpec对象可以并发使用。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_SetItem(OH_CryptoSm2CiphertextSpec *spec, CryptoSm2CiphertextSpec_item item, Crypto_DataBlob *in)--><!--Device-OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_SetItem(OH_CryptoSm2CiphertextSpec *spec, CryptoSm2CiphertextSpec_item item, Crypto_DataBlob *in)-End-->
 
@@ -308,7 +308,7 @@ OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_Encode(OH_CryptoSm2CiphertextSpec *
 
 **描述：**
 
-将SM2密文规格编码为DER格式密文。
+将SM2密文规格编码为DER格式密文。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoSm2CiphertextSpec对象上的调用串行化。 该接口只能在OH_CryptoSm2CiphertextSpec_Create之后、OH_CryptoSm2CiphertextSpec_Destroy之前调用。 该接口可在对象有效期内调用 0 次或多次。 不同OH_CryptoSm2CiphertextSpec对象可以并发使用。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_Encode(OH_CryptoSm2CiphertextSpec *spec, Crypto_DataBlob *out)--><!--Device-OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_Encode(OH_CryptoSm2CiphertextSpec *spec, Crypto_DataBlob *out)-End-->
 
@@ -339,7 +339,7 @@ void OH_CryptoSm2CiphertextSpec_Destroy(OH_CryptoSm2CiphertextSpec *spec)
 
 **描述：**
 
-销毁SM2密文规格。
+销毁SM2密文规格。 该接口在同一对象上不具备并发安全性。当不再需要使用该对象时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，对象将被销毁，不能再使用。
 
 <!--Device-void OH_CryptoSm2CiphertextSpec_Destroy(OH_CryptoSm2CiphertextSpec *spec)--><!--Device-void OH_CryptoSm2CiphertextSpec_Destroy(OH_CryptoSm2CiphertextSpec *spec)-End-->
 

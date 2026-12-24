@@ -77,7 +77,7 @@
 | [Image_ErrorCode OH_ImageSourceNative_CreatePictureAtIndex(OH_ImageSourceNative \*source, uint32_t index, OH_PictureNative \*\*picture)](#oh_imagesourcenative_createpictureatindex) | 通过指定序号的图片解码创建OH_PictureNative指针。 |
 | [Image_ErrorCode OH_ImageSourceNative_GetDelayTimeList(OH_ImageSourceNative \*source, int32_t \*delayTimeList, size_t size)](#oh_imagesourcenative_getdelaytimelist) | 获取图像延迟时间数组。 |
 | [Image_ErrorCode OH_ImageSourceNative_GetImageInfo(OH_ImageSourceNative \*source, int32_t index, OH_ImageSource_Info \*info)](#oh_imagesourcenative_getimageinfo) | 获取指定序号的图片信息。 |
-| [Image_ErrorCode OH_ImageSourceNative_GetImageProperty(OH_ImageSourceNative \*source, Image_String \*key, Image_String \*value)](#oh_imagesourcenative_getimageproperty) | 获取图片指定属性键的值。 <br>该接口获取到的value.data缺少字符串结束符'\0'，请谨慎使用。 |
+| [Image_ErrorCode OH_ImageSourceNative_GetImageProperty(OH_ImageSourceNative \*source, Image_String \*key, Image_String \*value)](#oh_imagesourcenative_getimageproperty) | 获取图片指定属性键的值。该接口获取到的value.data缺少字符串结束符'\0'，请谨慎使用。 |
 | [Image_ErrorCode OH_ImageSourceNative_GetImagePropertyWithNull(OH_ImageSourceNative \*source, Image_String \*key, Image_String \*value)](#oh_imagesourcenative_getimagepropertywithnull) | 获取图像属性值。输出的value.data以字符串结束符'\0'结尾。 <br>使用场景：适用于读取字符串形式的图像属性，例如图片方向、拍摄时间、设备信息等。与[OH_ImageSourceNative_GetImageProperty()](capi-image-source-native-h.md#oh_imagesourcenative_getimageproperty)相比，本接口返回的value.data以'\0'结尾， 更适合直接按C字符串处理。 <br>使用约束：source、key和value均不能为空指针。调用前应将value.data置为NULL、value.size置为0。接口执行成功后，可通过value.data和value.size读取属性值；接口执行失败时， 不应读取value.data。 <br>资源管理：接口执行成功后，value.data由系统分配，调用方使用完成后必须调用free()释放。 |
 | [Image_ErrorCode OH_ImageSourceNative_ModifyImageProperty(OH_ImageSourceNative \*source, Image_String \*key, Image_String \*value)](#oh_imagesourcenative_modifyimageproperty) | 通过指定的键修改图片属性的值。 <br>使用场景：适用于修改ImageSource中的图像属性，例如方向、用户注释等字符串属性。对于短整型、长整型、浮点型、数组或二进制对象类型的属性，优先使用对应的ModifyImagePropertyShort、 ModifyImagePropertyLong、ModifyImagePropertyDouble、ModifyImagePropertyIntArray、 ModifyImagePropertyDoubleArray或ModifyImagePropertyBlob接口，避免类型不匹配。 <br>资源管理：key和value指向的内存由调用方管理，接口不会接管其生命周期。修改后的属性保存在当前ImageSource对象中；如需生成包含修改后属性的图片文件或图片数据，需要结合编码接口重新输出。 |
 | [Image_ErrorCode OH_ImageSourceNative_GetFrameCount(OH_ImageSourceNative \*source, uint32_t \*frameCount)](#oh_imagesourcenative_getframecount) | 获取图像帧数。 |
@@ -1377,7 +1377,7 @@ Image_ErrorCode OH_ImageSourceNative_GetImageProperty(OH_ImageSourceNative *sour
 
 **描述：**
 
-获取图片指定属性键的值。 <br>该接口获取到的value.data缺少字符串结束符'\0'，请谨慎使用。
+获取图片指定属性键的值。该接口获取到的value.data缺少字符串结束符'\0'，请谨慎使用。
 
 <!--Device-Image_ErrorCode OH_ImageSourceNative_GetImageProperty(OH_ImageSourceNative *source, Image_String *key, Image_String *value)--><!--Device-Image_ErrorCode OH_ImageSourceNative_GetImageProperty(OH_ImageSourceNative *source, Image_String *key, Image_String *value)-End-->
 
@@ -1389,15 +1389,15 @@ Image_ErrorCode OH_ImageSourceNative_GetImageProperty(OH_ImageSourceNative *sour
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_ImageSourceNative](capi-image-nativemodule-oh-imagesourcenative.md) \*source | 被操作的OH_ImageSourceNative指针。OH_ImageSourceNative使用完成后需要主动释放，参见[OH_ImageSourceNative_Release()](capi-image-source-native-h.md#oh_imagesourcenative_release)。 |
-| [Image_String](capi-image-nativemodule-image-string.md) \*key | 指向属性的指针。key的取值范围请参考image_common.h的变量中定义的OHOS_IMAGE_PROPERTY_XXX系列常量。 |
-| [Image_String](capi-image-nativemodule-image-string.md) \*value | 指向获取的值的指针（输出参数）。调用本接口前，用户应将value->data置为空指针，并将value->size设为0。接口会为value->data自动分配所需内存，并对value->size赋值。 完成对该内存的使用后，用户必须使用C标准库提供的free()函数释放value->data指向的内存，否则会出现内存泄漏。 |
+| [OH_ImageSourceNative](capi-image-nativemodule-oh-imagesourcenative.md) \*source | 被操作的OH_ImageSourceNative指针。OH_ImageSourceNative使用完成后需要主动释放，参见[OH_ImageSourceNative_Release()](capi-image-source-native-h.md#oh_imagesourcenative_release). |
+| [Image_String](capi-image-nativemodule-image-string.md) \*key | 指向属性的指针。key的取值范围请参考image_common.h中定义的OHOS_IMAGE_PROPERTY_系列变量。 |
+| [Image_String](capi-image-nativemodule-image-string.md) \*value | 指向获取的值的指针（输出参数）。调用本接口前，用户应将value->data置为空指针，并将value->size设为0。 接口会为value->data自动分配所需内存，并对value->size赋值。 完成对该内存的使用后，用户必须使用C标准库提供的free()函数释放value->data指向的内存，否则会出现内存泄漏。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | IMAGE_SUCCESS：执行成功。<br>IMAGE_BAD_PARAMETER：source为空，或者key为空，或者value为空。<br>IMAGE_ALLOC_FAILED：内存分配失败。<br>IMAGE_COPY_FAILED：内存拷贝失败。 |
+| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | <ul> <li>[IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode) 执行成功。</li> <li>[IMAGE_BAD_PARAMETER](capi-image-common-h.md#image_errorcode) 参数错误。</li> <li>[IMAGE_ALLOC_FAILED](capi-image-common-h.md#image_errorcode) 内存分配失败。</li> <li>[IMAGE_COPY_FAILED](capi-image-common-h.md#image_errorcode) 内存拷贝失败。</li> </ul> |
 
 ### OH_ImageSourceNative_GetImagePropertyWithNull()
 

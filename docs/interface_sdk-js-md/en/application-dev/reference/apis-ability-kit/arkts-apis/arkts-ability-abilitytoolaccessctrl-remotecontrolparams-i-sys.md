@@ -4,7 +4,7 @@
 interface RemoteControlParams
 ```
 
-Interaction params for remote control
+Indicates the remote control interaction parameter.
 
 **Since:** 26.0.1
 
@@ -26,7 +26,7 @@ import { abilityToolAccessCtrl } from '@kit.AbilityKit';
 challenge?: string
 ```
 
-Anti-replay challenge.
+Anti-replay challenge value, which is used to prevent replay attacks. The valid challenge value is obtained through the generateControlledDevicePackage interface. Default value: an empty string.
 
 **Type:** string
 
@@ -46,7 +46,7 @@ Anti-replay challenge.
 controlledDeviceName?: string
 ```
 
-Device name of controlled device.
+Indicates the name of the controlled device. Default value: an empty string.
 
 **Type:** string
 
@@ -66,7 +66,7 @@ Device name of controlled device.
 controllerDeviceName?: string
 ```
 
-Device name of controller device.
+Indicates the name of the master device. Default value: an empty string.
 
 **Type:** string
 
@@ -86,7 +86,7 @@ Device name of controller device.
 remoteControlTicket?: string
 ```
 
-Remote control ticket for trusted devices.
+Remote control credential of a trusted device, which is used for authentication of trusted devices under the same account in remote control scenarios. Default value: an empty string.
 
 **Type:** string
 
@@ -106,7 +106,7 @@ Remote control ticket for trusted devices.
 signVerifyMsg?: string
 ```
 
-Extra message required for signature verification.
+Additional information required for signature authentication, such as the package name and module name of the invoker. Default value: an empty string.
 
 **Type:** string
 

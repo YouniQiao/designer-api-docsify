@@ -2,7 +2,7 @@
 
 ## Overview
 
-Declares the APIs for querying device information. This module provides the capability of obtaining basic device information, such as the device type, manufacturer, brand, model, and version. It can be used to adapt device features, collect device information, or manage devices. These APIs obtain device information by reading system properties. The return value is a pointer to a constant string. The pointer points to the data stored in the system. The caller does not need to release the memory.
+Declares the APIs for querying terminal device information. This module provides the capability to obtain basic device information such as the device type, brand, model, system version, security patch level, and unique device identifier. It is applicable to scenarios that require adaptation based on device characteristics, device information statistics, or device management. These APIs obtain device information by reading system properties. The return value is a pointer to a constant string. The pointer points to the data stored in the system. The caller does not need to release the memory.
 
 **File to Include**: <deviceinfo.h>
 
@@ -29,15 +29,15 @@ Declares the APIs for querying device information. This module provides the capa
 | [const char \*OH_GetSoftwareModel(void)](#oh_getsoftwaremodel) | Obtains the software model. When the same software version is used on different hardware models, this field is used to distinguish different software branches. |
 | [const char \*OH_GetHardwareModel(void)](#oh_gethardwaremodel) | Obtains the hardware model. |
 | [const char \*OH_GetBootloaderVersion(void)](#oh_getbootloaderversion) | Obtains the Bootloader version. |
-| [const char \*OH_GetAbiList(void)](#oh_getabilist) | Obtains the ABI list. |
+| [const char \*OH_GetAbiList(void)](#oh_getabilist) | Obtains the application binary interface (ABI) list. |
 | [const char \*OH_GetSecurityPatchTag(void)](#oh_getsecuritypatchtag) | Obtains the security patch tag. |
 | [const char \*OH_GetDisplayVersion(void)](#oh_getdisplayversion) | Obtains the display version. |
 | [const char \*OH_GetIncrementalVersion(void)](#oh_getincrementalversion) | Obtains the incremental version. |
 | [const char \*OH_GetOsReleaseType(void)](#oh_getosreleasetype) | Obtains the OS release type. This API returns a predefined OS release type in the form of a string. |
 | [const char \*OH_GetOSFullName(void)](#oh_getosfullname) | Obtains the OS full name. |
 | [int OH_GetSdkApiVersion(void)](#oh_getsdkapiversion) | Obtains the SDK API version. |
-| [int OH_GetSdkMinorApiVersion(void)](#oh_getsdkminorapiversion) | Obtains the SDK minor API version. Starting from API version 26.0.0, the minor version is introduced as part of semantic versioning. It is the middle field in the semantic version and is an integer. The complete API version is represented by sdkApiVersion.sdkMinorApiVersion.sdkPatchApiVersion. |
-| [int OH_GetSdkPatchApiVersion(void)](#oh_getsdkpatchapiversion) | Obtains the SDK patch API version. Starting from API version 26.0.0, the patch version is introduced as part of semantic versioning. It is the third field in the semantic version and is an integer. The complete API version is represented by sdkApiVersion.sdkMinorApiVersion.sdkPatchApiVersion. |
+| [int OH_GetSdkMinorApiVersion(void)](#oh_getsdkminorapiversion) | Obtains the system minor version number. Starting from API version 26.0.0, to align with semantic versioning, the definition of the minor version number is added, that is, the value of the middle field, which is an integer. The complete version number consists of sdkApiVersion.sdkMinorApiVersion.sdkPatchApiVersion. |
+| [int OH_GetSdkPatchApiVersion(void)](#oh_getsdkpatchapiversion) | Obtains the system patch version number. Starting from API version 26.0.0, to align with semantic versioning, the definition of the patch version number is added, that is, the value of the third field, which is an integer. The complete version number consists of sdkApiVersion.sdkMinorApiVersion.sdkPatchApiVersion. |
 | [int OH_GetFirstApiVersion(void)](#oh_getfirstapiversion) | Obtains the first API version, which is the API version supported by the device when it was first released. |
 | [const char \*OH_GetVersionId(void)](#oh_getversionid) | Obtains the version ID. |
 | [const char \*OH_GetBuildType(void)](#oh_getbuildtype) | Obtains the build type. |
@@ -49,8 +49,8 @@ Declares the APIs for querying device information. This module provides the capa
 | [const char \*OH_GetDistributionOSVersion(void)](#oh_getdistributionosversion) | Obtains the ISV distribution OS version. |
 | [int OH_GetDistributionOSApiVersion(void)](#oh_getdistributionosapiversion) | Obtains the ISV distribution OS API version. |
 | [const char \*OH_GetDistributionOSReleaseType(void)](#oh_getdistributionosreleasetype) | Obtains the ISV distribution OS release type. |
-| [int32_t OH_GetDiskSN(char \*diskSn)](#oh_getdisksn) | Obtain the disk serial number. The size of the parameter buffer cannot be less than 65 bytes. |
-| [const char \*OH_GetOdid(void)](#oh_getodid) | Obtains the Open device identifier. |
+| [int32_t OH_GetDiskSN(char \*diskSn)](#oh_getdisksn) | Obtains the disk serial number. The buffer capacity must not be less than 65 bytes. |
+| [const char \*OH_GetOdid(void)](#oh_getodid) | Obtains the developer anonymous device identifier. |
 
 ## Function description
 
@@ -260,7 +260,7 @@ const char *OH_GetAbiList(void)
 
 **Description**
 
-Obtains the ABI list.
+Obtains the application binary interface (ABI) list.
 
 <!--Device-const char *OH_GetAbiList(void)--><!--Device-const char *OH_GetAbiList(void)-End-->
 
@@ -294,7 +294,7 @@ Obtains the security patch tag.
 
 | Type | Description |
 | -- | -- |
-| const char \* | Security patch tag. The value is of the string type. The format is **YYYY/MM/DD**, for example, **2023/10/05**, indicating the release date of the security patch. |
+| const char \* | Security patch tag. The value is of the string type. The format is *YYYY/MM/DD*, for example, **2023/10/05**, indicating the release date of the security patch. |
 
 ### OH_GetDisplayVersion()
 
@@ -316,7 +316,7 @@ Obtains the display version.
 
 | Type | Description |
 | -- | -- |
-| const char \* | Product version of the device. The value is of the string type. |
+| const char \* | Display version of the device. The value is of the string type. |
 
 ### OH_GetIncrementalVersion()
 
@@ -360,7 +360,7 @@ Obtains the OS release type. This API returns a predefined OS release type in th
 
 | Type | Description |
 | -- | -- |
-| const char \* | OS release type. The options include **Release**, **Beta**, and **Canary** <br>A specific release type can be **release** or **Beta1**. <br>-&nbsp;**Canary**: Preliminary release open only to specific developers. This release does not promise API stability and may require tolerance of instability. <br>-&nbsp;**Beta**: Release open to all developers. This release does not promise API stability and may require tolerance of instability. <br>-&nbsp;**Release**: Official release open to all developers. This release promises that all APIs are stable. |
+| const char \* | OS release type. The options include **Release**, **Beta**, and **Canary**. <br> A specific release type can be **release** or **Beta1**. <br>-&nbsp;**Canary**: Preliminary release open only to specific developers. This release does not promise API stability and may require tolerance of instability. <br>-&nbsp;**Beta**: Release open to all developers. This release does not promise API stability and may require tolerance of instability. <br>-&nbsp;**Release**: Official release open to all developers. This release promises that all APIs are stable. |
 
 ### OH_GetOSFullName()
 
@@ -404,7 +404,7 @@ Obtains the SDK API version.
 
 | Type | Description |
 | -- | -- |
-| int | SDK API version. The value is an integer. Common values include **12**. |
+| int | SDK API version. The value must be an integer. Common values include **12**. |
 
 ### OH_GetSdkMinorApiVersion()
 
@@ -414,7 +414,7 @@ int OH_GetSdkMinorApiVersion(void)
 
 **Description**
 
-Obtains the SDK minor API version. Starting from API version 26.0.0, the minor version is introduced as part of semantic versioning. It is the middle field in the semantic version and is an integer. The complete API version is represented by sdkApiVersion.sdkMinorApiVersion.sdkPatchApiVersion.
+Obtains the system minor version number. Starting from API version 26.0.0, to align with semantic versioning, the definition of the minor version number is added, that is, the value of the middle field, which is an integer. The complete version number consists of sdkApiVersion.sdkMinorApiVersion.sdkPatchApiVersion.
 
 <!--Device-int OH_GetSdkMinorApiVersion(void)--><!--Device-int OH_GetSdkMinorApiVersion(void)-End-->
 
@@ -426,7 +426,7 @@ Obtains the SDK minor API version. Starting from API version 26.0.0, the minor v
 
 | Type | Description |
 | -- | -- |
-| int | <ul> <li>0 ~ 99 - the sdk minor api version, the value is an integer.</li> <li>-1 - not found the sdk minor api version number, or failed to invoke the internal interface.</li> </ul> |
+| int | <ul> <li>System minor version number, which is an integer within the range from 0 to 99. </li> <li>The value **-1** indicates that the system minor version number is not found, or the internal API fails to be called. </li> </ul> |
 
 ### OH_GetSdkPatchApiVersion()
 
@@ -436,7 +436,7 @@ int OH_GetSdkPatchApiVersion(void)
 
 **Description**
 
-Obtains the SDK patch API version. Starting from API version 26.0.0, the patch version is introduced as part of semantic versioning. It is the third field in the semantic version and is an integer. The complete API version is represented by sdkApiVersion.sdkMinorApiVersion.sdkPatchApiVersion.
+Obtains the system patch version number. Starting from API version 26.0.0, to align with semantic versioning, the definition of the patch version number is added, that is, the value of the third field, which is an integer. The complete version number consists of sdkApiVersion.sdkMinorApiVersion.sdkPatchApiVersion.
 
 <!--Device-int OH_GetSdkPatchApiVersion(void)--><!--Device-int OH_GetSdkPatchApiVersion(void)-End-->
 
@@ -448,7 +448,7 @@ Obtains the SDK patch API version. Starting from API version 26.0.0, the patch v
 
 | Type | Description |
 | -- | -- |
-| int | <ul> <li>0 ~ 99 - the sdk patch api version, the value is an integer.</li> <li>-1 - not found the sdk patch api version number, or failed to invoke the internal interface.</li> </ul> |
+| int | <ul> <li>System patch version number, which is an integer within the range from 0 to 99. </li> <li>The value **-1** indicates that the system patch version number is not found, or the internal API fails to be called. </li> </ul> |
 
 ### OH_GetFirstApiVersion()
 
@@ -700,7 +700,7 @@ int32_t OH_GetDiskSN(char *diskSn)
 
 **Description**
 
-Obtain the disk serial number. The size of the parameter buffer cannot be less than 65 bytes.
+Obtains the disk serial number. The buffer capacity must not be less than 65 bytes.
 
 <!--Device-int32_t OH_GetDiskSN(char *diskSn)--><!--Device-int32_t OH_GetDiskSN(char *diskSn)-End-->
 
@@ -714,13 +714,13 @@ Obtain the disk serial number. The size of the parameter buffer cannot be less t
 
 | Parameter | Description |
 | -- | -- |
-| char \*diskSn | [out] Serial number of the disk. The size of the parameter buffer cannot be less than 65 bytes. |
+| char \*diskSn | [out] Disk serial number. The buffer capacity must not be less than 65 bytes. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| int32_t | <ul> <li>0 if the operation is successful.</li> <li>201 if the caller does not have ohos.permission.ACCESS_DISK_PHY_INFO.</li> <li>401 If the caller passes null or invalid parameters.</li> </ul> |
+| int32_t | <ul> <li>**0**if the operation is successful. </li> <li>**201** If the caller does not have the **ohos.permission.ACCESS_DISK_PHY_INFO** permission. </li> <li>**401** If the input parameter passed by the caller is invalid. </li> </ul> |
 
 ### OH_GetOdid()
 
@@ -730,7 +730,7 @@ const char *OH_GetOdid(void)
 
 **Description**
 
-Obtains the Open device identifier.
+Obtains the developer anonymous device identifier.
 
 <!--Device-const char *OH_GetOdid(void)--><!--Device-const char *OH_GetOdid(void)-End-->
 
@@ -742,6 +742,6 @@ Obtains the Open device identifier.
 
 | Type | Description |
 | -- | -- |
-| const char \* | Returns the Open device identifier. |
+| const char \* | Developer anonymous device identifier. |
 
 

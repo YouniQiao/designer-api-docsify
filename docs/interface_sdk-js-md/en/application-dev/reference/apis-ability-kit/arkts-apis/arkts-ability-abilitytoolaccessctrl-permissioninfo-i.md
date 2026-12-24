@@ -4,7 +4,7 @@
 interface PermissionInfo
 ```
 
-Permission information.
+Indicates the permission information.
 
 **Since:** 26.0.0
 
@@ -24,7 +24,7 @@ import { abilityToolAccessCtrl } from '@kit.AbilityKit';
 permission: string
 ```
 
-Permission name.
+Permission name. Valid permission names can be queried in the application permission list.
 
 **Type:** string
 

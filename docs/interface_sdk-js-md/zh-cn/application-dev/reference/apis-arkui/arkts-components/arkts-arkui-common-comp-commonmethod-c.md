@@ -724,7 +724,7 @@ Agent生成的事件包括系统Agent生成的事件，以及具有ohos.permissi
 align(value: Alignment): T
 ```
 
-设置当前组件绘制区域内的子组件的对齐方式，支持[attributeModifier](#attributemodifier)动态设置属性方法。
+设置当前组件绘制区域内的子组件的对齐方式，支持[attributeModifier()](#attributemodifier)动态设置属性方法。
 
 **起始版本：** 7
 
@@ -740,7 +740,7 @@ align(value: Alignment): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [Alignment](../arkts-apis/arkts-arkui-alignment-e.md) | 是 | 设置当前组件绘制区域内的子组件的对齐方式。<br>只在Stack、[FolderStack](arkts-arkui-folderstack-comp.md)、[Shape](arkts-arkui-shape-comp.md)、Button、Marquee、[StepperItem](arkts-arkui-stepperitem-comp.md)、Text、TextArea、TextInput、[RichEditor](arkts-arkui-richeditor-comp.md)、Hyperlink、SymbolGlyph、ListItem、GridItem、Scroll、FlowItem、[ImageAnimator](arkts-arkui-imageanimator-comp.md)、LoadingProgress、[PatternLock](arkts-arkui-patternlock-comp.md)、Progress、QRCode、TextClock、TextTimer、MenuItem、Toggle、Checkbox、[NodeContainer](arkts-arkui-nodecontainer-comp-attribute.md#nodecontainer)中生效，其中和文本相关的组件Marquee、Text、TextArea、TextInput、[RichEditor](arkts-arkui-richeditor-comp.md)、Hyperlink的align结果参考textAlign。<br>不支持textAlign属性的组件则无法设置水平方向的文字对齐。<br>默认值：Alignment.Center<br> **说明：** <br>该属性在Stack组件上支持镜像能力，在其他组件上不支持镜像能力。<br>在Stack中该属性与alignContent效果一致，只能设置子组件在当前组件内的对齐方式。 |
+| value | [Alignment](../arkts-apis/arkts-arkui-alignment-e.md) | 是 | 设置当前组件绘制区域内的子组件的对齐方式。<br>只在Stack、[FolderStack](arkts-arkui-folderstack-comp.md)、[Shape](arkts-arkui-shape-comp.md)、Button、Marquee、[StepperItem](arkts-arkui-stepperitem-comp.md)、Text、TextArea、TextInput、[RichEditor](arkts-arkui-richeditor-comp.md)、Hyperlink、SymbolGlyph、ListItem、GridItem、Scroll、FlowItem、[ImageAnimator](arkts-arkui-imageanimator-comp.md)、LoadingProgress、[PatternLock](arkts-arkui-patternlock-comp.md)、Progress、QRCode、TextClock、TextTimer、MenuItem、Toggle、Checkbox、[NodeContainer](arkts-arkui-nodecontainer-comp-attribute.md#nodecontainer)中生效，其中和文本相关的组件Marquee、Text、TextArea、TextInput、[RichEditor](arkts-arkui-richeditor-comp.md)、Hyperlink的align结果参考textAlign()。<br>不支持textAlign属性的组件则无法设置水平方向的文字对齐。<br>默认值：Alignment.Center<br> **说明：** <br>该属性在Stack组件上支持镜像能力，在其他组件上不支持镜像能力。<br>在Stack中该属性与alignContent效果一致，只能设置子组件在当前组件内的对齐方式。 |
 
 **返回值：**
 
@@ -754,7 +754,7 @@ align(value: Alignment): T
 align(alignment: Alignment | LocalizedAlignment): T
 ```
 
-设置当前组件绘制区域内的子组件的对齐方式，增加支持镜像的能力，支持[attributeModifier](#attributemodifier)动态设置属性方法。
+设置当前组件绘制区域内的子组件的对齐方式，增加支持镜像的能力，支持[attributeModifier()](#attributemodifier)动态设置属性方法。
 
 **起始版本：** 20
 
@@ -786,7 +786,7 @@ align(alignment: Alignment | LocalizedAlignment): T
 alignRules(value: AlignRuleOption): T
 ```
 
-指定设置在相对布局组件中子组件的对齐规则，仅当父组件为[RelativeContainer](arkts-arkui-relativecontainer-comp.md)时生效，支持[attributeModifier](#attributemodifier)动态设置属性方法。
+指定设置在相对布局组件中子组件的对齐规则，仅当父组件为[RelativeContainer](arkts-arkui-relativecontainer-comp.md)时生效，支持[attributeModifier()](#attributemodifier)动态设置属性方法。
 
 **起始版本：** 9
 
@@ -816,7 +816,7 @@ alignRules(value: AlignRuleOption): T
 alignRules(alignRule: LocalizedAlignRuleOptions): T
 ```
 
-指定设置在相对布局组件中子组件的对齐规则，仅当父组件为RelativeContainer时生效。该方法水平方向上以start和end分别替代原方法的left和right，以便在RTL模式下能镜像显示，建议使用该方法指定设置在相对布局组件中子组件的对齐规则，支持[attributeModifier](#attributemodifier)动态设置属性方法。
+指定设置在相对布局组件中子组件的对齐规则，仅当父组件为RelativeContainer时生效。该方法水平方向上以start和end分别替代原方法的left和right，以便在RTL模式下能镜像显示，建议使用该方法指定设置在相对布局组件中子组件的对齐规则，支持[attributeModifier()](#attributemodifier)动态设置属性方法。
 
 **起始版本：** 12
 
@@ -3272,7 +3272,7 @@ defaultFocus(value: boolean): T
 direction(value: Direction): T
 ```
 
-设置当前组件绘制区域内主轴方向上的布局，支持[attributeModifier](#attributemodifier)动态设置属性方法。
+设置当前组件绘制区域内主轴方向上的布局，支持[attributeModifier()](#attributemodifier)动态设置属性方法。
 
 **起始版本：** 7
 
@@ -3602,7 +3602,9 @@ expandSafeArea(types?: Array<SafeAreaType>, edges?: Array<SafeAreaEdge>): T
 > 
 > - 设置expandSafeArea()时，不传参，走默认值处理；设置expandSafeArea([],[])时，相当于入参是空数组，此时expandSafeArea属性设置无效。
 > 
-> - 组件设置expandSafeArea生效的条件为：1.type为SafeAreaType.KEYBOARD时默认生效，表现为组件不避让键盘。<br>2.设置其他type时，仅当组件边界与安全区域重合，组件才能延伸到安全区域下。例如：设备顶部状态栏高度100，组件在屏幕中的绝对位置需要为0 &lt;= y &lt;= 100。
+> - 组件设置expandSafeArea生效的条件为：
+> 1. type为SafeAreaType.KEYBOARD时默认生效，表现为组件不避让键盘。<br>
+> 2. 设置其他type时，仅当组件边界与安全区域重合，组件才能延伸到安全区域下。例如：设备顶部状态栏高度100，组件在屏幕中的绝对位置需要为0 &lt;= y &lt;= 100。
 > 
 > - 组件延伸到避让区时，在避让区的事件如点击事件等可能会被系统拦截，优先给状态栏等系统组件响应。
 > 
@@ -3659,7 +3661,7 @@ flexBasis(value: number | string): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | number &#124; string | 是 | 设置组件在父容器主轴方向上的基准尺寸。<br>默认值：'auto'（表示组件在主轴方向上的基准尺寸为组件原本的大小）。<br> string类型：不允许设置百分比字符串。可选值：可以转化为数字的字符串（如'10'）、带长度单位的字符串（如'10px'）或'auto'。传入不符合要求的字符串时，按默认值'auto'处理。<br> number：取值范围(0,+∞)，单位为vp（virtual pixel，虚拟像素）。<br>设置异常值时，该属性按默认值'auto'处理。<br> [constraintSize](#constraintsize)限制组件的尺寸范围，当flexBasis设置的基准尺寸超出constraintSize的限制范围时，会被constraintSize约束。 |
+| value | number &#124; string | 是 | 设置组件在父容器主轴方向上的基准尺寸。<br>默认值：'auto'（表示组件在主轴方向上的基准尺寸为组件原本的大小）。<br> string类型：不允许设置百分比字符串。可选值：可以转化为数字的字符串（如'10'）、带长度单位的字符串（如'10px'）或'auto'。传入不符合要求的字符串时，按默认值'auto'处理。<br> number：取值范围(0,+∞)，单位为vp（virtual pixel，虚拟像素）。<br>设置异常值时，该属性按默认值'auto'处理。<br> [constraintSize()](#constraintsize)限制组件的尺寸范围，当flexBasis设置的基准尺寸超出constraintSize的限制范围时，会被constraintSize约束。 |
 
 **返回值：**
 
@@ -3673,7 +3675,7 @@ flexBasis(value: number | string): T
 flexGrow(value: number): T
 ```
 
-设置组件在父容器剩余空间中所占的比例。仅作为Flex、Column、Row和DynamicLayout容器的子组件时支持设置此属性。设置后组件会根据比例扩展占据父容器的剩余空间。当父容器为Column、Row时，需设置主轴方向的尺寸。Column和Row在未设置主轴尺寸（width/height/size）时仍遵守默认布局行为，在主轴上自适应子组件尺寸，此时可能影响flexGrow的剩余空间分配效果。设置该属性会触发二次布局，在对性能有严格要求的场景下建议使用[layoutWeight](#layoutweight)替代。
+设置组件在父容器剩余空间中所占的比例。仅作为Flex、Column、Row和DynamicLayout容器的子组件时支持设置此属性。设置后组件会根据比例扩展占据父容器的剩余空间。当父容器为Column、Row时，需设置主轴方向的尺寸。Column和Row在未设置主轴尺寸（width/height/size）时仍遵守默认布局行为，在主轴上自适应子组件尺寸，此时可能影响flexGrow的剩余空间分配效果。设置该属性会触发二次布局，在对性能有严格要求的场景下建议使用[layoutWeight()](#layoutweight)替代。
 
 **起始版本：** 7
 
@@ -3691,7 +3693,7 @@ flexGrow(value: number): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | number | 是 | 设置父容器在主轴方向（行布局为水平方向，列布局为垂直方向）上的剩余空间分配给此属性所在组件的比例。值为0表示不参与剩余空间分配，保持原有尺寸；值大于0时，按照比例分配父容器的剩余空间，值越大分配的空间越多。<br>取值范围：0, +∞)<br>默认值：0<br>父容器为[Column、Row时，需设置主轴方向的尺寸（width/height/size），否则可能影响flexGrow的剩余空间分配效果。<br> [constraintSize](#constraintsize)限制组件的尺寸范围，当flexGrow扩展后的组件尺寸超出constraintSize的最大限制时，会被constraintSize约束。<br>设置异常值时，该属性为默认值。 @returns { T } 返回当前组件，用于链式调用。 @syscap SystemCapability.ArkUI.ArkUI.Full @FaAndStageModel @crossplatform<br>**适用版本：** 10 |
+| value | number | 是 | 设置父容器在主轴方向（行布局为水平方向，列布局为垂直方向）上的剩余空间分配给此属性所在组件的比例。值为0表示不参与剩余空间分配，保持原有尺寸；值大于0时，按照比例分配父容器的剩余空间，值越大分配的空间越多。<br>取值范围：0, +∞)<br>默认值：0<br>父容器为[Column、Row时，需设置主轴方向的尺寸（[width()](#width)/[height()](#height)/[size()](#size)），否则可能影响flexGrow的剩余空间分配效果。<br> [constraintSize()](#constraintsize)限制组件的尺寸范围，当flexGrow扩展后的组件尺寸超出constraintSize的最大限制时，会被constraintSize约束。<br>设置异常值时，该属性为默认值。 @returns { T } 返回当前组件，用于链式调用。 @syscap SystemCapability.ArkUI.ArkUI.Full @FaAndStageModel @crossplatform<br>**适用版本：** 10 |
 
 ## flexShrink
 
@@ -3699,11 +3701,12 @@ flexGrow(value: number): T
 flexShrink(value: number): T
 ```
 
-设置父容器空间不足时，压缩尺寸分配给此属性所在组件的比例。仅作为Flex、Column、Row和DynamicLayout容器的子组件时支持设置此属性。当父容器为Column、Row时，父容器需设置主轴方向的尺寸（即width/height/size），此时flexShrink才生效。Column和Row在未设置主轴尺寸（width/height/size）时仍遵守默认布局行为，在主轴上自适应子组件尺寸，此时flexShrink不生效。设置该属性会触发二次布局，在对性能有严格要求的场景下建议使用[layoutWeight](#layoutweight)替代。 
+设置父容器空间不足时，压缩尺寸分配给此属性所在组件的比例。仅作为Flex、Column、Row和DynamicLayout容器的子组件时支持设置此属性。当父容器为Column、Row时，父容器需设置主轴方向的尺寸（即width/height/size），此时flexShrink才生效。Column和Row在未设置主轴尺寸（width/height/size）时仍遵守默认布局行为，在主轴上自适应子组件尺寸，此时flexShrink不生效。设置该属性会触发二次布局，在对性能有严格要求的场景下建议使用[layoutWeight()](#layoutweight)替代。
+
 > **说明：** 
 > 
-> 使用[getInspectorByKey](../arkts-apis/arkts-arkui-global-getinspectorbykey-f.md)获取flexShrink属性时，如果该节点未设置flexShrink属性，默认返回1（与Flex容器的默认值一致，
-> 与Column、Row容器的默认值0不同）。
+> 使用[getInspectorByKey()](../arkts-apis/arkts-arkui-global-getinspectorbykey-f.md)获取flexShrink属性时，如果该节点未设置flexShrink属性，
+> 默认返回1（与Flex容器的默认值一致，与Column、Row容器的默认值0不同）。
 
 **起始版本：** 7
 
@@ -3721,7 +3724,7 @@ flexShrink(value: number): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | number | 是 | 设置父容器空间不足时，压缩尺寸分配给此属性所在组件的比例。值为0表示该组件不参与压缩；值大于0时，按照比例压缩，值越大压缩量越大。<br>父容器为Column、Row时，默认值：0，取值范围：[0, +∞)。<br>父容器为[Flex](arkts-arkui-flex-comp.md)时，默认值：1，取值范围：[0, +∞)。<br> [constraintSize](#constraintsize)限制组件的尺寸范围。Column和Row即使设置了[constraintSize](#constraintsize)，在父容器未设置主轴尺寸（[width](#width)/[height](#height)/[size](#size)）时仍遵守默认布局行为，在主轴上自适应子组件尺寸，此时flexShrink不生效。<br>设置异常值时，该属性为默认值。 @returns { T } 返回当前组件，用于链式调用。 @syscap SystemCapability.ArkUI.ArkUI.Full @FaAndStageModel @crossplatform<br>**适用版本：** 10 |
+| value | number | 是 | 设置父容器空间不足时，压缩尺寸分配给此属性所在组件的比例。值为0表示该组件不参与压缩；值大于0时，按照比例压缩，值越大压缩量越大。<br>父容器为Column、Row时，默认值：0，取值范围：[0, +∞)。<br>父容器为[Flex](arkts-arkui-flex-comp.md)时，默认值：1，取值范围：[0, +∞)。<br> [constraintSize()](#constraintsize)限制组件的尺寸范围。Column和Row即使设置了[constraintSize()](#constraintsize)，在父容器未设置主轴尺寸（[width()](#width)/[height()](#height)/[size()](#size)）时仍遵守默认布局行为，在主轴上自适应子组件尺寸，此时flexShrink不生效。<br>设置异常值时，该属性为默认值。 @returns { T } 返回当前组件，用于链式调用。 @syscap SystemCapability.ArkUI.ArkUI.Full @FaAndStageModel @crossplatform<br>**适用版本：** 10 |
 
 ## focusable
 
@@ -4425,7 +4428,8 @@ height(value: Length): T
 
 > **说明：** 
 > 
-> - 在Row、Column、[RelativeContainer](arkts-arkui-relativecontainer-comp.md)组件中，height设置auto表示自适应子组件。
+> 在Row、Column、
+> [RelativeContainer](arkts-arkui-relativecontainer-comp.md)组件中，width、height设置auto表示自适应子组件。
 
 **起始版本：** 7
 
@@ -4441,7 +4445,7 @@ height(value: Length): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | 是 | 要设置的组件高度。<br>单位：vp <br>设置百分比时，以父容器的高度作为基础值。<br>异常值：参数为undefined时，属性设置不生效；其它异常值时，height属性恢复到不配置时的默认行为。 |
+| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | 是 | 要设置的组件高度。<br>单位：vp<br>设置百分比时，以父容器的高度作为基础值。<br>异常值：参数为undefined时，属性设置不生效；其它异常值时，height属性恢复到不配置时的默认行为。 |
 
 **返回值：**
 
@@ -4647,13 +4651,16 @@ ignoreLayoutSafeArea(types?: Array<LayoutSafeAreaType>, edges?: Array<LayoutSafe
 
 > **说明：** 
 > 
-> 忽略布局安全区边缘的组件，如果其宽度或高度设置了 [LayoutPolicy.matchParent](arkts-arkui-common-comp-layoutpolicy-c.md#matchparent)，其大小和位置都会改变，否则仅改变其位置。
+> 忽略布局安全区边缘的组件，如果其宽度或高度设置了[LayoutPolicy.matchParent](arkts-arkui-common-comp-layoutpolicy-c.md#matchparent)，
+> 其大小和位置都会改变，否则仅改变其位置。
 > 
 > 依据safeAreaPadding累积功能，组件可扩展其安全区边缘到所有能感知的连续安全区域。
 > 
-> 滚动类组件的子元素忽略布局安全区边缘时在滚动方向不考虑滚动组件自身及其父组件的安全区域，包括：List、ArcListItem、Grid、WaterFlow、Swiper和Tabs。
+> 滚动类组件的子元素忽略布局安全区边缘时在滚动方向不考虑滚动组件自身及其父组件的安全区域，包括：List、ArcListItem、
+> Grid、WaterFlow、Swiper和Tabs。
 > 
-> 忽略布局安全区属性.ignoreLayoutSafeArea和忽略渲染安全区属性.expandSafeArea都设置时，ignoreLayoutSafeArea先生效，expandSafeArea在前者基础上再生效。
+> 忽略布局安全区属性.ignoreLayoutSafeArea和忽略渲染安全区属性.expandSafeArea都设置时，ignoreLayoutSafeArea先生效，
+> .expandSafeArea在前者基础上再生效。
 
 **起始版本：** 20
 
@@ -4669,8 +4676,8 @@ ignoreLayoutSafeArea(types?: Array<LayoutSafeAreaType>, edges?: Array<LayoutSafe
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| types | Array&lt;[LayoutSafeAreaType](arkts-arkui-common-comp-layoutsafeareatype-e.md)&gt; | 否 | 扩展布局安全区域的类型。<br>默认值：[LayoutSafeAreaType.SYSTEM]，扩展至所有安全区域，比如：状态栏，导航栏和组件级安全区（safeAreaPadding）。<br>非法值：按默认值处理。 |
-| edges | Array&lt;[LayoutSafeAreaEdge](arkts-arkui-common-comp-layoutsafeareaedge-e.md)&gt; | 否 | 扩展布局安全区的边缘，并且支持镜像能力。<br>默认值：[LayoutSafeAreaEdge.ALL]，扩展组件所有边缘。<br>非法值：按默认值处理。 |
+| types | Array&lt;[LayoutSafeAreaType](arkts-arkui-common-comp-layoutsafeareatype-e.md)&gt; | 否 | 扩展布局安全区域的类型。<br>默认值：[LayoutSafeAreaType.SYSTEM]，扩展至系统安全区域，例如：状态栏、导航栏、挖孔区和组件级安全区（[safeAreaPadding()](#safeareapadding)）。<br>非法值：按默认值处理。 |
+| edges | Array&lt;[LayoutSafeAreaEdge](arkts-arkui-common-comp-layoutsafeareaedge-e.md)&gt; | 否 | 扩展布局安全区域的边缘，并且支持镜像能力。<br>默认值：[LayoutSafeAreaEdge.ALL]，扩展组件所有边缘。<br>非法值：按默认值处理。 |
 
 **返回值：**
 
@@ -4841,7 +4848,7 @@ keyboardShortcut(value: string | FunctionKey, keys: Array<ModifierKey>, action?:
 layoutGravity(alignment: LocalizedAlignment): T
 ```
 
-单独设置Stack组件中子组件的对齐方式，仅当父组件为Stack时生效。与align属性同时使用时，layoutGravity优先级更高，支持[attributeModifier](#attributemodifier)动态设置属性方法。
+单独设置Stack组件中子组件的对齐方式，仅当父组件为Stack时生效。与align属性同时使用时，layoutGravity优先级更高，支持[attributeModifier()](#attributemodifier)动态设置属性方法。
 
 **起始版本：** 20
 
@@ -5117,7 +5124,7 @@ margin(value: Margin | Length | LocalizedMargin): T
 markAnchor(value: Position | LocalizedPosition): T
 ```
 
-设置元素在位置定位时的锚点，支持[attributeModifier](#attributemodifier)动态设置属性方法。
+设置元素在位置定位时的锚点，支持[attributeModifier()](#attributemodifier)动态设置属性方法。
 
 **起始版本：** 7
 
@@ -5592,7 +5599,7 @@ obscured(reasons: Array<ObscuredReasons>): T
 offset(value: Position | Edges | LocalizedEdges): T
 ```
 
-相对偏移，组件相对原本的布局位置进行偏移。和position一起使用时，position生效，offset不生效，支持[attributeModifier](#attributemodifier)动态设置属性方法。
+相对偏移，组件相对原本的布局位置进行偏移。和position一起使用时，position生效，offset不生效，支持[attributeModifier()](#attributemodifier)动态设置属性方法。
 
 **起始版本：** 7
 
@@ -7761,7 +7768,7 @@ pixelStretchEffect(options: Optional<PixelStretchEffectOptions>): T
 position(value: Position | Edges | LocalizedEdges): T
 ```
 
-绝对定位，确定子组件相对父组件内容区的位置，支持[attributeModifier](#attributemodifier)动态设置属性方法。
+绝对定位，确定子组件相对父组件内容区的位置，支持[attributeModifier()](#attributemodifier)动态设置属性方法。
 
 > **说明：** 
 > 
@@ -7787,8 +7794,8 @@ position(value: Position | Edges | LocalizedEdges): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | Position | 是 | 绝对定位，确定子组件相对父组件内容区的位置，父组件内容区的大小为父组件大小减去[border](#border)、padding、[safeAreaPadding](#safeareapadding)后提供给子组件可布局的内容区域大小。<br>设置异常值时该属性不生效。<br>**适用版本：** 7 - 11 |
-| value | Position &#124; Edges &#124; [LocalizedEdges](../arkts-apis/arkts-arkui-localizededges-i.md) | 是 | 绝对定位，确定子组件相对父组件内容区的位置，父组件内容区的大小为父组件大小减去[border](#border)、padding、[safeAreaPadding](#safeareapadding)后提供给子组件可布局的内容区域大小。<br>设置异常值时该属性不生效。<br>**适用版本：** 12 |
+| value | Position | 是 | 绝对定位，确定子组件相对父组件内容区的位置，父组件内容区的大小为父组件大小减去[border()](#border)、[padding()](#padding)、[safeAreaPadding()](#safeareapadding)后提供给子组件可布局的内容区域大小。<br>设置异常值时该属性不生效。<br>**适用版本：** 12 |
+| value | Position &#124; Edges &#124; [LocalizedEdges](../arkts-apis/arkts-arkui-localizededges-i.md) | 是 | 绝对定位，确定子组件相对父组件内容区的位置，父组件内容区的大小为父组件大小减去[border()](#border)、padding()、[safeAreaPadding()](#safeareapadding)后提供给子组件可布局的内容区域大小。<br>设置异常值时该属性不生效。<br>**适用版本：** 12 |
 
 **返回值：**
 
@@ -8300,6 +8307,17 @@ safeAreaPadding(paddingValue: Padding | LengthMetrics | LocalizedPadding): T
 > 
 > 从API version 18开始，该接口支持在[attributeModifier](#attributemodifier)中调用。
 
+> **说明：** 
+> 
+> 当父辈和祖先容器设置了组件级安全区域时，子组件可以感知并利用该区域，
+> 称该区域为累计安全区延伸（accumulatedSafeAreaExpand，下文简称SAE），表示子组件在四个方向上各可延伸的长度。
+> 当祖辈与更上一级祖辈的safeAreaPadding相邻接（即未被margin、border、padding分隔）时，SAE将递归地向外累积，
+> 直至不存在相邻的更外层safeAreaPadding或递归至页面容器外。系统级避让区域（如状态栏、导航条、挖孔区等，
+> 详情参见安全区域中的说明）可视为页面容器特有的safeAreaPadding，同样参与该延伸范围的计算。
+> 
+> 通过与其他属性配合使用，可对上述计算得到的组件级安全区区域加以利用。例如，对子组件设置
+> [ignoreLayoutSafeArea](#ignorelayoutsafearea)属性，即可利用SAE延伸组件的布局范围。
+
 **起始版本：** 14
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -8316,7 +8334,7 @@ safeAreaPadding(paddingValue: Padding | LengthMetrics | LocalizedPadding): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| paddingValue | [Padding](../arkts-apis/arkts-arkui-padding-t.md) &#124; [LengthMetrics](../arkts-apis/arkts-arkui-graphics-lengthmetrics-c.md) &#124; [LocalizedPadding](../arkts-apis/arkts-arkui-localizedpadding-i.md) | 是 | 设置组件的安全区边距，用于在组件内部创建组件级安全区域供子组件延伸使用。<br>默认值：0 <br>单位：vp <br>paddingValue设置百分比时，上下左右内边距均以父容器的width作为基础值。 |
+| paddingValue | [Padding](../arkts-apis/arkts-arkui-padding-t.md) &#124; [LengthMetrics](../arkts-apis/arkts-arkui-graphics-lengthmetrics-c.md) &#124; [LocalizedPadding](../arkts-apis/arkts-arkui-localizedpadding-i.md) | 是 | 设置组件的安全区边距，用于在组件内部创建组件级安全区域供子组件延伸使用。<br>默认值：0 <br>单位：vp<br> paddingValue设置百分比时，上下左右内边距均以父容器的width作为基础值。 |
 
 **返回值：**
 

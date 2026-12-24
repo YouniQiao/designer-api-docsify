@@ -4,7 +4,7 @@
 interface AppInfo
 ```
 
-Information about an application.
+Indicates application information.
 
 **Since:** 26.1.0
 
@@ -24,7 +24,7 @@ import { abilityToolAccessCtrl } from '@kit.AbilityKit';
 bundleName: string
 ```
 
-Bundle name of the application.
+Application package name, which uniquely identifies an application.
 
 **Type:** string
 
@@ -42,7 +42,7 @@ Bundle name of the application.
 index: number
 ```
 
-Index of the application.
+Application twin index. The value 0 indicates the main application, and a value greater than 0 indicates the corresponding twin application.
 
 **Type:** number
 

@@ -43,36 +43,36 @@ Defines APIs for asymmetric key operations.
 | Name | Description |
 | -- | -- |
 | [OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Create(const char \*algoName, OH_CryptoAsymKeyGenerator \*\*ctx)](#oh_cryptoasymkeygenerator_create) | Creates an asymmetric key generator based on the given algorithm name. |
-| [OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Generate(OH_CryptoAsymKeyGenerator \*ctx, OH_CryptoKeyPair \*\*keyCtx)](#oh_cryptoasymkeygenerator_generate) | Generates an asymmetric key pair. |
-| [OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Convert(OH_CryptoAsymKeyGenerator \*ctx, Crypto_EncodingType type, Crypto_DataBlob \*pubKeyData, Crypto_DataBlob \*priKeyData, OH_CryptoKeyPair \*\*keyCtx)](#oh_cryptoasymkeygenerator_convert) | Converts asymmetric key data to a key pair. |
-| [const char \*OH_CryptoAsymKeyGenerator_GetAlgoName(OH_CryptoAsymKeyGenerator \*ctx)](#oh_cryptoasymkeygenerator_getalgoname) | Obtains the algorithm name of the asymmetric key generator. |
-| [void OH_CryptoAsymKeyGenerator_Destroy(OH_CryptoAsymKeyGenerator \*ctx)](#oh_cryptoasymkeygenerator_destroy) | Destroys the asymmetric key generator instance. |
-| [void OH_CryptoKeyPair_Destroy(OH_CryptoKeyPair \*keyCtx)](#oh_cryptokeypair_destroy) | Destroys the key pair. |
-| [OH_CryptoPubKey \*OH_CryptoKeyPair_GetPubKey(OH_CryptoKeyPair \*keyCtx)](#oh_cryptokeypair_getpubkey) | Obtains the public key from the key pair. |
-| [OH_CryptoPrivKey \*OH_CryptoKeyPair_GetPrivKey(OH_CryptoKeyPair \*keyCtx)](#oh_cryptokeypair_getprivkey) | Obtains the private key from the key pair. |
-| [OH_Crypto_ErrCode OH_CryptoPubKey_Encode(OH_CryptoPubKey \*key, Crypto_EncodingType type, const char \*encodingStandard, Crypto_DataBlob \*out)](#oh_cryptopubkey_encode) | Encodes the public key. |
-| [OH_Crypto_ErrCode OH_CryptoPubKey_GetParam(OH_CryptoPubKey \*key, CryptoAsymKey_ParamType item, Crypto_DataBlob \*value)](#oh_cryptopubkey_getparam) | Obtains the specified parameter of the public key. |
-| [OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_SetPassword(OH_CryptoAsymKeyGenerator \*ctx, const unsigned char \*password, uint32_t passwordLen)](#oh_cryptoasymkeygenerator_setpassword) | Sets the password of the asymmetric key generator. If you need to use [OH_CryptoAsymKeyGenerator_Convert()](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert) to convert the encrypted private key data into a key pair, call this method to set the password. |
+| [OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Generate(OH_CryptoAsymKeyGenerator \*ctx, OH_CryptoKeyPair \*\*keyCtx)](#oh_cryptoasymkeygenerator_generate) | Generates an asymmetric key pair. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoAsymKeyGenerator object. This API can only be called after OH_CryptoAsymKeyGenerator_Create and before OH_CryptoAsymKeyGenerator_Destroy. This API can be called 0 or more times while the generator is valid. Different OH_CryptoAsymKeyGenerator objects may be used concurrently. |
+| [OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Convert(OH_CryptoAsymKeyGenerator \*ctx, Crypto_EncodingType type, Crypto_DataBlob \*pubKeyData, Crypto_DataBlob \*priKeyData, OH_CryptoKeyPair \*\*keyCtx)](#oh_cryptoasymkeygenerator_convert) | Converts asymmetric key data to a key pair. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoAsymKeyGenerator object. This API can only be called after OH_CryptoAsymKeyGenerator_Create and before OH_CryptoAsymKeyGenerator_Destroy. This API can be called 0 or more times while the generator is valid. Different OH_CryptoAsymKeyGenerator objects may be used concurrently. |
+| [const char \*OH_CryptoAsymKeyGenerator_GetAlgoName(OH_CryptoAsymKeyGenerator \*ctx)](#oh_cryptoasymkeygenerator_getalgoname) | Obtains the algorithm name of the asymmetric key generator. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoAsymKeyGenerator object. This API can only be called after OH_CryptoAsymKeyGenerator_Create and before OH_CryptoAsymKeyGenerator_Destroy. This API can be called 0 or more times while the object is valid. Different OH_CryptoAsymKeyGenerator objects may be used concurrently. |
+| [void OH_CryptoAsymKeyGenerator_Destroy(OH_CryptoAsymKeyGenerator \*ctx)](#oh_cryptoasymkeygenerator_destroy) | Destroys the asymmetric key generator instance. This API is not concurrency-safe for the same object. Call this API to release the object when it is no longer needed. This API can be called only once. After this call, the object is destroyed and must not be used again. |
+| [void OH_CryptoKeyPair_Destroy(OH_CryptoKeyPair \*keyCtx)](#oh_cryptokeypair_destroy) | Destroys the key pair. This API is not concurrency-safe for the same object. Call this API to release the object when it is no longer needed. This API can be called only once. After this call, the object is destroyed and must not be used again. |
+| [OH_CryptoPubKey \*OH_CryptoKeyPair_GetPubKey(OH_CryptoKeyPair \*keyCtx)](#oh_cryptokeypair_getpubkey) | Obtains the public key from the key pair. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoKeyPair object. This API can only be called after the key pair is created and before OH_CryptoKeyPair_Destroy. This API can be called 0 or more times while the object is valid. Different OH_CryptoKeyPair objects may be used concurrently. |
+| [OH_CryptoPrivKey \*OH_CryptoKeyPair_GetPrivKey(OH_CryptoKeyPair \*keyCtx)](#oh_cryptokeypair_getprivkey) | Obtains the private key from the key pair. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoKeyPair object. This API can only be called after the key pair is created and before OH_CryptoKeyPair_Destroy. This API can be called 0 or more times while the object is valid. Different OH_CryptoKeyPair objects may be used concurrently. |
+| [OH_Crypto_ErrCode OH_CryptoPubKey_Encode(OH_CryptoPubKey \*key, Crypto_EncodingType type, const char \*encodingStandard, Crypto_DataBlob \*out)](#oh_cryptopubkey_encode) | Encodes the public key. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoPubKey object. This API can be called 0 or more times while the key object obtained from OH_CryptoKeyPair_GetPubKey is valid. Different OH_CryptoPubKey objects may be used concurrently. |
+| [OH_Crypto_ErrCode OH_CryptoPubKey_GetParam(OH_CryptoPubKey \*key, CryptoAsymKey_ParamType item, Crypto_DataBlob \*value)](#oh_cryptopubkey_getparam) | Obtains the specified parameter of the public key. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoPubKey object. This API can be called 0 or more times while the key object obtained from OH_CryptoKeyPair_GetPubKey is valid. Different OH_CryptoPubKey objects may be used concurrently. |
+| [OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_SetPassword(OH_CryptoAsymKeyGenerator \*ctx, const unsigned char \*password, uint32_t passwordLen)](#oh_cryptoasymkeygenerator_setpassword) | Sets the password of the asymmetric key generator. If you need to use [OH_CryptoAsymKeyGenerator_Convert()](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert) to convert the encrypted private key data into a key pair, call this method to set the password. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoAsymKeyGenerator object. This API can only be called after OH_CryptoAsymKeyGenerator_Create and before OH_CryptoAsymKeyGenerator_Destroy. This API can be called 0 or more times while the generator is valid, including between OH_CryptoAsymKeyGenerator_Convert calls. Different OH_CryptoAsymKeyGenerator objects may be used concurrently. |
 | [OH_Crypto_ErrCode OH_CryptoPrivKeyEncodingParams_Create(OH_CryptoPrivKeyEncodingParams \*\*ctx)](#oh_cryptoprivkeyencodingparams_create) | Creates private key encoding parameters. |
-| [OH_Crypto_ErrCode OH_CryptoPrivKeyEncodingParams_SetParam(OH_CryptoPrivKeyEncodingParams \*ctx, CryptoPrivKeyEncoding_ParamType type, Crypto_DataBlob \*value)](#oh_cryptoprivkeyencodingparams_setparam) | Sets private key encoding parameters. |
-| [void OH_CryptoPrivKeyEncodingParams_Destroy(OH_CryptoPrivKeyEncodingParams \*ctx)](#oh_cryptoprivkeyencodingparams_destroy) | Destroys private key encoding parameters. |
-| [OH_Crypto_ErrCode OH_CryptoPrivKey_Encode(OH_CryptoPrivKey \*key, Crypto_EncodingType type, const char \*encodingStandard, OH_CryptoPrivKeyEncodingParams \*params, Crypto_DataBlob \*out)](#oh_cryptoprivkey_encode) | Encodes the private key. |
-| [OH_Crypto_ErrCode OH_CryptoPrivKey_GetParam(OH_CryptoPrivKey \*key, CryptoAsymKey_ParamType item, Crypto_DataBlob \*value)](#oh_cryptoprivkey_getparam) | Obtains the specified parameter of the private key. |
+| [OH_Crypto_ErrCode OH_CryptoPrivKeyEncodingParams_SetParam(OH_CryptoPrivKeyEncodingParams \*ctx, CryptoPrivKeyEncoding_ParamType type, Crypto_DataBlob \*value)](#oh_cryptoprivkeyencodingparams_setparam) | Sets private key encoding parameters. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoPrivKeyEncodingParams object. This API can only be called after OH_CryptoPrivKeyEncodingParams_Create and before OH_CryptoPrivKeyEncodingParams_Destroy. This API can be called 0 or more times while the params object is valid, including between OH_CryptoPrivKey_Encode calls. Different OH_CryptoPrivKeyEncodingParams objects may be used concurrently. |
+| [void OH_CryptoPrivKeyEncodingParams_Destroy(OH_CryptoPrivKeyEncodingParams \*ctx)](#oh_cryptoprivkeyencodingparams_destroy) | Destroys private key encoding parameters. This API is not concurrency-safe for the same object. Call this API to release the object when it is no longer needed. This API can be called only once. After this call, the object is destroyed and must not be used again. |
+| [OH_Crypto_ErrCode OH_CryptoPrivKey_Encode(OH_CryptoPrivKey \*key, Crypto_EncodingType type, const char \*encodingStandard, OH_CryptoPrivKeyEncodingParams \*params, Crypto_DataBlob \*out)](#oh_cryptoprivkey_encode) | Encodes the private key. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoPrivKey object. This API can be called 0 or more times while the key object obtained from OH_CryptoKeyPair_GetPrivKey is valid. Different OH_CryptoPrivKey objects may be used concurrently, provided they do not share key or encoding params objects. |
+| [OH_Crypto_ErrCode OH_CryptoPrivKey_GetParam(OH_CryptoPrivKey \*key, CryptoAsymKey_ParamType item, Crypto_DataBlob \*value)](#oh_cryptoprivkey_getparam) | Obtains the specified parameter of the private key. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoPrivKey object. This API can be called 0 or more times while the key object obtained from OH_CryptoKeyPair_GetPrivKey is valid. Different OH_CryptoPrivKey objects may be used concurrently. |
 | [OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GenEcCommonParamsSpec(const char \*curveName, OH_CryptoAsymKeySpec \*\*spec)](#oh_cryptoasymkeyspec_geneccommonparamsspec) | Generates EC common parameter specifications. |
 | [OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GenDhCommonParamsSpec(int pLen, int skLen, OH_CryptoAsymKeySpec \*\*spec)](#oh_cryptoasymkeyspec_gendhcommonparamsspec) | Generates DH common parameter specifications. |
 | [OH_Crypto_ErrCode OH_CryptoAsymKeySpec_Create(const char \*algoName, CryptoAsymKeySpec_Type type, OH_CryptoAsymKeySpec \*\*spec)](#oh_cryptoasymkeyspec_create) | Creates an asymmetric key specification based on the given algorithm name and specification type. |
-| [OH_Crypto_ErrCode OH_CryptoAsymKeySpec_SetParam(OH_CryptoAsymKeySpec \*spec, CryptoAsymKey_ParamType type, Crypto_DataBlob \*value)](#oh_cryptoasymkeyspec_setparam) | Sets the specified parameter of the asymmetric key specification. |
-| [OH_Crypto_ErrCode OH_CryptoAsymKeySpec_SetCommonParamsSpec(OH_CryptoAsymKeySpec \*spec, OH_CryptoAsymKeySpec \*commonParamsSpec)](#oh_cryptoasymkeyspec_setcommonparamsspec) | Sets the common parameter specifications into the asymmetric key specifications. |
-| [OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GetParam(OH_CryptoAsymKeySpec \*spec, CryptoAsymKey_ParamType type, Crypto_DataBlob \*value)](#oh_cryptoasymkeyspec_getparam) | Obtains the specified parameter of the asymmetric key specification. |
-| [void OH_CryptoAsymKeySpec_Destroy(OH_CryptoAsymKeySpec \*spec)](#oh_cryptoasymkeyspec_destroy) | Destroys the asymmetric key specification. |
-| [OH_Crypto_ErrCode OH_CryptoAsymKeyGeneratorWithSpec_Create(OH_CryptoAsymKeySpec \*keySpec, OH_CryptoAsymKeyGeneratorWithSpec \*\*generator)](#oh_cryptoasymkeygeneratorwithspec_create) | Creates a key generator based on the asymmetric key specification. |
-| [OH_Crypto_ErrCode OH_CryptoAsymKeyGeneratorWithSpec_GenKeyPair(OH_CryptoAsymKeyGeneratorWithSpec \*generator, OH_CryptoKeyPair \*\*keyPair)](#oh_cryptoasymkeygeneratorwithspec_genkeypair) | Generates a key pair based on the asymmetric key specification. |
-| [void OH_CryptoAsymKeyGeneratorWithSpec_Destroy(OH_CryptoAsymKeyGeneratorWithSpec \*generator)](#oh_cryptoasymkeygeneratorwithspec_destroy) | Destroys the specification-based asymmetric key generator. |
+| [OH_Crypto_ErrCode OH_CryptoAsymKeySpec_SetParam(OH_CryptoAsymKeySpec \*spec, CryptoAsymKey_ParamType type, Crypto_DataBlob \*value)](#oh_cryptoasymkeyspec_setparam) | Sets the specified parameter of the asymmetric key specification. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoAsymKeySpec object. This API can only be called after the OH_CryptoAsymKeySpec object is created (for example, by OH_CryptoAsymKeySpec_Create, OH_CryptoAsymKeySpec_GenEcCommonParamsSpec, or OH_CryptoAsymKeySpec_GenDhCommonParamsSpec) and before OH_CryptoAsymKeySpec_Destroy. This API can be called 0 or more times while the specification is valid; configure the specification before OH_CryptoAsymKeyGeneratorWithSpec_Create for the settings to take effect. Different OH_CryptoAsymKeySpec objects may be used concurrently. |
+| [OH_Crypto_ErrCode OH_CryptoAsymKeySpec_SetCommonParamsSpec(OH_CryptoAsymKeySpec \*spec, OH_CryptoAsymKeySpec \*commonParamsSpec)](#oh_cryptoasymkeyspec_setcommonparamsspec) | Sets the common parameter specifications into the asymmetric key specifications. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoAsymKeySpec object. This API can only be called after the OH_CryptoAsymKeySpec object is created (for example, by OH_CryptoAsymKeySpec_Create, OH_CryptoAsymKeySpec_GenEcCommonParamsSpec, or OH_CryptoAsymKeySpec_GenDhCommonParamsSpec) and before OH_CryptoAsymKeySpec_Destroy. This API can be called 0 or more times while the specification is valid; configure the specification before OH_CryptoAsymKeyGeneratorWithSpec_Create for the settings to take effect. Different OH_CryptoAsymKeySpec objects may be used concurrently, provided they do not concurrently use or modify the same commonParamsSpec object. |
+| [OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GetParam(OH_CryptoAsymKeySpec \*spec, CryptoAsymKey_ParamType type, Crypto_DataBlob \*value)](#oh_cryptoasymkeyspec_getparam) | Obtains the specified parameter of the asymmetric key specification. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoAsymKeySpec object. This API can only be called after the OH_CryptoAsymKeySpec object is created (for example, by OH_CryptoAsymKeySpec_Create, OH_CryptoAsymKeySpec_GenEcCommonParamsSpec, or OH_CryptoAsymKeySpec_GenDhCommonParamsSpec) and before OH_CryptoAsymKeySpec_Destroy. This API can be called 0 or more times while the object is valid. Different OH_CryptoAsymKeySpec objects may be used concurrently. |
+| [void OH_CryptoAsymKeySpec_Destroy(OH_CryptoAsymKeySpec \*spec)](#oh_cryptoasymkeyspec_destroy) | Destroys the asymmetric key specification. This API is not concurrency-safe for the same object. Call this API to release the object when it is no longer needed. This API can be called only once. After this call, the object is destroyed and must not be used again. |
+| [OH_Crypto_ErrCode OH_CryptoAsymKeyGeneratorWithSpec_Create(OH_CryptoAsymKeySpec \*keySpec, OH_CryptoAsymKeyGeneratorWithSpec \*\*generator)](#oh_cryptoasymkeygeneratorwithspec_create) | Creates a key generator based on the asymmetric key specification. This API is not concurrency-safe for the same key specification object. The caller must serialize calls on the same OH_CryptoAsymKeySpec object. This API can be called 0 or more times while the key specification is valid. Different OH_CryptoAsymKeySpec objects may be used concurrently. |
+| [OH_Crypto_ErrCode OH_CryptoAsymKeyGeneratorWithSpec_GenKeyPair(OH_CryptoAsymKeyGeneratorWithSpec \*generator, OH_CryptoKeyPair \*\*keyPair)](#oh_cryptoasymkeygeneratorwithspec_genkeypair) | Generates a key pair based on the asymmetric key specification. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoAsymKeyGeneratorWithSpec object. This API can only be called after OH_CryptoAsymKeyGeneratorWithSpec_Create and before OH_CryptoAsymKeyGeneratorWithSpec_Destroy. This API can be called 0 or more times while the generator is valid. Different OH_CryptoAsymKeyGeneratorWithSpec objects may be used concurrently. |
+| [void OH_CryptoAsymKeyGeneratorWithSpec_Destroy(OH_CryptoAsymKeyGeneratorWithSpec \*generator)](#oh_cryptoasymkeygeneratorwithspec_destroy) | Destroys the specification-based asymmetric key generator. This API is not concurrency-safe for the same object. Call this API to release the object when it is no longer needed. This API can be called only once. After this call, the object is destroyed and must not be used again. |
 | [OH_Crypto_ErrCode OH_CryptoEcPoint_Create(const char \*curveName, Crypto_DataBlob \*ecKeyData, OH_CryptoEcPoint \*\*point)](#oh_cryptoecpoint_create) | Creates an elliptic curve point. |
-| [OH_Crypto_ErrCode OH_CryptoEcPoint_GetCoordinate(OH_CryptoEcPoint \*point, Crypto_DataBlob \*x, Crypto_DataBlob \*y)](#oh_cryptoecpoint_getcoordinate) | Obtains the X and Y coordinates of an elliptic curve point. |
-| [OH_Crypto_ErrCode OH_CryptoEcPoint_SetCoordinate(OH_CryptoEcPoint \*point, Crypto_DataBlob \*x, Crypto_DataBlob \*y)](#oh_cryptoecpoint_setcoordinate) | Sets the x and y coordinates of the elliptic curve point. |
-| [OH_Crypto_ErrCode OH_CryptoEcPoint_Encode(OH_CryptoEcPoint \*point, const char \*format, Crypto_DataBlob \*out)](#oh_cryptoecpoint_encode) | Encodes the elliptic curve point to the specified format. |
-| [void OH_CryptoEcPoint_Destroy(OH_CryptoEcPoint \*point)](#oh_cryptoecpoint_destroy) | Destroys the elliptic curve point. |
+| [OH_Crypto_ErrCode OH_CryptoEcPoint_GetCoordinate(OH_CryptoEcPoint \*point, Crypto_DataBlob \*x, Crypto_DataBlob \*y)](#oh_cryptoecpoint_getcoordinate) | Obtains the X and Y coordinates of an elliptic curve point. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoEcPoint object. This API can only be called after OH_CryptoEcPoint_Create and before OH_CryptoEcPoint_Destroy. This API can be called 0 or more times while the object is valid. Different OH_CryptoEcPoint objects may be used concurrently. |
+| [OH_Crypto_ErrCode OH_CryptoEcPoint_SetCoordinate(OH_CryptoEcPoint \*point, Crypto_DataBlob \*x, Crypto_DataBlob \*y)](#oh_cryptoecpoint_setcoordinate) | Sets the x and y coordinates of the elliptic curve point. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoEcPoint object. This API can only be called after OH_CryptoEcPoint_Create and before OH_CryptoEcPoint_Destroy. This API can be called 0 or more times while the object is valid. Different OH_CryptoEcPoint objects may be used concurrently. |
+| [OH_Crypto_ErrCode OH_CryptoEcPoint_Encode(OH_CryptoEcPoint \*point, const char \*format, Crypto_DataBlob \*out)](#oh_cryptoecpoint_encode) | Encodes the elliptic curve point to the specified format. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoEcPoint object. This API can only be called after OH_CryptoEcPoint_Create and before OH_CryptoEcPoint_Destroy. This API can be called 0 or more times while the object is valid. Different OH_CryptoEcPoint objects may be used concurrently. |
+| [void OH_CryptoEcPoint_Destroy(OH_CryptoEcPoint \*point)](#oh_cryptoecpoint_destroy) | Destroys the elliptic curve point. This API is not concurrency-safe for the same object. Call this API to release the object when it is no longer needed. This API can be called only once. After this call, the object is destroyed and must not be used again. |
 
 ## Enum type description
 
@@ -238,7 +238,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Generate(OH_CryptoAsymKeyGenerator *
 
 **Description**
 
-Generates an asymmetric key pair.
+Generates an asymmetric key pair. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoAsymKeyGenerator object. This API can only be called after OH_CryptoAsymKeyGenerator_Create and before OH_CryptoAsymKeyGenerator_Destroy. This API can be called 0 or more times while the generator is valid. Different OH_CryptoAsymKeyGenerator objects may be used concurrently.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Generate(OH_CryptoAsymKeyGenerator *ctx, OH_CryptoKeyPair **keyCtx)--><!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Generate(OH_CryptoAsymKeyGenerator *ctx, OH_CryptoKeyPair **keyCtx)-End-->
 
@@ -269,7 +269,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Convert(OH_CryptoAsymKeyGenerator *c
 
 **Description**
 
-Converts asymmetric key data to a key pair.
+Converts asymmetric key data to a key pair. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoAsymKeyGenerator object. This API can only be called after OH_CryptoAsymKeyGenerator_Create and before OH_CryptoAsymKeyGenerator_Destroy. This API can be called 0 or more times while the generator is valid. Different OH_CryptoAsymKeyGenerator objects may be used concurrently.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Convert(OH_CryptoAsymKeyGenerator *ctx, Crypto_EncodingType type, Crypto_DataBlob *pubKeyData, Crypto_DataBlob *priKeyData, OH_CryptoKeyPair **keyCtx)--><!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Convert(OH_CryptoAsymKeyGenerator *ctx, Crypto_EncodingType type, Crypto_DataBlob *pubKeyData, Crypto_DataBlob *priKeyData, OH_CryptoKeyPair **keyCtx)-End-->
 
@@ -303,7 +303,7 @@ const char *OH_CryptoAsymKeyGenerator_GetAlgoName(OH_CryptoAsymKeyGenerator *ctx
 
 **Description**
 
-Obtains the algorithm name of the asymmetric key generator.
+Obtains the algorithm name of the asymmetric key generator. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoAsymKeyGenerator object. This API can only be called after OH_CryptoAsymKeyGenerator_Create and before OH_CryptoAsymKeyGenerator_Destroy. This API can be called 0 or more times while the object is valid. Different OH_CryptoAsymKeyGenerator objects may be used concurrently.
 
 <!--Device-const char *OH_CryptoAsymKeyGenerator_GetAlgoName(OH_CryptoAsymKeyGenerator *ctx)--><!--Device-const char *OH_CryptoAsymKeyGenerator_GetAlgoName(OH_CryptoAsymKeyGenerator *ctx)-End-->
 
@@ -331,7 +331,7 @@ void OH_CryptoAsymKeyGenerator_Destroy(OH_CryptoAsymKeyGenerator *ctx)
 
 **Description**
 
-Destroys the asymmetric key generator instance.
+Destroys the asymmetric key generator instance. This API is not concurrency-safe for the same object. Call this API to release the object when it is no longer needed. This API can be called only once. After this call, the object is destroyed and must not be used again.
 
 <!--Device-void OH_CryptoAsymKeyGenerator_Destroy(OH_CryptoAsymKeyGenerator *ctx)--><!--Device-void OH_CryptoAsymKeyGenerator_Destroy(OH_CryptoAsymKeyGenerator *ctx)-End-->
 
@@ -353,7 +353,7 @@ void OH_CryptoKeyPair_Destroy(OH_CryptoKeyPair *keyCtx)
 
 **Description**
 
-Destroys the key pair.
+Destroys the key pair. This API is not concurrency-safe for the same object. Call this API to release the object when it is no longer needed. This API can be called only once. After this call, the object is destroyed and must not be used again.
 
 <!--Device-void OH_CryptoKeyPair_Destroy(OH_CryptoKeyPair *keyCtx)--><!--Device-void OH_CryptoKeyPair_Destroy(OH_CryptoKeyPair *keyCtx)-End-->
 
@@ -375,7 +375,7 @@ OH_CryptoPubKey *OH_CryptoKeyPair_GetPubKey(OH_CryptoKeyPair *keyCtx)
 
 **Description**
 
-Obtains the public key from the key pair.
+Obtains the public key from the key pair. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoKeyPair object. This API can only be called after the key pair is created and before OH_CryptoKeyPair_Destroy. This API can be called 0 or more times while the object is valid. Different OH_CryptoKeyPair objects may be used concurrently.
 
 <!--Device-OH_CryptoPubKey *OH_CryptoKeyPair_GetPubKey(OH_CryptoKeyPair *keyCtx)--><!--Device-OH_CryptoPubKey *OH_CryptoKeyPair_GetPubKey(OH_CryptoKeyPair *keyCtx)-End-->
 
@@ -403,7 +403,7 @@ OH_CryptoPrivKey *OH_CryptoKeyPair_GetPrivKey(OH_CryptoKeyPair *keyCtx)
 
 **Description**
 
-Obtains the private key from the key pair.
+Obtains the private key from the key pair. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoKeyPair object. This API can only be called after the key pair is created and before OH_CryptoKeyPair_Destroy. This API can be called 0 or more times while the object is valid. Different OH_CryptoKeyPair objects may be used concurrently.
 
 <!--Device-OH_CryptoPrivKey *OH_CryptoKeyPair_GetPrivKey(OH_CryptoKeyPair *keyCtx)--><!--Device-OH_CryptoPrivKey *OH_CryptoKeyPair_GetPrivKey(OH_CryptoKeyPair *keyCtx)-End-->
 
@@ -431,7 +431,7 @@ OH_Crypto_ErrCode OH_CryptoPubKey_Encode(OH_CryptoPubKey *key, Crypto_EncodingTy
 
 **Description**
 
-Encodes the public key.
+Encodes the public key. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoPubKey object. This API can be called 0 or more times while the key object obtained from OH_CryptoKeyPair_GetPubKey is valid. Different OH_CryptoPubKey objects may be used concurrently.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoPubKey_Encode(OH_CryptoPubKey *key, Crypto_EncodingType type, const char *encodingStandard, Crypto_DataBlob *out)--><!--Device-OH_Crypto_ErrCode OH_CryptoPubKey_Encode(OH_CryptoPubKey *key, Crypto_EncodingType type, const char *encodingStandard, Crypto_DataBlob *out)-End-->
 
@@ -464,7 +464,7 @@ OH_Crypto_ErrCode OH_CryptoPubKey_GetParam(OH_CryptoPubKey *key, CryptoAsymKey_P
 
 **Description**
 
-Obtains the specified parameter of the public key.
+Obtains the specified parameter of the public key. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoPubKey object. This API can be called 0 or more times while the key object obtained from OH_CryptoKeyPair_GetPubKey is valid. Different OH_CryptoPubKey objects may be used concurrently.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoPubKey_GetParam(OH_CryptoPubKey *key, CryptoAsymKey_ParamType item, Crypto_DataBlob *value)--><!--Device-OH_Crypto_ErrCode OH_CryptoPubKey_GetParam(OH_CryptoPubKey *key, CryptoAsymKey_ParamType item, Crypto_DataBlob *value)-End-->
 
@@ -496,7 +496,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_SetPassword(OH_CryptoAsymKeyGenerato
 
 **Description**
 
-Sets the password of the asymmetric key generator. If you need to use [OH_CryptoAsymKeyGenerator_Convert()](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert) to convert the encrypted private key data into a key pair, call this method to set the password.
+Sets the password of the asymmetric key generator. If you need to use [OH_CryptoAsymKeyGenerator_Convert()](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert) to convert the encrypted private key data into a key pair, call this method to set the password. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoAsymKeyGenerator object. This API can only be called after OH_CryptoAsymKeyGenerator_Create and before OH_CryptoAsymKeyGenerator_Destroy. This API can be called 0 or more times while the generator is valid, including between OH_CryptoAsymKeyGenerator_Convert calls. Different OH_CryptoAsymKeyGenerator objects may be used concurrently.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_SetPassword(OH_CryptoAsymKeyGenerator *ctx, const unsigned char *password, uint32_t passwordLen)--><!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_SetPassword(OH_CryptoAsymKeyGenerator *ctx, const unsigned char *password, uint32_t passwordLen)-End-->
 
@@ -561,7 +561,7 @@ OH_Crypto_ErrCode OH_CryptoPrivKeyEncodingParams_SetParam(OH_CryptoPrivKeyEncodi
 
 **Description**
 
-Sets private key encoding parameters.
+Sets private key encoding parameters. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoPrivKeyEncodingParams object. This API can only be called after OH_CryptoPrivKeyEncodingParams_Create and before OH_CryptoPrivKeyEncodingParams_Destroy. This API can be called 0 or more times while the params object is valid, including between OH_CryptoPrivKey_Encode calls. Different OH_CryptoPrivKeyEncodingParams objects may be used concurrently.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoPrivKeyEncodingParams_SetParam(OH_CryptoPrivKeyEncodingParams *ctx, CryptoPrivKeyEncoding_ParamType type, Crypto_DataBlob *value)--><!--Device-OH_Crypto_ErrCode OH_CryptoPrivKeyEncodingParams_SetParam(OH_CryptoPrivKeyEncodingParams *ctx, CryptoPrivKeyEncoding_ParamType type, Crypto_DataBlob *value)-End-->
 
@@ -591,7 +591,7 @@ void OH_CryptoPrivKeyEncodingParams_Destroy(OH_CryptoPrivKeyEncodingParams *ctx)
 
 **Description**
 
-Destroys private key encoding parameters.
+Destroys private key encoding parameters. This API is not concurrency-safe for the same object. Call this API to release the object when it is no longer needed. This API can be called only once. After this call, the object is destroyed and must not be used again.
 
 <!--Device-void OH_CryptoPrivKeyEncodingParams_Destroy(OH_CryptoPrivKeyEncodingParams *ctx)--><!--Device-void OH_CryptoPrivKeyEncodingParams_Destroy(OH_CryptoPrivKeyEncodingParams *ctx)-End-->
 
@@ -613,7 +613,7 @@ OH_Crypto_ErrCode OH_CryptoPrivKey_Encode(OH_CryptoPrivKey *key, Crypto_Encoding
 
 **Description**
 
-Encodes the private key.
+Encodes the private key. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoPrivKey object. This API can be called 0 or more times while the key object obtained from OH_CryptoKeyPair_GetPrivKey is valid. Different OH_CryptoPrivKey objects may be used concurrently, provided they do not share key or encoding params objects.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoPrivKey_Encode(OH_CryptoPrivKey *key, Crypto_EncodingType type, const char *encodingStandard, OH_CryptoPrivKeyEncodingParams *params, Crypto_DataBlob *out)--><!--Device-OH_Crypto_ErrCode OH_CryptoPrivKey_Encode(OH_CryptoPrivKey *key, Crypto_EncodingType type, const char *encodingStandard, OH_CryptoPrivKeyEncodingParams *params, Crypto_DataBlob *out)-End-->
 
@@ -647,7 +647,7 @@ OH_Crypto_ErrCode OH_CryptoPrivKey_GetParam(OH_CryptoPrivKey *key, CryptoAsymKey
 
 **Description**
 
-Obtains the specified parameter of the private key.
+Obtains the specified parameter of the private key. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoPrivKey object. This API can be called 0 or more times while the key object obtained from OH_CryptoKeyPair_GetPrivKey is valid. Different OH_CryptoPrivKey objects may be used concurrently.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoPrivKey_GetParam(OH_CryptoPrivKey *key, CryptoAsymKey_ParamType item, Crypto_DataBlob *value)--><!--Device-OH_Crypto_ErrCode OH_CryptoPrivKey_GetParam(OH_CryptoPrivKey *key, CryptoAsymKey_ParamType item, Crypto_DataBlob *value)-End-->
 
@@ -774,7 +774,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeySpec_SetParam(OH_CryptoAsymKeySpec *spec, Cryp
 
 **Description**
 
-Sets the specified parameter of the asymmetric key specification.
+Sets the specified parameter of the asymmetric key specification. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoAsymKeySpec object. This API can only be called after the OH_CryptoAsymKeySpec object is created (for example, by OH_CryptoAsymKeySpec_Create, OH_CryptoAsymKeySpec_GenEcCommonParamsSpec, or OH_CryptoAsymKeySpec_GenDhCommonParamsSpec) and before OH_CryptoAsymKeySpec_Destroy. This API can be called 0 or more times while the specification is valid; configure the specification before OH_CryptoAsymKeyGeneratorWithSpec_Create for the settings to take effect. Different OH_CryptoAsymKeySpec objects may be used concurrently.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeySpec_SetParam(OH_CryptoAsymKeySpec *spec, CryptoAsymKey_ParamType type, Crypto_DataBlob *value)--><!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeySpec_SetParam(OH_CryptoAsymKeySpec *spec, CryptoAsymKey_ParamType type, Crypto_DataBlob *value)-End-->
 
@@ -804,7 +804,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeySpec_SetCommonParamsSpec(OH_CryptoAsymKeySpec 
 
 **Description**
 
-Sets the common parameter specifications into the asymmetric key specifications.
+Sets the common parameter specifications into the asymmetric key specifications. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoAsymKeySpec object. This API can only be called after the OH_CryptoAsymKeySpec object is created (for example, by OH_CryptoAsymKeySpec_Create, OH_CryptoAsymKeySpec_GenEcCommonParamsSpec, or OH_CryptoAsymKeySpec_GenDhCommonParamsSpec) and before OH_CryptoAsymKeySpec_Destroy. This API can be called 0 or more times while the specification is valid; configure the specification before OH_CryptoAsymKeyGeneratorWithSpec_Create for the settings to take effect. Different OH_CryptoAsymKeySpec objects may be used concurrently, provided they do not concurrently use or modify the same commonParamsSpec object.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeySpec_SetCommonParamsSpec(OH_CryptoAsymKeySpec *spec, OH_CryptoAsymKeySpec *commonParamsSpec)--><!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeySpec_SetCommonParamsSpec(OH_CryptoAsymKeySpec *spec, OH_CryptoAsymKeySpec *commonParamsSpec)-End-->
 
@@ -833,7 +833,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GetParam(OH_CryptoAsymKeySpec *spec, Cryp
 
 **Description**
 
-Obtains the specified parameter of the asymmetric key specification.
+Obtains the specified parameter of the asymmetric key specification. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoAsymKeySpec object. This API can only be called after the OH_CryptoAsymKeySpec object is created (for example, by OH_CryptoAsymKeySpec_Create, OH_CryptoAsymKeySpec_GenEcCommonParamsSpec, or OH_CryptoAsymKeySpec_GenDhCommonParamsSpec) and before OH_CryptoAsymKeySpec_Destroy. This API can be called 0 or more times while the object is valid. Different OH_CryptoAsymKeySpec objects may be used concurrently.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GetParam(OH_CryptoAsymKeySpec *spec, CryptoAsymKey_ParamType type, Crypto_DataBlob *value)--><!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GetParam(OH_CryptoAsymKeySpec *spec, CryptoAsymKey_ParamType type, Crypto_DataBlob *value)-End-->
 
@@ -865,7 +865,7 @@ void OH_CryptoAsymKeySpec_Destroy(OH_CryptoAsymKeySpec *spec)
 
 **Description**
 
-Destroys the asymmetric key specification.
+Destroys the asymmetric key specification. This API is not concurrency-safe for the same object. Call this API to release the object when it is no longer needed. This API can be called only once. After this call, the object is destroyed and must not be used again.
 
 <!--Device-void OH_CryptoAsymKeySpec_Destroy(OH_CryptoAsymKeySpec *spec)--><!--Device-void OH_CryptoAsymKeySpec_Destroy(OH_CryptoAsymKeySpec *spec)-End-->
 
@@ -887,7 +887,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGeneratorWithSpec_Create(OH_CryptoAsymKeySpec 
 
 **Description**
 
-Creates a key generator based on the asymmetric key specification.
+Creates a key generator based on the asymmetric key specification. This API is not concurrency-safe for the same key specification object. The caller must serialize calls on the same OH_CryptoAsymKeySpec object. This API can be called 0 or more times while the key specification is valid. Different OH_CryptoAsymKeySpec objects may be used concurrently.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeyGeneratorWithSpec_Create(OH_CryptoAsymKeySpec *keySpec, OH_CryptoAsymKeyGeneratorWithSpec **generator)--><!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeyGeneratorWithSpec_Create(OH_CryptoAsymKeySpec *keySpec, OH_CryptoAsymKeyGeneratorWithSpec **generator)-End-->
 
@@ -923,7 +923,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGeneratorWithSpec_GenKeyPair(OH_CryptoAsymKeyG
 
 **Description**
 
-Generates a key pair based on the asymmetric key specification.
+Generates a key pair based on the asymmetric key specification. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoAsymKeyGeneratorWithSpec object. This API can only be called after OH_CryptoAsymKeyGeneratorWithSpec_Create and before OH_CryptoAsymKeyGeneratorWithSpec_Destroy. This API can be called 0 or more times while the generator is valid. Different OH_CryptoAsymKeyGeneratorWithSpec objects may be used concurrently.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeyGeneratorWithSpec_GenKeyPair(OH_CryptoAsymKeyGeneratorWithSpec *generator, OH_CryptoKeyPair **keyPair)--><!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeyGeneratorWithSpec_GenKeyPair(OH_CryptoAsymKeyGeneratorWithSpec *generator, OH_CryptoKeyPair **keyPair)-End-->
 
@@ -954,7 +954,7 @@ void OH_CryptoAsymKeyGeneratorWithSpec_Destroy(OH_CryptoAsymKeyGeneratorWithSpec
 
 **Description**
 
-Destroys the specification-based asymmetric key generator.
+Destroys the specification-based asymmetric key generator. This API is not concurrency-safe for the same object. Call this API to release the object when it is no longer needed. This API can be called only once. After this call, the object is destroyed and must not be used again.
 
 <!--Device-void OH_CryptoAsymKeyGeneratorWithSpec_Destroy(OH_CryptoAsymKeyGeneratorWithSpec *generator)--><!--Device-void OH_CryptoAsymKeyGeneratorWithSpec_Destroy(OH_CryptoAsymKeyGeneratorWithSpec *generator)-End-->
 
@@ -1014,7 +1014,7 @@ OH_Crypto_ErrCode OH_CryptoEcPoint_GetCoordinate(OH_CryptoEcPoint *point, Crypto
 
 **Description**
 
-Obtains the X and Y coordinates of an elliptic curve point.
+Obtains the X and Y coordinates of an elliptic curve point. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoEcPoint object. This API can only be called after OH_CryptoEcPoint_Create and before OH_CryptoEcPoint_Destroy. This API can be called 0 or more times while the object is valid. Different OH_CryptoEcPoint objects may be used concurrently.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoEcPoint_GetCoordinate(OH_CryptoEcPoint *point, Crypto_DataBlob *x, Crypto_DataBlob *y)--><!--Device-OH_Crypto_ErrCode OH_CryptoEcPoint_GetCoordinate(OH_CryptoEcPoint *point, Crypto_DataBlob *x, Crypto_DataBlob *y)-End-->
 
@@ -1046,7 +1046,7 @@ OH_Crypto_ErrCode OH_CryptoEcPoint_SetCoordinate(OH_CryptoEcPoint *point, Crypto
 
 **Description**
 
-Sets the x and y coordinates of the elliptic curve point.
+Sets the x and y coordinates of the elliptic curve point. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoEcPoint object. This API can only be called after OH_CryptoEcPoint_Create and before OH_CryptoEcPoint_Destroy. This API can be called 0 or more times while the object is valid. Different OH_CryptoEcPoint objects may be used concurrently.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoEcPoint_SetCoordinate(OH_CryptoEcPoint *point, Crypto_DataBlob *x, Crypto_DataBlob *y)--><!--Device-OH_Crypto_ErrCode OH_CryptoEcPoint_SetCoordinate(OH_CryptoEcPoint *point, Crypto_DataBlob *x, Crypto_DataBlob *y)-End-->
 
@@ -1081,7 +1081,7 @@ OH_Crypto_ErrCode OH_CryptoEcPoint_Encode(OH_CryptoEcPoint *point, const char *f
 
 **Description**
 
-Encodes the elliptic curve point to the specified format.
+Encodes the elliptic curve point to the specified format. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoEcPoint object. This API can only be called after OH_CryptoEcPoint_Create and before OH_CryptoEcPoint_Destroy. This API can be called 0 or more times while the object is valid. Different OH_CryptoEcPoint objects may be used concurrently.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoEcPoint_Encode(OH_CryptoEcPoint *point, const char *format, Crypto_DataBlob *out)--><!--Device-OH_Crypto_ErrCode OH_CryptoEcPoint_Encode(OH_CryptoEcPoint *point, const char *format, Crypto_DataBlob *out)-End-->
 
@@ -1113,7 +1113,7 @@ void OH_CryptoEcPoint_Destroy(OH_CryptoEcPoint *point)
 
 **Description**
 
-Destroys the elliptic curve point.
+Destroys the elliptic curve point. This API is not concurrency-safe for the same object. Call this API to release the object when it is no longer needed. This API can be called only once. After this call, the object is destroyed and must not be used again.
 
 <!--Device-void OH_CryptoEcPoint_Destroy(OH_CryptoEcPoint *point)--><!--Device-void OH_CryptoEcPoint_Destroy(OH_CryptoEcPoint *point)-End-->
 

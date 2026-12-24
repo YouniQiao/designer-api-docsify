@@ -60,7 +60,7 @@ Starts user authentication. This API uses a callback to return the result.
 
 | Type | Description |
 | --- | --- |
-| Uint8Array | Context ID, which is used as the input parameter of [cancelAuth](#cancelauth). |
+| Uint8Array | contextId, which is used as the input parameter of the [cancelAuth](#cancelauth) interface for canceling authentication. |
 
 **Examples**
 

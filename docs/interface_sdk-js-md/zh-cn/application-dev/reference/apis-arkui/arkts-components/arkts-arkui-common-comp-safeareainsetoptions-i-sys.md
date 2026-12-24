@@ -8,6 +8,8 @@ declare interface SafeAreaInsetOptions
 
 各边内容独立测量、定位，不会在交角处自动避让。内容尺寸或对齐位置使其相交时，会发生重叠；可通过调整内容尺寸或对齐方式避免重叠。参见示例2。
 
+**系统接口：** 此接口为系统接口。
+
 **起始版本：** 26.1.0
 
 <!--Device-unnamed-declare interface SafeAreaInsetOptions--><!--Device-unnamed-declare interface SafeAreaInsetOptions-End-->
@@ -22,7 +24,7 @@ declare interface SafeAreaInsetOptions
 bottom?: SafeAreaInsetEdgeConfig
 ```
 
-附着在物理下边的内容配置。默认值：`undefined`，不设置该边内容。省略该边、传入 `undefined`、`null` 或非法边配置时清除该边原有内容，不影响其他有效边。
+附着在物理下边的内容配置。默认值：undefined，不设置该边内容。省略该边、传入undefined、null或非法边配置时清除该边原有内容，不影响其他有效边。
 
 **类型：** [SafeAreaInsetEdgeConfig](arkts-arkui-common-comp-safeareainsetedgeconfig-i-sys.md)
 
@@ -44,7 +46,7 @@ bottom?: SafeAreaInsetEdgeConfig
 end?: SafeAreaInsetEdgeConfig
 ```
 
-附着在逻辑结束边的内容配置：从左到右布局时为右边，从右到左布局时为左边。默认值：`undefined`，不设置该边内容。省略该边、传入 `undefined`、`null` 或非法边配置时清除该边原有内容，不影响其他有效边。
+附着在逻辑结束边的内容配置：从左到右布局时为右边，从右到左布局时为左边。默认值：undefined，不设置该边内容。省略该边、传入undefined、null或非法边配置时清除该边原有内容，不影响其他有效边。
 
 **类型：** [SafeAreaInsetEdgeConfig](arkts-arkui-common-comp-safeareainsetedgeconfig-i-sys.md)
 
@@ -66,7 +68,7 @@ end?: SafeAreaInsetEdgeConfig
 start?: SafeAreaInsetEdgeConfig
 ```
 
-附着在逻辑起始边的内容配置：从左到右布局时为左边，从右到左布局时为右边。默认值：`undefined`，不设置该边内容。省略该边、传入 `undefined`、`null` 或非法边配置时清除该边原有内容，不影响其他有效边。
+附着在逻辑起始边的内容配置：从左到右布局时为左边，从右到左布局时为右边。默认值：undefined，不设置该边内容。省略该边、传入undefined、null或非法边配置时清除该边原有内容，不影响其他有效边。
 
 **类型：** [SafeAreaInsetEdgeConfig](arkts-arkui-common-comp-safeareainsetedgeconfig-i-sys.md)
 
@@ -88,7 +90,7 @@ start?: SafeAreaInsetEdgeConfig
 top?: SafeAreaInsetEdgeConfig
 ```
 
-附着在物理上边的内容配置。默认值：`undefined`，不设置该边内容。省略该边、传入 `undefined`、`null` 或非法边配置时清除该边原有内容，不影响其他有效边。
+附着在物理上边的内容配置。默认值：undefined，不设置该边内容。省略该边、传入undefined、null或非法边配置时清除该边原有内容，不影响其他有效边。
 
 **类型：** [SafeAreaInsetEdgeConfig](arkts-arkui-common-comp-safeareainsetedgeconfig-i-sys.md)
 

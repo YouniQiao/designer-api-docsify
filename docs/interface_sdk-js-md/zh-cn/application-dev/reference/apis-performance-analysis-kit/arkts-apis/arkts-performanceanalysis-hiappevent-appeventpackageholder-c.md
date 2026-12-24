@@ -38,7 +38,7 @@ constructor(watcherName: string)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| watcherName | string | 是 | 已通过[addWatcher](arkts-performanceanalysis-hiappevent-addwatcher-f.md)添加的事件观察者名称。若未通过addWatcher添加，则默认无数据。 |
+| watcherName | string | 是 | 已通过[addWatcher](arkts-performanceanalysis-hiappevent-addwatcher-f.md)添加的事件观察者名称。若未通过addWatcher()添加，则默认无数据。 |
 
 **示例**
 
@@ -63,7 +63,7 @@ let holder1: hiAppEvent.AppEventPackageHolder = new hiAppEvent.AppEventPackageHo
 setRow(size: number): void
 ```
 
-设置每次取出的事件包的数据条数，优先级高于setSize，和setSize同时调用时仅setRow生效。
+设置每次取出的事件包的数据条数，优先级高于setSize()，和setSize()同时调用时仅setRow()生效。
 
 **起始版本：** 12
 
@@ -139,9 +139,9 @@ takeNext(): AppEventPackage
 
 获取订阅事件。
 
-系统根据setSize设置的数据大小阈值或setRow设置的条数来取出订阅事件数据，默认取1条订阅事件。当订阅事件数据全部被取出时返回null。
+系统根据setSize()设置的数据大小阈值或setRow()设置的条数来取出订阅事件数据，默认取1条订阅事件。当订阅事件数据全部被取出时返回null。
 
-当setRow和setSize同时调用时仅setRow生效。
+当setRow()和setSize()同时调用时仅setRow()生效。
 
 **起始版本：** 9
 

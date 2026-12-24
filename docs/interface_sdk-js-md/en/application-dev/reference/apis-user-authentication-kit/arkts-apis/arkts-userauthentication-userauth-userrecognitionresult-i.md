@@ -24,7 +24,7 @@ import { userAuth } from '@kit.UserAuthenticationKit';
 authTrustLevel?: AuthTrustLevel
 ```
 
-Authentication trust level. Valid only when status is MATCH.
+Certification trust level. This parameter is valid only when status is set to MATCH.
 
 **Type:** [AuthTrustLevel](arkts-userauthentication-userauth-authtrustlevel-e.md)
 

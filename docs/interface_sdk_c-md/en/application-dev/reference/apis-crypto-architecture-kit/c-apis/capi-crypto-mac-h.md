@@ -33,12 +33,12 @@ Defines the message authentication code (MAC) APIs.
 | Name | Description |
 | -- | -- |
 | [OH_Crypto_ErrCode OH_CryptoMac_Create(const char \*algoName, OH_CryptoMac \*\*ctx)](#oh_cryptomac_create) | Creates a MAC context based on the given algorithm name. |
-| [OH_Crypto_ErrCode OH_CryptoMac_SetParam(OH_CryptoMac \*ctx, CryptoMac_ParamType type, const Crypto_DataBlob \*value)](#oh_cryptomac_setparam) | Sets parameters of a MAC context. |
-| [OH_Crypto_ErrCode OH_CryptoMac_Init(OH_CryptoMac \*ctx, const OH_CryptoSymKey \*key)](#oh_cryptomac_init) | Initializes the MAC context using a symmetric key. |
-| [OH_Crypto_ErrCode OH_CryptoMac_Update(OH_CryptoMac \*ctx, const Crypto_DataBlob \*in)](#oh_cryptomac_update) | Updates the MAC data. |
-| [OH_Crypto_ErrCode OH_CryptoMac_Final(OH_CryptoMac \*ctx, Crypto_DataBlob \*out)](#oh_cryptomac_final) | Finalizes the MAC operation. |
-| [OH_Crypto_ErrCode OH_CryptoMac_GetLength(OH_CryptoMac \*ctx, uint32_t \*length)](#oh_cryptomac_getlength) | Obtains the length of the MAC result. |
-| [void OH_CryptoMac_Destroy(OH_CryptoMac \*ctx)](#oh_cryptomac_destroy) | Destroys the MAC context. |
+| [OH_Crypto_ErrCode OH_CryptoMac_SetParam(OH_CryptoMac \*ctx, CryptoMac_ParamType type, const Crypto_DataBlob \*value)](#oh_cryptomac_setparam) | Sets parameters of a MAC context. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoMac context. This API must be called at least once after OH_CryptoMac_Create and before the first OH_CryptoMac_Init, and can be called multiple times within this window. Do not call this API after the first OH_CryptoMac_Init. Different OH_CryptoMac contexts may be used concurrently. |
+| [OH_Crypto_ErrCode OH_CryptoMac_Init(OH_CryptoMac \*ctx, const OH_CryptoSymKey \*key)](#oh_cryptomac_init) | Initializes the MAC context using a symmetric key. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoMac context. Call order: first call OH_CryptoMac_Create to create a MAC context, then call OH_CryptoMac_SetParam to set MAC parameters (1 or more times). After that, perform the following sequence: call OH_CryptoMac_Init to initialize the MAC context (once), call OH_CryptoMac_Update to update MAC data (0 or more times), and call OH_CryptoMac_Final to finalize the MAC operation (once). This sequence can be repeated after OH_CryptoMac_Final to start a new MAC operation. Finally, call OH_CryptoMac_Destroy to destroy the MAC context (once). Different OH_CryptoMac contexts may be used concurrently, provided they do not share key objects. |
+| [OH_Crypto_ErrCode OH_CryptoMac_Update(OH_CryptoMac \*ctx, const Crypto_DataBlob \*in)](#oh_cryptomac_update) | Updates the MAC data. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoMac context. Call order: first call OH_CryptoMac_Create to create a MAC context, then call OH_CryptoMac_SetParam to set MAC parameters (1 or more times). After that, perform the following sequence: call OH_CryptoMac_Init to initialize the MAC context (once), call OH_CryptoMac_Update to update MAC data (0 or more times), and call OH_CryptoMac_Final to finalize the MAC operation (once). This sequence can be repeated after OH_CryptoMac_Final to start a new MAC operation. Finally, call OH_CryptoMac_Destroy to destroy the MAC context (once). Different OH_CryptoMac contexts may be used concurrently, provided they do not share key objects. |
+| [OH_Crypto_ErrCode OH_CryptoMac_Final(OH_CryptoMac \*ctx, Crypto_DataBlob \*out)](#oh_cryptomac_final) | Finalizes the MAC operation. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoMac context. Call order: first call OH_CryptoMac_Create to create a MAC context, then call OH_CryptoMac_SetParam to set MAC parameters (1 or more times). After that, perform the following sequence: call OH_CryptoMac_Init to initialize the MAC context (once), call OH_CryptoMac_Update to update MAC data (0 or more times), and call OH_CryptoMac_Final to finalize the MAC operation (once). This sequence can be repeated after OH_CryptoMac_Final to start a new MAC operation. Finally, call OH_CryptoMac_Destroy to destroy the MAC context (once). Different OH_CryptoMac contexts may be used concurrently, provided they do not share key objects. |
+| [OH_Crypto_ErrCode OH_CryptoMac_GetLength(OH_CryptoMac \*ctx, uint32_t \*length)](#oh_cryptomac_getlength) | Obtains the length of the MAC result. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoMac context. This API can only be called after OH_CryptoMac_SetParam and before OH_CryptoMac_Destroy. This API can be called 0 or more times while the context is valid. Different OH_CryptoMac contexts may be used concurrently. |
+| [void OH_CryptoMac_Destroy(OH_CryptoMac \*ctx)](#oh_cryptomac_destroy) | Destroys the MAC context. This API is not concurrency-safe for the same context. Call this API to release the context when it is no longer needed. This API can be called only once. After this call, the context is destroyed and must not be used again. |
 
 ## Enum type description
 
@@ -110,7 +110,7 @@ OH_Crypto_ErrCode OH_CryptoMac_SetParam(OH_CryptoMac *ctx, CryptoMac_ParamType t
 
 **Description**
 
-Sets parameters of a MAC context.
+Sets parameters of a MAC context. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoMac context. This API must be called at least once after OH_CryptoMac_Create and before the first OH_CryptoMac_Init, and can be called multiple times within this window. Do not call this API after the first OH_CryptoMac_Init. Different OH_CryptoMac contexts may be used concurrently.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoMac_SetParam(OH_CryptoMac *ctx, CryptoMac_ParamType type, const Crypto_DataBlob *value)--><!--Device-OH_Crypto_ErrCode OH_CryptoMac_SetParam(OH_CryptoMac *ctx, CryptoMac_ParamType type, const Crypto_DataBlob *value)-End-->
 
@@ -145,7 +145,7 @@ OH_Crypto_ErrCode OH_CryptoMac_Init(OH_CryptoMac *ctx, const OH_CryptoSymKey *ke
 
 **Description**
 
-Initializes the MAC context using a symmetric key.
+Initializes the MAC context using a symmetric key. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoMac context. Call order: first call OH_CryptoMac_Create to create a MAC context, then call OH_CryptoMac_SetParam to set MAC parameters (1 or more times). After that, perform the following sequence: call OH_CryptoMac_Init to initialize the MAC context (once), call OH_CryptoMac_Update to update MAC data (0 or more times), and call OH_CryptoMac_Final to finalize the MAC operation (once). This sequence can be repeated after OH_CryptoMac_Final to start a new MAC operation. Finally, call OH_CryptoMac_Destroy to destroy the MAC context (once). Different OH_CryptoMac contexts may be used concurrently, provided they do not share key objects.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoMac_Init(OH_CryptoMac *ctx, const OH_CryptoSymKey *key)--><!--Device-OH_Crypto_ErrCode OH_CryptoMac_Init(OH_CryptoMac *ctx, const OH_CryptoSymKey *key)-End-->
 
@@ -179,7 +179,7 @@ OH_Crypto_ErrCode OH_CryptoMac_Update(OH_CryptoMac *ctx, const Crypto_DataBlob *
 
 **Description**
 
-Updates the MAC data.
+Updates the MAC data. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoMac context. Call order: first call OH_CryptoMac_Create to create a MAC context, then call OH_CryptoMac_SetParam to set MAC parameters (1 or more times). After that, perform the following sequence: call OH_CryptoMac_Init to initialize the MAC context (once), call OH_CryptoMac_Update to update MAC data (0 or more times), and call OH_CryptoMac_Final to finalize the MAC operation (once). This sequence can be repeated after OH_CryptoMac_Final to start a new MAC operation. Finally, call OH_CryptoMac_Destroy to destroy the MAC context (once). Different OH_CryptoMac contexts may be used concurrently, provided they do not share key objects.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoMac_Update(OH_CryptoMac *ctx, const Crypto_DataBlob *in)--><!--Device-OH_Crypto_ErrCode OH_CryptoMac_Update(OH_CryptoMac *ctx, const Crypto_DataBlob *in)-End-->
 
@@ -213,7 +213,7 @@ OH_Crypto_ErrCode OH_CryptoMac_Final(OH_CryptoMac *ctx, Crypto_DataBlob *out)
 
 **Description**
 
-Finalizes the MAC operation.
+Finalizes the MAC operation. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoMac context. Call order: first call OH_CryptoMac_Create to create a MAC context, then call OH_CryptoMac_SetParam to set MAC parameters (1 or more times). After that, perform the following sequence: call OH_CryptoMac_Init to initialize the MAC context (once), call OH_CryptoMac_Update to update MAC data (0 or more times), and call OH_CryptoMac_Final to finalize the MAC operation (once). This sequence can be repeated after OH_CryptoMac_Final to start a new MAC operation. Finally, call OH_CryptoMac_Destroy to destroy the MAC context (once). Different OH_CryptoMac contexts may be used concurrently, provided they do not share key objects.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoMac_Final(OH_CryptoMac *ctx, Crypto_DataBlob *out)--><!--Device-OH_Crypto_ErrCode OH_CryptoMac_Final(OH_CryptoMac *ctx, Crypto_DataBlob *out)-End-->
 
@@ -244,7 +244,7 @@ OH_Crypto_ErrCode OH_CryptoMac_GetLength(OH_CryptoMac *ctx, uint32_t *length)
 
 **Description**
 
-Obtains the length of the MAC result.
+Obtains the length of the MAC result. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoMac context. This API can only be called after OH_CryptoMac_SetParam and before OH_CryptoMac_Destroy. This API can be called 0 or more times while the context is valid. Different OH_CryptoMac contexts may be used concurrently.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoMac_GetLength(OH_CryptoMac *ctx, uint32_t *length)--><!--Device-OH_Crypto_ErrCode OH_CryptoMac_GetLength(OH_CryptoMac *ctx, uint32_t *length)-End-->
 
@@ -273,7 +273,7 @@ void OH_CryptoMac_Destroy(OH_CryptoMac *ctx)
 
 **Description**
 
-Destroys the MAC context.
+Destroys the MAC context. This API is not concurrency-safe for the same context. Call this API to release the context when it is no longer needed. This API can be called only once. After this call, the context is destroyed and must not be used again.
 
 <!--Device-void OH_CryptoMac_Destroy(OH_CryptoMac *ctx)--><!--Device-void OH_CryptoMac_Destroy(OH_CryptoMac *ctx)-End-->
 

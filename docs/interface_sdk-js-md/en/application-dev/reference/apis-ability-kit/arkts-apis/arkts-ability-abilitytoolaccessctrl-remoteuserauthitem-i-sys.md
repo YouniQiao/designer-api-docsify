@@ -4,7 +4,7 @@
 interface RemoteUserAuthItem
 ```
 
-Remote user authorization item.
+Indicates the remote user license.
 
 **Since:** 26.0.1
 
@@ -26,7 +26,7 @@ import { abilityToolAccessCtrl } from '@kit.AbilityKit';
 authResult: string
 ```
 
-Authorization result.
+Authorization result, indicating the authorization status of the permission. The value can be DENIED(User Not Authorized), GRATENED(Authorized), NOT_DETERMINED(Not Authorized), Invalid(Invalid Permission), or RESTRICTED(Restricted).
 
 **Type:** string
 
@@ -46,7 +46,7 @@ Authorization result.
 permission: string
 ```
 
-Permission name.
+Permission name. Valid permission names can be queried in the application permission list.
 
 **Type:** string
 

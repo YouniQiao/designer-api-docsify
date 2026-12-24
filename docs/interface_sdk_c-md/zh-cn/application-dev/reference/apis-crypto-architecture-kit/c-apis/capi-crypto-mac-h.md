@@ -33,12 +33,12 @@
 | 名称 | 描述 |
 | -- | -- |
 | [OH_Crypto_ErrCode OH_CryptoMac_Create(const char \*algoName, OH_CryptoMac \*\*ctx)](#oh_cryptomac_create) | 根据给定的算法名称创建MAC上下文。 |
-| [OH_Crypto_ErrCode OH_CryptoMac_SetParam(OH_CryptoMac \*ctx, CryptoMac_ParamType type, const Crypto_DataBlob \*value)](#oh_cryptomac_setparam) | 设置MAC上下文的指定参数。 |
-| [OH_Crypto_ErrCode OH_CryptoMac_Init(OH_CryptoMac \*ctx, const OH_CryptoSymKey \*key)](#oh_cryptomac_init) | 使用对称密钥初始化MAC上下文。 |
-| [OH_Crypto_ErrCode OH_CryptoMac_Update(OH_CryptoMac \*ctx, const Crypto_DataBlob \*in)](#oh_cryptomac_update) | 更新MAC数据。 |
-| [OH_Crypto_ErrCode OH_CryptoMac_Final(OH_CryptoMac \*ctx, Crypto_DataBlob \*out)](#oh_cryptomac_final) | 结束MAC操作。 |
-| [OH_Crypto_ErrCode OH_CryptoMac_GetLength(OH_CryptoMac \*ctx, uint32_t \*length)](#oh_cryptomac_getlength) | 获取MAC结果的长度。 |
-| [void OH_CryptoMac_Destroy(OH_CryptoMac \*ctx)](#oh_cryptomac_destroy) | 销毁MAC上下文。 |
+| [OH_Crypto_ErrCode OH_CryptoMac_SetParam(OH_CryptoMac \*ctx, CryptoMac_ParamType type, const Crypto_DataBlob \*value)](#oh_cryptomac_setparam) | 设置MAC上下文的指定参数。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoMac上下文上的调用串行化。 该接口为必选配置接口，必须在OH_CryptoMac_Create之后、首次OH_CryptoMac_Init之前调用至少 1 次， 且可在首次OH_CryptoMac_Init之前调用多次，不得在首次OH_CryptoMac_Init之后调用。 不同OH_CryptoMac上下文可以并发使用。 |
+| [OH_Crypto_ErrCode OH_CryptoMac_Init(OH_CryptoMac \*ctx, const OH_CryptoSymKey \*key)](#oh_cryptomac_init) | 使用对称密钥初始化MAC上下文。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoMac上下文上的调用串行化。 调用顺序：先调用OH_CryptoMac_Create创建MAC上下文，再调用OH_CryptoMac_SetParam设置MAC参数（至少 1 次）。 之后执行以下操作：先调用OH_CryptoMac_Init初始化MAC上下文（1 次），再调用OH_CryptoMac_Update更新MAC数据（0 次或多次）， 最后调用OH_CryptoMac_Final结束MAC操作（1 次）；该组操作可在OH_CryptoMac_Final后重复，以开始新的MAC操作。 全部完成后调用OH_CryptoMac_Destroy销毁MAC上下文（1 次）。 不同OH_CryptoMac上下文可以并发使用，但不得共享密钥对象。 |
+| [OH_Crypto_ErrCode OH_CryptoMac_Update(OH_CryptoMac \*ctx, const Crypto_DataBlob \*in)](#oh_cryptomac_update) | 更新MAC数据。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoMac上下文上的调用串行化。 调用顺序：先调用OH_CryptoMac_Create创建MAC上下文，再调用OH_CryptoMac_SetParam设置MAC参数（至少 1 次）。 之后执行以下操作：先调用OH_CryptoMac_Init初始化MAC上下文（1 次），再调用OH_CryptoMac_Update更新MAC数据（0 次或多次）， 最后调用OH_CryptoMac_Final结束MAC操作（1 次）；该组操作可在OH_CryptoMac_Final后重复，以开始新的MAC操作。 全部完成后调用OH_CryptoMac_Destroy销毁MAC上下文（1 次）。 不同OH_CryptoMac上下文可以并发使用，但不得共享密钥对象。 |
+| [OH_Crypto_ErrCode OH_CryptoMac_Final(OH_CryptoMac \*ctx, Crypto_DataBlob \*out)](#oh_cryptomac_final) | 结束MAC操作。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoMac上下文上的调用串行化。 调用顺序：先调用OH_CryptoMac_Create创建MAC上下文，再调用OH_CryptoMac_SetParam设置MAC参数（至少 1 次）。 之后执行以下操作：先调用OH_CryptoMac_Init初始化MAC上下文（1 次），再调用OH_CryptoMac_Update更新MAC数据（0 次或多次）， 最后调用OH_CryptoMac_Final结束MAC操作（1 次）；该组操作可在OH_CryptoMac_Final后重复，以开始新的MAC操作。 全部完成后调用OH_CryptoMac_Destroy销毁MAC上下文（1 次）。 不同OH_CryptoMac上下文可以并发使用，但不得共享密钥对象。 |
+| [OH_Crypto_ErrCode OH_CryptoMac_GetLength(OH_CryptoMac \*ctx, uint32_t \*length)](#oh_cryptomac_getlength) | 获取MAC结果的长度。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoMac上下文上的调用串行化。 该接口只能在OH_CryptoMac_SetParam之后、OH_CryptoMac_Destroy之前调用。 该接口可在上下文有效期内调用 0 次或多次。 不同OH_CryptoMac上下文可以并发使用。 |
+| [void OH_CryptoMac_Destroy(OH_CryptoMac \*ctx)](#oh_cryptomac_destroy) | 销毁MAC上下文。 该接口在同一上下文中不具备并发安全性。当不再需要使用该上下文时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，上下文将被销毁，不能再使用。 |
 
 ## 枚举类型说明
 
@@ -110,7 +110,7 @@ OH_Crypto_ErrCode OH_CryptoMac_SetParam(OH_CryptoMac *ctx, CryptoMac_ParamType t
 
 **描述：**
 
-设置MAC上下文的指定参数。
+设置MAC上下文的指定参数。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoMac上下文上的调用串行化。 该接口为必选配置接口，必须在OH_CryptoMac_Create之后、首次OH_CryptoMac_Init之前调用至少 1 次， 且可在首次OH_CryptoMac_Init之前调用多次，不得在首次OH_CryptoMac_Init之后调用。 不同OH_CryptoMac上下文可以并发使用。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoMac_SetParam(OH_CryptoMac *ctx, CryptoMac_ParamType type, const Crypto_DataBlob *value)--><!--Device-OH_Crypto_ErrCode OH_CryptoMac_SetParam(OH_CryptoMac *ctx, CryptoMac_ParamType type, const Crypto_DataBlob *value)-End-->
 
@@ -145,7 +145,7 @@ OH_Crypto_ErrCode OH_CryptoMac_Init(OH_CryptoMac *ctx, const OH_CryptoSymKey *ke
 
 **描述：**
 
-使用对称密钥初始化MAC上下文。
+使用对称密钥初始化MAC上下文。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoMac上下文上的调用串行化。 调用顺序：先调用OH_CryptoMac_Create创建MAC上下文，再调用OH_CryptoMac_SetParam设置MAC参数（至少 1 次）。 之后执行以下操作：先调用OH_CryptoMac_Init初始化MAC上下文（1 次），再调用OH_CryptoMac_Update更新MAC数据（0 次或多次）， 最后调用OH_CryptoMac_Final结束MAC操作（1 次）；该组操作可在OH_CryptoMac_Final后重复，以开始新的MAC操作。 全部完成后调用OH_CryptoMac_Destroy销毁MAC上下文（1 次）。 不同OH_CryptoMac上下文可以并发使用，但不得共享密钥对象。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoMac_Init(OH_CryptoMac *ctx, const OH_CryptoSymKey *key)--><!--Device-OH_Crypto_ErrCode OH_CryptoMac_Init(OH_CryptoMac *ctx, const OH_CryptoSymKey *key)-End-->
 
@@ -179,7 +179,7 @@ OH_Crypto_ErrCode OH_CryptoMac_Update(OH_CryptoMac *ctx, const Crypto_DataBlob *
 
 **描述：**
 
-更新MAC数据。
+更新MAC数据。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoMac上下文上的调用串行化。 调用顺序：先调用OH_CryptoMac_Create创建MAC上下文，再调用OH_CryptoMac_SetParam设置MAC参数（至少 1 次）。 之后执行以下操作：先调用OH_CryptoMac_Init初始化MAC上下文（1 次），再调用OH_CryptoMac_Update更新MAC数据（0 次或多次）， 最后调用OH_CryptoMac_Final结束MAC操作（1 次）；该组操作可在OH_CryptoMac_Final后重复，以开始新的MAC操作。 全部完成后调用OH_CryptoMac_Destroy销毁MAC上下文（1 次）。 不同OH_CryptoMac上下文可以并发使用，但不得共享密钥对象。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoMac_Update(OH_CryptoMac *ctx, const Crypto_DataBlob *in)--><!--Device-OH_Crypto_ErrCode OH_CryptoMac_Update(OH_CryptoMac *ctx, const Crypto_DataBlob *in)-End-->
 
@@ -213,7 +213,7 @@ OH_Crypto_ErrCode OH_CryptoMac_Final(OH_CryptoMac *ctx, Crypto_DataBlob *out)
 
 **描述：**
 
-结束MAC操作。
+结束MAC操作。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoMac上下文上的调用串行化。 调用顺序：先调用OH_CryptoMac_Create创建MAC上下文，再调用OH_CryptoMac_SetParam设置MAC参数（至少 1 次）。 之后执行以下操作：先调用OH_CryptoMac_Init初始化MAC上下文（1 次），再调用OH_CryptoMac_Update更新MAC数据（0 次或多次）， 最后调用OH_CryptoMac_Final结束MAC操作（1 次）；该组操作可在OH_CryptoMac_Final后重复，以开始新的MAC操作。 全部完成后调用OH_CryptoMac_Destroy销毁MAC上下文（1 次）。 不同OH_CryptoMac上下文可以并发使用，但不得共享密钥对象。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoMac_Final(OH_CryptoMac *ctx, Crypto_DataBlob *out)--><!--Device-OH_Crypto_ErrCode OH_CryptoMac_Final(OH_CryptoMac *ctx, Crypto_DataBlob *out)-End-->
 
@@ -244,7 +244,7 @@ OH_Crypto_ErrCode OH_CryptoMac_GetLength(OH_CryptoMac *ctx, uint32_t *length)
 
 **描述：**
 
-获取MAC结果的长度。
+获取MAC结果的长度。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoMac上下文上的调用串行化。 该接口只能在OH_CryptoMac_SetParam之后、OH_CryptoMac_Destroy之前调用。 该接口可在上下文有效期内调用 0 次或多次。 不同OH_CryptoMac上下文可以并发使用。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoMac_GetLength(OH_CryptoMac *ctx, uint32_t *length)--><!--Device-OH_Crypto_ErrCode OH_CryptoMac_GetLength(OH_CryptoMac *ctx, uint32_t *length)-End-->
 
@@ -273,7 +273,7 @@ void OH_CryptoMac_Destroy(OH_CryptoMac *ctx)
 
 **描述：**
 
-销毁MAC上下文。
+销毁MAC上下文。 该接口在同一上下文中不具备并发安全性。当不再需要使用该上下文时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，上下文将被销毁，不能再使用。
 
 <!--Device-void OH_CryptoMac_Destroy(OH_CryptoMac *ctx)--><!--Device-void OH_CryptoMac_Destroy(OH_CryptoMac *ctx)-End-->
 

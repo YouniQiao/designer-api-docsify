@@ -12,7 +12,7 @@ import { abilityToolAccessCtrl } from '@kit.AbilityKit';
 export function requestToolPermissions(permissionQuery: PermissionQuery): Promise<PermissionQueryResult>
 ```
 
-Query tool permissions based on specified operations. This function is used to check the permission status of the CLI command or API specified in the permission query. For each operation, it returns the permission status, authorization status, and whether a user dialog is required. When needTicket is set to true, remote authorization generates a credential.
+This interface is used to query tool permissions based on specified operations. Checks the permission status of the CLI command or API specified in the operationInfo attribute of the input parameter permissionQuery, and returns the permission status, authorization status, and whether a user pop-up window is required for each operation. When permissionQuery.needTicket is set to true, a ticket is generated for remote authorization. Use Promise asynchronous callbacks.
 
 **Since:** 26.0.0
 
@@ -30,13 +30,13 @@ Query tool permissions based on specified operations. This function is used to c
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| permissionQuery | [PermissionQuery](arkts-ability-abilitytoolaccessctrl-permissionquery-i-sys.md) | Yes | Permission query information. |
+| permissionQuery | [PermissionQuery](arkts-ability-abilitytoolaccessctrl-permissionquery-i-sys.md) | Yes | Permission query information, including the operation information list, whether to generate tickets, and remote device information. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;[PermissionQueryResult](arkts-ability-abilitytoolaccessctrl-permissionqueryresult-i-sys.md)&gt; | Promise object that returns ${PermissionQueryResult}. |
+| Promise&lt;[PermissionQueryResult](arkts-ability-abilitytoolaccessctrl-permissionqueryresult-i-sys.md)&gt; | Promise object, which returns the permission query result, including whether a pop-up window is required, permission status information, and ticket information. |
 
 **Error codes:**
 

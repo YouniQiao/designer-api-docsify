@@ -12,21 +12,11 @@ import { userAuth } from '@kit.UserAuthenticationKit';
 function getAvailableStatus(authType: UserAuthType, authTrustLevel: AuthTrustLevel): void
 ```
 
-Query whether the authentication capability of a specified type and level is supported. This interface is used to check whether the current device supports the specified authentication type and authentication trust level. This helps applications determine whether the authentication capability is available before initiating authentication, preventing unnecessary authentication failures. If the query is successful(no error is thrown), the authentication capability is available. If an error is thrown, the application should Determine the specific cause based on the error code and take corresponding measures.
+Query whether the authentication capability of a specified type and level is supported. This interface is used to check whether the current device supports the specified authentication type and authentication trust level. This helps applications determine whether the authentication capability is available before initiating authentication, preventing unnecessary authentication failures. If the query is successful(no error is thrown), the authentication capability is available. If an error is thrown, the application should Determine the cause based on the error code and take corresponding measures.
 
-Error code return sequence description:
+** Note: **
 
-If the corresponding executor is not registered, the system does not support the authentication capability and returns 12500005.
-
-If the corresponding executor has been registered, the function is not disabled, but the authentication security level is lower than that specified by the service, 12500006 is returned.
-
-If the corresponding executor has been registered, the function is not disabled, but the user does not register the credential, 12500010 needs to be returned.
-
-If the corresponding executor has been registered, the function is not disabled, but the password expires, 12500013 needs to be returned.
-
-Note:
-
-If the screen lock password is a 4-digit PIN, the authentication trust level is ATL3. When this interface is invoked to query whether ATL4 password authentication is supported, 12500010 is returned.
+If the corresponding executor is not registered, the system does not support the authentication capability and returns 12500005. If the corresponding executor has been registered, the function is not disabled, but the authentication security level is lower than that specified by the service, 12500006 is returned. If the corresponding executor has been registered, the function is not disabled, but the user does not register the credential, 12500010 is returned. If the corresponding executor has been registered and the function is not disabled, but the password expires, 12500013 needs to be returned.
 
 **Since:** 9
 
@@ -42,7 +32,7 @@ If the screen lock password is a 4-digit PIN, the authentication trust level is 
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| authType | [UserAuthType](arkts-userauthentication-userauth-userauthtype-e.md) | Yes | Authentication type. This parameter specifies the authentication type to be queried. The options are **FACE**, **FINGERPRINT**, **PIN**, and **COMPANION_DEVICE**. <br>Note: <br>PIN is supported since API version 11. <br>COMPANION_DEVICE query is supported since API version 26.0.0. |
+| authType | [UserAuthType](arkts-userauthentication-userauth-userauthtype-e.md) | Yes | Authentication type. The options are Face(face), Fingerprint(fingerprint), PIN(password), and COMPANION_DEVICE(accompanying device). <br>**Description**: <br>PIN query is supported since API version 11. <br>Compliant_DEVICE query is supported since API version 26.0.0. <br>**Note:** If the lock screen password registered by a user is a 4-digit PIN and the authentication trust level is ATL3, 12500010 is returned when this interface is invoked to query whether ATL4 password authentication is supported. |
 | authTrustLevel | [AuthTrustLevel](arkts-userauthentication-userauth-authtrustlevel-e.md) | Yes | Authentication trust level. This parameter specifies the authentication trust level to be queried. The value can be ATL1(10000), ATL2(20000), ATL3(30000), or ATL4(40000). The higher the level, the higher the liveness detection capability of the certification scheme. |
 
 **Error codes:**

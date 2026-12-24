@@ -12,7 +12,7 @@ import { abilityToolAccessCtrl } from '@kit.AbilityKit';
 export function verifyControlledDevicePackage(ticketInfo: RemoteAuthPackage[]): Promise<boolean[]>
 ```
 
-Verify the authorization package of the controlled device. Verify the remote authorization package sent by the controlled device. Validate the ticket to ensure that the authorization is legitimate.
+Verify the authorization request packet sent by the controlled device and check the message credential to ensure that the authorization request is valid. Use Promise asynchronous callbacks.
 
 **Since:** 26.0.1
 
@@ -30,13 +30,13 @@ Verify the authorization package of the controlled device. Verify the remote aut
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| ticketInfo | [RemoteAuthPackage](arkts-ability-abilitytoolaccessctrl-remoteauthpackage-i-sys.md)[] | Yes | Remote authorization package list. |
+| ticketInfo | [RemoteAuthPackage](arkts-ability-abilitytoolaccessctrl-remoteauthpackage-i-sys.md)[] | Yes | List of remote authorization request packets, including remote messages, anti-replay challenge values, and message integrity credentials. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;boolean[]&gt; | Promise used to return ${boolean[]}. |
+| Promise&lt;boolean[]&gt; | Promise object. If true is returned, the verification is successful. If false is returned, the verification fails. |
 
 **Error codes:**
 

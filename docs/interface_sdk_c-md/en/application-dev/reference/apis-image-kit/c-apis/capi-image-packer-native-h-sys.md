@@ -22,8 +22,8 @@ The file declares the APIs for image encoding.
 | -- | -- |
 | [Image_ErrorCode OH_PackingOptions_GetNeedsPackDfxData(OH_PackingOptions \*options, bool \*needsPackDfxData)(System API)](#oh_packingoptions_getneedspackdfxdata) | Obtains the **needsPackDfxData** parameter in the OH_PackingOptions struct.<br>**System API:** This is a system API. |
 | [Image_ErrorCode OH_PackingOptions_SetNeedsPackDfxData(OH_PackingOptions \*options, bool needsPackDfxData)(System API)](#oh_packingoptions_setneedspackdfxdata) | Sets the **needsPackDfxData** parameter in the OH_PackingOptions struct.<br>**System API:** This is a system API. |
-| [Image_ErrorCode OH_PackingOptions_SetC2paDataSize(OH_PackingOptions \*options, uint32_t c2paDataSize)(System API)](#oh_packingoptions_setc2padatasize) | Sets the C2PA data size in the OH_PackingOptions struct. The default value is 0, indicating no reserved space is added.<br>**System API:** This is a system API. |
-| [Image_ErrorCode OH_PackingOptions_GetC2paDataSize(const OH_PackingOptions \*options, uint32_t \*c2paDataSize)(System API)](#oh_packingoptions_getc2padatasize) | Obtains the C2PA data size in the OH_PackingOptions struct.<br>**System API:** This is a system API. |
+| [Image_ErrorCode OH_PackingOptions_SetC2paDataSize(OH_PackingOptions \*options, uint32_t c2paDataSize)(System API)](#oh_packingoptions_setc2padatasize) | Sets the C2PA data size in the OH_PackingOptions structure to reserve the C2PA data space in the encoded streams.<br>**System API:** This is a system API. |
+| [Image_ErrorCode OH_PackingOptions_GetC2paDataSize(const OH_PackingOptions \*options, uint32_t \*c2paDataSize)(System API)](#oh_packingoptions_getc2padatasize) | Obtains the C2PA data size in the OH_PackingOptions structure, in bytes.<br>**System API:** This is a system API. |
 
 ## Function description
 
@@ -97,13 +97,13 @@ Image_ErrorCode OH_PackingOptions_SetC2paDataSize(OH_PackingOptions *options, ui
 
 **Description**
 
-Sets the C2PA data size in the OH_PackingOptions struct. The default value is 0, indicating no reserved space is added.
+Sets the C2PA data size in the OH_PackingOptions structure to reserve the C2PA data space in the encoded streams.
 
 <!--Device-Image_ErrorCode OH_PackingOptions_SetC2paDataSize(OH_PackingOptions *options, uint32_t c2paDataSize)--><!--Device-Image_ErrorCode OH_PackingOptions_SetC2paDataSize(OH_PackingOptions *options, uint32_t c2paDataSize)-End-->
 
 **System capability**: SystemCapability.Multimedia.Image.ImagePacker
 
-**Since**: 26.0.1
+**Since**: 26.1.0
 
 **System API:** This is a system API.
 
@@ -111,14 +111,14 @@ Sets the C2PA data size in the OH_PackingOptions struct. The default value is 0,
 
 | Parameter | Description |
 | -- | -- |
-| [OH_PackingOptions](capi-image-nativemodule-oh-packingoptions.md) \*options | [in] Pointer to an OH_PackingOptions struct. It must not be NULL. |
-| uint32_t c2paDataSize | [in] Reserved space size for C2PA data, in bytes. |
+| [OH_PackingOptions](capi-image-nativemodule-oh-packingoptions.md) \*options | [in] Pointer to the OH_PackingOptions structure, which cannot be null. |
+| uint32_t c2paDataSize | [in] Size of the reserved space for C2PA data. The maximum value is 4, 194, and 304. The unit is byte. The default value is 0, indicating that no C2PA data space is reserved. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | <ul> <li>[IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode) if the operation is successful.</li> <li>202 if a non-system application calls this system API.</li> <li>[IMAGE_PACKER_INVALID_PARAMETER](capi-image-common-h.md#image_errorcode) if options is NULL.</li> </ul> |
+| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | <ul> <li>Image_SUCCESS is returned if the operation is successful. </li> <li>If a non-system application calls this system API, 202 is returned. </li> Returns <li>[IMAGE_PACKER_INVALID_PARAMETER](capi-image-common-h.md#image_errorcode) if options is NULL. </li> </ul> |
 
 ### OH_PackingOptions_GetC2paDataSize()
 
@@ -128,13 +128,13 @@ Image_ErrorCode OH_PackingOptions_GetC2paDataSize(const OH_PackingOptions *optio
 
 **Description**
 
-Obtains the C2PA data size in the OH_PackingOptions struct.
+Obtains the C2PA data size in the OH_PackingOptions structure, in bytes.
 
 <!--Device-Image_ErrorCode OH_PackingOptions_GetC2paDataSize(const OH_PackingOptions *options, uint32_t *c2paDataSize)--><!--Device-Image_ErrorCode OH_PackingOptions_GetC2paDataSize(const OH_PackingOptions *options, uint32_t *c2paDataSize)-End-->
 
 **System capability**: SystemCapability.Multimedia.Image.ImagePacker
 
-**Since**: 26.0.1
+**Since**: 26.1.0
 
 **System API:** This is a system API.
 
@@ -142,13 +142,13 @@ Obtains the C2PA data size in the OH_PackingOptions struct.
 
 | Parameter | Description |
 | -- | -- |
-| [const OH_PackingOptions](capi-image-nativemodule-oh-packingoptions.md) \*options | [in] Pointer to an OH_PackingOptions struct. It must not be NULL. |
-| uint32_t \*c2paDataSize | [out] Pointer to the C2PA data size obtained, in bytes. It must not be NULL. If the function fails, the content of c2paDataSize is unchanged. |
+| [const OH_PackingOptions](capi-image-nativemodule-oh-packingoptions.md) \*options | [in] Pointer to the OH_PackingOptions structure, which cannot be null. |
+| uint32_t \*c2paDataSize | [out] Pointer to the size of the obtained C2PA data. The value cannot be null. If the function fails, the value of c2paDataSize remains unchanged. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | <ul> <li>[IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode) if the operation is successful.</li> <li>202 if a non-system application calls this system API.</li> <li>[IMAGE_PACKER_INVALID_PARAMETER](capi-image-common-h.md#image_errorcode) if options or c2paDataSize is NULL.</li> </ul> |
+| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | <ul> <li>Image_SUCCESS is returned if the operation is successful. </li> <li>If a non-system application calls this system API, 202 is returned. </li> Returns <li>[IMAGE_PACKER_INVALID_PARAMETER](capi-image-common-h.md#image_errorcode) if options or c2paDataSize is NULL. </li> </ul> |
 
 

@@ -12,7 +12,7 @@ import { abilityToolAccessCtrl } from '@kit.AbilityKit';
 export function revokeTaskIdentity(taskId: string[]): Promise<void>
 ```
 
-Task authentication ID of the batch deregistration proxy command. This function is used to cancel task authentication IDs in batches and delete the local cache of task attributes.
+Task ID of the batch cancellation agent command and the local cache of task attributes are deleted. Use Promise asynchronous callbacks.
 
 **Since:** 26.1.0
 

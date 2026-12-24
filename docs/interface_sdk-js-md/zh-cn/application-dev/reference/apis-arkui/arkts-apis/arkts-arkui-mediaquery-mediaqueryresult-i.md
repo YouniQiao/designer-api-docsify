@@ -4,7 +4,7 @@
 interface MediaQueryResult
 ```
 
-用于执行媒体查询操作。
+用于表示媒体查询的结果。
 
 **起始版本：** 7
 
@@ -44,7 +44,7 @@ readonly matches: boolean
 readonly media: string
 ```
 
-媒体事件的匹配条件。
+媒体查询的匹配条件。
 
 **类型：** string
 

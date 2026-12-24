@@ -12,7 +12,7 @@ import { abilityToolAccessCtrl } from '@kit.AbilityKit';
 export function requestToolTicket(cliCmdInfos: CliCmdInfo[], ticketParams: TicketParams): Promise<TicketQueryResult>
 ```
 
-Obtain the execution authentication ticket for CLI tools. This function retrieves the execution authentication ticket for CLI tools and their subcommands. If the user has not yet authorized the permissions required by CLI tools, a list of permissions requiring authorization along with their status will be returned. If all permissions required by CLI tools have been authorized by the user, the authenticated ticket will be returned.
+Obtain the execution authentication ticket of the CLI tool. Input the CLI command list. If the user has not authorized the required permissions of the CLI tool, the list of permissions to be authorized and their status are returned. If the user has granted all required permissions, the authenticated ticket is returned. Use Promise asynchronous callbacks.
 
 **Since:** 26.1.0
 
@@ -28,14 +28,14 @@ Obtain the execution authentication ticket for CLI tools. This function retrieve
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| cliCmdInfos | [CliCmdInfo](arkts-ability-abilitytoolaccessctrl-clicmdinfo-i.md)[] | Yes | CLI command list. |
-| ticketParams | [TicketParams](arkts-ability-abilitytoolaccessctrl-ticketparams-i.md) | Yes | Parameters used to generate credentials. |
+| cliCmdInfos | [CliCmdInfo](arkts-ability-abilitytoolaccessctrl-clicmdinfo-i.md)[] | Yes | Indicates the CLI command list, which specifies the CLI commands and subcommands that need to obtain the authentication ticket. The array contains a maximum of 300 characters. |
+| ticketParams | [TicketParams](arkts-ability-abilitytoolaccessctrl-ticketparams-i.md) | Yes | Optional parameter for generating a ticket, including the ticket expiration time. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;[TicketQueryResult](arkts-ability-abilitytoolaccessctrl-ticketqueryresult-i.md)&gt; | Promise object, return ${TicketQueryResult} |
+| Promise&lt;[TicketQueryResult](arkts-ability-abilitytoolaccessctrl-ticketqueryresult-i.md)&gt; | Promise object, which returns the ticket query result, including the permission status information and ticket character string. |
 
 **Error codes:**
 

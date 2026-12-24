@@ -12,7 +12,7 @@ import { hiAppEvent } from '@kit.PerformanceAnalysisKit';
 function getUserId(name: string): string
 ```
 
-Obtains the value set through **setUserId**.
+Obtains the value set through **setUserId()**.
 
 **Since:** 11
 

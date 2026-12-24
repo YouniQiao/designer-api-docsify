@@ -2,7 +2,7 @@
 
 ## Overview
 
-Declares the APIs for query hardware device information.
+Declares APIs for querying hardware device information.
 
 **File to Include**: <boardinfo.h>
 
@@ -20,8 +20,8 @@ Declares the APIs for query hardware device information.
 
 | Name | Description |
 | -- | -- |
-| [const char \*OH_BoardInfo_GetCpuId(void)](#oh_boardinfo_getcpuid) | Obtains the device CPUID. |
-| [int32_t OH_BoardInfo_GetBoardSn(char \*boardSn)](#oh_boardinfo_getboardsn) | The value of Sn.value len of the obtained device is 16. The size of the parameter buffer cannot be less than 17 bytes(including the terminator). ** Required Permissions **:ohos.permission.ACCESS_BOARD_INFO |
+| [const char \*OH_BoardInfo_GetCpuId(void)](#oh_boardinfo_getcpuid) | Obtains the CPU ID of the device. |
+| [int32_t OH_BoardInfo_GetBoardSn(char \*boardSn)](#oh_boardinfo_getboardsn) | Obtains the device serial number. The value length is 16. The buffer capacity cannot be less than 17 bytes (including the terminator). ** Required permissions **:ohos.permission.ACCESS_BOARD_INFO |
 
 ## Function description
 
@@ -33,7 +33,7 @@ const char *OH_BoardInfo_GetCpuId(void)
 
 **Description**
 
-Obtains the device CPUID.
+Obtains the CPU ID of the device.
 
 <!--Device-const char *OH_BoardInfo_GetCpuId(void)--><!--Device-const char *OH_BoardInfo_GetCpuId(void)-End-->
 
@@ -45,7 +45,7 @@ Obtains the device CPUID.
 
 | Type | Description |
 | -- | -- |
-| const char \* | Returns a device CPUID. The value is of the string type. |
+| const char \* | Pointer to the CPU ID of the device. The value is of the string type. |
 
 ### OH_BoardInfo_GetBoardSn()
 
@@ -55,7 +55,7 @@ int32_t OH_BoardInfo_GetBoardSn(char *boardSn)
 
 **Description**
 
-The value of Sn.value len of the obtained device is 16. The size of the parameter buffer cannot be less than 17 bytes(including the terminator). ** Required Permissions **:ohos.permission.ACCESS_BOARD_INFO
+Obtains the device serial number. The value length is 16. The buffer capacity cannot be less than 17 bytes (including the terminator). ** Required permissions **:ohos.permission.ACCESS_BOARD_INFO
 
 <!--Device-int32_t OH_BoardInfo_GetBoardSn(char *boardSn)--><!--Device-int32_t OH_BoardInfo_GetBoardSn(char *boardSn)-End-->
 
@@ -69,12 +69,12 @@ The value of Sn.value len of the obtained device is 16. The size of the paramete
 
 | Parameter | Description |
 | -- | -- |
-| char \*boardSn | [out] Serial number of the board. The buffer size cannot be less than 17 bytes(including the terminator). |
+| char \*boardSn | [out] Board serial number The buffer capacity cannot be less than 17 bytes (including the terminator). |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| int32_t | <ul> <li>0 if the operation is successful.</li> <li>201 if the caller does not have ohos.permission.ACCESS_BOARD_INFO.</li> <li>401 If the caller passes null or invalid parameters.</li> </ul> |
+| int32_t | <ul> <li>**0**if the operation is successful. </li> <li>**201** If the caller does not have the **ohos.permission.ACCESS_BOARD_INFO** permission. </li> <li>**401** If the input parameter passed by the caller is null or invalid. </li> </ul> |
 
 

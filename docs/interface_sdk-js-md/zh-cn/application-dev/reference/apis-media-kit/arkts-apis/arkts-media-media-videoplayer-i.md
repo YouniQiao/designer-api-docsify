@@ -673,7 +673,7 @@ setDisplaySurface(surfaceId: string, callback: AsyncCallback<void>): void
 
 **废弃版本：** 9
 
-**替代接口：** null
+**替代接口：** [surfaceId](arkts-media-media-avplayer-i.md#surfaceid)
 
 <!--Device-VideoPlayer-setDisplaySurface(surfaceId: string, callback: AsyncCallback<void>): void--><!--Device-VideoPlayer-setDisplaySurface(surfaceId: string, callback: AsyncCallback<void>): void-End-->
 
@@ -704,7 +704,7 @@ setDisplaySurface(surfaceId: string): Promise<void>
 
 **废弃版本：** 9
 
-**替代接口：** null
+**替代接口：** [surfaceId](arkts-media-media-avplayer-i.md#surfaceid)
 
 <!--Device-VideoPlayer-setDisplaySurface(surfaceId: string): Promise<void>--><!--Device-VideoPlayer-setDisplaySurface(surfaceId: string): Promise<void>-End-->
 

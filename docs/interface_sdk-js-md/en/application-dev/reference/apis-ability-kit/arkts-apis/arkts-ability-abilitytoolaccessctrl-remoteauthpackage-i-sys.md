@@ -4,7 +4,7 @@
 interface RemoteAuthPackage
 ```
 
-Remote authorization package.
+Indicates a remote authorization package.
 
 **Since:** 26.0.1
 
@@ -26,7 +26,7 @@ import { abilityToolAccessCtrl } from '@kit.AbilityKit';
 challenge: string
 ```
 
-Challenge value.
+Anti-replay challenge value, which is used to verify the validity of a ticket.
 
 **Type:** string
 
@@ -46,7 +46,7 @@ Challenge value.
 remoteMessage: string
 ```
 
-Remote message.
+Remote message, which is used to transmit remote authorization information.
 
 **Type:** string
 
@@ -66,7 +66,7 @@ Remote message.
 ticket: string
 ```
 
-Ticket string.
+Ticket character string, which is used for permission verification.
 
 **Type:** string
 

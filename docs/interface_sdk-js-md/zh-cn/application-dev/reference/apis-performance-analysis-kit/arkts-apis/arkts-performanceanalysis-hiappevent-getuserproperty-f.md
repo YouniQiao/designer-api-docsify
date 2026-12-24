@@ -12,7 +12,7 @@ import { hiAppEvent } from '@kit.PerformanceAnalysisKit';
 function getUserProperty(name: string): string
 ```
 
-获取通过setUserProperty接口设置的value值。
+获取通过setUserProperty()接口设置的value值。
 
 **起始版本：** 11
 

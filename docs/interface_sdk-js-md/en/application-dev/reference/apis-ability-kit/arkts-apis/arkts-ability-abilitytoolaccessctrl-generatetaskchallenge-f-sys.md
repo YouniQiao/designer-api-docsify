@@ -12,7 +12,7 @@ import { abilityToolAccessCtrl } from '@kit.AbilityKit';
 export function generateTaskChallenge(taskIdentityInfo: TaskIdentityInfo): Promise<Uint8Array>
 ```
 
-Generate a challenge value for the task authentication token. This function generates challenge values based on task identity information.
+Generate challenge values based on task identity information. Use Promise asynchronous callbacks.
 
 **Since:** 26.1.0
 
@@ -36,7 +36,7 @@ Generate a challenge value for the task authentication token. This function gene
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;Uint8Array&gt; | Promise object, which returns the challenge value in the format of ${Uint8Array}. |
+| Promise&lt;Uint8Array&gt; | Promise object, which returns the challenge value in Uint8Array format. |
 
 **Error codes:**
 

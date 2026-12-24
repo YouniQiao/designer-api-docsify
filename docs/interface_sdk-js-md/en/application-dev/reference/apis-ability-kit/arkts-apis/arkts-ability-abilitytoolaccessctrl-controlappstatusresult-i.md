@@ -4,7 +4,7 @@
 interface ControlAppStatusResult
 ```
 
-Control permission status result of the application.
+Indicates the query result of the application control permission status.
 
 **Since:** 26.1.0
 

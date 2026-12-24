@@ -15,7 +15,7 @@ Controls the alignment position of the scrollable component in the layout.
 ## Bottom
 
 ```TypeScript
-Bottom
+Bottom = 2
 ```
 
 Bottom edge in the vertical direction.
@@ -24,14 +24,14 @@ Bottom edge in the vertical direction.
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
-<!--Device-Edge-Bottom--><!--Device-Edge-Bottom-End-->
+<!--Device-Edge-Bottom = 2--><!--Device-Edge-Bottom = 2-End-->
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
 
 ## End
 
 ```TypeScript
-End
+End = 6
 ```
 
 End position in the horizontal direction.
@@ -40,14 +40,14 @@ End position in the horizontal direction.
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
-<!--Device-Edge-End--><!--Device-Edge-End-End-->
+<!--Device-Edge-End = 6--><!--Device-Edge-End = 6-End-->
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
 
 ## Start
 
 ```TypeScript
-Start
+Start = 4
 ```
 
 Start position in the horizontal direction.
@@ -56,14 +56,14 @@ Start position in the horizontal direction.
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
-<!--Device-Edge-Start--><!--Device-Edge-Start-End-->
+<!--Device-Edge-Start = 4--><!--Device-Edge-Start = 4-End-->
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
 
 ## Top
 
 ```TypeScript
-Top
+Top = 0
 ```
 
 Top edge in the vertical direction.
@@ -72,14 +72,14 @@ Top edge in the vertical direction.
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
 
-<!--Device-Edge-Top--><!--Device-Edge-Top-End-->
+<!--Device-Edge-Top = 0--><!--Device-Edge-Top = 0-End-->
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
 
 ## Baseline
 
 ```TypeScript
-Baseline
+Baseline = 3
 ```
 
 Text baseline position in the cross axis direction.
@@ -90,14 +90,14 @@ This API is deprecated since API version 9.
 
 **Deprecated since:** 9
 
-<!--Device-Edge-Baseline--><!--Device-Edge-Baseline-End-->
+<!--Device-Edge-Baseline = 3--><!--Device-Edge-Baseline = 3-End-->
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
 
 ## Center
 
 ```TypeScript
-Center
+Center = 1
 ```
 
 Center position in the vertical direction.
@@ -108,14 +108,14 @@ This API is deprecated since API version 9.
 
 **Deprecated since:** 9
 
-<!--Device-Edge-Center--><!--Device-Edge-Center-End-->
+<!--Device-Edge-Center = 1--><!--Device-Edge-Center = 1-End-->
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
 
 ## Middle
 
 ```TypeScript
-Middle
+Middle = 5
 ```
 
 Center position in the horizontal direction.
@@ -126,6 +126,6 @@ This API is deprecated since API version 9.
 
 **Deprecated since:** 9
 
-<!--Device-Edge-Middle--><!--Device-Edge-Middle-End-->
+<!--Device-Edge-Middle = 5--><!--Device-Edge-Middle = 5-End-->
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full

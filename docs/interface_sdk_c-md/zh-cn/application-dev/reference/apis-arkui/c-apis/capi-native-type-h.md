@@ -7640,7 +7640,7 @@ ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_SetLineHeight(OH_ArkUI_TextEditorTe
 | 参数项 | 描述 |
 | -- | -- |
 | [OH_ArkUI_TextEditorTextStyle](capi-arkui-nativemodule-oh-arkui-texteditortextstyle.md)\* style | TextEditor组件文本样式。 |
-| int32_t lineHeight | 文本行高。 |
+| int32_t lineHeight | 文本行高，单位为vp。 |
 
 **返回值：**
 
@@ -7669,7 +7669,7 @@ ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_GetLineHeight(OH_ArkUI_TextEditorTe
 | 参数项 | 描述 |
 | -- | -- |
 | [OH_ArkUI_TextEditorTextStyle](capi-arkui-nativemodule-oh-arkui-texteditortextstyle.md)\* style | TextEditor组件文本样式。 |
-| int32_t\* lineHeight | 文本行高。 |
+| int32_t\* lineHeight | 文本行高，单位为vp。 |
 
 **返回值：**
 
@@ -7698,7 +7698,7 @@ ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_SetLetterSpacing(OH_ArkUI_TextEdito
 | 参数项 | 描述 |
 | -- | -- |
 | [OH_ArkUI_TextEditorTextStyle](capi-arkui-nativemodule-oh-arkui-texteditortextstyle.md)\* style | TextEditor组件文本样式。 |
-| int32_t letterSpacing | 字符间距。 |
+| int32_t letterSpacing | 字符间距，单位为vp。 |
 
 **返回值：**
 
@@ -7727,7 +7727,7 @@ ArkUI_ErrorCode OH_ArkUI_TextEditorTextStyle_GetLetterSpacing(OH_ArkUI_TextEdito
 | 参数项 | 描述 |
 | -- | -- |
 | [OH_ArkUI_TextEditorTextStyle](capi-arkui-nativemodule-oh-arkui-texteditortextstyle.md)\* style | TextEditor组件文本样式。 |
-| int32_t\* letterSpacing | 字符间距。 |
+| int32_t\* letterSpacing | 字符间距，单位为vp。 |
 
 **返回值：**
 

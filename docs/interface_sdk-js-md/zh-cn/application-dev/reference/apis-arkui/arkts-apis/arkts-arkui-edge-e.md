@@ -15,7 +15,7 @@ declare enum Edge
 ## Bottom
 
 ```TypeScript
-Bottom
+Bottom = 2
 ```
 
 竖直方向下边缘。
@@ -24,14 +24,14 @@ Bottom
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 
-<!--Device-Edge-Bottom--><!--Device-Edge-Bottom-End-->
+<!--Device-Edge-Bottom = 2--><!--Device-Edge-Bottom = 2-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
 ## End
 
 ```TypeScript
-End
+End = 6
 ```
 
 水平方向末尾位置。
@@ -40,14 +40,14 @@ End
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 
-<!--Device-Edge-End--><!--Device-Edge-End-End-->
+<!--Device-Edge-End = 6--><!--Device-Edge-End = 6-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
 ## Start
 
 ```TypeScript
-Start
+Start = 4
 ```
 
 水平方向起始位置。
@@ -56,14 +56,14 @@ Start
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 
-<!--Device-Edge-Start--><!--Device-Edge-Start-End-->
+<!--Device-Edge-Start = 4--><!--Device-Edge-Start = 4-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
 ## Top
 
 ```TypeScript
-Top
+Top = 0
 ```
 
 竖直方向上边缘。
@@ -72,14 +72,14 @@ Top
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 
-<!--Device-Edge-Top--><!--Device-Edge-Top-End-->
+<!--Device-Edge-Top = 0--><!--Device-Edge-Top = 0-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
 ## Baseline
 
 ```TypeScript
-Baseline
+Baseline = 3
 ```
 
 交叉轴方向文本基线位置。
@@ -90,14 +90,14 @@ Baseline
 
 **废弃版本：** 9
 
-<!--Device-Edge-Baseline--><!--Device-Edge-Baseline-End-->
+<!--Device-Edge-Baseline = 3--><!--Device-Edge-Baseline = 3-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
 ## Center
 
 ```TypeScript
-Center
+Center = 1
 ```
 
 竖直方向居中位置。
@@ -108,14 +108,14 @@ Center
 
 **废弃版本：** 9
 
-<!--Device-Edge-Center--><!--Device-Edge-Center-End-->
+<!--Device-Edge-Center = 1--><!--Device-Edge-Center = 1-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
 ## Middle
 
 ```TypeScript
-Middle
+Middle = 5
 ```
 
 水平方向居中位置。
@@ -124,6 +124,6 @@ Middle
 
 **废弃版本：** 9
 
-<!--Device-Edge-Middle--><!--Device-Edge-Middle-End-->
+<!--Device-Edge-Middle = 5--><!--Device-Edge-Middle = 5-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full

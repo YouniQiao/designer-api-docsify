@@ -14,6 +14,12 @@ OH_AudioCapturer提供音频录制流功能，目前主要用于录制PCM（Puls
 
 ## 汇总
 
+### 结构体
+
+| 名称 | typedef关键字 | 描述 |
+| -- | -- | -- |
+| [OH_Audio_NoiseReductionModeChangeInfo](capi-ohaudio-oh-audio-noisereductionmodechangeinfo.md) | OH_Audio_NoiseReductionModeChangeInfo | 降噪模式变更信息。 该结构体作为[OH_AudioCapturer_OnNoiseReductionModeChangeCallback](capi-native-audiocapturer-h.md#oh_audiocapturer_onnoisereductionmodechangecallback)回调的参数。<br> <b>版本控制：</b> 调用者必须将structSize设置为sizeof(OH_Audio_NoiseReductionModeChangeInfo)后，再将该结构体传递给框架。<br> 使用场景：当录音流的降噪模式发生变更时，该结构体携带最新的降噪模式和变更原因。 |
+
 ### 函数
 
 | 名称 | typedef关键字 | 描述 |
@@ -46,8 +52,11 @@ OH_AudioCapturer提供音频录制流功能，目前主要用于录制PCM（Puls
 | [OH_AudioStream_Result OH_AudioCapturer_SetMuteHint(OH_AudioCapturer\* capturer, bool mute)](#oh_audiocapturer_setmutehint) | - | 将当前录制流的自身静音状态传递给音频系统。 <br>该接口用于在语音通话和语音会议场景，应用可向音频系统告知其进入录音静音状态（应用内实现录音静音）， 系统不会对录制流进行静音处理，而是会基于设置的状态调整数据处理策略以降低功耗。当前仅在部分PC/2in1设备上具备此效果。 <br>该接口仅在录制流处于运行态时允许调用，否则返回状态错误。 <br>应用同时设置音频流级静音提示接口（本接口） 和会话级静音提示接口[OH_AudioSessionManager_SetCaptureMuteHint()](capi-native-audio-session-manager-h.md#oh_audiosessionmanager_setcapturemutehint)时，本接口优先级更高。 |
 | [OH_AudioStream_Result OH_AudioCapturer_SetIndependentAudioSessionStrategy(OH_AudioCapturer\* capturer, const OH_AudioSession_Strategy\* strategy, uint32_t behavior)](#oh_audiocapturer_setindependentaudiosessionstrategy) | - | 设置音频录制流的独立音频会话策略和行为参数，这些参数主要用于扩展音频流的默认并发策略。 <br>建议在音频流处于运行状态前设置。当在音频流运行时调用此接口， 只会在下次调用接口[OH_AudioCapturer_Start()](capi-native-audiocapturer-h.md#oh_audiocapturer_start)启动音频流后参数才会生效。 |
 | [typedef void (\*OH_AudioCapturer_SensitiveRecordPermitCallback)(OH_AudioCapturer\* capturer, void\* userData, bool isPermitted)](#oh_audiocapturer_sensitiverecordpermitcallback) | OH_AudioCapturer_SensitiveRecordPermitCallback | 蜂窝通话录音场景下，风险提示语播放结束回调函数的原型定义。 <br>应用必须等待回调返回许可结果，且isPermitted为true时，方可开始蜂窝通话录音。 |
-| [OH_AudioStream_Result OH_AudioCapturer_SetNoiseReductionMode(OH_AudioCapturer\* capturer, OH_AudioNoiseReductionMode noiseReductionMode)](#oh_audiocapturer_setnoisereductionmode) | - | 设置当前录制流的降噪模式。 建议先调用[OH_AudioCapturer_GetSupportedNoiseReductionModes()](capi-native-audiocapturer-h.md#oh_audiocapturer_getsupportednoisereductionmodes)获取当前录制流支持的降噪模式后， 再通过本接口进行设置。 <br>当前仅支持使用[AUDIOSTREAM_SOURCE_TYPE_VOICE_MESSAGE](capi-native-audiostream-base-h.md#oh_audiostream_sourcetype)创建的录制流进行降噪模式设置，其他录制流默认仅支持 [AUDIO_NOISE_REDUCTION_MODE_FIDELITY](capi-native-audio-common-h.md#oh_audionoisereductionmode)。降噪效果受设备平台、音频设备和录音并发情况影响。 存在多个录制流同时运行时，设置的降噪模式可能不生效。 <br>该接口仅可在录制流创建后未开始录音，或停止录音后调用； 录制流处于运行态或已释放时调用将返回[AUDIOSTREAM_ERROR_ILLEGAL_STATE](capi-native-audiostream-base-h.md#oh_audiostream_result)。 |
-| [OH_AudioStream_Result OH_AudioCapturer_GetNoiseReductionMode(OH_AudioCapturer\* capturer, OH_AudioNoiseReductionMode\* noiseReductionMode)](#oh_audiocapturer_getnoisereductionmode) | - | 获取当前录制流的降噪模式。返回结果仅反映当前录制流的降噪模式。 默认值为[AUDIO_NOISE_REDUCTION_MODE_FIDELITY](capi-native-audio-common-h.md#oh_audionoisereductionmode)。 |
+| [typedef void (\*OH_AudioCapturer_OnNoiseReductionModeChangeCallback)(OH_AudioCapturer \*capturer, void \*userData, OH_Audio_NoiseReductionModeChangeInfo \*changeInfo)](#oh_audiocapturer_onnoisereductionmodechangecallback) | OH_AudioCapturer_OnNoiseReductionModeChangeCallback | 录音流降噪模式发生变更时的回调函数。 变更可能由用户通过系统录音控制面板切换、应用调用[OH_AudioCapturer_SetNoiseReductionMode()](capi-native-audiocapturer-h.md#oh_audiocapturer_setnoisereductionmode)接口设置，或系统因设备变更、录音流并发冲突而调整降噪模式触发。详见[OH_Audio_NoiseReductionModeChangeReason](capi-native-audio-common-h.md#oh_audio_noisereductionmodechangereason)。<br> 使用场景：适用于应用需要实时感知降噪模式变更的场景，如AUDIOSTREAM_SOURCE_TYPE_LIVE直播、AUDIOSTREAM_SOURCE_TYPE_MIC录音、AUDIOSTREAM_SOURCE_TYPE_CAMCORDER录像、AUDIOSTREAM_SOURCE_TYPE_VOICE_COMMUNICATION VoIP、AUDIOSTREAM_SOURCE_TYPE_VOICE_MESSAGE语音消息等。 应用感知到降噪模式变更后，可根据情况自行决策是否需要关闭应用自身叠加的降噪算法，从而达到端到端的整体降噪体验最佳。 使用约束：回调运行在音频服务线程上，请勿在回调中调用AudioCapturer相关接口，以免死锁。 |
+| [OH_AudioStream_Result OH_AudioCapturer_RegisterNoiseReductionModeChangeCallback(OH_AudioCapturer \*capturer, OH_AudioCapturer_OnNoiseReductionModeChangeCallback callback, void \*userData)](#oh_audiocapturer_registernoisereductionmodechangecallback) | - | 注册录音流降噪模式变更回调。 注册后，当降噪模式发生变更时将触发回调。 使用场景：适用于应用需要实时感知降噪模式变更的场景，如AUDIOSTREAM_SOURCE_TYPE_LIVE直播、AUDIOSTREAM_SOURCE_TYPE_MIC录音、AUDIOSTREAM_SOURCE_TYPE_CAMCORDER录像、AUDIOSTREAM_SOURCE_TYPE_VOICE_COMMUNICATION VoIP、AUDIOSTREAM_SOURCE_TYPE_VOICE_MESSAGE语音消息等。 应用感知到降噪模式变更后，可根据情况自行决策是否需要关闭应用自身叠加的降噪算法，从而达到端到端的整体降噪体验最佳。 使用约束：多次订阅时，如果订阅的callback函数对象不同，会记录所有callback函数，按照订阅顺序依次回调。 |
+| [OH_AudioStream_Result OH_AudioCapturer_UnregisterNoiseReductionModeChangeCallback(OH_AudioCapturer\* capturer, OH_AudioCapturer_OnNoiseReductionModeChangeCallback callback)](#oh_audiocapturer_unregisternoisereductionmodechangecallback) | - | 取消注册录音流降噪模式变更回调。 取消注册后，将不再接收降噪模式变更事件。 使用场景：当应用不再需要感知降噪模式变更时调用。 使用约束：如果传入callback参数，则仅取消与该callback实例匹配的已注册回调； 如果不传callback参数（空指针），则取消所有已注册的降噪模式变更回调。 |
+| [OH_AudioStream_Result OH_AudioCapturer_SetNoiseReductionMode(OH_AudioCapturer\* capturer, OH_AudioNoiseReductionMode noiseReductionMode)](#oh_audiocapturer_setnoisereductionmode) | - | 设置当前录制流的降噪模式。建议先调用[OH_AudioCapturer_GetSupportedNoiseReductionModes()](capi-native-audiocapturer-h.md#oh_audiocapturer_getsupportednoisereductionmodes)获取当前录制流支持的降噪模式后，再通过本接口进行设置。 <br>当前仅支持使用[AUDIOSTREAM_SOURCE_TYPE_VOICE_MESSAGE](capi-native-audiostream-base-h.md#oh_audiostream_sourcetype)创建的录制流进行降噪模式设置，其他录制流默认仅支持 [AUDIO_NOISE_REDUCTION_MODE_FIDELITY](capi-native-audio-common-h.md#oh_audionoisereductionmode)。降噪效果受设备平台、音频设备和录音并发情况影响。存在多个录制流同时运行时，设置的降噪模式可能不生效。 <br>该接口仅可在录制流创建后未开始录音，或停止录音后调用；录制流处于运行态或已释放时调用将返回[AUDIOSTREAM_ERROR_ILLEGAL_STATE](capi-native-audiostream-base-h.md#oh_audiostream_result)。 |
+| [OH_AudioStream_Result OH_AudioCapturer_GetNoiseReductionMode(OH_AudioCapturer\* capturer, OH_AudioNoiseReductionMode\* noiseReductionMode)](#oh_audiocapturer_getnoisereductionmode) | - | 获取当前录制流的降噪模式。返回结果仅反映当前录制流的降噪模式。默认值为[AUDIO_NOISE_REDUCTION_MODE_FIDELITY](capi-native-audio-common-h.md#oh_audionoisereductionmode)。 |
 | [OH_AudioStream_Result OH_AudioCapturer_GetSupportedNoiseReductionModes(OH_AudioCapturer\* capturer, OH_AudioNoiseReductionMode\* noiseReductionModeArray, uint32_t inModeArraySize, uint32_t \*outModeArraySize)](#oh_audiocapturer_getsupportednoisereductionmodes) | - | 获取当前设备平台支持的录音降噪模式。 当前仅使用[AUDIOSTREAM_SOURCE_TYPE_VOICE_MESSAGE](capi-native-audiostream-base-h.md#oh_audiostream_sourcetype)创建的录制流会根据设备平台查询支持的降噪模式， 其他录制流默认仅返回 [AUDIO_NOISE_REDUCTION_MODE_FIDELITY](capi-native-audio-common-h.md#oh_audionoisereductionmode)。返回结果仅考虑音频格式和设备平台，不考虑当前输入设备和录音并发情况。 <br>当支持的模式数量大于入参inModeArraySize时，仅向noiseReductionModeArray写入前inModeArraySize个模式， outModeArraySize等于inModeArraySize。 建议应用预留较大的数组长度，例如20，以兼容后续新增模式。 |
 
 ## 函数说明
@@ -858,6 +867,99 @@ typedef void (*OH_AudioCapturer_SensitiveRecordPermitCallback)(OH_AudioCapturer*
 | void\* userData | 指向开发者通过[OH_AudioStreamBuilder_SetSensitiveRecordPermitCallback()](capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_setsensitiverecordpermitcallback)传入的userData数据。 |
 | bool isPermitted | 表示风险提示语是否播放结束。若结果为true，表示可以开始录音；若为false，表示录音未被允许。 |
 
+### OH_AudioCapturer_OnNoiseReductionModeChangeCallback()
+
+```c
+typedef void (*OH_AudioCapturer_OnNoiseReductionModeChangeCallback)(OH_AudioCapturer *capturer, void *userData, OH_Audio_NoiseReductionModeChangeInfo *changeInfo)
+```
+
+**描述：**
+
+录音流降噪模式发生变更时的回调函数。 变更可能由用户通过系统录音控制面板切换、应用调用[OH_AudioCapturer_SetNoiseReductionMode()](capi-native-audiocapturer-h.md#oh_audiocapturer_setnoisereductionmode)接口设置，或系统因设备变更、录音流并发冲突而调整降噪模式触发。详见[OH_Audio_NoiseReductionModeChangeReason](capi-native-audio-common-h.md#oh_audio_noisereductionmodechangereason)。<br> 使用场景：适用于应用需要实时感知降噪模式变更的场景，如AUDIOSTREAM_SOURCE_TYPE_LIVE直播、AUDIOSTREAM_SOURCE_TYPE_MIC录音、AUDIOSTREAM_SOURCE_TYPE_CAMCORDER录像、AUDIOSTREAM_SOURCE_TYPE_VOICE_COMMUNICATION VoIP、AUDIOSTREAM_SOURCE_TYPE_VOICE_MESSAGE语音消息等。 应用感知到降噪模式变更后，可根据情况自行决策是否需要关闭应用自身叠加的降噪算法，从而达到端到端的整体降噪体验最佳。 使用约束：回调运行在音频服务线程上，请勿在回调中调用AudioCapturer相关接口，以免死锁。
+
+<!--Device-typedef void (*OH_AudioCapturer_OnNoiseReductionModeChangeCallback)(OH_AudioCapturer *capturer, void *userData, OH_Audio_NoiseReductionModeChangeInfo *changeInfo)--><!--Device-typedef void (*OH_AudioCapturer_OnNoiseReductionModeChangeCallback)(OH_AudioCapturer *capturer, void *userData, OH_Audio_NoiseReductionModeChangeInfo *changeInfo)-End-->
+
+**系统能力：** SystemCapability.Multimedia.Audio.Core
+
+**起始版本：** 26.1.0
+
+**参数：**
+
+| 参数项 | 描述 |
+| -- | -- |
+| [OH_AudioCapturer](capi-ohaudio-oh-audiocapturerstruct.md) \*capturer | [in] 指向触发回调的[OH_AudioCapturer](capi-ohaudio-oh-audiocapturerstruct.md)实例。 |
+| void \*userData | [in] 指向注册回调时传入的应用自定义数据。 |
+| [OH_Audio_NoiseReductionModeChangeInfo](capi-ohaudio-oh-audio-noisereductionmodechangeinfo.md) \*changeInfo | [in] 指向降噪模式变更信息，该内存由系统管理，仅在回调期间有效。 |
+
+### OH_AudioCapturer_RegisterNoiseReductionModeChangeCallback()
+
+```c
+OH_AudioStream_Result OH_AudioCapturer_RegisterNoiseReductionModeChangeCallback(OH_AudioCapturer *capturer, OH_AudioCapturer_OnNoiseReductionModeChangeCallback callback, void *userData)
+```
+
+**描述：**
+
+注册录音流降噪模式变更回调。 注册后，当降噪模式发生变更时将触发回调。 使用场景：适用于应用需要实时感知降噪模式变更的场景，如AUDIOSTREAM_SOURCE_TYPE_LIVE直播、AUDIOSTREAM_SOURCE_TYPE_MIC录音、AUDIOSTREAM_SOURCE_TYPE_CAMCORDER录像、AUDIOSTREAM_SOURCE_TYPE_VOICE_COMMUNICATION VoIP、AUDIOSTREAM_SOURCE_TYPE_VOICE_MESSAGE语音消息等。 应用感知到降噪模式变更后，可根据情况自行决策是否需要关闭应用自身叠加的降噪算法，从而达到端到端的整体降噪体验最佳。 使用约束：多次订阅时，如果订阅的callback函数对象不同，会记录所有callback函数，按照订阅顺序依次回调。
+
+<!--Device-OH_AudioStream_Result OH_AudioCapturer_RegisterNoiseReductionModeChangeCallback(OH_AudioCapturer *capturer, OH_AudioCapturer_OnNoiseReductionModeChangeCallback callback, void *userData)--><!--Device-OH_AudioStream_Result OH_AudioCapturer_RegisterNoiseReductionModeChangeCallback(OH_AudioCapturer *capturer, OH_AudioCapturer_OnNoiseReductionModeChangeCallback callback, void *userData)-End-->
+
+**系统能力：** SystemCapability.Multimedia.Audio.Core
+
+**起始版本：** 26.1.0
+
+**参数：**
+
+| 参数项 | 描述 |
+| -- | -- |
+| [OH_AudioCapturer](capi-ohaudio-oh-audiocapturerstruct.md) \*capturer | [in] 指向[OH_AudioStreamBuilder_GenerateCapturer()](capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_generatecapturer)创建的音频流实例。 |
+| [OH_AudioCapturer_OnNoiseReductionModeChangeCallback](capi-native-audiocapturer-h.md#oh_audiocapturer_onnoisereductionmodechangecallback) callback | [in] 用于接收降噪模式变更事件的回调函数。 |
+| void \*userData | [in] 指向应用自定义数据的指针，将在回调时传递给应用。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| -- | -- |
+| [OH_AudioStream_Result](capi-native-audiostream-base-h.md#oh_audiostream_result) | <ul> <li>[AUDIOSTREAM_SUCCESS](capi-native-audiostream-base-h.md#oh_audiostream_result)函数执行成功。</li> <li>[AUDIOSTREAM_ERROR_INVALID_PARAM](capi-native-audiostream-base-h.md#oh_audiostream_result)参数capturer为空指针，或参数callback为空指针。</li> </ul> |
+
+**参考：**
+
+[OH_AudioCapturer_UnregisterNoiseReductionModeChangeCallback()](capi-native-audiocapturer-h.md#oh_audiocapturer_unregisternoisereductionmodechangecallback)
+
+
+### OH_AudioCapturer_UnregisterNoiseReductionModeChangeCallback()
+
+```c
+OH_AudioStream_Result OH_AudioCapturer_UnregisterNoiseReductionModeChangeCallback(OH_AudioCapturer* capturer, OH_AudioCapturer_OnNoiseReductionModeChangeCallback callback)
+```
+
+**描述：**
+
+取消注册录音流降噪模式变更回调。 取消注册后，将不再接收降噪模式变更事件。 使用场景：当应用不再需要感知降噪模式变更时调用。 使用约束：如果传入callback参数，则仅取消与该callback实例匹配的已注册回调； 如果不传callback参数（空指针），则取消所有已注册的降噪模式变更回调。
+
+<!--Device-OH_AudioStream_Result OH_AudioCapturer_UnregisterNoiseReductionModeChangeCallback(OH_AudioCapturer* capturer, OH_AudioCapturer_OnNoiseReductionModeChangeCallback callback)--><!--Device-OH_AudioStream_Result OH_AudioCapturer_UnregisterNoiseReductionModeChangeCallback(OH_AudioCapturer* capturer, OH_AudioCapturer_OnNoiseReductionModeChangeCallback callback)-End-->
+
+**系统能力：** SystemCapability.Multimedia.Audio.Core
+
+**起始版本：** 26.1.0
+
+**参数：**
+
+| 参数项 | 描述 |
+| -- | -- |
+| [OH_AudioCapturer](capi-ohaudio-oh-audiocapturerstruct.md)\* capturer | [in] 指向[OH_AudioStreamBuilder_GenerateCapturer()](capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_generatecapturer)创建的音频流实例。 |
+| [OH_AudioCapturer_OnNoiseReductionModeChangeCallback](capi-native-audiocapturer-h.md#oh_audiocapturer_onnoisereductionmodechangecallback) callback | [in] 之前注册的回调函数。传空指针时取消所有已注册的回调。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| -- | -- |
+| [OH_AudioStream_Result](capi-native-audiostream-base-h.md#oh_audiostream_result) | <ul> <li>[AUDIOSTREAM_SUCCESS](capi-native-audiostream-base-h.md#oh_audiostream_result)函数执行成功。</li> <li>[AUDIOSTREAM_ERROR_INVALID_PARAM](capi-native-audiostream-base-h.md#oh_audiostream_result)参数capturer为空指针。</li> </ul> |
+
+**参考：**
+
+[OH_AudioCapturer_RegisterNoiseReductionModeChangeCallback()](capi-native-audiocapturer-h.md#oh_audiocapturer_registernoisereductionmodechangecallback)
+
+
 ### OH_AudioCapturer_SetNoiseReductionMode()
 
 ```c
@@ -866,7 +968,7 @@ OH_AudioStream_Result OH_AudioCapturer_SetNoiseReductionMode(OH_AudioCapturer* c
 
 **描述：**
 
-设置当前录制流的降噪模式。 建议先调用[OH_AudioCapturer_GetSupportedNoiseReductionModes()](capi-native-audiocapturer-h.md#oh_audiocapturer_getsupportednoisereductionmodes)获取当前录制流支持的降噪模式后， 再通过本接口进行设置。 <br>当前仅支持使用[AUDIOSTREAM_SOURCE_TYPE_VOICE_MESSAGE](capi-native-audiostream-base-h.md#oh_audiostream_sourcetype)创建的录制流进行降噪模式设置，其他录制流默认仅支持 [AUDIO_NOISE_REDUCTION_MODE_FIDELITY](capi-native-audio-common-h.md#oh_audionoisereductionmode)。降噪效果受设备平台、音频设备和录音并发情况影响。 存在多个录制流同时运行时，设置的降噪模式可能不生效。 <br>该接口仅可在录制流创建后未开始录音，或停止录音后调用； 录制流处于运行态或已释放时调用将返回[AUDIOSTREAM_ERROR_ILLEGAL_STATE](capi-native-audiostream-base-h.md#oh_audiostream_result)。
+设置当前录制流的降噪模式。建议先调用[OH_AudioCapturer_GetSupportedNoiseReductionModes()](capi-native-audiocapturer-h.md#oh_audiocapturer_getsupportednoisereductionmodes)获取当前录制流支持的降噪模式后，再通过本接口进行设置。 <br>当前仅支持使用[AUDIOSTREAM_SOURCE_TYPE_VOICE_MESSAGE](capi-native-audiostream-base-h.md#oh_audiostream_sourcetype)创建的录制流进行降噪模式设置，其他录制流默认仅支持 [AUDIO_NOISE_REDUCTION_MODE_FIDELITY](capi-native-audio-common-h.md#oh_audionoisereductionmode)。降噪效果受设备平台、音频设备和录音并发情况影响。存在多个录制流同时运行时，设置的降噪模式可能不生效。 <br>该接口仅可在录制流创建后未开始录音，或停止录音后调用；录制流处于运行态或已释放时调用将返回[AUDIOSTREAM_ERROR_ILLEGAL_STATE](capi-native-audiostream-base-h.md#oh_audiostream_result)。
 
 <!--Device-OH_AudioStream_Result OH_AudioCapturer_SetNoiseReductionMode(OH_AudioCapturer* capturer, OH_AudioNoiseReductionMode noiseReductionMode)--><!--Device-OH_AudioStream_Result OH_AudioCapturer_SetNoiseReductionMode(OH_AudioCapturer* capturer, OH_AudioNoiseReductionMode noiseReductionMode)-End-->
 
@@ -878,14 +980,14 @@ OH_AudioStream_Result OH_AudioCapturer_SetNoiseReductionMode(OH_AudioCapturer* c
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_AudioCapturer](capi-ohaudio-oh-audiocapturerstruct.md)\* capturer | [in] 指向[OH_AudioStreamBuilder_GenerateCapturer()](capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_generatecapturer)创建的音频流实例。 |
-| OH_AudioNoiseReductionMode noiseReductionMode | [in] 要设置的降噪模式。 |
+| [OH_AudioCapturer](capi-ohaudio-oh-audiocapturerstruct.md)\* capturer | 输入参数，指向[OH_AudioStreamBuilder_GenerateCapturer()](capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_generatecapturer)创建的音频流实例。 |
+| OH_AudioNoiseReductionMode noiseReductionMode | 输入参数，要设置的降噪模式。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| [OH_AudioStream_Result](capi-native-audiostream-base-h.md#oh_audiostream_result) | <ul> <li>[AUDIOSTREAM_SUCCESS](capi-native-audiostream-base-h.md#oh_audiostream_result) 函数执行成功。</li> <li>[AUDIOSTREAM_ERROR_INVALID_PARAM](capi-native-audiostream-base-h.md#oh_audiostream_result) 参数capturer为空指针，或参数noiseReductionMode无效。</li> <li>[AUDIOSTREAM_ERROR_ILLEGAL_STATE](capi-native-audiostream-base-h.md#oh_audiostream_result) 录制流处于运行态或已释放。</li> <li>[AUDIOSTREAM_ERROR_UNSUPPORTED_ABILITY](capi-native-audiostream-base-h.md#oh_audiostream_result) 设置的降噪模式不支持。</li> <li>[AUDIOSTREAM_ERROR_SERVICE_DIED](capi-native-audiostream-base-h.md#oh_audiostream_result) 音频服务进程异常结束。</li> </ul> |
+| [OH_AudioStream_Result](capi-native-audiostream-base-h.md#oh_audiostream_result) | AUDIOSTREAM_SUCCESS：函数执行成功。<br>AUDIOSTREAM_ERROR_INVALID_PARAM：参数capturer为空指针，或参数noiseReductionMode无效。<br>AUDIOSTREAM_ERROR_ILLEGAL_STATE：录制流处于运行态或已释放。<br>AUDIOSTREAM_ERROR_UNSUPPORTED_ABILITY：设置的降噪模式不支持。<br>AUDIOSTREAM_ERROR_SERVICE_DIED：音频服务进程异常结束。 |
 
 ### OH_AudioCapturer_GetNoiseReductionMode()
 
@@ -895,7 +997,7 @@ OH_AudioStream_Result OH_AudioCapturer_GetNoiseReductionMode(OH_AudioCapturer* c
 
 **描述：**
 
-获取当前录制流的降噪模式。返回结果仅反映当前录制流的降噪模式。 默认值为[AUDIO_NOISE_REDUCTION_MODE_FIDELITY](capi-native-audio-common-h.md#oh_audionoisereductionmode)。
+获取当前录制流的降噪模式。返回结果仅反映当前录制流的降噪模式。默认值为[AUDIO_NOISE_REDUCTION_MODE_FIDELITY](capi-native-audio-common-h.md#oh_audionoisereductionmode)。
 
 <!--Device-OH_AudioStream_Result OH_AudioCapturer_GetNoiseReductionMode(OH_AudioCapturer* capturer, OH_AudioNoiseReductionMode* noiseReductionMode)--><!--Device-OH_AudioStream_Result OH_AudioCapturer_GetNoiseReductionMode(OH_AudioCapturer* capturer, OH_AudioNoiseReductionMode* noiseReductionMode)-End-->
 
@@ -907,14 +1009,14 @@ OH_AudioStream_Result OH_AudioCapturer_GetNoiseReductionMode(OH_AudioCapturer* c
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_AudioCapturer](capi-ohaudio-oh-audiocapturerstruct.md)\* capturer | [in] 指向[OH_AudioStreamBuilder_GenerateCapturer()](capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_generatecapturer)创建的音频流实例。 |
-| OH_AudioNoiseReductionMode\* noiseReductionMode | [out] 用于接收获取的录制流降噪模式。 |
+| [OH_AudioCapturer](capi-ohaudio-oh-audiocapturerstruct.md)\* capturer | 输入参数，指向[OH_AudioStreamBuilder_GenerateCapturer()](capi-native-audiostreambuilder-h.md#oh_audiostreambuilder_generatecapturer)创建的音频流实例。 |
+| OH_AudioNoiseReductionMode\* noiseReductionMode | 输出参数，用于接收获取的录制流降噪模式。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| [OH_AudioStream_Result](capi-native-audiostream-base-h.md#oh_audiostream_result) | <ul> <li>[AUDIOSTREAM_SUCCESS](capi-native-audiostream-base-h.md#oh_audiostream_result) 函数执行成功。</li> <li>[AUDIOSTREAM_ERROR_INVALID_PARAM](capi-native-audiostream-base-h.md#oh_audiostream_result) 参数capturer为空指针，或参数noiseReductionMode为空指针。</li> </ul> |
+| [OH_AudioStream_Result](capi-native-audiostream-base-h.md#oh_audiostream_result) | AUDIOSTREAM_SUCCESS：函数执行成功。<br>AUDIOSTREAM_ERROR_INVALID_PARAM：参数capturer为空指针，或参数noiseReductionMode为空指针。 |
 
 ### OH_AudioCapturer_GetSupportedNoiseReductionModes()
 

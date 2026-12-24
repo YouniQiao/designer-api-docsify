@@ -20,7 +20,7 @@ Indicates the authentication intention enumeration. The authentication intention
 ABANDONED_PIN_AUTH = 4
 ```
 
-After the old password is used for authentication and the screen lock password is changed, the old password is discarded. If the user forgets the current password, the user can use the old password to complete the authentication. After the authentication succeeds, the lock screen password is reset.
+If you forget the current screen lock password, you can use the last screen lock password for authentication. After the authentication is successful, you can reset the screen lock password. After the password is reset successfully, the new password becomes invalid immediately and is deleted. The system retains only the latest password as the reset credential. Older passwords cannot be used for authentication or reset.
 
 **Since:** 26.1.0
 

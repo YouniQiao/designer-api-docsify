@@ -40,6 +40,26 @@ Keeps the first device selection not cleared. Default value: false.
 
 **System API:** This is a system API.
 
+## isSplitCastMode
+
+```TypeScript
+isSplitCastMode?: boolean
+```
+
+Indicates whether to enable the audio stream distribution mode. After this mode is enabled, the system determines the stream distribution type(media stream distribution or call stream distribution) based on [rendererInfo](#rendererinfo) in the filter condition. When enabling the mode, you **must specify [uid](#uid)** to inform the system which application requires audio stream distribution.
+
+**Type:** boolean
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-AudioRendererFilter-isSplitCastMode?: boolean--><!--Device-AudioRendererFilter-isSplitCastMode?: boolean-End-->
+
+**System capability:** SystemCapability.Multimedia.Audio.Renderer
+
+**System API:** This is a system API.
+
 ## rendererId
 
 ```TypeScript

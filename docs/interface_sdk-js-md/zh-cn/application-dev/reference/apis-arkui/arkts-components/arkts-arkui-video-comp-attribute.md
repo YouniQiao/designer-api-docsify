@@ -74,11 +74,11 @@ autoPlay(value: boolean)
 controls(value: boolean)
 ```
 
-设置控制视频播放的控制栏是否显示，支持[attributeModifier](arkts-arkui-common-comp-commonmethod-c.md#attributemodifier)动态设置属性方法。 
+设置控制视频播放的控制栏是否显示，支持[attributeModifier](arkts-arkui-common-comp-commonmethod-c.md#attributemodifier)动态设置属性方法。
+
 > **说明：** 
 > 
-> Video组件自带的控制栏样式无法自定义。如需自定义控制栏，可将controls属性设置为false并自行实现控制栏的样式或功能。
-> 参考<!--RP1-->[视频播放](https://gitcode.com/openharmony/applications_app_samples/tree/master/code/BasicFeature/Media/VideoPlay)<!--RP1End-->。
+> Video组件自带的控制栏样式无法自定义。如需自定义控制栏，可将controls属性设置为false并自行实现控制栏的样式或功能。参考<!--RP1-->视频播放<!--RP1End-->。
 
 **起始版本：** 7
 
@@ -94,7 +94,7 @@ controls(value: boolean)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | boolean | 是 | 控制视频播放的控制栏是否显示。<br> true：控制栏显示；false：控制栏不显示。<br>默认值：true<br> **说明：** <br>如需使用[enableAnalyzer](#enableanalyzer)功能进行AI分析，需设置为false使用自定义控制栏。 |
+| value | boolean | 是 | 控制视频播放的控制栏是否显示。<br> true：控制栏显示；false：控制栏不显示。<br>默认值：true<br> **说明：** <br>如需使用[enableAnalyzer](#enableanalyzer)()功能进行AI分析，需设置为false使用自定义控制栏。 |
 
 ## enableAnalyzer
 
@@ -106,13 +106,16 @@ enableAnalyzer(enable: boolean)
 
 启用后，视频播放暂停时自动进入分析状态，开始分析当前画面帧，视频继续播放后自动退出分析状态。
 
-不支持与[overlay](arkts-arkui-common-comp-commonmethod-c.md#overlay)属性同时使用，两者同时设置时[overlay](arkts-arkui-common-comp-commonmethod-c.md#overlay)中[CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md)属性会失效。
+不支持与[overlay](arkts-arkui-common-comp-commonmethod-c.md#overlay)()属性同时使用，两者同时设置时[overlay](arkts-arkui-common-comp-commonmethod-c.md#overlay)()中[CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md)属性会失效。
 
 > **说明：** 
 > 
-> - 从API version 20开始，该接口支持在[attributeModifier](arkts-arkui-common-comp-commonmethod-c.md#attributemodifier)中调用。
-> - 当前仅在使用自定义控制栏([controls](#controls)属性设置为false)时支持该功能。
-> - 该特性依赖设备能力。
+> 从API version 20开始，该接口支持在[attributeModifier](arkts-arkui-common-comp-commonmethod-c.md#attributemodifier)中调用。
+
+> **说明：** 
+> 
+> 当前仅在使用自定义控制栏([controls](#controls)()属性设置为false)时支持该功能。
+> 该特性依赖设备能力。
 
 **起始版本：** 12
 
@@ -128,7 +131,7 @@ enableAnalyzer(enable: boolean)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| enable | boolean | 是 | 是否启用AI分析功能。<br>true：开启AI分析功能；false：关闭AI分析功能。<br>默认值：false <br>**说明：** <br>不支持与[overlay](arkts-arkui-common-comp-commonmethod-c.md#overlay)属性同时使用，两者同时设置时[overlay](arkts-arkui-common-comp-commonmethod-c.md#overlay)中[CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md)属性会失效。 |
+| enable | boolean | 是 | 是否启用AI分析功能。<br> true：开启AI分析功能；false：关闭AI分析功能。<br>默认值：false<br> **说明：** <br>不支持与[overlay](arkts-arkui-common-comp-commonmethod-c.md#overlay)()属性同时使用，两者同时设置时[overlay](arkts-arkui-common-comp-commonmethod-c.md#overlay)()中[CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md)属性会失效。 |
 
 ## enableShortcutKey
 

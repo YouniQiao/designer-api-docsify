@@ -4,15 +4,9 @@
 declare class CanvasAttribute extends CommonMethod<CanvasAttribute>
 ```
 
-支持[通用属性](arkts-arkui-common-comp-commonmethod-c.md)。
+除支持[通用属性](arkts-arkui-common-comp-commonmethod-c.md)外，还支持以下属性：
 
-设置组件支持AI分析，当前支持主体识别、文字识别和对象查找等功能，支持[attributeModifier](arkts-arkui-common-comp-commonmethod-c.md#attributemodifier)动态设置属性方法。
-
-需要搭配[CanvasRenderingContext2D](arkts-arkui-canvas-comp.md#canvas)中的[startImageAnalyzer](arkts-arkui-canvas-comp-canvasrenderingcontext2d-c.md#startimageanalyzer)和[stopImageAnalyzer](arkts-arkui-canvas-comp-canvasrenderingcontext2d-c.md#stopimageanalyzer)一起使用。
-
-不能和[overlay](arkts-arkui-common-comp-commonmethod-c.md#overlay)属性同时使用，两者同时设置时overlay中CustomBuilder属性将失效。该特性依赖设备能力，可通过[ImageAnalyzerController.getImageAnalyzerSupportTypes](../arkts-apis/arkts-arkui-imageanalyzercontroller-c.md#getimageanalyzersupporttypes)接口查询设备支持的分析类型。
-
-支持[通用事件](arkts-arkui-common-comp-commonmethod-c.md)。
+除支持[通用事件](arkts-arkui-common-comp-commonmethod-c.md)外，还支持如下事件：
 
 **继承/实现关系：** CanvasAttribute extends CommonMethod&lt;CanvasAttribute&gt;
 
@@ -28,7 +22,8 @@ declare class CanvasAttribute extends CommonMethod<CanvasAttribute>
 enableAnalyzer(enable: boolean)
 ```
 
-设置组件支持AI分析，当前支持主体识别、文字识别和对象查找等功能，支持[attributeModifier](arkts-arkui-common-comp-commonmethod-c.md#attributemodifier)动态设置属性方法。需要搭配[CanvasRenderingContext2D](arkts-arkui-canvas-comp-canvasrenderingcontext2d-c.md)中的startImageAnalyzer和stopImageAnalyzer一起使用。不能和[overlay](arkts-arkui-common-comp-commonmethod-c.md#overlay)属性同时使用，两者同时设置时[overlay](arkts-arkui-common-comp-commonmethod-c.md#overlay)中CustomBuilder属性将失效。该特性依赖设备能力，可通过ImageAnalyzerController.getImageAnalyzerSupportTypes接口查询设备支持的分析类型。 &gt;**说明：** 
+设置组件支持AI分析，当前支持主体识别、文字识别和对象查找等功能，支持[attributeModifier](arkts-arkui-common-comp-commonmethod-c.md#attributemodifier)动态设置属性方法。需要搭配[CanvasRenderingContext2D](arkts-arkui-canvas-comp-canvasrenderingcontext2d-c.md)中的[startImageAnalyzer()](arkts-arkui-canvas-comp-canvasrenderingcontext2d-c.md#startimageanalyzer)和[stopImageAnalyzer()](arkts-arkui-canvas-comp-canvasrenderingcontext2d-c.md#stopimageanalyzer)一起使用。不能和[overlay()](arkts-arkui-common-comp-commonmethod-c.md#overlay)属性同时使用，两者同时设置时[overlay()](arkts-arkui-common-comp-commonmethod-c.md#overlay)中CustomBuilder属性将失效。该特性依赖设备能力，可通过ImageAnalyzerController.getImageAnalyzerSupportTypes()接口查询设备支持的分析类型。 
+> **说明：** 
 > 
 > 从API version 20开始，该接口支持在[attributeModifier](arkts-arkui-common-comp-commonmethod-c.md#attributemodifier)中调用。
 

@@ -63,6 +63,8 @@
   - [AudioManager(system api)](arkts-audio-audio-audiomanager-i-sys.md)<!--DelEnd-->
   <!--Del-->
   - [AudioPersonalizedSpatialEnabledChangeForAnyDevice(system api)](arkts-audio-audio-audiopersonalizedspatialenabledchangeforanydevice-i-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [AudioPreferredDeviceInfo(system api)](arkts-audio-audio-audiopreferreddeviceinfo-i-sys.md)<!--DelEnd-->
   - [AudioRecordingManager](arkts-audio-audio-audiorecordingmanager-i.md)
   <!--Del-->
   - [AudioRecordingManager(system api)](arkts-audio-audio-audiorecordingmanager-i-sys.md)<!--DelEnd-->

@@ -22,7 +22,7 @@ function setEventConfig(name: string, config: Record<string, ParamType>): Promis
 
 > **说明：** 
 > 
-> 从API版本26.0.0开始，configEventPolicy已支持本接口所有设置，推荐使用[configEventPolicy](arkts-performanceanalysis-hiappevent-configeventpolicy-f.md)。
+> 从API版本26.0.0开始，configEventPolicy()已支持本接口所有设置，推荐使用[configEventPolicy](arkts-performanceanalysis-hiappevent-configeventpolicy-f.md)。
 
 **起始版本：** 15
 

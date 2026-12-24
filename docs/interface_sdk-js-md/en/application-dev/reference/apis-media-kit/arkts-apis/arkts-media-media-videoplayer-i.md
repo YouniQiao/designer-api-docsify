@@ -558,7 +558,7 @@ Sets a surface ID. This API uses an asynchronous callback to return the result.
 
 **Deprecated since:** 9
 
-**Substitutes:** null
+**Substitutes:** [surfaceId](arkts-media-media-avplayer-i.md#surfaceid)
 
 <!--Device-VideoPlayer-setDisplaySurface(surfaceId: string, callback: AsyncCallback<void>): void--><!--Device-VideoPlayer-setDisplaySurface(surfaceId: string, callback: AsyncCallback<void>): void-End-->
 
@@ -587,7 +587,7 @@ Sets a surface ID. This API uses a promise to return the result.
 
 **Deprecated since:** 9
 
-**Substitutes:** null
+**Substitutes:** [surfaceId](arkts-media-media-avplayer-i.md#surfaceid)
 
 <!--Device-VideoPlayer-setDisplaySurface(surfaceId: string): Promise<void>--><!--Device-VideoPlayer-setDisplaySurface(surfaceId: string): Promise<void>-End-->
 

@@ -18,7 +18,7 @@ declare enum SafeAreaType
 CUTOUT = 1
 ```
 
-设备的非安全区域，例如刘海屏或挖孔屏区域。
+设备的非安全区域，例如刘海屏或挖孔屏区域。未添加Metadata配置项时，CUTOUT类型不生效。
 
 **起始版本：** 10
 

@@ -12,12 +12,6 @@ declare class VideoController
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
-## 导入对象
-
-```ts
-let controller: VideoController = new VideoController();
-```
-
 ## constructor
 
 ```TypeScript
@@ -78,7 +72,8 @@ pause()
 requestFullscreen(value: boolean)
 ```
 
-请求全屏播放。 
+请求全屏播放。
+
 > **说明：** 
 > 
 > Video组件自带的全屏功能仅将视频内容设为全屏，显示默认控制器，无法显示自定义标题或控制器。如需其他功能，用户需自行实现全屏功能。
@@ -97,7 +92,7 @@ requestFullscreen(value: boolean)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | boolean | 是 | 是否全屏（填充满应用窗口）播放。<br>true：请求全屏播放；false：不请求全屏播放。<br>默认值：false |
+| value | boolean | 是 | 是否全屏（填充满应用窗口）播放。<br> true：请求全屏播放；false：不请求全屏播放。<br>默认值：false |
 
 ## reset
 

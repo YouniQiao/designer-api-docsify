@@ -12,7 +12,7 @@ import { abilityToolAccessCtrl } from '@kit.AbilityKit';
 export function generateControlledDevicePackage(permissionQuery: PermissionQuery[]): Promise<RemoteAuthPackage[]>
 ```
 
-Generate the authorization package of the controlled device. Generate a remote authorization package based on the permission query list. The generated package can be sent to the master device for permission verification.
+The controlled device generates a remote authorization request packet according to the permission query list. The generated package can be sent to the control device. After the integrity check is complete, the control device initiates user authorization confirmation. Use Promise asynchronous callbacks.
 
 **Since:** 26.0.1
 
@@ -30,13 +30,13 @@ Generate the authorization package of the controlled device. Generate a remote a
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| permissionQuery | [PermissionQuery](arkts-ability-abilitytoolaccessctrl-permissionquery-i-sys.md)[] | Yes | Permission query list. |
+| permissionQuery | [PermissionQuery](arkts-ability-abilitytoolaccessctrl-permissionquery-i-sys.md)[] | Yes | Permission query list, including CLI and API operation information and remote authorization interaction information. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;[RemoteAuthPackage](arkts-ability-abilitytoolaccessctrl-remoteauthpackage-i-sys.md)[]&gt; | Promise object that returns ${RemoteAuthPackage[]}. |
+| Promise&lt;[RemoteAuthPackage](arkts-ability-abilitytoolaccessctrl-remoteauthpackage-i-sys.md)[]&gt; | Promise object, which returns the list of remote authorization request packages. |
 
 **Error codes:**
 

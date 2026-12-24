@@ -4,7 +4,7 @@
 interface PermissionInfo
 ```
 
-Permission information.
+Indicates the permission information.
 
 **Since:** 26.0.0
 
@@ -24,7 +24,7 @@ import { abilityToolAccessCtrl } from '@kit.AbilityKit';
 authStatusInfo?: AuthStatusInfo
 ```
 
-Authorization status information.
+Authorization status information. This parameter is used as an output parameter. When PermissionInfo is used as an input parameter, this parameter does not need to be transferred. If PermissionInfo is transferred, it is ignored. Default value: undefined.
 
 **Type:** [AuthStatusInfo](arkts-ability-abilitytoolaccessctrl-authstatusinfo-i-sys.md)
 

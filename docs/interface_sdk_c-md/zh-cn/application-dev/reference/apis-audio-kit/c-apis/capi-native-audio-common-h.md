@@ -22,6 +22,7 @@
 | [OH_AudioScene](#oh_audioscene) | OH_AudioScene | 音频场景枚举定义。 |
 | [OH_AudioRingerMode](#oh_audioringermode) | OH_AudioRingerMode | 铃声模式枚举定义。 |
 | [OH_AudioNoiseReductionMode](#oh_audionoisereductionmode) | OH_AudioNoiseReductionMode | 录音降噪模式枚举定义。 |
+| [OH_Audio_NoiseReductionModeChangeReason](#oh_audio_noisereductionmodechangereason) | OH_Audio_NoiseReductionModeChangeReason | 降噪模式变更原因枚举。 |
 
 ## 枚举类型说明
 
@@ -123,5 +124,28 @@ enum OH_AudioNoiseReductionMode
 | AUDIO_NOISE_REDUCTION_MODE_FIDELITY = 0 | 保真模式，不进行降噪。<br>**起始版本：** 26.0.0<br><!--Device-AUDIO_NOISE_REDUCTION_MODE_FIDELITY = 0--><!--Device-AUDIO_NOISE_REDUCTION_MODE_FIDELITY = 0-End--> |
 | AUDIO_NOISE_REDUCTION_MODE_PURE_VOCALS = 1 | 纯人声模式，强降噪，显著抑制周边环境声音。<br>**起始版本：** 26.0.0<br><!--Device-AUDIO_NOISE_REDUCTION_MODE_PURE_VOCALS = 1--><!--Device-AUDIO_NOISE_REDUCTION_MODE_PURE_VOCALS = 1-End--> |
 | AUDIO_NOISE_REDUCTION_MODE_STANDARD = 2 | 标准模式，弱降噪，适当抑制周边环境声音。<br>**起始版本：** 26.0.0<br><!--Device-AUDIO_NOISE_REDUCTION_MODE_STANDARD = 2--><!--Device-AUDIO_NOISE_REDUCTION_MODE_STANDARD = 2-End--> |
+
+### OH_Audio_NoiseReductionModeChangeReason
+
+```c
+enum OH_Audio_NoiseReductionModeChangeReason
+```
+
+**描述：**
+
+降噪模式变更原因枚举。
+
+<!--Device-enum OH_Audio_NoiseReductionModeChangeReason--><!--Device-enum OH_Audio_NoiseReductionModeChangeReason-End-->
+
+**系统能力：** SystemCapability.Multimedia.Audio.Core
+
+**起始版本：** 26.1.0
+
+| 枚举项 | 描述 |
+| -- | -- |
+| OH_AUDIO_NOISE_REDUCTION_MODE_CHANGE_REASON_USER_SETTING_BY_SYSTEM_RECORD_CONTROLLER = 0 | 用户通过系统录音控制面板UX界面手动切换导致降噪模式变更。<br>**起始版本：** 26.1.0<br><!--Device-OH_AUDIO_NOISE_REDUCTION_MODE_CHANGE_REASON_USER_SETTING_BY_SYSTEM_RECORD_CONTROLLER = 0--><!--Device-OH_AUDIO_NOISE_REDUCTION_MODE_CHANGE_REASON_USER_SETTING_BY_SYSTEM_RECORD_CONTROLLER = 0-End--> |
+| OH_AUDIO_NOISE_REDUCTION_MODE_CHANGE_REASON_APP_SETTING = 1 | 应用调用OH_AudioCapturer_SetNoiseReductionMode接口设置降噪模式，用户可能并不感知应用有调用设置。<br>**起始版本：** 26.1.0<br><!--Device-OH_AUDIO_NOISE_REDUCTION_MODE_CHANGE_REASON_APP_SETTING = 1--><!--Device-OH_AUDIO_NOISE_REDUCTION_MODE_CHANGE_REASON_APP_SETTING = 1-End--> |
+| OH_AUDIO_NOISE_REDUCTION_MODE_CHANGE_REASON_DEVICE_CHANGE = 2 | 因音频输入设备变更导致降噪模式变更。<br>**起始版本：** 26.1.0<br><!--Device-OH_AUDIO_NOISE_REDUCTION_MODE_CHANGE_REASON_DEVICE_CHANGE = 2--><!--Device-OH_AUDIO_NOISE_REDUCTION_MODE_CHANGE_REASON_DEVICE_CHANGE = 2-End--> |
+| OH_AUDIO_NOISE_REDUCTION_MODE_CHANGE_REASON_STREAM_CONCURRENCY = 3 | 因录音流并发冲突导致降噪模式变更。<br>**起始版本：** 26.1.0<br><!--Device-OH_AUDIO_NOISE_REDUCTION_MODE_CHANGE_REASON_STREAM_CONCURRENCY = 3--><!--Device-OH_AUDIO_NOISE_REDUCTION_MODE_CHANGE_REASON_STREAM_CONCURRENCY = 3-End--> |
 
 

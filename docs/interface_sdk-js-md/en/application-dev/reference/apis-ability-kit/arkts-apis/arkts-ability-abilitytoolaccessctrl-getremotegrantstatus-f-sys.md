@@ -12,7 +12,7 @@ import { abilityToolAccessCtrl } from '@kit.AbilityKit';
 export function getRemoteGrantStatus(): Promise<RemoteGrantStatus>
 ```
 
-Gets the remote grant status. This function queries whether the remote authorization feature is enabled or disabled. When enabled, the device can grant permissions to remote devices; when disabled, remote authorization is not allowed.
+Query the enabling status of the remote authorization function. When this function is enabled, the device can initiate remote authorization. When this function is disabled, remote authorization is not allowed. Use Promise asynchronous callbacks.
 
 **Since:** 26.0.1
 
@@ -30,7 +30,7 @@ Gets the remote grant status. This function queries whether the remote authoriza
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;[RemoteGrantStatus](arkts-ability-abilitytoolaccessctrl-remotegrantstatus-e-sys.md)&gt; | Promise object that returns ${RemoteGrantStatus}. |
+| Promise&lt;[RemoteGrantStatus](arkts-ability-abilitytoolaccessctrl-remotegrantstatus-e-sys.md)&gt; | Promise object, which returns the status of the remote authorization switch. |
 
 **Error codes:**
 

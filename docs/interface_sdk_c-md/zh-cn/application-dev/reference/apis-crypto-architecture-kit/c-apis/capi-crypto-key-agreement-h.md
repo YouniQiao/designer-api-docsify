@@ -27,8 +27,8 @@
 | 名称 | 描述 |
 | -- | -- |
 | [OH_Crypto_ErrCode OH_CryptoKeyAgreement_Create(const char \*algoName, OH_CryptoKeyAgreement \*\*ctx)](#oh_cryptokeyagreement_create) | 根据给定的算法名称创建密钥协商上下文。 |
-| [OH_Crypto_ErrCode OH_CryptoKeyAgreement_GenerateSecret(OH_CryptoKeyAgreement \*ctx, OH_CryptoPrivKey \*privkey, OH_CryptoPubKey \*pubkey, Crypto_DataBlob \*secret)](#oh_cryptokeyagreement_generatesecret) | 生成共享秘密值。 |
-| [void OH_CryptoKeyAgreement_Destroy(OH_CryptoKeyAgreement \*ctx)](#oh_cryptokeyagreement_destroy) | 销毁密钥协商上下文。 |
+| [OH_Crypto_ErrCode OH_CryptoKeyAgreement_GenerateSecret(OH_CryptoKeyAgreement \*ctx, OH_CryptoPrivKey \*privkey, OH_CryptoPubKey \*pubkey, Crypto_DataBlob \*secret)](#oh_cryptokeyagreement_generatesecret) | 生成共享秘密值。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoKeyAgreement上下文上的调用串行化。 调用顺序：先调用OH_CryptoKeyAgreement_Create创建密钥协商上下文，再调用OH_CryptoKeyAgreement_GenerateSecret生成共享密钥（0 次或多次）， 最后调用OH_CryptoKeyAgreement_Destroy销毁密钥协商上下文（1 次）。 不同OH_CryptoKeyAgreement上下文可以并发使用，但不得共享密钥对象。 |
+| [void OH_CryptoKeyAgreement_Destroy(OH_CryptoKeyAgreement \*ctx)](#oh_cryptokeyagreement_destroy) | 销毁密钥协商上下文。 该接口在同一上下文中不具备并发安全性。当不再需要使用该上下文时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，上下文将被销毁，不能再使用。 |
 
 ## 函数说明
 
@@ -76,7 +76,7 @@ OH_Crypto_ErrCode OH_CryptoKeyAgreement_GenerateSecret(OH_CryptoKeyAgreement *ct
 
 **描述：**
 
-生成共享秘密值。
+生成共享秘密值。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoKeyAgreement上下文上的调用串行化。 调用顺序：先调用OH_CryptoKeyAgreement_Create创建密钥协商上下文，再调用OH_CryptoKeyAgreement_GenerateSecret生成共享密钥（0 次或多次）， 最后调用OH_CryptoKeyAgreement_Destroy销毁密钥协商上下文（1 次）。 不同OH_CryptoKeyAgreement上下文可以并发使用，但不得共享密钥对象。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoKeyAgreement_GenerateSecret(OH_CryptoKeyAgreement *ctx, OH_CryptoPrivKey *privkey, OH_CryptoPubKey *pubkey, Crypto_DataBlob *secret)--><!--Device-OH_Crypto_ErrCode OH_CryptoKeyAgreement_GenerateSecret(OH_CryptoKeyAgreement *ctx, OH_CryptoPrivKey *privkey, OH_CryptoPubKey *pubkey, Crypto_DataBlob *secret)-End-->
 
@@ -109,7 +109,7 @@ void OH_CryptoKeyAgreement_Destroy(OH_CryptoKeyAgreement *ctx)
 
 **描述：**
 
-销毁密钥协商上下文。
+销毁密钥协商上下文。 该接口在同一上下文中不具备并发安全性。当不再需要使用该上下文时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，上下文将被销毁，不能再使用。
 
 <!--Device-void OH_CryptoKeyAgreement_Destroy(OH_CryptoKeyAgreement *ctx)--><!--Device-void OH_CryptoKeyAgreement_Destroy(OH_CryptoKeyAgreement *ctx)-End-->
 

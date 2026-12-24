@@ -16,7 +16,7 @@ declare interface TextMetrics
 readonly actualBoundingBoxAscent: number
 ```
 
-只读属性，从[textBaseline](arkts-arkui-canvas-comp-canvasrenderer-c.md#textbaseline)属性标明的水平线到渲染文本的矩形边界顶部的距离。
+只读属性，从[textBaseline](arkts-arkui-canvas-comp-canvasrenderer-c.md#textbaseline)属性标明的水平线到渲染文本的矩形边界顶部的距离，单位为vp。
 
 **类型：** number
 
@@ -38,7 +38,7 @@ readonly actualBoundingBoxAscent: number
 readonly actualBoundingBoxDescent: number
 ```
 
-只读属性，从[textBaseline](arkts-arkui-canvas-comp-canvasrenderer-c.md#textbaseline)属性标明的水平线到渲染文本的矩形边界底部的距离。
+只读属性，从[textBaseline](arkts-arkui-canvas-comp-canvasrenderer-c.md#textbaseline)属性标明的水平线到渲染文本的矩形边界底部的距离，单位为vp。
 
 **类型：** number
 
@@ -60,7 +60,7 @@ readonly actualBoundingBoxDescent: number
 readonly actualBoundingBoxLeft: number
 ```
 
-只读属性，平行于基线，从textAlign属性确定的对齐点到文本矩形边界左侧的距离。
+只读属性，平行于基线，从textAlign属性确定的对齐点到文本矩形边界左侧的距离，单位为vp。
 
 **类型：** number
 
@@ -82,7 +82,7 @@ readonly actualBoundingBoxLeft: number
 readonly actualBoundingBoxRight: number
 ```
 
-只读属性，平行于基线，从textAlign属性确定的对齐点到文本矩形边界右侧的距离。
+只读属性，平行于基线，从textAlign属性确定的对齐点到文本矩形边界右侧的距离，单位为vp。
 
 **类型：** number
 
@@ -104,7 +104,7 @@ readonly actualBoundingBoxRight: number
 readonly alphabeticBaseline: number
 ```
 
-只读属性，从[textBaseline](arkts-arkui-canvas-comp-canvasrenderer-c.md#textbaseline)属性标明的水平线到线框的 alphabetic 基线的距离。
+只读属性，从[textBaseline](arkts-arkui-canvas-comp-canvasrenderer-c.md#textbaseline)属性标明的水平线到线框的 alphabetic 基线的距离，单位为vp。
 
 **类型：** number
 
@@ -126,7 +126,7 @@ readonly alphabeticBaseline: number
 readonly emHeightAscent: number
 ```
 
-只读属性，从[textBaseline](arkts-arkui-canvas-comp-canvasrenderer-c.md#textbaseline)属性标明的水平线到线框中 em 方块顶部的距离。
+只读属性，从[textBaseline](arkts-arkui-canvas-comp-canvasrenderer-c.md#textbaseline)属性标明的水平线到线框中 em 方块顶部的距离，单位为vp。
 
 **类型：** number
 
@@ -148,7 +148,7 @@ readonly emHeightAscent: number
 readonly emHeightDescent: number
 ```
 
-只读属性，从[textBaseline](arkts-arkui-canvas-comp-canvasrenderer-c.md#textbaseline)属性标明的水平线到线框中 em 方块底部的距离。
+只读属性，从[textBaseline](arkts-arkui-canvas-comp-canvasrenderer-c.md#textbaseline)属性标明的水平线到线框中 em 方块底部的距离，单位为vp。
 
 **类型：** number
 
@@ -170,7 +170,7 @@ readonly emHeightDescent: number
 readonly fontBoundingBoxAscent: number
 ```
 
-只读属性，从[textBaseline](arkts-arkui-canvas-comp-canvasrenderer-c.md#textbaseline)属性标明的水平线到渲染文本的所有字体的矩形最高边界顶部的距离。
+只读属性，从[textBaseline](arkts-arkui-canvas-comp-canvasrenderer-c.md#textbaseline)属性标明的水平线到渲染文本的所有字体的矩形最高边界顶部的距离，单位为vp。
 
 **类型：** number
 
@@ -192,7 +192,7 @@ readonly fontBoundingBoxAscent: number
 readonly fontBoundingBoxDescent: number
 ```
 
-只读属性，从[textBaseline](arkts-arkui-canvas-comp-canvasrenderer-c.md#textbaseline)属性标明的水平线到渲染文本的所有字体的矩形边界最底部的距离。
+只读属性，从[textBaseline](arkts-arkui-canvas-comp-canvasrenderer-c.md#textbaseline)属性标明的水平线到渲染文本的所有字体的矩形边界最底部的距离，单位为vp。
 
 **类型：** number
 
@@ -214,7 +214,7 @@ readonly fontBoundingBoxDescent: number
 readonly hangingBaseline: number
 ```
 
-只读属性，从[textBaseline](arkts-arkui-canvas-comp-canvasrenderer-c.md#textbaseline)属性标明的水平线到线框的 hanging 基线的距离。
+只读属性，从[textBaseline](arkts-arkui-canvas-comp-canvasrenderer-c.md#textbaseline)属性标明的水平线到线框的 hanging 基线的距离，单位为vp。
 
 **类型：** number
 
@@ -236,7 +236,7 @@ readonly hangingBaseline: number
 readonly height: number
 ```
 
-只读属性，文本方块的高度。
+只读属性，文本方块的高度，单位为vp。
 
 **类型：** number
 
@@ -258,7 +258,7 @@ readonly height: number
 readonly ideographicBaseline: number
 ```
 
-只读属性，从[textBaseline](arkts-arkui-canvas-comp-canvasrenderer-c.md#textbaseline)属性标明的水平线到线框的 ideographic 基线的距离。
+只读属性，从[textBaseline](arkts-arkui-canvas-comp-canvasrenderer-c.md#textbaseline)属性标明的水平线到线框的 ideographic 基线的距离，单位为vp。
 
 **类型：** number
 
@@ -280,7 +280,7 @@ readonly ideographicBaseline: number
 readonly width: number
 ```
 
-只读属性，文本方块的宽度。
+只读属性，文本方块的宽度，单位为vp。
 
 **类型：** number
 

@@ -4,7 +4,7 @@
 interface PermissionQueryResult
 ```
 
-Permission query result.
+Indicates the permission query result.
 
 **Since:** 26.0.0
 
@@ -26,7 +26,7 @@ import { abilityToolAccessCtrl } from '@kit.AbilityKit';
 needDialog: boolean
 ```
 
-Whether a dialog is required.
+Indicates whether a pop-up window is required. The value true indicates that a pop-up window is required to request user authorization. The value false indicates that a pop-up window is not required.
 
 **Type:** boolean
 
@@ -46,7 +46,7 @@ Whether a dialog is required.
 permissionResults: PermissionInfo[]
 ```
 
-Permission result list.
+Permission status result list.
 
 **Type:** [PermissionInfo](arkts-ability-abilitytoolaccessctrl-permissioninfo-i.md)[]
 
@@ -66,7 +66,7 @@ Permission result list.
 ticket?: TicketInfo
 ```
 
-Ticket information.
+Ticket information. When the input parameter permissionQuery.needTicket is set to true and the query is successful, ticket information is returned.
 
 **Type:** [TicketInfo](arkts-ability-abilitytoolaccessctrl-ticketinfo-i-sys.md)
 

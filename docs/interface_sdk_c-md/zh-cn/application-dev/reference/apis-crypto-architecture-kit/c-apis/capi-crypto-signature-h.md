@@ -35,27 +35,27 @@
 | 名称 | 描述 |
 | -- | -- |
 | [OH_Crypto_ErrCode OH_CryptoVerify_Create(const char \*algoName, OH_CryptoVerify \*\*verify)](#oh_cryptoverify_create) | 根据给定的算法名称创建验签上下文。 |
-| [OH_Crypto_ErrCode OH_CryptoVerify_Init(OH_CryptoVerify \*ctx, OH_CryptoPubKey \*pubKey)](#oh_cryptoverify_init) | 使用给定的公钥初始化验签上下文。 |
-| [OH_Crypto_ErrCode OH_CryptoVerify_Update(OH_CryptoVerify \*ctx, Crypto_DataBlob \*in)](#oh_cryptoverify_update) | 追加待验签的消息数据。 |
-| [bool OH_CryptoVerify_Final(OH_CryptoVerify \*ctx, Crypto_DataBlob \*in, Crypto_DataBlob \*signData)](#oh_cryptoverify_final) | 验签消息数据。 |
-| [OH_Crypto_ErrCode OH_CryptoVerify_Recover(OH_CryptoVerify \*ctx, Crypto_DataBlob \*signData, Crypto_DataBlob \*rawSignData)](#oh_cryptoverify_recover) | 恢复签名数据，仅支持RSA算法。 |
-| [const char \*OH_CryptoVerify_GetAlgoName(OH_CryptoVerify \*ctx)](#oh_cryptoverify_getalgoname) | 获取验签上下文的算法名称。 |
-| [OH_Crypto_ErrCode OH_CryptoVerify_SetParam(OH_CryptoVerify \*ctx, CryptoSignature_ParamType type, Crypto_DataBlob \*value)](#oh_cryptoverify_setparam) | 设置验签上下文的指定参数。 |
-| [OH_Crypto_ErrCode OH_CryptoVerify_GetParam(OH_CryptoVerify \*ctx, CryptoSignature_ParamType type, Crypto_DataBlob \*value)](#oh_cryptoverify_getparam) | 获取验签上下文的指定参数。 |
-| [void OH_CryptoVerify_Destroy(OH_CryptoVerify \*ctx)](#oh_cryptoverify_destroy) | 销毁验签上下文。 |
+| [OH_Crypto_ErrCode OH_CryptoVerify_Init(OH_CryptoVerify \*ctx, OH_CryptoPubKey \*pubKey)](#oh_cryptoverify_init) | 使用给定的公钥初始化验签上下文。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoVerify上下文上的调用串行化。 验签调用顺序：先调用OH_CryptoVerify_Create创建验签上下文，再调用OH_CryptoVerify_Init初始化验签上下文（1 次）， 随后调用OH_CryptoVerify_Update追加待验签数据（0 次或多次），再调用OH_CryptoVerify_Final执行验签（1 次）， 最后调用OH_CryptoVerify_Destroy销毁验签上下文（1 次）。 签名恢复调用顺序：先调用OH_CryptoVerify_Create创建验签上下文（算法名称带Recover后缀）， 再调用OH_CryptoVerify_Init初始化验签上下文（1 次），随后调用OH_CryptoVerify_Recover恢复签名数据（1 次或多次）， 最后调用OH_CryptoVerify_Destroy销毁验签上下文（1 次）。 仅验签（算法名称带OnlyVerify后缀）调用顺序：先调用OH_CryptoVerify_Create创建验签上下文， 再调用OH_CryptoVerify_Init初始化验签上下文（1 次），随后调用OH_CryptoVerify_Final执行验签（in不能为NULL）， 最后调用OH_CryptoVerify_Destroy销毁验签上下文（1 次）。 不同OH_CryptoVerify上下文可以并发使用，但不得共享密钥对象。 |
+| [OH_Crypto_ErrCode OH_CryptoVerify_Update(OH_CryptoVerify \*ctx, Crypto_DataBlob \*in)](#oh_cryptoverify_update) | 追加待验签的消息数据。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoVerify上下文上的调用串行化。 调用顺序：先调用OH_CryptoVerify_Create创建验签上下文，再调用OH_CryptoVerify_Init初始化验签上下文（1 次）， 随后调用OH_CryptoVerify_Update追加待验签数据（0 次或多次），再调用OH_CryptoVerify_Final执行验签（1 次）， 最后调用OH_CryptoVerify_Destroy销毁验签上下文（1 次）。 使用带Recover或OnlyVerify后缀的算法名称创建的上下文不支持该接口。 不同OH_CryptoVerify上下文可以并发使用，但不得共享密钥对象。 |
+| [bool OH_CryptoVerify_Final(OH_CryptoVerify \*ctx, Crypto_DataBlob \*in, Crypto_DataBlob \*signData)](#oh_cryptoverify_final) | 验签消息数据。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoVerify上下文上的调用串行化。 调用顺序：先调用OH_CryptoVerify_Create创建验签上下文，再调用OH_CryptoVerify_Init初始化验签上下文（1 次）， 随后调用OH_CryptoVerify_Update追加待验签数据（0 次或多次），再调用OH_CryptoVerify_Final执行验签（1 次）， 最后调用OH_CryptoVerify_Destroy销毁验签上下文（1 次）。 使用带Recover后缀的算法名称创建的上下文不支持该接口。 使用带OnlyVerify后缀的算法名称创建的上下文不支持OH_CryptoVerify_Update，且该接口的in不能为NULL。 不同OH_CryptoVerify上下文可以并发使用，但不得共享密钥对象。 |
+| [OH_Crypto_ErrCode OH_CryptoVerify_Recover(OH_CryptoVerify \*ctx, Crypto_DataBlob \*signData, Crypto_DataBlob \*rawSignData)](#oh_cryptoverify_recover) | 恢复签名数据，仅支持RSA算法。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoVerify上下文上的调用串行化。 调用顺序：先调用OH_CryptoVerify_Create创建验签上下文（算法名称带Recover后缀）， 再调用OH_CryptoVerify_Init初始化验签上下文（1 次），随后调用OH_CryptoVerify_Recover恢复签名数据（1 次或多次）， 最后调用OH_CryptoVerify_Destroy销毁验签上下文（1 次）。 带Recover后缀的上下文不支持OH_CryptoVerify_Update和OH_CryptoVerify_Final； 未带Recover后缀的上下文不支持OH_CryptoVerify_Recover。 不同OH_CryptoVerify上下文可以并发使用，但不得共享密钥对象。 |
+| [const char \*OH_CryptoVerify_GetAlgoName(OH_CryptoVerify \*ctx)](#oh_cryptoverify_getalgoname) | 获取验签上下文的算法名称。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoVerify上下文上的调用串行化。 该接口只能在OH_CryptoVerify_Create之后、OH_CryptoVerify_Destroy之前调用。 该接口可在上下文有效期内调用 0 次或多次。 不同OH_CryptoVerify上下文可以并发使用。 |
+| [OH_Crypto_ErrCode OH_CryptoVerify_SetParam(OH_CryptoVerify \*ctx, CryptoSignature_ParamType type, Crypto_DataBlob \*value)](#oh_cryptoverify_setparam) | 设置验签上下文的指定参数。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoVerify上下文上的调用串行化。 该接口只能在OH_CryptoVerify_Create之后、OH_CryptoVerify_Destroy之前调用。 该接口为可选配置接口，可在OH_CryptoVerify_Init之前或之后调用 0 次或多次。 不同OH_CryptoVerify上下文可以并发使用。 |
+| [OH_Crypto_ErrCode OH_CryptoVerify_GetParam(OH_CryptoVerify \*ctx, CryptoSignature_ParamType type, Crypto_DataBlob \*value)](#oh_cryptoverify_getparam) | 获取验签上下文的指定参数。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoVerify上下文上的调用串行化。 该接口只能在OH_CryptoVerify_Create之后、OH_CryptoVerify_Destroy之前调用。 该接口可在上下文有效期内调用 0 次或多次。 不同OH_CryptoVerify上下文可以并发使用。 |
+| [void OH_CryptoVerify_Destroy(OH_CryptoVerify \*ctx)](#oh_cryptoverify_destroy) | 销毁验签上下文。 该接口在同一上下文中不具备并发安全性。当不再需要使用该上下文时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，上下文将被销毁，不能再使用。 |
 | [OH_Crypto_ErrCode OH_CryptoSign_Create(const char \*algoName, OH_CryptoSign \*\*sign)](#oh_cryptosign_create) | 根据给定的算法名称创建签名上下文。 |
-| [OH_Crypto_ErrCode OH_CryptoSign_Init(OH_CryptoSign \*ctx, OH_CryptoPrivKey \*privKey)](#oh_cryptosign_init) | 初始化签名上下文。 |
-| [OH_Crypto_ErrCode OH_CryptoSign_Update(OH_CryptoSign \*ctx, const Crypto_DataBlob \*in)](#oh_cryptosign_update) | 更新待签名的数据。 |
-| [OH_Crypto_ErrCode OH_CryptoSign_Final(OH_CryptoSign \*ctx, const Crypto_DataBlob \*in, Crypto_DataBlob \*out)](#oh_cryptosign_final) | 结束签名操作。 |
-| [const char \*OH_CryptoSign_GetAlgoName(OH_CryptoSign \*ctx)](#oh_cryptosign_getalgoname) | 获取签名上下文的算法名称。 |
-| [OH_Crypto_ErrCode OH_CryptoSign_SetParam(OH_CryptoSign \*ctx, CryptoSignature_ParamType type, const Crypto_DataBlob \*value)](#oh_cryptosign_setparam) | 设置签名上下文的指定参数。 |
-| [OH_Crypto_ErrCode OH_CryptoSign_GetParam(OH_CryptoSign \*ctx, CryptoSignature_ParamType type, Crypto_DataBlob \*value)](#oh_cryptosign_getparam) | 获取签名上下文的指定参数。 |
-| [void OH_CryptoSign_Destroy(OH_CryptoSign \*ctx)](#oh_cryptosign_destroy) | 销毁签名上下文。 |
+| [OH_Crypto_ErrCode OH_CryptoSign_Init(OH_CryptoSign \*ctx, OH_CryptoPrivKey \*privKey)](#oh_cryptosign_init) | 初始化签名上下文。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoSign上下文上的调用串行化。 调用顺序：先调用OH_CryptoSign_Create创建签名上下文，再调用OH_CryptoSign_Init初始化签名上下文（1 次）， 随后调用OH_CryptoSign_Update更新待签名数据（0 次或多次），再调用OH_CryptoSign_Final完成签名（1 次）， 最后调用OH_CryptoSign_Destroy销毁签名上下文（1 次）。 仅签名（算法名称带OnlySign后缀）调用顺序：先调用OH_CryptoSign_Create创建签名上下文， 再调用OH_CryptoSign_Init初始化签名上下文（1 次），随后调用OH_CryptoSign_Final完成签名（in不能为NULL）， 最后调用OH_CryptoSign_Destroy销毁签名上下文（1 次）。 不同OH_CryptoSign上下文可以并发使用，但不得共享密钥对象。 |
+| [OH_Crypto_ErrCode OH_CryptoSign_Update(OH_CryptoSign \*ctx, const Crypto_DataBlob \*in)](#oh_cryptosign_update) | 更新待签名的数据。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoSign上下文上的调用串行化。 调用顺序：先调用OH_CryptoSign_Create创建签名上下文，再调用OH_CryptoSign_Init初始化签名上下文（1 次）， 随后调用OH_CryptoSign_Update更新待签名数据（0 次或多次），再调用OH_CryptoSign_Final完成签名（1 次）， 最后调用OH_CryptoSign_Destroy销毁签名上下文（1 次）。 使用带OnlySign后缀的算法名称创建的上下文不支持该接口。 不同OH_CryptoSign上下文可以并发使用，但不得共享密钥对象。 |
+| [OH_Crypto_ErrCode OH_CryptoSign_Final(OH_CryptoSign \*ctx, const Crypto_DataBlob \*in, Crypto_DataBlob \*out)](#oh_cryptosign_final) | 结束签名操作。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoSign上下文上的调用串行化。 调用顺序：先调用OH_CryptoSign_Create创建签名上下文，再调用OH_CryptoSign_Init初始化签名上下文（1 次）， 随后调用OH_CryptoSign_Update更新待签名数据（0 次或多次），再调用OH_CryptoSign_Final完成签名（1 次）， 最后调用OH_CryptoSign_Destroy销毁签名上下文（1 次）。 使用带OnlySign后缀的算法名称创建的上下文不支持OH_CryptoSign_Update，且该接口的in不能为NULL。 不同OH_CryptoSign上下文可以并发使用，但不得共享密钥对象。 |
+| [const char \*OH_CryptoSign_GetAlgoName(OH_CryptoSign \*ctx)](#oh_cryptosign_getalgoname) | 获取签名上下文的算法名称。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoSign上下文上的调用串行化。 该接口只能在OH_CryptoSign_Create之后、OH_CryptoSign_Destroy之前调用。 该接口可在上下文有效期内调用 0 次或多次。 不同OH_CryptoSign上下文可以并发使用。 |
+| [OH_Crypto_ErrCode OH_CryptoSign_SetParam(OH_CryptoSign \*ctx, CryptoSignature_ParamType type, const Crypto_DataBlob \*value)](#oh_cryptosign_setparam) | 设置签名上下文的指定参数。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoSign上下文上的调用串行化。 该接口只能在OH_CryptoSign_Create之后、OH_CryptoSign_Destroy之前调用。 该接口为可选配置接口，可在OH_CryptoSign_Init之前或之后调用 0 次或多次。 不同OH_CryptoSign上下文可以并发使用。 |
+| [OH_Crypto_ErrCode OH_CryptoSign_GetParam(OH_CryptoSign \*ctx, CryptoSignature_ParamType type, Crypto_DataBlob \*value)](#oh_cryptosign_getparam) | 获取签名上下文的指定参数。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoSign上下文上的调用串行化。 该接口只能在OH_CryptoSign_Create之后、OH_CryptoSign_Destroy之前调用。 该接口可在上下文有效期内调用 0 次或多次。 不同OH_CryptoSign上下文可以并发使用。 |
+| [void OH_CryptoSign_Destroy(OH_CryptoSign \*ctx)](#oh_cryptosign_destroy) | 销毁签名上下文。 该接口在同一上下文中不具备并发安全性。当不再需要使用该上下文时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，上下文将被销毁，不能再使用。 |
 | [OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_Create(Crypto_DataBlob \*eccSignature, OH_CryptoEccSignatureSpec \*\*spec)](#oh_cryptoeccsignaturespec_create) | 创建ECC签名规格，同时支持SM2签名。 |
-| [OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_GetRAndS(OH_CryptoEccSignatureSpec \*spec, Crypto_DataBlob \*r, Crypto_DataBlob \*s)](#oh_cryptoeccsignaturespec_getrands) | 获取ECC签名规格中的r和s值。 |
-| [OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_SetRAndS(OH_CryptoEccSignatureSpec \*spec, Crypto_DataBlob \*r, Crypto_DataBlob \*s)](#oh_cryptoeccsignaturespec_setrands) | 设置ECC签名规格中的r和s值。 |
-| [OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_Encode(OH_CryptoEccSignatureSpec \*spec, Crypto_DataBlob \*out)](#oh_cryptoeccsignaturespec_encode) | 将ECC签名规格编码为DER格式的签名数据。 |
-| [void OH_CryptoEccSignatureSpec_Destroy(OH_CryptoEccSignatureSpec \*spec)](#oh_cryptoeccsignaturespec_destroy) | 销毁ECC签名规格。 |
+| [OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_GetRAndS(OH_CryptoEccSignatureSpec \*spec, Crypto_DataBlob \*r, Crypto_DataBlob \*s)](#oh_cryptoeccsignaturespec_getrands) | 获取ECC签名规格中的r和s值。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoEccSignatureSpec对象上的调用串行化。 该接口只能在OH_CryptoEccSignatureSpec_Create之后、OH_CryptoEccSignatureSpec_Destroy之前调用。 该接口可在对象有效期内调用 0 次或多次。 不同OH_CryptoEccSignatureSpec对象可以并发使用。 |
+| [OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_SetRAndS(OH_CryptoEccSignatureSpec \*spec, Crypto_DataBlob \*r, Crypto_DataBlob \*s)](#oh_cryptoeccsignaturespec_setrands) | 设置ECC签名规格中的r和s值。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoEccSignatureSpec对象上的调用串行化。 该接口只能在OH_CryptoEccSignatureSpec_Create之后、OH_CryptoEccSignatureSpec_Destroy之前调用。 该接口在对象有效期内仅能调用 1 次，建议作用于通过OH_CryptoEccSignatureSpec_Create传入NULL创建的空规格。 不同OH_CryptoEccSignatureSpec对象可以并发使用。 |
+| [OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_Encode(OH_CryptoEccSignatureSpec \*spec, Crypto_DataBlob \*out)](#oh_cryptoeccsignaturespec_encode) | 将ECC签名规格编码为DER格式的签名数据。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoEccSignatureSpec对象上的调用串行化。 该接口只能在OH_CryptoEccSignatureSpec_Create之后、OH_CryptoEccSignatureSpec_Destroy之前调用。 该接口可在对象有效期内调用 0 次或多次。 不同OH_CryptoEccSignatureSpec对象可以并发使用。 |
+| [void OH_CryptoEccSignatureSpec_Destroy(OH_CryptoEccSignatureSpec \*spec)](#oh_cryptoeccsignaturespec_destroy) | 销毁ECC签名规格。 该接口在同一对象上不具备并发安全性。当不再需要使用该对象时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，对象将被销毁，不能再使用。 |
 
 ## 枚举类型说明
 
@@ -109,7 +109,7 @@ OH_Crypto_ErrCode OH_CryptoVerify_Create(const char *algoName, OH_CryptoVerify *
 
 | 参数项 | 描述 |
 | -- | -- |
-| const char \*algoName | [in] 验签算法名称，不能为NULL。取值如下： - RSA PKCS1模式：格式为"RSA\|PKCS1\|摘要"，示例："RSA\|PKCS1\|SHA256"、"RSA\|PKCS1\|SHA512"。 摘要支持"MD5"、"SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"。 - RSA PSS模式：格式为"RSA\|PSS\|摘要\|MGF1摘要"，示例："RSA\|PSS\|SHA256\|MGF1_SHA256"。 摘要支持"MD5"、"SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"。 MGF1摘要支持"MGF1_MD5"、"MGF1_SHA1"、"MGF1_SHA224"、"MGF1_SHA256"、"MGF1_SHA384"、"MGF1_SHA512"。 - RSA验签恢复：格式为"RSA\|PKCS1\|摘要\|Recover"，示例："RSA\|PKCS1\|SHA256\|Recover"、"RSA\|PKCS1\|SHA512\|Recover"。 摘要支持"NoHash"、"MD5"、"SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"。 - ECDSA算法：格式为"ECC\|摘要"，示例："ECC\|SHA256"、"ECC\|SHA384"。 摘要支持"SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"。 - DSA算法：格式为"DSA\|摘要"，示例："DSA\|SHA256"、"DSA\|SHA384"。 摘要支持"NoHash"、"SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"。 - SM2算法：取值为"SM2\|SM3"。 - Ed25519算法：取值为"Ed25519"。 |
+| const char \*algoName | [in] 验签算法名称，不能为NULL。取值如下： - RSA PKCS1模式：格式为"RSA\|PKCS1\|摘要"，示例："RSA\|PKCS1\|SHA256"、"RSA\|PKCS1\|SHA512"。 摘要支持"MD5"、"SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"。 - RSA PSS模式：格式为"RSA\|PSS\|摘要\|MGF1摘要"，示例："RSA\|PSS\|SHA256\|MGF1_SHA256"。 摘要支持"MD5"、"SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"。 MGF1摘要支持"MGF1_MD5"、"MGF1_SHA1"、"MGF1_SHA224"、"MGF1_SHA256"、"MGF1_SHA384"、"MGF1_SHA512"。 - RSA验签恢复：格式为"RSA\|PKCS1\|摘要\|Recover"，示例："RSA\|PKCS1\|SHA256\|Recover"、"RSA\|PKCS1\|SHA512\|Recover"。 摘要支持"NoHash"、"MD5"、"SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"。 - RSA仅验签：格式为"RSA\|PKCS1\|摘要\|OnlyVerify"，示例："RSA\|PKCS1\|SHA256\|OnlyVerify"。 摘要支持"NoHash"、"MD5"、"SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"。（API版本26.0.0新增） - RSA PSS仅验签：格式为"RSA\|PSS\|摘要\|MGF1摘要\|OnlyVerify"，示例："RSA\|PSS\|SHA256\|MGF1_SHA256\|OnlyVerify"。 摘要支持"MD5"、"SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"。 MGF1摘要支持"MGF1_MD5"、"MGF1_SHA1"、"MGF1_SHA224"、"MGF1_SHA256"、"MGF1_SHA384"、"MGF1_SHA512"。（API版本26.0.0新增） - ECDSA算法：格式为"ECC\|摘要"，示例："ECC\|SHA256"、"ECC\|SHA384"。 摘要支持"SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"。 - ECDSA仅验签：格式为"ECC\|摘要\|OnlyVerify"，示例："ECC\|SHA256\|OnlyVerify"。 摘要支持"SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"。（API版本26.0.0新增） - DSA算法：格式为"DSA\|摘要"，示例："DSA\|SHA256"、"DSA\|SHA384"。 摘要支持"NoHash"、"SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"。 - SM2算法：取值为"SM2\|SM3"。 - Ed25519算法：取值为"Ed25519"。 |
 | [OH_CryptoVerify](capi-cryptosignatureapi-oh-cryptoverify.md) \*\*verify | [out] 指向验签上下文指针的指针。verify不能为NULL，*verify必须为NULL。 |
 
 **返回值：**
@@ -131,7 +131,7 @@ OH_Crypto_ErrCode OH_CryptoVerify_Init(OH_CryptoVerify *ctx, OH_CryptoPubKey *pu
 
 **描述：**
 
-使用给定的公钥初始化验签上下文。
+使用给定的公钥初始化验签上下文。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoVerify上下文上的调用串行化。 验签调用顺序：先调用OH_CryptoVerify_Create创建验签上下文，再调用OH_CryptoVerify_Init初始化验签上下文（1 次）， 随后调用OH_CryptoVerify_Update追加待验签数据（0 次或多次），再调用OH_CryptoVerify_Final执行验签（1 次）， 最后调用OH_CryptoVerify_Destroy销毁验签上下文（1 次）。 签名恢复调用顺序：先调用OH_CryptoVerify_Create创建验签上下文（算法名称带Recover后缀）， 再调用OH_CryptoVerify_Init初始化验签上下文（1 次），随后调用OH_CryptoVerify_Recover恢复签名数据（1 次或多次）， 最后调用OH_CryptoVerify_Destroy销毁验签上下文（1 次）。 仅验签（算法名称带OnlyVerify后缀）调用顺序：先调用OH_CryptoVerify_Create创建验签上下文， 再调用OH_CryptoVerify_Init初始化验签上下文（1 次），随后调用OH_CryptoVerify_Final执行验签（in不能为NULL）， 最后调用OH_CryptoVerify_Destroy销毁验签上下文（1 次）。 不同OH_CryptoVerify上下文可以并发使用，但不得共享密钥对象。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoVerify_Init(OH_CryptoVerify *ctx, OH_CryptoPubKey *pubKey)--><!--Device-OH_Crypto_ErrCode OH_CryptoVerify_Init(OH_CryptoVerify *ctx, OH_CryptoPubKey *pubKey)-End-->
 
@@ -167,7 +167,7 @@ OH_Crypto_ErrCode OH_CryptoVerify_Update(OH_CryptoVerify *ctx, Crypto_DataBlob *
 
 **描述：**
 
-追加待验签的消息数据。
+追加待验签的消息数据。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoVerify上下文上的调用串行化。 调用顺序：先调用OH_CryptoVerify_Create创建验签上下文，再调用OH_CryptoVerify_Init初始化验签上下文（1 次）， 随后调用OH_CryptoVerify_Update追加待验签数据（0 次或多次），再调用OH_CryptoVerify_Final执行验签（1 次）， 最后调用OH_CryptoVerify_Destroy销毁验签上下文（1 次）。 使用带Recover或OnlyVerify后缀的算法名称创建的上下文不支持该接口。 不同OH_CryptoVerify上下文可以并发使用，但不得共享密钥对象。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoVerify_Update(OH_CryptoVerify *ctx, Crypto_DataBlob *in)--><!--Device-OH_Crypto_ErrCode OH_CryptoVerify_Update(OH_CryptoVerify *ctx, Crypto_DataBlob *in)-End-->
 
@@ -201,7 +201,7 @@ bool OH_CryptoVerify_Final(OH_CryptoVerify *ctx, Crypto_DataBlob *in, Crypto_Dat
 
 **描述：**
 
-验签消息数据。
+验签消息数据。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoVerify上下文上的调用串行化。 调用顺序：先调用OH_CryptoVerify_Create创建验签上下文，再调用OH_CryptoVerify_Init初始化验签上下文（1 次）， 随后调用OH_CryptoVerify_Update追加待验签数据（0 次或多次），再调用OH_CryptoVerify_Final执行验签（1 次）， 最后调用OH_CryptoVerify_Destroy销毁验签上下文（1 次）。 使用带Recover后缀的算法名称创建的上下文不支持该接口。 使用带OnlyVerify后缀的算法名称创建的上下文不支持OH_CryptoVerify_Update，且该接口的in不能为NULL。 不同OH_CryptoVerify上下文可以并发使用，但不得共享密钥对象。
 
 <!--Device-bool OH_CryptoVerify_Final(OH_CryptoVerify *ctx, Crypto_DataBlob *in, Crypto_DataBlob *signData)--><!--Device-bool OH_CryptoVerify_Final(OH_CryptoVerify *ctx, Crypto_DataBlob *in, Crypto_DataBlob *signData)-End-->
 
@@ -231,7 +231,7 @@ OH_Crypto_ErrCode OH_CryptoVerify_Recover(OH_CryptoVerify *ctx, Crypto_DataBlob 
 
 **描述：**
 
-恢复签名数据，仅支持RSA算法。
+恢复签名数据，仅支持RSA算法。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoVerify上下文上的调用串行化。 调用顺序：先调用OH_CryptoVerify_Create创建验签上下文（算法名称带Recover后缀）， 再调用OH_CryptoVerify_Init初始化验签上下文（1 次），随后调用OH_CryptoVerify_Recover恢复签名数据（1 次或多次）， 最后调用OH_CryptoVerify_Destroy销毁验签上下文（1 次）。 带Recover后缀的上下文不支持OH_CryptoVerify_Update和OH_CryptoVerify_Final； 未带Recover后缀的上下文不支持OH_CryptoVerify_Recover。 不同OH_CryptoVerify上下文可以并发使用，但不得共享密钥对象。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoVerify_Recover(OH_CryptoVerify *ctx, Crypto_DataBlob *signData, Crypto_DataBlob *rawSignData)--><!--Device-OH_Crypto_ErrCode OH_CryptoVerify_Recover(OH_CryptoVerify *ctx, Crypto_DataBlob *signData, Crypto_DataBlob *rawSignData)-End-->
 
@@ -263,7 +263,7 @@ const char *OH_CryptoVerify_GetAlgoName(OH_CryptoVerify *ctx)
 
 **描述：**
 
-获取验签上下文的算法名称。
+获取验签上下文的算法名称。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoVerify上下文上的调用串行化。 该接口只能在OH_CryptoVerify_Create之后、OH_CryptoVerify_Destroy之前调用。 该接口可在上下文有效期内调用 0 次或多次。 不同OH_CryptoVerify上下文可以并发使用。
 
 <!--Device-const char *OH_CryptoVerify_GetAlgoName(OH_CryptoVerify *ctx)--><!--Device-const char *OH_CryptoVerify_GetAlgoName(OH_CryptoVerify *ctx)-End-->
 
@@ -291,7 +291,7 @@ OH_Crypto_ErrCode OH_CryptoVerify_SetParam(OH_CryptoVerify *ctx, CryptoSignature
 
 **描述：**
 
-设置验签上下文的指定参数。
+设置验签上下文的指定参数。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoVerify上下文上的调用串行化。 该接口只能在OH_CryptoVerify_Create之后、OH_CryptoVerify_Destroy之前调用。 该接口为可选配置接口，可在OH_CryptoVerify_Init之前或之后调用 0 次或多次。 不同OH_CryptoVerify上下文可以并发使用。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoVerify_SetParam(OH_CryptoVerify *ctx, CryptoSignature_ParamType type, Crypto_DataBlob *value)--><!--Device-OH_Crypto_ErrCode OH_CryptoVerify_SetParam(OH_CryptoVerify *ctx, CryptoSignature_ParamType type, Crypto_DataBlob *value)-End-->
 
@@ -321,7 +321,7 @@ OH_Crypto_ErrCode OH_CryptoVerify_GetParam(OH_CryptoVerify *ctx, CryptoSignature
 
 **描述：**
 
-获取验签上下文的指定参数。
+获取验签上下文的指定参数。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoVerify上下文上的调用串行化。 该接口只能在OH_CryptoVerify_Create之后、OH_CryptoVerify_Destroy之前调用。 该接口可在上下文有效期内调用 0 次或多次。 不同OH_CryptoVerify上下文可以并发使用。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoVerify_GetParam(OH_CryptoVerify *ctx, CryptoSignature_ParamType type, Crypto_DataBlob *value)--><!--Device-OH_Crypto_ErrCode OH_CryptoVerify_GetParam(OH_CryptoVerify *ctx, CryptoSignature_ParamType type, Crypto_DataBlob *value)-End-->
 
@@ -353,7 +353,7 @@ void OH_CryptoVerify_Destroy(OH_CryptoVerify *ctx)
 
 **描述：**
 
-销毁验签上下文。
+销毁验签上下文。 该接口在同一上下文中不具备并发安全性。当不再需要使用该上下文时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，上下文将被销毁，不能再使用。
 
 <!--Device-void OH_CryptoVerify_Destroy(OH_CryptoVerify *ctx)--><!--Device-void OH_CryptoVerify_Destroy(OH_CryptoVerify *ctx)-End-->
 
@@ -389,7 +389,7 @@ OH_Crypto_ErrCode OH_CryptoSign_Create(const char *algoName, OH_CryptoSign **sig
 
 | 参数项 | 描述 |
 | -- | -- |
-| const char \*algoName | [in] 签名算法名称，不能为NULL。取值如下： - RSA PKCS1模式：格式为"RSA\|PKCS1\|摘要"，示例："RSA\|PKCS1\|SHA256"、"RSA\|PKCS1\|SHA512"。 摘要支持"MD5"、"SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"。 - RSA PSS模式：格式为"RSA\|PSS\|摘要\|MGF1摘要"，示例："RSA\|PSS\|SHA256\|MGF1_SHA256"。 摘要支持"MD5"、"SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"。 MGF1摘要支持"MGF1_MD5"、"MGF1_SHA1"、"MGF1_SHA224"、"MGF1_SHA256"、"MGF1_SHA384"、"MGF1_SHA512"。 - RSA仅签名：格式为"RSA\|PKCS1\|摘要\|OnlySign"，示例："RSA\|PKCS1\|SHA256\|OnlySign"、"RSA\|PKCS1\|SHA512\|OnlySign"。 摘要支持"NoHash"、"MD5"、"SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"。 - ECDSA算法：格式为"ECC\|摘要"，示例："ECC\|SHA256"、"ECC\|SHA384"。 摘要支持"SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"。 - DSA算法：格式为"DSA\|摘要"，示例："DSA\|SHA256"、"DSA\|SHA384"。 摘要支持"NoHash"、"SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"。 - SM2算法：取值为"SM2\|SM3"。 - Ed25519算法：取值为"Ed25519"。 |
+| const char \*algoName | [in] 签名算法名称，不能为NULL。取值如下： - RSA PKCS1模式：格式为"RSA\|PKCS1\|摘要"，示例："RSA\|PKCS1\|SHA256"、"RSA\|PKCS1\|SHA512"。 摘要支持"MD5"、"SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"。 - RSA PSS模式：格式为"RSA\|PSS\|摘要\|MGF1摘要"，示例："RSA\|PSS\|SHA256\|MGF1_SHA256"。 摘要支持"MD5"、"SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"。 MGF1摘要支持"MGF1_MD5"、"MGF1_SHA1"、"MGF1_SHA224"、"MGF1_SHA256"、"MGF1_SHA384"、"MGF1_SHA512"。 - RSA仅签名：格式为"RSA\|PKCS1\|摘要\|OnlySign"，示例："RSA\|PKCS1\|SHA256\|OnlySign"、"RSA\|PKCS1\|SHA512\|OnlySign"。 摘要支持"NoHash"、"MD5"、"SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"。 - RSA PSS仅签名：格式为"RSA\|PSS\|摘要\|MGF1摘要\|OnlySign"，示例："RSA\|PSS\|SHA256\|MGF1_SHA256\|OnlySign"。 摘要支持"MD5"、"SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"。 MGF1摘要支持"MGF1_MD5"、"MGF1_SHA1"、"MGF1_SHA224"、"MGF1_SHA256"、"MGF1_SHA384"、"MGF1_SHA512"。（API版本26.0.0新增） - ECDSA算法：格式为"ECC\|摘要"，示例："ECC\|SHA256"、"ECC\|SHA384"。 摘要支持"SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"。 - ECDSA仅签名：格式为"ECC\|摘要\|OnlySign"，示例："ECC\|SHA256\|OnlySign"。 摘要支持"SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"。（API版本26.0.0新增） - DSA算法：格式为"DSA\|摘要"，示例："DSA\|SHA256"、"DSA\|SHA384"。 摘要支持"NoHash"、"SHA1"、"SHA224"、"SHA256"、"SHA384"、"SHA512"。 - SM2算法：取值为"SM2\|SM3"。 - Ed25519算法：取值为"Ed25519"。 |
 | [OH_CryptoSign](capi-cryptosignatureapi-oh-cryptosign.md) \*\*sign | [out] 指向签名上下文指针的指针。sign不能为NULL，*sign必须为NULL。 |
 
 **返回值：**
@@ -411,7 +411,7 @@ OH_Crypto_ErrCode OH_CryptoSign_Init(OH_CryptoSign *ctx, OH_CryptoPrivKey *privK
 
 **描述：**
 
-初始化签名上下文。
+初始化签名上下文。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoSign上下文上的调用串行化。 调用顺序：先调用OH_CryptoSign_Create创建签名上下文，再调用OH_CryptoSign_Init初始化签名上下文（1 次）， 随后调用OH_CryptoSign_Update更新待签名数据（0 次或多次），再调用OH_CryptoSign_Final完成签名（1 次）， 最后调用OH_CryptoSign_Destroy销毁签名上下文（1 次）。 仅签名（算法名称带OnlySign后缀）调用顺序：先调用OH_CryptoSign_Create创建签名上下文， 再调用OH_CryptoSign_Init初始化签名上下文（1 次），随后调用OH_CryptoSign_Final完成签名（in不能为NULL）， 最后调用OH_CryptoSign_Destroy销毁签名上下文（1 次）。 不同OH_CryptoSign上下文可以并发使用，但不得共享密钥对象。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSign_Init(OH_CryptoSign *ctx, OH_CryptoPrivKey *privKey)--><!--Device-OH_Crypto_ErrCode OH_CryptoSign_Init(OH_CryptoSign *ctx, OH_CryptoPrivKey *privKey)-End-->
 
@@ -446,7 +446,7 @@ OH_Crypto_ErrCode OH_CryptoSign_Update(OH_CryptoSign *ctx, const Crypto_DataBlob
 
 **描述：**
 
-更新待签名的数据。
+更新待签名的数据。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoSign上下文上的调用串行化。 调用顺序：先调用OH_CryptoSign_Create创建签名上下文，再调用OH_CryptoSign_Init初始化签名上下文（1 次）， 随后调用OH_CryptoSign_Update更新待签名数据（0 次或多次），再调用OH_CryptoSign_Final完成签名（1 次）， 最后调用OH_CryptoSign_Destroy销毁签名上下文（1 次）。 使用带OnlySign后缀的算法名称创建的上下文不支持该接口。 不同OH_CryptoSign上下文可以并发使用，但不得共享密钥对象。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSign_Update(OH_CryptoSign *ctx, const Crypto_DataBlob *in)--><!--Device-OH_Crypto_ErrCode OH_CryptoSign_Update(OH_CryptoSign *ctx, const Crypto_DataBlob *in)-End-->
 
@@ -465,7 +465,7 @@ OH_Crypto_ErrCode OH_CryptoSign_Update(OH_CryptoSign *ctx, const Crypto_DataBlob
 
 | 类型 | 说明 |
 | -- | -- |
-| [OH_Crypto_ErrCode](capi-crypto-common-h.md#oh_crypto_errcode) | <ul> <li>[CRYPTO_SUCCESS](capi-crypto-common-h.md#oh_crypto_errcode) 操作成功。</li> <li>[CRYPTO_PARAMETER_CHECK_FAILED](capi-crypto-common-h.md#oh_crypto_errcode) ctx或in为NULL。</li> <li>[CRYPTO_NOT_SUPPORTED](capi-crypto-common-h.md#oh_crypto_errcode) 不支持的操作或算法。</li> <li>[CRYPTO_MEMORY_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) 内存操作失败。</li> <li>[CRYPTO_INVALID_CALL](capi-crypto-common-h.md#oh_crypto_errcode) 无效的函数调用。 （API版本26.0.0新增）</li> <li>[CRYPTO_OPERTION_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) 签名更新失败。</li> </ul> |
+| [OH_Crypto_ErrCode](capi-crypto-common-h.md#oh_crypto_errcode) | <ul> <li>[CRYPTO_SUCCESS](capi-crypto-common-h.md#oh_crypto_errcode) 操作成功。</li> <li>[CRYPTO_PARAMETER_CHECK_FAILED](capi-crypto-common-h.md#oh_crypto_errcode) ctx或in为NULL。</li> <li>[CRYPTO_NOT_SUPPORTED](capi-crypto-common-h.md#oh_crypto_errcode) 不支持的操作或算法。</li> <li>[CRYPTO_MEMORY_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) 内存操作失败。</li> <li>[CRYPTO_INVALID_CALL](capi-crypto-common-h.md#oh_crypto_errcode) 无效的函数调用。（API版本26.0.0新增）</li> <li>[CRYPTO_OPERTION_ERROR](capi-crypto-common-h.md#oh_crypto_errcode) 签名更新失败。</li> </ul> |
 
 **参考：**
 
@@ -480,7 +480,7 @@ OH_Crypto_ErrCode OH_CryptoSign_Final(OH_CryptoSign *ctx, const Crypto_DataBlob 
 
 **描述：**
 
-结束签名操作。
+结束签名操作。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoSign上下文上的调用串行化。 调用顺序：先调用OH_CryptoSign_Create创建签名上下文，再调用OH_CryptoSign_Init初始化签名上下文（1 次）， 随后调用OH_CryptoSign_Update更新待签名数据（0 次或多次），再调用OH_CryptoSign_Final完成签名（1 次）， 最后调用OH_CryptoSign_Destroy销毁签名上下文（1 次）。 使用带OnlySign后缀的算法名称创建的上下文不支持OH_CryptoSign_Update，且该接口的in不能为NULL。 不同OH_CryptoSign上下文可以并发使用，但不得共享密钥对象。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSign_Final(OH_CryptoSign *ctx, const Crypto_DataBlob *in, Crypto_DataBlob *out)--><!--Device-OH_Crypto_ErrCode OH_CryptoSign_Final(OH_CryptoSign *ctx, const Crypto_DataBlob *in, Crypto_DataBlob *out)-End-->
 
@@ -512,7 +512,7 @@ const char *OH_CryptoSign_GetAlgoName(OH_CryptoSign *ctx)
 
 **描述：**
 
-获取签名上下文的算法名称。
+获取签名上下文的算法名称。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoSign上下文上的调用串行化。 该接口只能在OH_CryptoSign_Create之后、OH_CryptoSign_Destroy之前调用。 该接口可在上下文有效期内调用 0 次或多次。 不同OH_CryptoSign上下文可以并发使用。
 
 <!--Device-const char *OH_CryptoSign_GetAlgoName(OH_CryptoSign *ctx)--><!--Device-const char *OH_CryptoSign_GetAlgoName(OH_CryptoSign *ctx)-End-->
 
@@ -540,7 +540,7 @@ OH_Crypto_ErrCode OH_CryptoSign_SetParam(OH_CryptoSign *ctx, CryptoSignature_Par
 
 **描述：**
 
-设置签名上下文的指定参数。
+设置签名上下文的指定参数。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoSign上下文上的调用串行化。 该接口只能在OH_CryptoSign_Create之后、OH_CryptoSign_Destroy之前调用。 该接口为可选配置接口，可在OH_CryptoSign_Init之前或之后调用 0 次或多次。 不同OH_CryptoSign上下文可以并发使用。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSign_SetParam(OH_CryptoSign *ctx, CryptoSignature_ParamType type, const Crypto_DataBlob *value)--><!--Device-OH_Crypto_ErrCode OH_CryptoSign_SetParam(OH_CryptoSign *ctx, CryptoSignature_ParamType type, const Crypto_DataBlob *value)-End-->
 
@@ -570,7 +570,7 @@ OH_Crypto_ErrCode OH_CryptoSign_GetParam(OH_CryptoSign *ctx, CryptoSignature_Par
 
 **描述：**
 
-获取签名上下文的指定参数。
+获取签名上下文的指定参数。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoSign上下文上的调用串行化。 该接口只能在OH_CryptoSign_Create之后、OH_CryptoSign_Destroy之前调用。 该接口可在上下文有效期内调用 0 次或多次。 不同OH_CryptoSign上下文可以并发使用。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSign_GetParam(OH_CryptoSign *ctx, CryptoSignature_ParamType type, Crypto_DataBlob *value)--><!--Device-OH_Crypto_ErrCode OH_CryptoSign_GetParam(OH_CryptoSign *ctx, CryptoSignature_ParamType type, Crypto_DataBlob *value)-End-->
 
@@ -602,7 +602,7 @@ void OH_CryptoSign_Destroy(OH_CryptoSign *ctx)
 
 **描述：**
 
-销毁签名上下文。
+销毁签名上下文。 该接口在同一上下文中不具备并发安全性。当不再需要使用该上下文时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，上下文将被销毁，不能再使用。
 
 <!--Device-void OH_CryptoSign_Destroy(OH_CryptoSign *ctx)--><!--Device-void OH_CryptoSign_Destroy(OH_CryptoSign *ctx)-End-->
 
@@ -661,7 +661,7 @@ OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_GetRAndS(OH_CryptoEccSignatureSpec *
 
 **描述：**
 
-获取ECC签名规格中的r和s值。
+获取ECC签名规格中的r和s值。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoEccSignatureSpec对象上的调用串行化。 该接口只能在OH_CryptoEccSignatureSpec_Create之后、OH_CryptoEccSignatureSpec_Destroy之前调用。 该接口可在对象有效期内调用 0 次或多次。 不同OH_CryptoEccSignatureSpec对象可以并发使用。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_GetRAndS(OH_CryptoEccSignatureSpec *spec, Crypto_DataBlob *r, Crypto_DataBlob *s)--><!--Device-OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_GetRAndS(OH_CryptoEccSignatureSpec *spec, Crypto_DataBlob *r, Crypto_DataBlob *s)-End-->
 
@@ -693,7 +693,7 @@ OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_SetRAndS(OH_CryptoEccSignatureSpec *
 
 **描述：**
 
-设置ECC签名规格中的r和s值。
+设置ECC签名规格中的r和s值。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoEccSignatureSpec对象上的调用串行化。 该接口只能在OH_CryptoEccSignatureSpec_Create之后、OH_CryptoEccSignatureSpec_Destroy之前调用。 该接口在对象有效期内仅能调用 1 次，建议作用于通过OH_CryptoEccSignatureSpec_Create传入NULL创建的空规格。 不同OH_CryptoEccSignatureSpec对象可以并发使用。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_SetRAndS(OH_CryptoEccSignatureSpec *spec, Crypto_DataBlob *r, Crypto_DataBlob *s)--><!--Device-OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_SetRAndS(OH_CryptoEccSignatureSpec *spec, Crypto_DataBlob *r, Crypto_DataBlob *s)-End-->
 
@@ -728,7 +728,7 @@ OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_Encode(OH_CryptoEccSignatureSpec *sp
 
 **描述：**
 
-将ECC签名规格编码为DER格式的签名数据。
+将ECC签名规格编码为DER格式的签名数据。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoEccSignatureSpec对象上的调用串行化。 该接口只能在OH_CryptoEccSignatureSpec_Create之后、OH_CryptoEccSignatureSpec_Destroy之前调用。 该接口可在对象有效期内调用 0 次或多次。 不同OH_CryptoEccSignatureSpec对象可以并发使用。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_Encode(OH_CryptoEccSignatureSpec *spec, Crypto_DataBlob *out)--><!--Device-OH_Crypto_ErrCode OH_CryptoEccSignatureSpec_Encode(OH_CryptoEccSignatureSpec *spec, Crypto_DataBlob *out)-End-->
 
@@ -759,7 +759,7 @@ void OH_CryptoEccSignatureSpec_Destroy(OH_CryptoEccSignatureSpec *spec)
 
 **描述：**
 
-销毁ECC签名规格。
+销毁ECC签名规格。 该接口在同一对象上不具备并发安全性。当不再需要使用该对象时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，对象将被销毁，不能再使用。
 
 <!--Device-void OH_CryptoEccSignatureSpec_Destroy(OH_CryptoEccSignatureSpec *spec)--><!--Device-void OH_CryptoEccSignatureSpec_Destroy(OH_CryptoEccSignatureSpec *spec)-End-->
 

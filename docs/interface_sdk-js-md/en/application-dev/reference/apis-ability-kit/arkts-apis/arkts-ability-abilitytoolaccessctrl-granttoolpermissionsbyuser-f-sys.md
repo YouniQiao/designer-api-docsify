@@ -12,7 +12,7 @@ import { abilityToolAccessCtrl } from '@kit.AbilityKit';
 export function grantToolPermissionsByUser(userAuthResult: UserAuthResult[]): Promise<TicketInfo[]>
 ```
 
-Grant tool permissions based on user authorization results. This function determines the permissions granted to the tool (CLI command or API) based on the user's authorization. After the authorization is successful, a credential is generated for permission verification.
+Grant permissions to tools(CLI commands or API interfaces) based on user authorization results. After the authorization is successful, a ticket that can be used for permission verification is generated. Use Promise asynchronous callback.
 
 **Since:** 26.0.0
 
@@ -30,13 +30,13 @@ Grant tool permissions based on user authorization results. This function determ
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| userAuthResult | [UserAuthResult](arkts-ability-abilitytoolaccessctrl-userauthresult-i-sys.md)[] | Yes | User authorization result list. |
+| userAuthResult | [UserAuthResult](arkts-ability-abilitytoolaccessctrl-userauthresult-i-sys.md)[] | Yes | User authorization result list, including permission information and permission query information. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;[TicketInfo](arkts-ability-abilitytoolaccessctrl-ticketinfo-i-sys.md)[]&gt; | Promise object, which returns ${TicketInfo[]}. |
+| Promise&lt;[TicketInfo](arkts-ability-abilitytoolaccessctrl-ticketinfo-i-sys.md)[]&gt; | Promise object, which returns the ticket information list generated after successful authorization. |
 
 **Error codes:**
 

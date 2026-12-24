@@ -42,7 +42,7 @@ HiAppEvent模块为应用开发者提供的事件订阅和事件打点函数定�
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
 | [typedef void (\*OH_HiAppEvent_OnReceive)(const char \*domain, const struct HiAppEvent_AppEventGroup \*appEventGroups, uint32_t groupLen)](#oh_hiappevent_onreceive) | OH_HiAppEvent_OnReceive | 事件观察者接收到事件后，将触发该回调，将事件内容传递给调用方。注意：回调中的指针所指对象的生命周期仅限于该回调函数内，请勿在该回调函数外直接使用该指针，若需缓存该信息，请对指针指向的内容进行深拷贝。 |
-| [typedef void (\*OH_HiAppEvent_OnTrigger)(int row, int size)](#oh_hiappevent_ontrigger) | OH_HiAppEvent_OnTrigger | 事件观察者收到事件后，若事件观察者中未设置OH_HiAppEvent_OnReceive回调，将保存该事件。 当保存的事件满足通过[OH_HiAppEvent_SetTriggerCondition()](capi-hiappevent-h.md#oh_hiappevent_settriggercondition)设定的条件后，将触发该回调。回调结束后，当新保存的事件消息再次满足设定的条件后，将再次进行回调。 |
+| [typedef void (\*OH_HiAppEvent_OnTrigger)(int row, int size)](#oh_hiappevent_ontrigger) | OH_HiAppEvent_OnTrigger | 事件观察者收到事件后，若事件观察者中未设置OH_HiAppEvent_OnReceive()回调，将保存该事件。 当保存的事件满足通过[OH_HiAppEvent_SetTriggerCondition()](capi-hiappevent-h.md#oh_hiappevent_settriggercondition)设定的条件后，将触发该回调。回调结束后，当新保存的事件消息再次满足设定的条件后，将再次进行回调。 |
 | [typedef void (\*OH_HiAppEvent_OnTake)(const char \*const \*events, uint32_t eventLen)](#oh_hiappevent_ontake) | OH_HiAppEvent_OnTake | 使用[OH_HiAppEvent_TakeWatcherData()](capi-hiappevent-h.md#oh_hiappevent_takewatcherdata)获取事件观察者接收到的事件时，事件观察者接收到的事件将通过该回调函数传递给调用者。注意：回调中的指针所指对象的生命周期仅限于该回调函数内， 请勿在该回调函数外直接使用该指针。若需缓存该信息，请对指针指向的内容进行深拷贝。 |
 | [ParamList OH_HiAppEvent_CreateParamList(void)](#oh_hiappevent_createparamlist) | - | 创建一个指向参数列表对象的指针。用于存储应用事件打点时需要携带的自定义参数。注意：创建的指向参数列表对象的指针不再使用后， 必须通过[OH_HiAppEvent_DestroyParamList()](capi-hiappevent-h.md#oh_hiappevent_destroyparamlist)接口进行销毁。 |
 | [void OH_HiAppEvent_DestroyParamList(ParamList list)](#oh_hiappevent_destroyparamlist) | - | 销毁一个指向参数列表对象的指针，释放其分配内存。 |
@@ -229,7 +229,7 @@ typedef void (*OH_HiAppEvent_OnTrigger)(int row, int size)
 
 **描述：**
 
-事件观察者收到事件后，若事件观察者中未设置OH_HiAppEvent_OnReceive回调，将保存该事件。 当保存的事件满足通过[OH_HiAppEvent_SetTriggerCondition()](capi-hiappevent-h.md#oh_hiappevent_settriggercondition)设定的条件后，将触发该回调。回调结束后，当新保存的事件消息再次满足设定的条件后，将再次进行回调。
+事件观察者收到事件后，若事件观察者中未设置OH_HiAppEvent_OnReceive()回调，将保存该事件。 当保存的事件满足通过[OH_HiAppEvent_SetTriggerCondition()](capi-hiappevent-h.md#oh_hiappevent_settriggercondition)设定的条件后，将触发该回调。回调结束后，当新保存的事件消息再次满足设定的条件后，将再次进行回调。
 
 <!--Device-typedef void (*OH_HiAppEvent_OnTrigger)(int row, int size)--><!--Device-typedef void (*OH_HiAppEvent_OnTrigger)(int row, int size)-End-->
 

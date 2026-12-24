@@ -22,6 +22,7 @@ Declare the audio common base data structure.<br> Defines the types of public re
 | [OH_AudioScene](#oh_audioscene) | OH_AudioScene | Defines the audio scene. |
 | [OH_AudioRingerMode](#oh_audioringermode) | OH_AudioRingerMode | Defines the ringer mode. |
 | [OH_AudioNoiseReductionMode](#oh_audionoisereductionmode) | OH_AudioNoiseReductionMode | Enumerates the noise reduction modes. |
+| [OH_Audio_NoiseReductionModeChangeReason](#oh_audio_noisereductionmodechangereason) | OH_Audio_NoiseReductionModeChangeReason | Enumerates the reasons for noise reduction mode changes. |
 
 ## Enum type description
 
@@ -123,5 +124,28 @@ Enumerates the noise reduction modes.
 | AUDIO_NOISE_REDUCTION_MODE_FIDELITY = 0 | Fidelity mode, no noise reduction.<br>**Since**: 26.0.0<br><!--Device-AUDIO_NOISE_REDUCTION_MODE_FIDELITY = 0--><!--Device-AUDIO_NOISE_REDUCTION_MODE_FIDELITY = 0-End--> |
 | AUDIO_NOISE_REDUCTION_MODE_PURE_VOCALS = 1 | Pure vocals mode, strong noise reduction.<br>**Since**: 26.0.0<br><!--Device-AUDIO_NOISE_REDUCTION_MODE_PURE_VOCALS = 1--><!--Device-AUDIO_NOISE_REDUCTION_MODE_PURE_VOCALS = 1-End--> |
 | AUDIO_NOISE_REDUCTION_MODE_STANDARD = 2 | Standard mode, weak noise reduction.<br>**Since**: 26.0.0<br><!--Device-AUDIO_NOISE_REDUCTION_MODE_STANDARD = 2--><!--Device-AUDIO_NOISE_REDUCTION_MODE_STANDARD = 2-End--> |
+
+### OH_Audio_NoiseReductionModeChangeReason
+
+```c
+enum OH_Audio_NoiseReductionModeChangeReason
+```
+
+**Description**
+
+Enumerates the reasons for noise reduction mode changes.
+
+<!--Device-enum OH_Audio_NoiseReductionModeChangeReason--><!--Device-enum OH_Audio_NoiseReductionModeChangeReason-End-->
+
+**System capability**: SystemCapability.Multimedia.Audio.Core
+
+**Since**: 26.1.0
+
+| Enum item | Description |
+| -- | -- |
+| OH_AUDIO_NOISE_REDUCTION_MODE_CHANGE_REASON_USER_SETTING_BY_SYSTEM_RECORD_CONTROLLER = 0 | The noise reduction mode is changed because the user manually switches the mode on the system recording control panel.<br>**Since**: 26.1.0<br><!--Device-OH_AUDIO_NOISE_REDUCTION_MODE_CHANGE_REASON_USER_SETTING_BY_SYSTEM_RECORD_CONTROLLER = 0--><!--Device-OH_AUDIO_NOISE_REDUCTION_MODE_CHANGE_REASON_USER_SETTING_BY_SYSTEM_RECORD_CONTROLLER = 0-End--> |
+| OH_AUDIO_NOISE_REDUCTION_MODE_CHANGE_REASON_APP_SETTING = 1 | The noise reduction mode is changed because the application calls the **OH_AudioCapturer_SetNoiseReductionMode** API to set the mode. The user may not be aware of the setting.<br>**Since**: 26.1.0<br><!--Device-OH_AUDIO_NOISE_REDUCTION_MODE_CHANGE_REASON_APP_SETTING = 1--><!--Device-OH_AUDIO_NOISE_REDUCTION_MODE_CHANGE_REASON_APP_SETTING = 1-End--> |
+| OH_AUDIO_NOISE_REDUCTION_MODE_CHANGE_REASON_DEVICE_CHANGE = 2 | The noise reduction mode is changed because the audio input device is changed.<br>**Since**: 26.1.0<br><!--Device-OH_AUDIO_NOISE_REDUCTION_MODE_CHANGE_REASON_DEVICE_CHANGE = 2--><!--Device-OH_AUDIO_NOISE_REDUCTION_MODE_CHANGE_REASON_DEVICE_CHANGE = 2-End--> |
+| OH_AUDIO_NOISE_REDUCTION_MODE_CHANGE_REASON_STREAM_CONCURRENCY = 3 | The noise reduction mode is changed due to a concurrent recording stream conflict.<br>**Since**: 26.1.0<br><!--Device-OH_AUDIO_NOISE_REDUCTION_MODE_CHANGE_REASON_STREAM_CONCURRENCY = 3--><!--Device-OH_AUDIO_NOISE_REDUCTION_MODE_CHANGE_REASON_STREAM_CONCURRENCY = 3-End--> |
 
 

@@ -28,13 +28,13 @@
 | 名称 | 描述 |
 | -- | -- |
 | [OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Create(const char \*algoName, OH_CryptoSymKeyGenerator \*\*ctx)](#oh_cryptosymkeygenerator_create) | 根据给定的算法名称创建对称密钥生成器。例如AES256。 |
-| [OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Generate(OH_CryptoSymKeyGenerator \*ctx, OH_CryptoSymKey \*\*keyCtx)](#oh_cryptosymkeygenerator_generate) | 随机生成对称密钥。 |
-| [OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Convert(OH_CryptoSymKeyGenerator \*ctx, const Crypto_DataBlob \*keyData, OH_CryptoSymKey \*\*keyCtx)](#oh_cryptosymkeygenerator_convert) | 将对称密钥数据转换为对称密钥。 |
-| [const char \*OH_CryptoSymKeyGenerator_GetAlgoName(OH_CryptoSymKeyGenerator \*ctx)](#oh_cryptosymkeygenerator_getalgoname) | 获取对称密钥生成器的算法名称。 |
-| [void OH_CryptoSymKeyGenerator_Destroy(OH_CryptoSymKeyGenerator \*ctx)](#oh_cryptosymkeygenerator_destroy) | 销毁对称密钥生成器。 |
-| [const char \*OH_CryptoSymKey_GetAlgoName(OH_CryptoSymKey \*keyCtx)](#oh_cryptosymkey_getalgoname) | 从对称密钥中获取对称密钥算法名称。 |
-| [OH_Crypto_ErrCode OH_CryptoSymKey_GetKeyData(OH_CryptoSymKey \*keyCtx, Crypto_DataBlob \*out)](#oh_cryptosymkey_getkeydata) | 从对称密钥中获取对称密钥数据。 |
-| [void OH_CryptoSymKey_Destroy(OH_CryptoSymKey \*keyCtx)](#oh_cryptosymkey_destroy) | 销毁对称密钥。 |
+| [OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Generate(OH_CryptoSymKeyGenerator \*ctx, OH_CryptoSymKey \*\*keyCtx)](#oh_cryptosymkeygenerator_generate) | 随机生成对称密钥。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoSymKeyGenerator对象上的调用串行化。 该接口只能在OH_CryptoSymKeyGenerator_Create之后、OH_CryptoSymKeyGenerator_Destroy之前调用。 该接口可在生成器有效期内调用 0 次或多次。 不同OH_CryptoSymKeyGenerator对象可以并发使用。 |
+| [OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Convert(OH_CryptoSymKeyGenerator \*ctx, const Crypto_DataBlob \*keyData, OH_CryptoSymKey \*\*keyCtx)](#oh_cryptosymkeygenerator_convert) | 将对称密钥数据转换为对称密钥。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoSymKeyGenerator对象上的调用串行化。 该接口只能在OH_CryptoSymKeyGenerator_Create之后、OH_CryptoSymKeyGenerator_Destroy之前调用。 该接口可在生成器有效期内调用 0 次或多次。 不同OH_CryptoSymKeyGenerator对象可以并发使用。 |
+| [const char \*OH_CryptoSymKeyGenerator_GetAlgoName(OH_CryptoSymKeyGenerator \*ctx)](#oh_cryptosymkeygenerator_getalgoname) | 获取对称密钥生成器的算法名称。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoSymKeyGenerator对象上的调用串行化。 该接口只能在OH_CryptoSymKeyGenerator_Create之后、OH_CryptoSymKeyGenerator_Destroy之前调用。 该接口可在对象有效期内调用 0 次或多次。 不同OH_CryptoSymKeyGenerator对象可以并发使用。 |
+| [void OH_CryptoSymKeyGenerator_Destroy(OH_CryptoSymKeyGenerator \*ctx)](#oh_cryptosymkeygenerator_destroy) | 销毁对称密钥生成器。 该接口在同一对象上不具备并发安全性。当不再需要使用该对象时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，对象将被销毁，不能再使用。 |
+| [const char \*OH_CryptoSymKey_GetAlgoName(OH_CryptoSymKey \*keyCtx)](#oh_cryptosymkey_getalgoname) | 从对称密钥中获取对称密钥算法名称。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoSymKey对象上的调用串行化。 该接口只能在密钥创建之后、OH_CryptoSymKey_Destroy之前调用。 该接口可在对象有效期内调用 0 次或多次。 不同OH_CryptoSymKey对象可以并发使用。 |
+| [OH_Crypto_ErrCode OH_CryptoSymKey_GetKeyData(OH_CryptoSymKey \*keyCtx, Crypto_DataBlob \*out)](#oh_cryptosymkey_getkeydata) | 从对称密钥中获取对称密钥数据。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoSymKey对象上的调用串行化。 该接口只能在密钥创建之后、OH_CryptoSymKey_Destroy之前调用。 该接口可在对象有效期内调用 0 次或多次。 不同OH_CryptoSymKey对象可以并发使用。 |
+| [void OH_CryptoSymKey_Destroy(OH_CryptoSymKey \*keyCtx)](#oh_cryptosymkey_destroy) | 销毁对称密钥。 该接口在同一对象上不具备并发安全性。当不再需要使用该对象时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，对象将被销毁，不能再使用。 |
 
 ## 函数说明
 
@@ -83,7 +83,7 @@ OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Generate(OH_CryptoSymKeyGenerator *ct
 
 **描述：**
 
-随机生成对称密钥。
+随机生成对称密钥。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoSymKeyGenerator对象上的调用串行化。 该接口只能在OH_CryptoSymKeyGenerator_Create之后、OH_CryptoSymKeyGenerator_Destroy之前调用。 该接口可在生成器有效期内调用 0 次或多次。 不同OH_CryptoSymKeyGenerator对象可以并发使用。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Generate(OH_CryptoSymKeyGenerator *ctx, OH_CryptoSymKey **keyCtx)--><!--Device-OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Generate(OH_CryptoSymKeyGenerator *ctx, OH_CryptoSymKey **keyCtx)-End-->
 
@@ -114,7 +114,7 @@ OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Convert(OH_CryptoSymKeyGenerator *ctx
 
 **描述：**
 
-将对称密钥数据转换为对称密钥。
+将对称密钥数据转换为对称密钥。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoSymKeyGenerator对象上的调用串行化。 该接口只能在OH_CryptoSymKeyGenerator_Create之后、OH_CryptoSymKeyGenerator_Destroy之前调用。 该接口可在生成器有效期内调用 0 次或多次。 不同OH_CryptoSymKeyGenerator对象可以并发使用。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Convert(OH_CryptoSymKeyGenerator *ctx, const Crypto_DataBlob *keyData, OH_CryptoSymKey **keyCtx)--><!--Device-OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Convert(OH_CryptoSymKeyGenerator *ctx, const Crypto_DataBlob *keyData, OH_CryptoSymKey **keyCtx)-End-->
 
@@ -146,7 +146,7 @@ const char *OH_CryptoSymKeyGenerator_GetAlgoName(OH_CryptoSymKeyGenerator *ctx)
 
 **描述：**
 
-获取对称密钥生成器的算法名称。
+获取对称密钥生成器的算法名称。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoSymKeyGenerator对象上的调用串行化。 该接口只能在OH_CryptoSymKeyGenerator_Create之后、OH_CryptoSymKeyGenerator_Destroy之前调用。 该接口可在对象有效期内调用 0 次或多次。 不同OH_CryptoSymKeyGenerator对象可以并发使用。
 
 <!--Device-const char *OH_CryptoSymKeyGenerator_GetAlgoName(OH_CryptoSymKeyGenerator *ctx)--><!--Device-const char *OH_CryptoSymKeyGenerator_GetAlgoName(OH_CryptoSymKeyGenerator *ctx)-End-->
 
@@ -174,7 +174,7 @@ void OH_CryptoSymKeyGenerator_Destroy(OH_CryptoSymKeyGenerator *ctx)
 
 **描述：**
 
-销毁对称密钥生成器。
+销毁对称密钥生成器。 该接口在同一对象上不具备并发安全性。当不再需要使用该对象时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，对象将被销毁，不能再使用。
 
 <!--Device-void OH_CryptoSymKeyGenerator_Destroy(OH_CryptoSymKeyGenerator *ctx)--><!--Device-void OH_CryptoSymKeyGenerator_Destroy(OH_CryptoSymKeyGenerator *ctx)-End-->
 
@@ -196,7 +196,7 @@ const char *OH_CryptoSymKey_GetAlgoName(OH_CryptoSymKey *keyCtx)
 
 **描述：**
 
-从对称密钥中获取对称密钥算法名称。
+从对称密钥中获取对称密钥算法名称。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoSymKey对象上的调用串行化。 该接口只能在密钥创建之后、OH_CryptoSymKey_Destroy之前调用。 该接口可在对象有效期内调用 0 次或多次。 不同OH_CryptoSymKey对象可以并发使用。
 
 <!--Device-const char *OH_CryptoSymKey_GetAlgoName(OH_CryptoSymKey *keyCtx)--><!--Device-const char *OH_CryptoSymKey_GetAlgoName(OH_CryptoSymKey *keyCtx)-End-->
 
@@ -224,7 +224,7 @@ OH_Crypto_ErrCode OH_CryptoSymKey_GetKeyData(OH_CryptoSymKey *keyCtx, Crypto_Dat
 
 **描述：**
 
-从对称密钥中获取对称密钥数据。
+从对称密钥中获取对称密钥数据。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoSymKey对象上的调用串行化。 该接口只能在密钥创建之后、OH_CryptoSymKey_Destroy之前调用。 该接口可在对象有效期内调用 0 次或多次。 不同OH_CryptoSymKey对象可以并发使用。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSymKey_GetKeyData(OH_CryptoSymKey *keyCtx, Crypto_DataBlob *out)--><!--Device-OH_Crypto_ErrCode OH_CryptoSymKey_GetKeyData(OH_CryptoSymKey *keyCtx, Crypto_DataBlob *out)-End-->
 
@@ -255,7 +255,7 @@ void OH_CryptoSymKey_Destroy(OH_CryptoSymKey *keyCtx)
 
 **描述：**
 
-销毁对称密钥。
+销毁对称密钥。 该接口在同一对象上不具备并发安全性。当不再需要使用该对象时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，对象将被销毁，不能再使用。
 
 <!--Device-void OH_CryptoSymKey_Destroy(OH_CryptoSymKey *keyCtx)--><!--Device-void OH_CryptoSymKey_Destroy(OH_CryptoSymKey *keyCtx)-End-->
 

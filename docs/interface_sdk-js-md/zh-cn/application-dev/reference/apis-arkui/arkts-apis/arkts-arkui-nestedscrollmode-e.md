@@ -15,7 +15,7 @@ declare enum NestedScrollMode
 ## PARALLEL
 
 ```TypeScript
-PARALLEL
+PARALLEL = 3
 ```
 
 自身和父组件同时滚动，自身和父组件都到达边缘以后，如果自身有边缘效果，则自身触发边缘效果，否则父组件触发边缘效果。
@@ -26,14 +26,14 @@ PARALLEL
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 
-<!--Device-NestedScrollMode-PARALLEL--><!--Device-NestedScrollMode-PARALLEL-End-->
+<!--Device-NestedScrollMode-PARALLEL = 3--><!--Device-NestedScrollMode-PARALLEL = 3-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
 ## PARENT_FIRST
 
 ```TypeScript
-PARENT_FIRST
+PARENT_FIRST = 2
 ```
 
 父组件先滚动，父组件滚动到边缘以后自身滚动。自身滚动到边缘后，如果有边缘效果，会触发自身的边缘效果，否则触发父组件的边缘效果。
@@ -44,14 +44,14 @@ PARENT_FIRST
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 
-<!--Device-NestedScrollMode-PARENT_FIRST--><!--Device-NestedScrollMode-PARENT_FIRST-End-->
+<!--Device-NestedScrollMode-PARENT_FIRST = 2--><!--Device-NestedScrollMode-PARENT_FIRST = 2-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
 ## SELF_FIRST
 
 ```TypeScript
-SELF_FIRST
+SELF_FIRST = 1
 ```
 
 自身先滚动，自身滚动到边缘以后父组件滚动。父组件滚动到边缘以后，如果父组件有边缘效果，则父组件触发边缘效果，否则子组件触发边缘效果。
@@ -62,14 +62,14 @@ SELF_FIRST
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 
-<!--Device-NestedScrollMode-SELF_FIRST--><!--Device-NestedScrollMode-SELF_FIRST-End-->
+<!--Device-NestedScrollMode-SELF_FIRST = 1--><!--Device-NestedScrollMode-SELF_FIRST = 1-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
 ## SELF_ONLY
 
 ```TypeScript
-SELF_ONLY
+SELF_ONLY = 0
 ```
 
 只自身滚动，不与父组件联动。
@@ -80,6 +80,6 @@ SELF_ONLY
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 
-<!--Device-NestedScrollMode-SELF_ONLY--><!--Device-NestedScrollMode-SELF_ONLY-End-->
+<!--Device-NestedScrollMode-SELF_ONLY = 0--><!--Device-NestedScrollMode-SELF_ONLY = 0-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full

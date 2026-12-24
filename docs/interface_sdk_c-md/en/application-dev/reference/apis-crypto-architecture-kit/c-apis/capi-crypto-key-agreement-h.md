@@ -27,8 +27,8 @@ Defines key agreement APIs.
 | Name | Description |
 | -- | -- |
 | [OH_Crypto_ErrCode OH_CryptoKeyAgreement_Create(const char \*algoName, OH_CryptoKeyAgreement \*\*ctx)](#oh_cryptokeyagreement_create) | Creates a key agreement context based on the given algorithm name. |
-| [OH_Crypto_ErrCode OH_CryptoKeyAgreement_GenerateSecret(OH_CryptoKeyAgreement \*ctx, OH_CryptoPrivKey \*privkey, OH_CryptoPubKey \*pubkey, Crypto_DataBlob \*secret)](#oh_cryptokeyagreement_generatesecret) | Generates a shared secret value. |
-| [void OH_CryptoKeyAgreement_Destroy(OH_CryptoKeyAgreement \*ctx)](#oh_cryptokeyagreement_destroy) | Destroys the key agreement context. |
+| [OH_Crypto_ErrCode OH_CryptoKeyAgreement_GenerateSecret(OH_CryptoKeyAgreement \*ctx, OH_CryptoPrivKey \*privkey, OH_CryptoPubKey \*pubkey, Crypto_DataBlob \*secret)](#oh_cryptokeyagreement_generatesecret) | Generates a shared secret value. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoKeyAgreement context. Call order: first call OH_CryptoKeyAgreement_Create to create a key agreement context, then call OH_CryptoKeyAgreement_GenerateSecret to generate a shared secret (0 or more times), and finally call OH_CryptoKeyAgreement_Destroy to destroy the key agreement context (once). Different OH_CryptoKeyAgreement contexts may be used concurrently, provided they do not share key objects. |
+| [void OH_CryptoKeyAgreement_Destroy(OH_CryptoKeyAgreement \*ctx)](#oh_cryptokeyagreement_destroy) | Destroys the key agreement context. This API is not concurrency-safe for the same context. Call this API to release the context when it is no longer needed. This API can be called only once. After this call, the context is destroyed and must not be used again. |
 
 ## Function description
 
@@ -76,7 +76,7 @@ OH_Crypto_ErrCode OH_CryptoKeyAgreement_GenerateSecret(OH_CryptoKeyAgreement *ct
 
 **Description**
 
-Generates a shared secret value.
+Generates a shared secret value. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoKeyAgreement context. Call order: first call OH_CryptoKeyAgreement_Create to create a key agreement context, then call OH_CryptoKeyAgreement_GenerateSecret to generate a shared secret (0 or more times), and finally call OH_CryptoKeyAgreement_Destroy to destroy the key agreement context (once). Different OH_CryptoKeyAgreement contexts may be used concurrently, provided they do not share key objects.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoKeyAgreement_GenerateSecret(OH_CryptoKeyAgreement *ctx, OH_CryptoPrivKey *privkey, OH_CryptoPubKey *pubkey, Crypto_DataBlob *secret)--><!--Device-OH_Crypto_ErrCode OH_CryptoKeyAgreement_GenerateSecret(OH_CryptoKeyAgreement *ctx, OH_CryptoPrivKey *privkey, OH_CryptoPubKey *pubkey, Crypto_DataBlob *secret)-End-->
 
@@ -109,7 +109,7 @@ void OH_CryptoKeyAgreement_Destroy(OH_CryptoKeyAgreement *ctx)
 
 **Description**
 
-Destroys the key agreement context.
+Destroys the key agreement context. This API is not concurrency-safe for the same context. Call this API to release the context when it is no longer needed. This API can be called only once. After this call, the context is destroyed and must not be used again.
 
 <!--Device-void OH_CryptoKeyAgreement_Destroy(OH_CryptoKeyAgreement *ctx)--><!--Device-void OH_CryptoKeyAgreement_Destroy(OH_CryptoKeyAgreement *ctx)-End-->
 

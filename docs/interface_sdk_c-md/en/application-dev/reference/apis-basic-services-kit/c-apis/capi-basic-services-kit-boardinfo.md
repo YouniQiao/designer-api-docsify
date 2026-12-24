@@ -2,7 +2,7 @@
 
 ## Overview
 
-Provides APIs for query hardware device information.
+Provides APIs for querying hardware device information.
 
 **System capability**: SystemCapability.Startup.BoardInfo
 
@@ -12,4 +12,4 @@ Provides APIs for query hardware device information.
 
 | Name | Description |
 | -- | -- |
-| [boardinfo.h](capi-boardinfo-h.md) | Declares the APIs for query hardware device information. |
+| [boardinfo.h](capi-boardinfo-h.md) | Declares APIs for querying hardware device information. |

@@ -29,7 +29,7 @@ import { hiAppEvent } from '@kit.PerformanceAnalysisKit';
 | Name | Description |
 | --- | --- |
 | [domain](arkts-performanceanalysis-hiappevent-domain-n.md) | Provides domain name constants. |
-| [event](arkts-performanceanalysis-hiappevent-event-n.md) | Provides event name constants, including system event name constants and application event name constants. <br>The application event name constants are optional custom event names reserved when you call Write for application event logging. |
+| [event](arkts-performanceanalysis-hiappevent-event-n.md) | Provides event name constants, including system event name constants and application event name constants. <br>The application event name constants are optional custom event names reserved when you call write() for application event logging. |
 | [param](arkts-performanceanalysis-hiappevent-param-n.md) | Provides parameter name constants. |
 
 ### Functions
@@ -42,8 +42,8 @@ import { hiAppEvent } from '@kit.PerformanceAnalysisKit';
 | [clearData](arkts-performanceanalysis-hiappevent-cleardata-f.md#cleardata-1) | Clears local logging data of the application. |
 | [configEventPolicy](arkts-performanceanalysis-hiappevent-configeventpolicy-f.md#configeventpolicy-1) | Sets a system event configuration policy. This API uses a promise to return the result. |
 | [configure](arkts-performanceanalysis-hiappevent-configure-f.md#configure-1) | Configures the application event logging function, such as setting the logging switch and directory storage quota. |
-| [getUserId](arkts-performanceanalysis-hiappevent-getuserid-f.md#getuserid-1) | Obtains the value set through **setUserId**. |
-| [getUserProperty](arkts-performanceanalysis-hiappevent-getuserproperty-f.md#getuserproperty-1) | Obtains the value set through **setUserProperty**. |
+| [getUserId](arkts-performanceanalysis-hiappevent-getuserid-f.md#getuserid-1) | Obtains the value set through **setUserId()**. |
+| [getUserProperty](arkts-performanceanalysis-hiappevent-getuserproperty-f.md#getuserproperty-1) | Obtains the value set through **setUserProperty()**. |
 | [isExternalLogManagerRegistered](arkts-performanceanalysis-hiappevent-isexternallogmanagerregistered-f.md#isexternallogmanagerregistered-1) | Query if external log manager is already registered |
 | [registerExternalLogManager](arkts-performanceanalysis-hiappevent-registerexternallogmanager-f.md#registerexternallogmanager-1) | Register external log manager |
 | [removeProcessor](arkts-performanceanalysis-hiappevent-removeprocessor-f.md#removeprocessor-1) | Removes the data processor of a reported event. |

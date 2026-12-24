@@ -529,6 +529,22 @@ Network packet filtering.
 
 **System capability:** SystemCapability.Customization.EnterpriseDeviceManager
 
+## PAD_MODE
+
+```TypeScript
+PAD_MODE = 64
+```
+
+Pad mode.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-FeatureForDevice-PAD_MODE = 64--><!--Device-FeatureForDevice-PAD_MODE = 64-End-->
+
+**System capability:** SystemCapability.Customization.EnterpriseDeviceManager
+
 ## PARENT_CONTROL
 
 ```TypeScript

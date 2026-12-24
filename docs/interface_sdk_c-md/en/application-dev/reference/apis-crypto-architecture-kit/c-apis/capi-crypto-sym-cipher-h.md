@@ -34,14 +34,14 @@ Defines APIs for symmetric encryption and decryption.
 | Name | Description |
 | -- | -- |
 | [OH_Crypto_ErrCode OH_CryptoSymCipherParams_Create(OH_CryptoSymCipherParams \*\*params)](#oh_cryptosymcipherparams_create) | Creates symmetric cipher parameters. |
-| [OH_Crypto_ErrCode OH_CryptoSymCipherParams_SetParam(OH_CryptoSymCipherParams \*params, CryptoSymCipher_ParamsType paramsType, Crypto_DataBlob \*value)](#oh_cryptosymcipherparams_setparam) | Sets cipher parameters. |
-| [void OH_CryptoSymCipherParams_Destroy(OH_CryptoSymCipherParams \*params)](#oh_cryptosymcipherparams_destroy) | Destroys cipher parameters. |
+| [OH_Crypto_ErrCode OH_CryptoSymCipherParams_SetParam(OH_CryptoSymCipherParams \*params, CryptoSymCipher_ParamsType paramsType, Crypto_DataBlob \*value)](#oh_cryptosymcipherparams_setparam) | Sets cipher parameters. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoSymCipherParams object. This API can only be called after OH_CryptoSymCipherParams_Create and before OH_CryptoSymCipherParams_Destroy. This API can be called 0 or more times while the params object is valid. Different OH_CryptoSymCipherParams objects may be used concurrently. |
+| [void OH_CryptoSymCipherParams_Destroy(OH_CryptoSymCipherParams \*params)](#oh_cryptosymcipherparams_destroy) | Destroys cipher parameters. This API is not concurrency-safe for the same object. Call this API to release the object when it is no longer needed. This API can be called only once. After this call, the object is destroyed and must not be used again. |
 | [OH_Crypto_ErrCode OH_CryptoSymCipher_Create(const char \*algoName, OH_CryptoSymCipher \*\*ctx)](#oh_cryptosymcipher_create) | Creates a symmetric key cipher context based on the given algorithm name. |
-| [OH_Crypto_ErrCode OH_CryptoSymCipher_Init(OH_CryptoSymCipher \*ctx, Crypto_CipherMode mod, OH_CryptoSymKey \*key, OH_CryptoSymCipherParams \*params)](#oh_cryptosymcipher_init) | Initializes the encryption or decryption operation using the given cipher mode, key, and parameters. |
-| [OH_Crypto_ErrCode OH_CryptoSymCipher_Update(OH_CryptoSymCipher \*ctx, Crypto_DataBlob \*in, Crypto_DataBlob \*out)](#oh_cryptosymcipher_update) | Updates the encryption or decryption data and outputs the encrypted or decrypted data. |
-| [OH_Crypto_ErrCode OH_CryptoSymCipher_Final(OH_CryptoSymCipher \*ctx, Crypto_DataBlob \*in, Crypto_DataBlob \*out)](#oh_cryptosymcipher_final) | Finalizes the cipher operation and outputs the final result. |
-| [const char \*OH_CryptoSymCipher_GetAlgoName(OH_CryptoSymCipher \*ctx)](#oh_cryptosymcipher_getalgoname) | Obtains the symmetric cipher algorithm name. |
-| [void OH_CryptoSymCipher_Destroy(OH_CryptoSymCipher \*ctx)](#oh_cryptosymcipher_destroy) | Destroys the symmetric cipher context. |
+| [OH_Crypto_ErrCode OH_CryptoSymCipher_Init(OH_CryptoSymCipher \*ctx, Crypto_CipherMode mod, OH_CryptoSymKey \*key, OH_CryptoSymCipherParams \*params)](#oh_cryptosymcipher_init) | Initializes the encryption or decryption operation using the given cipher mode, key, and parameters. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoSymCipher context. Call order: first call OH_CryptoSymCipher_Create to create a symmetric cipher context. Then perform the following sequence: call OH_CryptoSymCipher_Init to initialize the cipher operation (once), call OH_CryptoSymCipher_Update to update cipher data (0 or more times), and call OH_CryptoSymCipher_Final to finalize the cipher operation (once). This sequence can be repeated after OH_CryptoSymCipher_Final to start a new operation. Finally, call OH_CryptoSymCipher_Destroy to destroy the symmetric cipher context (once). Different OH_CryptoSymCipher contexts may be used concurrently, provided they do not share key or params objects. |
+| [OH_Crypto_ErrCode OH_CryptoSymCipher_Update(OH_CryptoSymCipher \*ctx, Crypto_DataBlob \*in, Crypto_DataBlob \*out)](#oh_cryptosymcipher_update) | Updates the encryption or decryption data and outputs the encrypted or decrypted data. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoSymCipher context. Call order: first call OH_CryptoSymCipher_Create to create a symmetric cipher context. Then perform the following sequence: call OH_CryptoSymCipher_Init to initialize the cipher operation (once), call OH_CryptoSymCipher_Update to update cipher data (0 or more times), and call OH_CryptoSymCipher_Final to finalize the cipher operation (once). This sequence can be repeated after OH_CryptoSymCipher_Final to start a new operation. Finally, call OH_CryptoSymCipher_Destroy to destroy the symmetric cipher context (once). Different OH_CryptoSymCipher contexts may be used concurrently, provided they do not share key or params objects. |
+| [OH_Crypto_ErrCode OH_CryptoSymCipher_Final(OH_CryptoSymCipher \*ctx, Crypto_DataBlob \*in, Crypto_DataBlob \*out)](#oh_cryptosymcipher_final) | Finalizes the cipher operation and outputs the final result. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoSymCipher context. Call order: first call OH_CryptoSymCipher_Create to create a symmetric cipher context. Then perform the following sequence: call OH_CryptoSymCipher_Init to initialize the cipher operation (once), call OH_CryptoSymCipher_Update to update cipher data (0 or more times), and call OH_CryptoSymCipher_Final to finalize the cipher operation (once). This sequence can be repeated after OH_CryptoSymCipher_Final to start a new operation. Finally, call OH_CryptoSymCipher_Destroy to destroy the symmetric cipher context (once). Different OH_CryptoSymCipher contexts may be used concurrently, provided they do not share key or params objects. |
+| [const char \*OH_CryptoSymCipher_GetAlgoName(OH_CryptoSymCipher \*ctx)](#oh_cryptosymcipher_getalgoname) | Obtains the symmetric cipher algorithm name. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoSymCipher context. This API can only be called after OH_CryptoSymCipher_Create and before OH_CryptoSymCipher_Destroy. This API can be called 0 or more times while the context is valid. Different OH_CryptoSymCipher contexts may be used concurrently. |
+| [void OH_CryptoSymCipher_Destroy(OH_CryptoSymCipher \*ctx)](#oh_cryptosymcipher_destroy) | Destroys the symmetric cipher context. This API is not concurrency-safe for the same context. Call this API to release the context when it is no longer needed. This API can be called only once. After this call, the context is destroyed and must not be used again. |
 
 ## Enum type description
 
@@ -113,7 +113,7 @@ OH_Crypto_ErrCode OH_CryptoSymCipherParams_SetParam(OH_CryptoSymCipherParams *pa
 
 **Description**
 
-Sets cipher parameters.
+Sets cipher parameters. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoSymCipherParams object. This API can only be called after OH_CryptoSymCipherParams_Create and before OH_CryptoSymCipherParams_Destroy. This API can be called 0 or more times while the params object is valid. Different OH_CryptoSymCipherParams objects may be used concurrently.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSymCipherParams_SetParam(OH_CryptoSymCipherParams *params, CryptoSymCipher_ParamsType paramsType, Crypto_DataBlob *value)--><!--Device-OH_Crypto_ErrCode OH_CryptoSymCipherParams_SetParam(OH_CryptoSymCipherParams *params, CryptoSymCipher_ParamsType paramsType, Crypto_DataBlob *value)-End-->
 
@@ -143,7 +143,7 @@ void OH_CryptoSymCipherParams_Destroy(OH_CryptoSymCipherParams *params)
 
 **Description**
 
-Destroys cipher parameters.
+Destroys cipher parameters. This API is not concurrency-safe for the same object. Call this API to release the object when it is no longer needed. This API can be called only once. After this call, the object is destroyed and must not be used again.
 
 <!--Device-void OH_CryptoSymCipherParams_Destroy(OH_CryptoSymCipherParams *params)--><!--Device-void OH_CryptoSymCipherParams_Destroy(OH_CryptoSymCipherParams *params)-End-->
 
@@ -179,7 +179,7 @@ Creates a symmetric key cipher context based on the given algorithm name.
 
 | Parameter | Description |
 | -- | -- |
-| const char \*algoName | [in] Symmetric cipher algorithm name. Cannot be NULL. Format: "Algorithm\|Mode\|Padding", separated by "\|". Algorithms: AES128, AES192, AES256, AES128_WRAP, AES192_WRAP, AES256_WRAP, SM4_128, 3DES192, DES64, RC4, ChaCha20, RC2, Blowfish, CAST. Modes: ECB, CBC, CTR, OFB, CFB, CFB128, GCM, CCM, XTS. Poly1305 is not a standalone mode; it is only supported as "ChaCha20\|Poly1305". Padding: NoPadding, PKCS5, PKCS7. Supported combinations: - AES series since API version 12: AES128, AES192, AES256 algorithms, ECB, CBC, CTR, OFB, CFB, GCM, CCM modes, NoPadding or PKCS7. Examples: "AES128\|GCM", "AES256\|CBC\|PKCS7". - 3DES series since API version 12: 3DES192 algorithm, ECB, CBC, OFB, CFB modes, NoPadding, PKCS5, or PKCS7. Example: "3DES192\|CBC\|PKCS5". - SM4 series since API version 12: SM4_128 algorithm, ECB, CBC, CTR, OFB, CFB, CFB128, GCM modes, NoPadding or PKCS7. Examples: "SM4_128\|CBC\|PKCS7", "SM4_128\|GCM\|NoPadding". - DES series since API version 20: DES64 algorithm, ECB, CBC, OFB, CFB modes, NoPadding, PKCS5, or PKCS7. Example: "DES64\|CBC\|PKCS5". - AES WRAP algorithms since API version 22: AES128_WRAP, AES192_WRAP, AES256_WRAP. Examples: "AES128_WRAP", "AES192_WRAP", "AES256_WRAP". - ChaCha20 since API version 22: "ChaCha20", "ChaCha20\|Poly1305". Examples: "ChaCha20\|Poly1305", "ChaCha20". - AES XTS mode since API version 26.0.0: "AES128\|XTS", "AES256\|XTS". AES192 is not supported. - RC2 since API version 26.0.0: ECB, CBC, OFB, CFB modes, NoPadding, PKCS5, or PKCS7. Example: "RC2\|CBC\|PKCS5". - RC4 since API version 26.0.0: "RC4". Example: "RC4". - Blowfish since API version 26.0.0: ECB, CBC, OFB, CFB modes, NoPadding, PKCS5, or PKCS7. Example: "Blowfish\|CBC\|PKCS5". - CAST since API version 26.0.0: ECB, CBC, OFB, CFB modes, NoPadding, PKCS5, or PKCS7. Example: "CAST\|CBC\|PKCS5". Padding notes: - ECB and CBC modes require padding: when plaintext length is not a multiple of the algorithm block size, PKCS5 or PKCS7 must be used; with NoPadding, input length must be a multiple of the block size (16 bytes for AES/SM4, 8 bytes for DES/3DES/RC2/Blowfish/CAST). - CTR, OFB, CFB, CFB128, GCM, CCM modes convert block ciphers to stream mode and do not need padding. Any specified padding is treated as NoPadding. - XTS mode does not involve padding and does not require a padding field. Any specified padding is treated as NoPadding. - ChaCha20 is a stream cipher algorithm and does not require a padding field. Any specified padding is treated as NoPadding. |
+| const char \*algoName | [in] Symmetric cipher algorithm name. Cannot be NULL. Format: "Algorithm\|Mode\|Padding", separated by "\|". Algorithms: AES128, AES192, AES256, AES128_WRAP, AES192_WRAP, AES256_WRAP, SM4_128, 3DES192, DES64, RC4, ChaCha20, RC2, Blowfish, CAST. Modes: ECB, CBC, CTR, OFB, CFB, CFB128, GCM, CCM, XTS. Poly1305 is not a standalone mode; it is only supported as "ChaCha20\|Poly1305". Padding: NoPadding, PKCS5, PKCS7. Supported combinations: - AES series since API version 12: AES128, AES192, AES256 algorithms, ECB, CBC, CTR, OFB, CFB, GCM, CCM modes, NoPadding or PKCS7. Examples: "AES128\|GCM", "AES256\|CBC\|PKCS7". - 3DES series since API version 12: 3DES192 algorithm, ECB, CBC, OFB, CFB modes, NoPadding, PKCS5, or PKCS7. Example: "3DES192\|CBC\|PKCS5". - SM4 series since API version 12: SM4_128 algorithm, ECB, CBC, CTR, OFB, CFB, CFB128, GCM modes, NoPadding or PKCS7. Examples: "SM4_128\|CBC\|PKCS7", "SM4_128\|GCM\|NoPadding". - DES series since API version 20: DES64 algorithm, ECB, CBC, OFB, CFB modes, NoPadding, PKCS5, or PKCS7. Example: "DES64\|CBC\|PKCS5". - AES WRAP algorithms since API version 22: AES128-WRAP, AES192-WRAP, AES256-WRAP. Examples: "AES128-WRAP", "AES192-WRAP", "AES256-WRAP". - ChaCha20 since API version 22: "ChaCha20", "ChaCha20\|Poly1305". Examples: "ChaCha20\|Poly1305", "ChaCha20". - AES XTS mode since API version 26.0.0: "AES128\|XTS", "AES256\|XTS". AES192 is not supported. - RC2 since API version 26.0.0: ECB, CBC, OFB, CFB modes, NoPadding, PKCS5, or PKCS7. Example: "RC2\|CBC\|PKCS5". - RC4 since API version 26.0.0: "RC4". Example: "RC4". - Blowfish since API version 26.0.0: ECB, CBC, OFB, CFB modes, NoPadding, PKCS5, or PKCS7. Example: "Blowfish\|CBC\|PKCS5". - CAST since API version 26.0.0: ECB, CBC, OFB, CFB modes, NoPadding, PKCS5, or PKCS7. Example: "CAST\|CBC\|PKCS5". Padding notes: - ECB and CBC modes require padding: when plaintext length is not a multiple of the algorithm block size, PKCS5 or PKCS7 must be used; with NoPadding, input length must be a multiple of the block size (16 bytes for AES/SM4, 8 bytes for DES/3DES/RC2/Blowfish/CAST). - CTR, OFB, CFB, CFB128, GCM, CCM modes convert block ciphers to stream mode and do not need padding. Any specified padding is treated as NoPadding. - XTS mode does not involve padding and does not require a padding field. Any specified padding is treated as NoPadding. - ChaCha20 is a stream cipher algorithm and does not require a padding field. Any specified padding is treated as NoPadding. |
 | [OH_CryptoSymCipher](capi-cryptosymcipherapi-oh-cryptosymcipher.md) \*\*ctx | [out] Pointer to the symmetric cipher context pointer. ctx cannot be NULL, *ctx must be NULL. |
 
 **Returns**:
@@ -201,7 +201,7 @@ OH_Crypto_ErrCode OH_CryptoSymCipher_Init(OH_CryptoSymCipher *ctx, Crypto_Cipher
 
 **Description**
 
-Initializes the encryption or decryption operation using the given cipher mode, key, and parameters.
+Initializes the encryption or decryption operation using the given cipher mode, key, and parameters. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoSymCipher context. Call order: first call OH_CryptoSymCipher_Create to create a symmetric cipher context. Then perform the following sequence: call OH_CryptoSymCipher_Init to initialize the cipher operation (once), call OH_CryptoSymCipher_Update to update cipher data (0 or more times), and call OH_CryptoSymCipher_Final to finalize the cipher operation (once). This sequence can be repeated after OH_CryptoSymCipher_Final to start a new operation. Finally, call OH_CryptoSymCipher_Destroy to destroy the symmetric cipher context (once). Different OH_CryptoSymCipher contexts may be used concurrently, provided they do not share key or params objects.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSymCipher_Init(OH_CryptoSymCipher *ctx, Crypto_CipherMode mod, OH_CryptoSymKey *key, OH_CryptoSymCipherParams *params)--><!--Device-OH_Crypto_ErrCode OH_CryptoSymCipher_Init(OH_CryptoSymCipher *ctx, Crypto_CipherMode mod, OH_CryptoSymKey *key, OH_CryptoSymCipherParams *params)-End-->
 
@@ -216,7 +216,7 @@ Initializes the encryption or decryption operation using the given cipher mode, 
 | [OH_CryptoSymCipher](capi-cryptosymcipherapi-oh-cryptosymcipher.md) \*ctx | [in] Symmetric cipher context. Cannot be NULL. |
 | [Crypto_CipherMode](capi-crypto-common-h.md#crypto_ciphermode) mod | [in] Cipher mode, encryption or decryption. |
 | [OH_CryptoSymKey](capi-cryptosymkeyapi-oh-cryptosymkey.md) \*key | [in] Symmetric key. Cannot be NULL. |
-| [OH_CryptoSymCipherParams](capi-cryptosymcipherapi-oh-cryptosymcipherparams.md) \*params | [in] Algorithm parameters, e.g. IV. Must be NULL for ECB mode and RC4; may be NULL for AES WRAP algorithms (optional 8-byte IV); cannot be NULL for modes requiring an IV/nonce: CBC, CTR, OFB, CFB, CFB128, GCM, CCM, XTS, ChaCha20. |
+| [OH_CryptoSymCipherParams](capi-cryptosymcipherapi-oh-cryptosymcipherparams.md) \*params | [in] Algorithm parameters, e.g. IV. may be NULL for AES WRAP algorithms (optional 8-byte IV); cannot be NULL for modes requiring an IV/nonce: CBC, CTR, OFB, CFB, CFB128, GCM, CCM, XTS, ChaCha20. |
 
 **Returns**:
 
@@ -238,7 +238,7 @@ OH_Crypto_ErrCode OH_CryptoSymCipher_Update(OH_CryptoSymCipher *ctx, Crypto_Data
 
 **Description**
 
-Updates the encryption or decryption data and outputs the encrypted or decrypted data.
+Updates the encryption or decryption data and outputs the encrypted or decrypted data. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoSymCipher context. Call order: first call OH_CryptoSymCipher_Create to create a symmetric cipher context. Then perform the following sequence: call OH_CryptoSymCipher_Init to initialize the cipher operation (once), call OH_CryptoSymCipher_Update to update cipher data (0 or more times), and call OH_CryptoSymCipher_Final to finalize the cipher operation (once). This sequence can be repeated after OH_CryptoSymCipher_Final to start a new operation. Finally, call OH_CryptoSymCipher_Destroy to destroy the symmetric cipher context (once). Different OH_CryptoSymCipher contexts may be used concurrently, provided they do not share key or params objects.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSymCipher_Update(OH_CryptoSymCipher *ctx, Crypto_DataBlob *in, Crypto_DataBlob *out)--><!--Device-OH_Crypto_ErrCode OH_CryptoSymCipher_Update(OH_CryptoSymCipher *ctx, Crypto_DataBlob *in, Crypto_DataBlob *out)-End-->
 
@@ -275,7 +275,7 @@ OH_Crypto_ErrCode OH_CryptoSymCipher_Final(OH_CryptoSymCipher *ctx, Crypto_DataB
 
 **Description**
 
-Finalizes the cipher operation and outputs the final result.
+Finalizes the cipher operation and outputs the final result. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoSymCipher context. Call order: first call OH_CryptoSymCipher_Create to create a symmetric cipher context. Then perform the following sequence: call OH_CryptoSymCipher_Init to initialize the cipher operation (once), call OH_CryptoSymCipher_Update to update cipher data (0 or more times), and call OH_CryptoSymCipher_Final to finalize the cipher operation (once). This sequence can be repeated after OH_CryptoSymCipher_Final to start a new operation. Finally, call OH_CryptoSymCipher_Destroy to destroy the symmetric cipher context (once). Different OH_CryptoSymCipher contexts may be used concurrently, provided they do not share key or params objects.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSymCipher_Final(OH_CryptoSymCipher *ctx, Crypto_DataBlob *in, Crypto_DataBlob *out)--><!--Device-OH_Crypto_ErrCode OH_CryptoSymCipher_Final(OH_CryptoSymCipher *ctx, Crypto_DataBlob *in, Crypto_DataBlob *out)-End-->
 
@@ -307,7 +307,7 @@ const char *OH_CryptoSymCipher_GetAlgoName(OH_CryptoSymCipher *ctx)
 
 **Description**
 
-Obtains the symmetric cipher algorithm name.
+Obtains the symmetric cipher algorithm name. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoSymCipher context. This API can only be called after OH_CryptoSymCipher_Create and before OH_CryptoSymCipher_Destroy. This API can be called 0 or more times while the context is valid. Different OH_CryptoSymCipher contexts may be used concurrently.
 
 <!--Device-const char *OH_CryptoSymCipher_GetAlgoName(OH_CryptoSymCipher *ctx)--><!--Device-const char *OH_CryptoSymCipher_GetAlgoName(OH_CryptoSymCipher *ctx)-End-->
 
@@ -335,7 +335,7 @@ void OH_CryptoSymCipher_Destroy(OH_CryptoSymCipher *ctx)
 
 **Description**
 
-Destroys the symmetric cipher context.
+Destroys the symmetric cipher context. This API is not concurrency-safe for the same context. Call this API to release the context when it is no longer needed. This API can be called only once. After this call, the context is destroyed and must not be used again.
 
 <!--Device-void OH_CryptoSymCipher_Destroy(OH_CryptoSymCipher *ctx)--><!--Device-void OH_CryptoSymCipher_Destroy(OH_CryptoSymCipher *ctx)-End-->
 

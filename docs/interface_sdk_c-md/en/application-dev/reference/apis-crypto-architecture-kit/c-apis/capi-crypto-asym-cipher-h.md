@@ -34,14 +34,14 @@ Defines APIs for asymmetric encryption and decryption.
 | Name | Description |
 | -- | -- |
 | [OH_Crypto_ErrCode OH_CryptoAsymCipher_Create(const char \*algoName, OH_CryptoAsymCipher \*\*ctx)](#oh_cryptoasymcipher_create) | Creates an asymmetric cipher context based on the given algorithm name. |
-| [OH_Crypto_ErrCode OH_CryptoAsymCipher_Init(OH_CryptoAsymCipher \*ctx, Crypto_CipherMode mode, OH_CryptoKeyPair \*key)](#oh_cryptoasymcipher_init) | Initializes the asymmetric cipher context using the given cipher mode and key. |
-| [OH_Crypto_ErrCode OH_CryptoAsymCipher_Final(OH_CryptoAsymCipher \*ctx, const Crypto_DataBlob \*in, Crypto_DataBlob \*out)](#oh_cryptoasymcipher_final) | Finalizes the cipher operation. |
-| [void OH_CryptoAsymCipher_Destroy(OH_CryptoAsymCipher \*ctx)](#oh_cryptoasymcipher_destroy) | Destroys the asymmetric cipher context. |
+| [OH_Crypto_ErrCode OH_CryptoAsymCipher_Init(OH_CryptoAsymCipher \*ctx, Crypto_CipherMode mode, OH_CryptoKeyPair \*key)](#oh_cryptoasymcipher_init) | Initializes the asymmetric cipher context using the given cipher mode and key. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoAsymCipher context. Call order: first call OH_CryptoAsymCipher_Create to create a context (once), then call OH_CryptoAsymCipher_Init to initialize the context (once), then call OH_CryptoAsymCipher_Final to perform encryption or decryption (1 or more times), and finally call OH_CryptoAsymCipher_Destroy to destroy the context (once). Different OH_CryptoAsymCipher contexts may be used concurrently, provided they do not share key pair objects. |
+| [OH_Crypto_ErrCode OH_CryptoAsymCipher_Final(OH_CryptoAsymCipher \*ctx, const Crypto_DataBlob \*in, Crypto_DataBlob \*out)](#oh_cryptoasymcipher_final) | Finalizes the cipher operation. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoAsymCipher context. Call order: first call OH_CryptoAsymCipher_Create to create a context (once), then call OH_CryptoAsymCipher_Init to initialize the context (once), then call OH_CryptoAsymCipher_Final to perform encryption or decryption (1 or more times), and finally call OH_CryptoAsymCipher_Destroy to destroy the context (once). Different OH_CryptoAsymCipher contexts may be used concurrently, provided they do not share key pair objects. |
+| [void OH_CryptoAsymCipher_Destroy(OH_CryptoAsymCipher \*ctx)](#oh_cryptoasymcipher_destroy) | Destroys the asymmetric cipher context. This API is not concurrency-safe for the same context. Call this API to release the context when it is no longer needed. This API can be called only once. After this call, the context is destroyed and must not be used again. |
 | [OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_Create(Crypto_DataBlob \*sm2Ciphertext, OH_CryptoSm2CiphertextSpec \*\*spec)](#oh_cryptosm2ciphertextspec_create) | Creates SM2 ciphertext specifications. |
-| [OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_GetItem(OH_CryptoSm2CiphertextSpec \*spec, CryptoSm2CiphertextSpec_item item, Crypto_DataBlob \*out)](#oh_cryptosm2ciphertextspec_getitem) | Obtains a specified item in SM2 ciphertext specifications. |
-| [OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_SetItem(OH_CryptoSm2CiphertextSpec \*spec, CryptoSm2CiphertextSpec_item item, Crypto_DataBlob \*in)](#oh_cryptosm2ciphertextspec_setitem) | Sets a specified item in the SM2 ciphertext specifications. |
-| [OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_Encode(OH_CryptoSm2CiphertextSpec \*spec, Crypto_DataBlob \*out)](#oh_cryptosm2ciphertextspec_encode) | Encodes the SM2 ciphertext specifications into DER-format ciphertext. |
-| [void OH_CryptoSm2CiphertextSpec_Destroy(OH_CryptoSm2CiphertextSpec \*spec)](#oh_cryptosm2ciphertextspec_destroy) | Destroys SM2 ciphertext specifications. |
+| [OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_GetItem(OH_CryptoSm2CiphertextSpec \*spec, CryptoSm2CiphertextSpec_item item, Crypto_DataBlob \*out)](#oh_cryptosm2ciphertextspec_getitem) | Obtains a specified item in SM2 ciphertext specifications. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoSm2CiphertextSpec object. This API can only be called after OH_CryptoSm2CiphertextSpec_Create and before OH_CryptoSm2CiphertextSpec_Destroy. This API can be called 0 or more times while the object is valid. Different OH_CryptoSm2CiphertextSpec objects may be used concurrently. |
+| [OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_SetItem(OH_CryptoSm2CiphertextSpec \*spec, CryptoSm2CiphertextSpec_item item, Crypto_DataBlob \*in)](#oh_cryptosm2ciphertextspec_setitem) | Sets a specified item in the SM2 ciphertext specifications. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoSm2CiphertextSpec object. This API can only be called after OH_CryptoSm2CiphertextSpec_Create and before OH_CryptoSm2CiphertextSpec_Destroy. This API can be called 0 or more times while the object is valid. Different OH_CryptoSm2CiphertextSpec objects may be used concurrently. |
+| [OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_Encode(OH_CryptoSm2CiphertextSpec \*spec, Crypto_DataBlob \*out)](#oh_cryptosm2ciphertextspec_encode) | Encodes the SM2 ciphertext specifications into DER-format ciphertext. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoSm2CiphertextSpec object. This API can only be called after OH_CryptoSm2CiphertextSpec_Create and before OH_CryptoSm2CiphertextSpec_Destroy. This API can be called 0 or more times while the object is valid. Different OH_CryptoSm2CiphertextSpec objects may be used concurrently. |
+| [void OH_CryptoSm2CiphertextSpec_Destroy(OH_CryptoSm2CiphertextSpec \*spec)](#oh_cryptosm2ciphertextspec_destroy) | Destroys SM2 ciphertext specifications. This API is not concurrency-safe for the same object. Call this API to release the object when it is no longer needed. This API can be called only once. After this call, the object is destroyed and must not be used again. |
 
 ## Enum type description
 
@@ -115,7 +115,7 @@ OH_Crypto_ErrCode OH_CryptoAsymCipher_Init(OH_CryptoAsymCipher *ctx, Crypto_Ciph
 
 **Description**
 
-Initializes the asymmetric cipher context using the given cipher mode and key.
+Initializes the asymmetric cipher context using the given cipher mode and key. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoAsymCipher context. Call order: first call OH_CryptoAsymCipher_Create to create a context (once), then call OH_CryptoAsymCipher_Init to initialize the context (once), then call OH_CryptoAsymCipher_Final to perform encryption or decryption (1 or more times), and finally call OH_CryptoAsymCipher_Destroy to destroy the context (once). Different OH_CryptoAsymCipher contexts may be used concurrently, provided they do not share key pair objects.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoAsymCipher_Init(OH_CryptoAsymCipher *ctx, Crypto_CipherMode mode, OH_CryptoKeyPair *key)--><!--Device-OH_Crypto_ErrCode OH_CryptoAsymCipher_Init(OH_CryptoAsymCipher *ctx, Crypto_CipherMode mode, OH_CryptoKeyPair *key)-End-->
 
@@ -129,7 +129,7 @@ Initializes the asymmetric cipher context using the given cipher mode and key.
 | -- | -- |
 | [OH_CryptoAsymCipher](capi-cryptoasymcipherapi-oh-cryptoasymcipher.md) \*ctx | [in] Asymmetric cipher context. Cannot be NULL. |
 | [Crypto_CipherMode](capi-crypto-common-h.md#crypto_ciphermode) mode | [in] Cipher mode, encryption or decryption. |
-| [OH_CryptoKeyPair](capi-cryptoasymkeyapi-oh-cryptokeypair.md) \*key | [in] Asymmetric key. Cannot be NULL. |
+| [OH_CryptoKeyPair](capi-cryptoasymkeyapi-oh-cryptokeypair.md) \*key | [in] Asymmetric key pair. Cannot be NULL. |
 
 **Returns**:
 
@@ -150,7 +150,7 @@ OH_Crypto_ErrCode OH_CryptoAsymCipher_Final(OH_CryptoAsymCipher *ctx, const Cryp
 
 **Description**
 
-Finalizes the cipher operation.
+Finalizes the cipher operation. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoAsymCipher context. Call order: first call OH_CryptoAsymCipher_Create to create a context (once), then call OH_CryptoAsymCipher_Init to initialize the context (once), then call OH_CryptoAsymCipher_Final to perform encryption or decryption (1 or more times), and finally call OH_CryptoAsymCipher_Destroy to destroy the context (once). Different OH_CryptoAsymCipher contexts may be used concurrently, provided they do not share key pair objects.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoAsymCipher_Final(OH_CryptoAsymCipher *ctx, const Crypto_DataBlob *in, Crypto_DataBlob *out)--><!--Device-OH_Crypto_ErrCode OH_CryptoAsymCipher_Final(OH_CryptoAsymCipher *ctx, const Crypto_DataBlob *in, Crypto_DataBlob *out)-End-->
 
@@ -182,7 +182,7 @@ void OH_CryptoAsymCipher_Destroy(OH_CryptoAsymCipher *ctx)
 
 **Description**
 
-Destroys the asymmetric cipher context.
+Destroys the asymmetric cipher context. This API is not concurrency-safe for the same context. Call this API to release the context when it is no longer needed. This API can be called only once. After this call, the context is destroyed and must not be used again.
 
 <!--Device-void OH_CryptoAsymCipher_Destroy(OH_CryptoAsymCipher *ctx)--><!--Device-void OH_CryptoAsymCipher_Destroy(OH_CryptoAsymCipher *ctx)-End-->
 
@@ -241,7 +241,7 @@ OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_GetItem(OH_CryptoSm2CiphertextSpec 
 
 **Description**
 
-Obtains a specified item in SM2 ciphertext specifications.
+Obtains a specified item in SM2 ciphertext specifications. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoSm2CiphertextSpec object. This API can only be called after OH_CryptoSm2CiphertextSpec_Create and before OH_CryptoSm2CiphertextSpec_Destroy. This API can be called 0 or more times while the object is valid. Different OH_CryptoSm2CiphertextSpec objects may be used concurrently.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_GetItem(OH_CryptoSm2CiphertextSpec *spec, CryptoSm2CiphertextSpec_item item, Crypto_DataBlob *out)--><!--Device-OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_GetItem(OH_CryptoSm2CiphertextSpec *spec, CryptoSm2CiphertextSpec_item item, Crypto_DataBlob *out)-End-->
 
@@ -273,7 +273,7 @@ OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_SetItem(OH_CryptoSm2CiphertextSpec 
 
 **Description**
 
-Sets a specified item in the SM2 ciphertext specifications.
+Sets a specified item in the SM2 ciphertext specifications. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoSm2CiphertextSpec object. This API can only be called after OH_CryptoSm2CiphertextSpec_Create and before OH_CryptoSm2CiphertextSpec_Destroy. This API can be called 0 or more times while the object is valid. Different OH_CryptoSm2CiphertextSpec objects may be used concurrently.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_SetItem(OH_CryptoSm2CiphertextSpec *spec, CryptoSm2CiphertextSpec_item item, Crypto_DataBlob *in)--><!--Device-OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_SetItem(OH_CryptoSm2CiphertextSpec *spec, CryptoSm2CiphertextSpec_item item, Crypto_DataBlob *in)-End-->
 
@@ -308,7 +308,7 @@ OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_Encode(OH_CryptoSm2CiphertextSpec *
 
 **Description**
 
-Encodes the SM2 ciphertext specifications into DER-format ciphertext.
+Encodes the SM2 ciphertext specifications into DER-format ciphertext. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoSm2CiphertextSpec object. This API can only be called after OH_CryptoSm2CiphertextSpec_Create and before OH_CryptoSm2CiphertextSpec_Destroy. This API can be called 0 or more times while the object is valid. Different OH_CryptoSm2CiphertextSpec objects may be used concurrently.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_Encode(OH_CryptoSm2CiphertextSpec *spec, Crypto_DataBlob *out)--><!--Device-OH_Crypto_ErrCode OH_CryptoSm2CiphertextSpec_Encode(OH_CryptoSm2CiphertextSpec *spec, Crypto_DataBlob *out)-End-->
 
@@ -339,7 +339,7 @@ void OH_CryptoSm2CiphertextSpec_Destroy(OH_CryptoSm2CiphertextSpec *spec)
 
 **Description**
 
-Destroys SM2 ciphertext specifications.
+Destroys SM2 ciphertext specifications. This API is not concurrency-safe for the same object. Call this API to release the object when it is no longer needed. This API can be called only once. After this call, the object is destroyed and must not be used again.
 
 <!--Device-void OH_CryptoSm2CiphertextSpec_Destroy(OH_CryptoSm2CiphertextSpec *spec)--><!--Device-void OH_CryptoSm2CiphertextSpec_Destroy(OH_CryptoSm2CiphertextSpec *spec)-End-->
 

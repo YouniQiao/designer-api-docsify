@@ -4,13 +4,11 @@
 declare struct SegmentButton
 ```
 
-创建页签类分段按钮或胶囊类分段按钮。
-
 > **说明：** 
 > 
 > - 分段按钮不支持[通用属性](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md)。分段按钮使用当前区域可使用的最大宽度作为组件宽度，并且根据按钮个数平均分配每个按钮宽度；分段按钮高度根据按钮内容（文本及图片）自动适应，其最小高度为28vp。
 > 
-> - 使用**@Prop**装饰的属性为可选参数，仅在与**@Require**装饰器一起使用时，才必须在构造时传入。
+> - @Prop装饰的属性为可选参数，仅当与@Require装饰器联合使用时，才必须在构造时传入对应参数。
 
 **起始版本：** 11
 
@@ -32,11 +30,7 @@ import { SegmentButton, SegmentButtonOptions, SegmentButtonItemOptionsArray, Tab
 enableStateAnimation: boolean
 ```
 
-设置当通过变量修改selectedIndexes值时，是否开启分段按钮的属性动画。
-
-true表示开启分段按钮的属性动画；false表示不开启分段按钮的属性动画。
-
-默认值：false
+设置当通过变量修改selectedIndexes值时，是否开启分段按钮的属性动画。<br> true表示开启分段按钮的属性动画；false表示不开启分段按钮的属性动画。<br>默认值：false
 
 **类型：** boolean
 
@@ -60,13 +54,7 @@ true表示开启分段按钮的属性动画；false表示不开启分段按钮�
 maxFontScale: number | Resource
 ```
 
-分段按钮选项文字的最大字体放大倍数，用于限制字体缩放上限。当需要控制字体放大倍数以适应特定UI布局或避免文字过大时传入此参数。
-
-取值范围：[1, 2]
-
-当设置的值小于1时，按值为1处理，设置的值大于2时，按值为2处理。
-
-默认值：1
+分段按钮选项文字的最大字体放大倍数，用于限制字体缩放上限。当需要控制字体放大倍数以适应特定UI布局或避免文字过大时传入此参数。<br>取值范围：[1, 2]<br>当设置的值小于1时，按值为1处理，设置的值大于2时，按值为2处理。<br>默认值：1
 
 **类型：** number &#124; [Resource](arkts-arkui-resource-t.md)
 
@@ -130,11 +118,7 @@ options: SegmentButtonOptions
 selectedIndexes: number[]
 ```
 
-分段按钮的选中项编号，第一项的编号为0，之后顺序增加。
-
-**说明：** 
-
-`selectedIndexes`使用[@Link装饰器：父子双向同步](../../../ui/state-management/arkts-link.md)，仅支持有效的按钮编号（第一个按钮编号为0，之后按顺序累加，最大编号为按钮数量减1），传入无效编号时该编号不生效。如没有选中项可传入空数组`[]`。
+分段按钮的选中项编号，第一项的编号为0，之后顺序增加。<br> **说明：** <br> `selectedIndexes`使用[@Link装饰器：父子双向同步](../../../ui/state-management/arkts-link.md)，仅支持有效的按钮编号（第一个按钮编号为0，之后按顺序累加，最大编号为按钮数量减1），传入无效编号时该编号不生效。如没有选中项可传入空数组`[]`。
 
 **类型：** number[]
 

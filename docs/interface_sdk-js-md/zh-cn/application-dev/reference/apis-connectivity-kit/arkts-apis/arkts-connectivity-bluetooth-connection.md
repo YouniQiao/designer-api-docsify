@@ -80,6 +80,7 @@ import { connection } from '@kit.ConnectivityKit';
 | [getCarKeyDfxData](arkts-connectivity-connection-getcarkeydfxdata-f-sys.md#getcarkeydfxdata-1) | 获取车钥匙维测数据，例如蓝牙车钥匙连接、配对等维测数据。 |
 | [getLocalProfileUuids](arkts-connectivity-connection-getlocalprofileuuids-f-sys.md#getlocalprofileuuids-1) | 获取本地设备的profile UUID。使用callback异步回调。 |
 | [getLocalProfileUuids](arkts-connectivity-connection-getlocalprofileuuids-f-sys.md#getlocalprofileuuids-2) | 获取本地设备的profile UUID。使用Promise异步回调。 |
+| [getRemoteDeviceSymbolName](arkts-connectivity-connection-getremotedevicesymbolname-f-sys.md#getremotedevicesymbolname-1) | 获取对端蓝牙设备的图标符号名称。 |
 | [getRemoteDeviceType](arkts-connectivity-connection-getremotedevicetype-f-sys.md#getremotedevicetype-1) | 获取通过setRemoteDeviceType设置的蓝牙远端设备自定义类型。使用Promise异步回调。从API version 18开始不再校验ohos.permission.ACCESS_BLUETOOTH权限。 |
 | [getRemoteProductId](arkts-connectivity-connection-getremoteproductid-f-sys.md#getremoteproductid-1) | 获取对端蓝牙设备的Product ID。 |
 | [pairCredibleDevice](arkts-connectivity-connection-paircredibledevice-f-sys.md#paircredibledevice-1) | 向可信的远端设备发起蓝牙配对。通过非蓝牙扫描的方式（例如NFC等）获取到外设的地址，可以通过该接口发起配对。使用callback异步回调。蓝牙配对状态通过[on('bondStateChange')](arkts-connectivity-connection-on-f.md#onbondstatechange)的回调结果获取。 |

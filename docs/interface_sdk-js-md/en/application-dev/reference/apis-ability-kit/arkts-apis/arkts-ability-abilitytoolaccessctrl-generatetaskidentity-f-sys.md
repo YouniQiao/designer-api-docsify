@@ -12,7 +12,7 @@ import { abilityToolAccessCtrl } from '@kit.AbilityKit';
 export function generateTaskIdentity(taskIdentityInfo: TaskIdentityInfo): Promise<TaskIdentity>
 ```
 
-Generate the task-based authentication identity for agent commands. This function generates a authentication identity based on caller identity and basic task attributes, such as task ID and task expire time.
+Generates a task ID for an agent command. The function generates the ID based on the identity of the caller and basic task attributes, such as the task ID and task expiration time. Use Promise asynchronous callbacks.
 
 **Since:** 26.1.0
 
@@ -30,13 +30,13 @@ Generate the task-based authentication identity for agent commands. This functio
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| taskIdentityInfo | [TaskIdentityInfo](arkts-ability-abilitytoolaccessctrl-taskidentityinfo-i-sys.md) | Yes | Task identity info to generate authentication identity. |
+| taskIdentityInfo | [TaskIdentityInfo](arkts-ability-abilitytoolaccessctrl-taskidentityinfo-i-sys.md) | Yes | Information about the task whose ID is to be generated. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;[TaskIdentity](arkts-ability-abilitytoolaccessctrl-taskidentity-i-sys.md)&gt; | Promise object that returns ${TaskIdentity}. |
+| Promise&lt;[TaskIdentity](arkts-ability-abilitytoolaccessctrl-taskidentity-i-sys.md)&gt; | Promise object, which returns the generated task ID(TaskIdentity), including the task attributes, ID information, and challenge value. |
 
 **Error codes:**
 

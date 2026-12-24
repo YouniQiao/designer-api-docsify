@@ -186,7 +186,7 @@ safeAreaInset(options?: SafeAreaInsetOptions): T
 
 基本用法参见示例1，与滚动容器组合使用参见示例4。多边内容的布局与重叠说明参见[SafeAreaInsetOptions](arkts-arkui-common-comp-safeareainsetoptions-i-sys.md)。
 
-内容从宿主普通padding的内边界附着；同宿主同物理边的有效安全区取已有[safeAreaPadding](arkts-arkui-common-comp-commonmethod-c.md#safeareapadding)与边缘内容占用的较大值，不将两者相加。跨祖先和系统安全区沿用既有safeAreaPadding的累计规则。
+内容从宿主普通padding的内边界附着；同宿主同物理边的有效安全区取已有[safeAreaPadding](arkts-arkui-common-comp-commonmethod-c.md#safeareapadding)与边缘内容占用的较大值，不将两者相加。跨祖先和系统安全区沿用既有[safeAreaPadding](arkts-arkui-common-comp-commonmethod-c.md#safeareapadding)的累计规则。
 
 组件采用自适应尺寸时，top、bottom对应的有效组件级安全区域计入高度，start、end对应的有效组件级安全区域计入宽度。自适应高度的计算参见示例5。
 
@@ -206,7 +206,7 @@ safeAreaInset(options?: SafeAreaInsetOptions): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| options | [SafeAreaInsetOptions](arkts-arkui-common-comp-safeareainsetoptions-i-sys.md) | 否 | 四边完整配置。默认值：`undefined`，重置四边。传入 `null`、非对象或没有有效边的对象时也重置四边。单边结构或 `content` 非法、构建结果为空时只清除该边；`spacing` 非法时回退为 `0vp`，`alignment` 非法时回退为 `SafeAreaInsetAlignment.CENTER`，两者均不清除该边的有效内容。 |
+| options | [SafeAreaInsetOptions](arkts-arkui-common-comp-safeareainsetoptions-i-sys.md) | 否 | 四边完整配置。默认值：undefined，重置四边。传入null、非对象或没有有效边的对象时也重置四边。单边结构或content非法、构建结果为空时只清除该边；spacing非法时回退为0vp，alignment非法时回退为SafeAreaInsetAlignment.CENTER，两者均不清除该边的有效内容。 |
 
 **返回值：**
 

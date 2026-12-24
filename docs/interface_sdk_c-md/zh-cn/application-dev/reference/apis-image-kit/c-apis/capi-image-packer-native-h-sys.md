@@ -22,8 +22,8 @@
 | -- | -- |
 | [Image_ErrorCode OH_PackingOptions_GetNeedsPackDfxData(OH_PackingOptions \*options, bool \*needsPackDfxData)（系统接口）](#oh_packingoptions_getneedspackdfxdata) | 获取OH_PackingOptions结构体中的needsPackDfxData参数。<br>**系统接口：** 此接口为系统接口。 |
 | [Image_ErrorCode OH_PackingOptions_SetNeedsPackDfxData(OH_PackingOptions \*options, bool needsPackDfxData)（系统接口）](#oh_packingoptions_setneedspackdfxdata) | 设置OH_PackingOptions结构体中的needsPackDfxData参数。<br>**系统接口：** 此接口为系统接口。 |
-| [Image_ErrorCode OH_PackingOptions_SetC2paDataSize(OH_PackingOptions \*options, uint32_t c2paDataSize)（系统接口）](#oh_packingoptions_setc2padatasize) | 设置OH_PackingOptions结构体中的C2PA数据大小，默认值为0，表示不预留空间。<br>**系统接口：** 此接口为系统接口。 |
-| [Image_ErrorCode OH_PackingOptions_GetC2paDataSize(const OH_PackingOptions \*options, uint32_t \*c2paDataSize)（系统接口）](#oh_packingoptions_getc2padatasize) | 获取OH_PackingOptions结构体中的C2PA数据大小。<br>**系统接口：** 此接口为系统接口。 |
+| [Image_ErrorCode OH_PackingOptions_SetC2paDataSize(OH_PackingOptions \*options, uint32_t c2paDataSize)（系统接口）](#oh_packingoptions_setc2padatasize) | 设置OH_PackingOptions结构体中的C2PA数据大小，用于在编码码流中预留C2PA数据空间。<br>**系统接口：** 此接口为系统接口。 |
+| [Image_ErrorCode OH_PackingOptions_GetC2paDataSize(const OH_PackingOptions \*options, uint32_t \*c2paDataSize)（系统接口）](#oh_packingoptions_getc2padatasize) | 获取OH_PackingOptions结构体中C2PA数据大小，单位为字节<br>**系统接口：** 此接口为系统接口。 |
 
 ## 函数说明
 
@@ -97,13 +97,13 @@ Image_ErrorCode OH_PackingOptions_SetC2paDataSize(OH_PackingOptions *options, ui
 
 **描述：**
 
-设置OH_PackingOptions结构体中的C2PA数据大小，默认值为0，表示不预留空间。
+设置OH_PackingOptions结构体中的C2PA数据大小，用于在编码码流中预留C2PA数据空间。
 
 <!--Device-Image_ErrorCode OH_PackingOptions_SetC2paDataSize(OH_PackingOptions *options, uint32_t c2paDataSize)--><!--Device-Image_ErrorCode OH_PackingOptions_SetC2paDataSize(OH_PackingOptions *options, uint32_t c2paDataSize)-End-->
 
 **系统能力：** SystemCapability.Multimedia.Image.ImagePacker
 
-**起始版本：** 26.0.1
+**起始版本：** 26.1.0
 
 **系统接口：** 此接口为系统接口。
 
@@ -111,14 +111,14 @@ Image_ErrorCode OH_PackingOptions_SetC2paDataSize(OH_PackingOptions *options, ui
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_PackingOptions](capi-image-nativemodule-oh-packingoptions.md) \*options | [in] 指向OH_PackingOptions结构体的指针，不能为NULL。 |
-| uint32_t c2paDataSize | [in] C2PA数据预留空间大小，单位为字节。 |
+| [OH_PackingOptions](capi-image-nativemodule-oh-packingoptions.md) \*options | 【in】指向OH_PackingOptions结构体的指针，不能为NULL。 |
+| uint32_t c2paDataSize | 【in】C2PA数据预留空间大小，最大值为4,194,304，单位为字节。默认值为0，表示不预留C2PA数据空间。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | <ul> <li>[IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode) 操作成功。</li> <li>202 非系统应用程序调用该接口。</li> <li>[IMAGE_PACKER_INVALID_PARAMETER](capi-image-common-h.md#image_errorcode) options为NULL。</li> </ul> |
+| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | <ul>如果操作成功，则返回<li>[IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode)。</li> <li>如果非系统应用程序调用此系统API，则返回202。</li>如果options为NULL，则返回<li>[IMAGE_PACKER_INVALID_PARAMETER](capi-image-common-h.md#image_errorcode)。</li> </ul> |
 
 ### OH_PackingOptions_GetC2paDataSize()
 
@@ -128,13 +128,13 @@ Image_ErrorCode OH_PackingOptions_GetC2paDataSize(const OH_PackingOptions *optio
 
 **描述：**
 
-获取OH_PackingOptions结构体中的C2PA数据大小。
+获取OH_PackingOptions结构体中C2PA数据大小，单位为字节
 
 <!--Device-Image_ErrorCode OH_PackingOptions_GetC2paDataSize(const OH_PackingOptions *options, uint32_t *c2paDataSize)--><!--Device-Image_ErrorCode OH_PackingOptions_GetC2paDataSize(const OH_PackingOptions *options, uint32_t *c2paDataSize)-End-->
 
 **系统能力：** SystemCapability.Multimedia.Image.ImagePacker
 
-**起始版本：** 26.0.1
+**起始版本：** 26.1.0
 
 **系统接口：** 此接口为系统接口。
 
@@ -142,13 +142,13 @@ Image_ErrorCode OH_PackingOptions_GetC2paDataSize(const OH_PackingOptions *optio
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const OH_PackingOptions](capi-image-nativemodule-oh-packingoptions.md) \*options | [in] 指向OH_PackingOptions结构体的指针，不能为NULL。 |
-| uint32_t \*c2paDataSize | [out] 指向C2PA数据大小的指针，单位为字节，不能为NULL。 如果函数执行失败，c2paDataSize指向的内容保持不变。 |
+| [const OH_PackingOptions](capi-image-nativemodule-oh-packingoptions.md) \*options | 【in】指向OH_PackingOptions结构体的指针，不能为NULL。 |
+| uint32_t \*c2paDataSize | 【out】获取到的C2PA数据大小指针，不能为NULL。 如果函数失败，则c2paDataSize的内容不变。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | <ul> <li>[IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode) 操作成功。</li> <li>202 非系统应用程序调用该接口。</li> <li>[IMAGE_PACKER_INVALID_PARAMETER](capi-image-common-h.md#image_errorcode) options或c2paDataSize为NULL。</li> </ul> |
+| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | <ul>如果操作成功，则返回<li>[IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode)。</li> <li>如果非系统应用程序调用此系统API，则返回202。</li>如果options或c2paDataSize为NULL，则返回<li>[IMAGE_PACKER_INVALID_PARAMETER](capi-image-common-h.md#image_errorcode)。</li> </ul> |
 
 

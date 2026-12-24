@@ -4,7 +4,7 @@
 enum ControlAppStatus
 ```
 
-Control permission status.
+Indicates the enumeration of application control permission status.
 
 **Since:** 26.1.0
 
@@ -18,7 +18,7 @@ Control permission status.
 ALLOW = 0x01
 ```
 
-Control permission is allowed.
+The control permission is granted.
 
 **Since:** 26.1.0
 

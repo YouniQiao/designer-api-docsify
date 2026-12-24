@@ -29,7 +29,7 @@ import { hiAppEvent } from '@kit.PerformanceAnalysisKit';
 | 名称 | 说明 |
 | --- | --- |
 | [domain](arkts-performanceanalysis-hiappevent-domain-n.md) | 提供域名常量。 |
-| [event](arkts-performanceanalysis-hiappevent-event-n.md) | 提供事件名称常量，包括系统事件名称常量和应用事件名称常量。<br>应用事件名称常量是为开发者在调用Write接口进行应用事件打点时预留的可选自定义事件名称。 |
+| [event](arkts-performanceanalysis-hiappevent-event-n.md) | 提供事件名称常量，包括系统事件名称常量和应用事件名称常量。<br>应用事件名称常量是为开发者在调用write()接口进行应用事件打点时预留的可选自定义事件名称。 |
 | [param](arkts-performanceanalysis-hiappevent-param-n.md) | 提供参数名常量。 |
 
 ### 函数
@@ -42,8 +42,8 @@ import { hiAppEvent } from '@kit.PerformanceAnalysisKit';
 | [clearData](arkts-performanceanalysis-hiappevent-cleardata-f.md#cleardata-1) | 应用事件打点数据清理方法，将当前应用存储在本地的打点数据进行清除。 |
 | [configEventPolicy](arkts-performanceanalysis-hiappevent-configeventpolicy-f.md#configeventpolicy-1) | 系统事件相关的配置策略设置方法，使用Promise方式作为异步回调。 |
 | [configure](arkts-performanceanalysis-hiappevent-configure-f.md#configure-1) | 应用事件打点配置方法，支持配置打点开关和目录存储配额大小。 |
-| [getUserId](arkts-performanceanalysis-hiappevent-getuserid-f.md#getuserid-1) | 获取通过setUserId接口设置的value值。 |
-| [getUserProperty](arkts-performanceanalysis-hiappevent-getuserproperty-f.md#getuserproperty-1) | 获取通过setUserProperty接口设置的value值。 |
+| [getUserId](arkts-performanceanalysis-hiappevent-getuserid-f.md#getuserid-1) | 获取通过setUserId()接口设置的value值。 |
+| [getUserProperty](arkts-performanceanalysis-hiappevent-getuserproperty-f.md#getuserproperty-1) | 获取通过setUserProperty()接口设置的value值。 |
 | [isExternalLogManagerRegistered](arkts-performanceanalysis-hiappevent-isexternallogmanagerregistered-f.md#isexternallogmanagerregistered-1) | 查询外部日志管理者是否已注册 |
 | [registerExternalLogManager](arkts-performanceanalysis-hiappevent-registerexternallogmanager-f.md#registerexternallogmanager-1) | 注册外部日志管理者 |
 | [removeProcessor](arkts-performanceanalysis-hiappevent-removeprocessor-f.md#removeprocessor-1) | 移除上报事件的数据处理者。 |

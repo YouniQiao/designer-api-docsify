@@ -27,11 +27,11 @@ Defines APIs for MD algorithms.
 | Name | Description |
 | -- | -- |
 | [OH_Crypto_ErrCode OH_CryptoDigest_Create(const char \*algoName, OH_CryptoDigest \*\*ctx)](#oh_cryptodigest_create) | Creates a digest context based on the given algorithm name. |
-| [OH_Crypto_ErrCode OH_CryptoDigest_Update(OH_CryptoDigest \*ctx, Crypto_DataBlob \*in)](#oh_cryptodigest_update) | Updates MD data. |
-| [OH_Crypto_ErrCode OH_CryptoDigest_Final(OH_CryptoDigest \*ctx, Crypto_DataBlob \*out)](#oh_cryptodigest_final) | Finalizes the digest operation and outputs the digest result. |
-| [uint32_t OH_CryptoDigest_GetLength(OH_CryptoDigest \*ctx)](#oh_cryptodigest_getlength) | Obtains the length of the digest result. |
-| [const char \*OH_CryptoDigest_GetAlgoName(OH_CryptoDigest \*ctx)](#oh_cryptodigest_getalgoname) | Obtains the name of the algorithm used for generating the digest context. |
-| [void OH_DigestCrypto_Destroy(OH_CryptoDigest \*ctx)](#oh_digestcrypto_destroy) | Destroys the digest context. |
+| [OH_Crypto_ErrCode OH_CryptoDigest_Update(OH_CryptoDigest \*ctx, Crypto_DataBlob \*in)](#oh_cryptodigest_update) | Updates the digest data. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoDigest context. Call order: first call OH_CryptoDigest_Create to create a digest context, then call OH_CryptoDigest_Update to update the digest data (0 or more times), then call OH_CryptoDigest_Final to finalize the digest operation (once), and finally call OH_DigestCrypto_Destroy to destroy the digest context (once). Different OH_CryptoDigest contexts may be used concurrently. |
+| [OH_Crypto_ErrCode OH_CryptoDigest_Final(OH_CryptoDigest \*ctx, Crypto_DataBlob \*out)](#oh_cryptodigest_final) | Finalizes the digest operation and outputs the digest result. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoDigest context. Call order: first call OH_CryptoDigest_Create to create a digest context, then call OH_CryptoDigest_Update to update the digest data (0 or more times), then call OH_CryptoDigest_Final to finalize the digest operation (once), and finally call OH_DigestCrypto_Destroy to destroy the digest context (once). Different OH_CryptoDigest contexts may be used concurrently. |
+| [uint32_t OH_CryptoDigest_GetLength(OH_CryptoDigest \*ctx)](#oh_cryptodigest_getlength) | Obtains the length of the digest result. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoDigest context. This API can only be called after OH_CryptoDigest_Create and before OH_DigestCrypto_Destroy. This API can be called 0 or more times while the context is valid. Different OH_CryptoDigest contexts may be used concurrently. |
+| [const char \*OH_CryptoDigest_GetAlgoName(OH_CryptoDigest \*ctx)](#oh_cryptodigest_getalgoname) | Obtains the name of the algorithm used for generating the digest context. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoDigest context. This API can only be called after OH_CryptoDigest_Create and before OH_DigestCrypto_Destroy. This API can be called 0 or more times while the context is valid. Different OH_CryptoDigest contexts may be used concurrently. |
+| [void OH_DigestCrypto_Destroy(OH_CryptoDigest \*ctx)](#oh_digestcrypto_destroy) | Destroys the digest context. This API is not concurrency-safe for the same context. Call this API to release the context when it is no longer needed. This API can be called only once. After this call, the context is destroyed and must not be used again. |
 
 ## Function description
 
@@ -79,7 +79,7 @@ OH_Crypto_ErrCode OH_CryptoDigest_Update(OH_CryptoDigest *ctx, Crypto_DataBlob *
 
 **Description**
 
-Updates MD data.
+Updates the digest data. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoDigest context. Call order: first call OH_CryptoDigest_Create to create a digest context, then call OH_CryptoDigest_Update to update the digest data (0 or more times), then call OH_CryptoDigest_Final to finalize the digest operation (once), and finally call OH_DigestCrypto_Destroy to destroy the digest context (once). Different OH_CryptoDigest contexts may be used concurrently.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoDigest_Update(OH_CryptoDigest *ctx, Crypto_DataBlob *in)--><!--Device-OH_Crypto_ErrCode OH_CryptoDigest_Update(OH_CryptoDigest *ctx, Crypto_DataBlob *in)-End-->
 
@@ -113,7 +113,7 @@ OH_Crypto_ErrCode OH_CryptoDigest_Final(OH_CryptoDigest *ctx, Crypto_DataBlob *o
 
 **Description**
 
-Finalizes the digest operation and outputs the digest result.
+Finalizes the digest operation and outputs the digest result. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoDigest context. Call order: first call OH_CryptoDigest_Create to create a digest context, then call OH_CryptoDigest_Update to update the digest data (0 or more times), then call OH_CryptoDigest_Final to finalize the digest operation (once), and finally call OH_DigestCrypto_Destroy to destroy the digest context (once). Different OH_CryptoDigest contexts may be used concurrently.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoDigest_Final(OH_CryptoDigest *ctx, Crypto_DataBlob *out)--><!--Device-OH_Crypto_ErrCode OH_CryptoDigest_Final(OH_CryptoDigest *ctx, Crypto_DataBlob *out)-End-->
 
@@ -144,7 +144,7 @@ uint32_t OH_CryptoDigest_GetLength(OH_CryptoDigest *ctx)
 
 **Description**
 
-Obtains the length of the digest result.
+Obtains the length of the digest result. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoDigest context. This API can only be called after OH_CryptoDigest_Create and before OH_DigestCrypto_Destroy. This API can be called 0 or more times while the context is valid. Different OH_CryptoDigest contexts may be used concurrently.
 
 <!--Device-uint32_t OH_CryptoDigest_GetLength(OH_CryptoDigest *ctx)--><!--Device-uint32_t OH_CryptoDigest_GetLength(OH_CryptoDigest *ctx)-End-->
 
@@ -172,7 +172,7 @@ const char *OH_CryptoDigest_GetAlgoName(OH_CryptoDigest *ctx)
 
 **Description**
 
-Obtains the name of the algorithm used for generating the digest context.
+Obtains the name of the algorithm used for generating the digest context. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoDigest context. This API can only be called after OH_CryptoDigest_Create and before OH_DigestCrypto_Destroy. This API can be called 0 or more times while the context is valid. Different OH_CryptoDigest contexts may be used concurrently.
 
 <!--Device-const char *OH_CryptoDigest_GetAlgoName(OH_CryptoDigest *ctx)--><!--Device-const char *OH_CryptoDigest_GetAlgoName(OH_CryptoDigest *ctx)-End-->
 
@@ -200,7 +200,7 @@ void OH_DigestCrypto_Destroy(OH_CryptoDigest *ctx)
 
 **Description**
 
-Destroys the digest context.
+Destroys the digest context. This API is not concurrency-safe for the same context. Call this API to release the context when it is no longer needed. This API can be called only once. After this call, the context is destroyed and must not be used again.
 
 <!--Device-void OH_DigestCrypto_Destroy(OH_CryptoDigest *ctx)--><!--Device-void OH_DigestCrypto_Destroy(OH_CryptoDigest *ctx)-End-->
 

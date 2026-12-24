@@ -4,7 +4,7 @@
 interface RemoteInfo
 ```
 
-Remote device information.
+Indicates the information about the remote device.
 
 **Since:** 26.0.1
 
@@ -46,7 +46,7 @@ Domain ID.
 remoteControlParams?: RemoteControlParams
 ```
 
-interaction params in remote control.
+Interaction parameters in remote control, including the anti-replay challenge value and remote control credential.
 
 **Type:** [RemoteControlParams](arkts-ability-abilitytoolaccessctrl-remotecontrolparams-i-sys.md)
 
@@ -66,7 +66,7 @@ interaction params in remote control.
 remoteId: string
 ```
 
-Remote device ID.
+Remote device ID, which uniquely identifies a remote device.
 
 **Type:** string
 
@@ -86,7 +86,7 @@ Remote device ID.
 role: Role
 ```
 
-Device role.
+Indicates whether a device is a master device or a controlled device.
 
 **Type:** [Role](arkts-ability-abilitytoolaccessctrl-role-e-sys.md)
 

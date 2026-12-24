@@ -24,7 +24,7 @@ import { userAuth } from '@kit.UserAuthenticationKit';
 authTrustLevel?: AuthTrustLevel
 ```
 
-认证信任等级。仅在status为MATCH时有效。
+认证可信等级。仅在status为MATCH时有效。
 
 **类型：** [AuthTrustLevel](arkts-userauthentication-userauth-authtrustlevel-e.md)
 

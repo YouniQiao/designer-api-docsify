@@ -26,7 +26,7 @@ import { SegmentButton, SegmentButtonOptions, SegmentButtonItemOptionsArray, Tab
 type: "capsule"
 ```
 
-类型为页签类分段按钮。
+类型为胶囊类分段按钮。
 
 **类型：** "capsule"
 

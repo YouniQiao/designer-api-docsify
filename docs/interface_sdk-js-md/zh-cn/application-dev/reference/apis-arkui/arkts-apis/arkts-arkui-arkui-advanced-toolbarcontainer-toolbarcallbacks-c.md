@@ -64,7 +64,7 @@ onDrag?: ToolBarDragOffsetCallback
 onDragEnd?: ToolBarDragStateCallback
 ```
 
-拖拽会话结束时触发一次。该回调不提供释放坐标，最终停靠结果通过getDockArea和getDirection查询。<br>默认值：undefined，即不注册该回调。
+拖拽会话结束时触发一次。该回调不提供释放坐标，最终停靠结果通过getDockArea()和getDirection()查询。<br>默认值：undefined，即不注册该回调。
 
 **类型：** [ToolBarDragStateCallback](arkts-arkui-toolbardragstatecallback-t.md)
 

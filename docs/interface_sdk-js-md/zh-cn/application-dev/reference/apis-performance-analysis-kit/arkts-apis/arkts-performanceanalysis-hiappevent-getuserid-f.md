@@ -12,7 +12,7 @@ import { hiAppEvent } from '@kit.PerformanceAnalysisKit';
 function getUserId(name: string): string
 ```
 
-获取通过setUserId接口设置的value值。
+获取通过setUserId()接口设置的value值。
 
 **起始版本：** 11
 

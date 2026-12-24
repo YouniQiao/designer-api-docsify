@@ -28,13 +28,13 @@ Provides APIs for symmetric keys.
 | Name | Description |
 | -- | -- |
 | [OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Create(const char \*algoName, OH_CryptoSymKeyGenerator \*\*ctx)](#oh_cryptosymkeygenerator_create) | Creates a symmetric key generator instance based on the given algorithm name. For example, **AES256**. |
-| [OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Generate(OH_CryptoSymKeyGenerator \*ctx, OH_CryptoSymKey \*\*keyCtx)](#oh_cryptosymkeygenerator_generate) | Generates a symmetric key randomly. |
-| [OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Convert(OH_CryptoSymKeyGenerator \*ctx, const Crypto_DataBlob \*keyData, OH_CryptoSymKey \*\*keyCtx)](#oh_cryptosymkeygenerator_convert) | Converts binary data into a symmetric key. |
-| [const char \*OH_CryptoSymKeyGenerator_GetAlgoName(OH_CryptoSymKeyGenerator \*ctx)](#oh_cryptosymkeygenerator_getalgoname) | Obtains the algorithm name of the symmetric key generator instance. |
-| [void OH_CryptoSymKeyGenerator_Destroy(OH_CryptoSymKeyGenerator \*ctx)](#oh_cryptosymkeygenerator_destroy) | Destroys the symmetric key generator. |
-| [const char \*OH_CryptoSymKey_GetAlgoName(OH_CryptoSymKey \*keyCtx)](#oh_cryptosymkey_getalgoname) | Obtains the algorithm name of a symmetric key. |
-| [OH_Crypto_ErrCode OH_CryptoSymKey_GetKeyData(OH_CryptoSymKey \*keyCtx, Crypto_DataBlob \*out)](#oh_cryptosymkey_getkeydata) | Obtains the data of a symmetric key. |
-| [void OH_CryptoSymKey_Destroy(OH_CryptoSymKey \*keyCtx)](#oh_cryptosymkey_destroy) | Destroys a symmetric key instance. |
+| [OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Generate(OH_CryptoSymKeyGenerator \*ctx, OH_CryptoSymKey \*\*keyCtx)](#oh_cryptosymkeygenerator_generate) | Generates a symmetric key randomly. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoSymKeyGenerator object. This API can only be called after OH_CryptoSymKeyGenerator_Create and before OH_CryptoSymKeyGenerator_Destroy. This API can be called 0 or more times while the generator is valid. Different OH_CryptoSymKeyGenerator objects may be used concurrently. |
+| [OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Convert(OH_CryptoSymKeyGenerator \*ctx, const Crypto_DataBlob \*keyData, OH_CryptoSymKey \*\*keyCtx)](#oh_cryptosymkeygenerator_convert) | Converts binary data into a symmetric key. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoSymKeyGenerator object. This API can only be called after OH_CryptoSymKeyGenerator_Create and before OH_CryptoSymKeyGenerator_Destroy. This API can be called 0 or more times while the generator is valid. Different OH_CryptoSymKeyGenerator objects may be used concurrently. |
+| [const char \*OH_CryptoSymKeyGenerator_GetAlgoName(OH_CryptoSymKeyGenerator \*ctx)](#oh_cryptosymkeygenerator_getalgoname) | Obtains the algorithm name of the symmetric key generator instance. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoSymKeyGenerator object. This API can only be called after OH_CryptoSymKeyGenerator_Create and before OH_CryptoSymKeyGenerator_Destroy. This API can be called 0 or more times while the object is valid. Different OH_CryptoSymKeyGenerator objects may be used concurrently. |
+| [void OH_CryptoSymKeyGenerator_Destroy(OH_CryptoSymKeyGenerator \*ctx)](#oh_cryptosymkeygenerator_destroy) | Destroys the symmetric key generator. This API is not concurrency-safe for the same object. Call this API to release the object when it is no longer needed. This API can be called only once. After this call, the object is destroyed and must not be used again. |
+| [const char \*OH_CryptoSymKey_GetAlgoName(OH_CryptoSymKey \*keyCtx)](#oh_cryptosymkey_getalgoname) | Obtains the algorithm name of a symmetric key. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoSymKey object. This API can only be called after the key is created and before OH_CryptoSymKey_Destroy. This API can be called 0 or more times while the object is valid. Different OH_CryptoSymKey objects may be used concurrently. |
+| [OH_Crypto_ErrCode OH_CryptoSymKey_GetKeyData(OH_CryptoSymKey \*keyCtx, Crypto_DataBlob \*out)](#oh_cryptosymkey_getkeydata) | Obtains the data of a symmetric key. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoSymKey object. This API can only be called after the key is created and before OH_CryptoSymKey_Destroy. This API can be called 0 or more times while the object is valid. Different OH_CryptoSymKey objects may be used concurrently. |
+| [void OH_CryptoSymKey_Destroy(OH_CryptoSymKey \*keyCtx)](#oh_cryptosymkey_destroy) | Destroys a symmetric key instance. This API is not concurrency-safe for the same object. Call this API to release the object when it is no longer needed. This API can be called only once. After this call, the object is destroyed and must not be used again. |
 
 ## Function description
 
@@ -83,7 +83,7 @@ OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Generate(OH_CryptoSymKeyGenerator *ct
 
 **Description**
 
-Generates a symmetric key randomly.
+Generates a symmetric key randomly. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoSymKeyGenerator object. This API can only be called after OH_CryptoSymKeyGenerator_Create and before OH_CryptoSymKeyGenerator_Destroy. This API can be called 0 or more times while the generator is valid. Different OH_CryptoSymKeyGenerator objects may be used concurrently.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Generate(OH_CryptoSymKeyGenerator *ctx, OH_CryptoSymKey **keyCtx)--><!--Device-OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Generate(OH_CryptoSymKeyGenerator *ctx, OH_CryptoSymKey **keyCtx)-End-->
 
@@ -114,7 +114,7 @@ OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Convert(OH_CryptoSymKeyGenerator *ctx
 
 **Description**
 
-Converts binary data into a symmetric key.
+Converts binary data into a symmetric key. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoSymKeyGenerator object. This API can only be called after OH_CryptoSymKeyGenerator_Create and before OH_CryptoSymKeyGenerator_Destroy. This API can be called 0 or more times while the generator is valid. Different OH_CryptoSymKeyGenerator objects may be used concurrently.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Convert(OH_CryptoSymKeyGenerator *ctx, const Crypto_DataBlob *keyData, OH_CryptoSymKey **keyCtx)--><!--Device-OH_Crypto_ErrCode OH_CryptoSymKeyGenerator_Convert(OH_CryptoSymKeyGenerator *ctx, const Crypto_DataBlob *keyData, OH_CryptoSymKey **keyCtx)-End-->
 
@@ -146,7 +146,7 @@ const char *OH_CryptoSymKeyGenerator_GetAlgoName(OH_CryptoSymKeyGenerator *ctx)
 
 **Description**
 
-Obtains the algorithm name of the symmetric key generator instance.
+Obtains the algorithm name of the symmetric key generator instance. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoSymKeyGenerator object. This API can only be called after OH_CryptoSymKeyGenerator_Create and before OH_CryptoSymKeyGenerator_Destroy. This API can be called 0 or more times while the object is valid. Different OH_CryptoSymKeyGenerator objects may be used concurrently.
 
 <!--Device-const char *OH_CryptoSymKeyGenerator_GetAlgoName(OH_CryptoSymKeyGenerator *ctx)--><!--Device-const char *OH_CryptoSymKeyGenerator_GetAlgoName(OH_CryptoSymKeyGenerator *ctx)-End-->
 
@@ -174,7 +174,7 @@ void OH_CryptoSymKeyGenerator_Destroy(OH_CryptoSymKeyGenerator *ctx)
 
 **Description**
 
-Destroys the symmetric key generator.
+Destroys the symmetric key generator. This API is not concurrency-safe for the same object. Call this API to release the object when it is no longer needed. This API can be called only once. After this call, the object is destroyed and must not be used again.
 
 <!--Device-void OH_CryptoSymKeyGenerator_Destroy(OH_CryptoSymKeyGenerator *ctx)--><!--Device-void OH_CryptoSymKeyGenerator_Destroy(OH_CryptoSymKeyGenerator *ctx)-End-->
 
@@ -196,7 +196,7 @@ const char *OH_CryptoSymKey_GetAlgoName(OH_CryptoSymKey *keyCtx)
 
 **Description**
 
-Obtains the algorithm name of a symmetric key.
+Obtains the algorithm name of a symmetric key. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoSymKey object. This API can only be called after the key is created and before OH_CryptoSymKey_Destroy. This API can be called 0 or more times while the object is valid. Different OH_CryptoSymKey objects may be used concurrently.
 
 <!--Device-const char *OH_CryptoSymKey_GetAlgoName(OH_CryptoSymKey *keyCtx)--><!--Device-const char *OH_CryptoSymKey_GetAlgoName(OH_CryptoSymKey *keyCtx)-End-->
 
@@ -224,7 +224,7 @@ OH_Crypto_ErrCode OH_CryptoSymKey_GetKeyData(OH_CryptoSymKey *keyCtx, Crypto_Dat
 
 **Description**
 
-Obtains the data of a symmetric key.
+Obtains the data of a symmetric key. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoSymKey object. This API can only be called after the key is created and before OH_CryptoSymKey_Destroy. This API can be called 0 or more times while the object is valid. Different OH_CryptoSymKey objects may be used concurrently.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoSymKey_GetKeyData(OH_CryptoSymKey *keyCtx, Crypto_DataBlob *out)--><!--Device-OH_Crypto_ErrCode OH_CryptoSymKey_GetKeyData(OH_CryptoSymKey *keyCtx, Crypto_DataBlob *out)-End-->
 
@@ -255,7 +255,7 @@ void OH_CryptoSymKey_Destroy(OH_CryptoSymKey *keyCtx)
 
 **Description**
 
-Destroys a symmetric key instance.
+Destroys a symmetric key instance. This API is not concurrency-safe for the same object. Call this API to release the object when it is no longer needed. This API can be called only once. After this call, the object is destroyed and must not be used again.
 
 <!--Device-void OH_CryptoSymKey_Destroy(OH_CryptoSymKey *keyCtx)--><!--Device-void OH_CryptoSymKey_Destroy(OH_CryptoSymKey *keyCtx)-End-->
 

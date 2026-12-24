@@ -50,11 +50,7 @@ ChipGroupV2ItemStyle的构造函数。
 public backgroundColor?: ColorMetrics
 ```
 
-ChipV2背景颜色。
-
-默认值：$r('sys.color.ohos_id_color_button_normal')
-
-值为undefined时，按默认值处理。
+ChipV2背景颜色。<br>默认值：$r('sys.color.ohos_id_color_button_normal')<br>值为undefined时，按默认值处理。
 
 **类型：** [ColorMetrics](arkts-arkui-graphics-colormetrics-c.md)
 
@@ -76,9 +72,7 @@ ChipV2背景颜色。
 public backgroundSystemMaterial?: uiMaterial.Material
 ```
 
-设置组件系统材质样式。需要将组件放置在Navigation或NavDestination的标题栏，或横向Tabs的底部TabBar中，沉浸光感效果才会生效。不同材质具有不同的效果，能够影响组件的背景色[backgroundColor](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#backgroundcolor-1)、边框颜色[borderColor](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#bordercolor)、边框宽度[borderWidth](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#borderwidth)、阴影[shadow](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#shadow-1)效果、材质层滤镜效果[materialFilter](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#materialfilter)。
-
-默认值：undefined，不应用材质样式。
+设置组件系统材质样式。需要将组件放置在Navigation或NavDestination的标题栏，或横向Tabs的底部TabBar中，沉浸光感效果才会生效。不同材质具有不同的效果，能够影响组件的背景色[backgroundColor](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#backgroundcolor-1)()、边框颜色[borderColor](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#bordercolor)()、边框宽度[borderWidth](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#borderwidth)()、阴影[shadow](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#shadow-1)()效果、材质层滤镜效果[materialFilter](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#materialfilter)()。<br>默认值：undefined，不应用材质样式。
 
 **类型：** [uiMaterial.Material](arkts-arkui-uimaterial-material-c.md)
 
@@ -100,11 +94,7 @@ public backgroundSystemMaterial?: uiMaterial.Material
 public fontColor?: ColorMetrics
 ```
 
-ChipV2文字颜色。
-
-默认值：$r('sys.color.ohos_id_color_text_primary')
-
-值为undefined时，按默认值处理。
+ChipV2文字颜色。<br>默认值：$r('sys.color.ohos_id_color_text_primary')<br>值为undefined时，按默认值处理。
 
 **类型：** [ColorMetrics](arkts-arkui-graphics-colormetrics-c.md)
 
@@ -126,11 +116,7 @@ ChipV2文字颜色。
 public selectedBackgroundColor?: ColorMetrics
 ```
 
-ChipV2选中时的背景颜色。设置后，当ChipV2被选中时，背景会填充此颜色，替代未选中状态下的backgroundColor。
-
-默认值：$r('sys.color.ohos_id_color_emphasize')
-
-值为undefined时，按默认值处理。
+ChipV2选中时的背景颜色。设置后，当ChipV2被选中时，背景会填充此颜色，替代未选中状态下的backgroundColor。<br>默认值：$r('sys.color.ohos_id_color_emphasize')<br>值为undefined时，按默认值处理。
 
 **类型：** [ColorMetrics](arkts-arkui-graphics-colormetrics-c.md)
 
@@ -152,9 +138,7 @@ ChipV2选中时的背景颜色。设置后，当ChipV2被选中时，背景会�
 public selectedBackgroundSystemMaterial?: uiMaterial.Material
 ```
 
-设置组件选中状态下的系统材质样式。需要将组件放置在Navigation或NavDestination的标题栏，或横向Tabs的底部TabBar中，沉浸光感效果才会生效。设置后，当ChipV2被选中时，应用此材质样式，替代未选中状态下的backgroundSystemMaterial。不同材质具有不同的效果，能够影响组件的背景色[backgroundColor](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#backgroundcolor-1)、边框颜色[borderColor](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#bordercolor)、边框宽度[borderWidth](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#borderwidth)、阴影[shadow](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#shadow-1)效果、材质层滤镜效果[materialFilter](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#materialfilter)。
-
-默认值：undefined，不应用材质样式。
+设置组件选中状态下的系统材质样式。需要将组件放置在Navigation或NavDestination的标题栏，或横向Tabs的底部TabBar中，沉浸光感效果才会生效。设置后，当ChipV2被选中时，应用此材质样式，替代未选中状态下的backgroundSystemMaterial。不同材质具有不同的效果，能够影响组件的背景色[backgroundColor](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#backgroundcolor-1)()、边框颜色[borderColor](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#bordercolor)()、边框宽度[borderWidth](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#borderwidth)()、阴影[shadow](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#shadow-1)()效果、材质层滤镜效果[materialFilter](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#materialfilter)()。<br>默认值：undefined，不应用材质样式。
 
 **类型：** [uiMaterial.Material](arkts-arkui-uimaterial-material-c.md)
 
@@ -176,11 +160,7 @@ public selectedBackgroundSystemMaterial?: uiMaterial.Material
 public selectedFontColor?: ColorMetrics
 ```
 
-ChipV2选中时的文字颜色。设置后，当ChipV2被选中时，label文本会显示此颜色，替代未选中状态下的fontColor。
-
-默认值：$r('sys.color.ohos_id_color_text_primary_contrary')
-
-值为undefined时，按默认值处理。
+ChipV2选中时的文字颜色。设置后，当ChipV2被选中时，label文本会显示此颜色，替代未选中状态下的fontColor。<br>默认值：$r('sys.color.ohos_id_color_text_primary_contrary')<br>值为undefined时，按默认值处理。
 
 **类型：** [ColorMetrics](arkts-arkui-graphics-colormetrics-c.md)
 
@@ -202,11 +182,7 @@ ChipV2选中时的文字颜色。设置后，当ChipV2被选中时，label文本
 public size?: ChipV2Size | SizeT<LengthMetrics>
 ```
 
-ChipV2尺寸，使用时需要从ChipV2组件引入ChipV2Size类型。
-
-默认值：ChipV2Size.NORMAL
-
-值为undefined时，按默认值处理。
+ChipV2尺寸。<br>默认值：ChipV2Size.NORMAL<br>值为undefined时，按默认值处理。
 
 **类型：** [ChipV2Size](arkts-arkui-arkui-advanced-chipv2-chipv2size-e.md) &#124; [SizeT](arkts-arkui-graphics-sizet-i.md)&lt;[LengthMetrics](arkts-arkui-graphics-lengthmetrics-c.md)&gt;
 

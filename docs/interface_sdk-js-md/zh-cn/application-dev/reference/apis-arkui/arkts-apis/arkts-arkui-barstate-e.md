@@ -15,7 +15,7 @@ declare enum BarState
 ## Auto
 
 ```TypeScript
-Auto
+Auto = 1
 ```
 
 按需显示（触摸时显示，2s后消失）。
@@ -28,14 +28,14 @@ Auto
 
 **卡片能力：** 从API版本9开始，该接口支持在ArkTS卡片中使用。
 
-<!--Device-BarState-Auto--><!--Device-BarState-Auto-End-->
+<!--Device-BarState-Auto = 1--><!--Device-BarState-Auto = 1-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
 ## Off
 
 ```TypeScript
-Off
+Off = 0
 ```
 
 不显示。
@@ -48,14 +48,14 @@ Off
 
 **卡片能力：** 从API版本9开始，该接口支持在ArkTS卡片中使用。
 
-<!--Device-BarState-Off--><!--Device-BarState-Off-End-->
+<!--Device-BarState-Off = 0--><!--Device-BarState-Off = 0-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
 ## On
 
 ```TypeScript
-On
+On = 2
 ```
 
 常驻显示。
@@ -68,6 +68,6 @@ On
 
 **卡片能力：** 从API版本9开始，该接口支持在ArkTS卡片中使用。
 
-<!--Device-BarState-On--><!--Device-BarState-On-End-->
+<!--Device-BarState-On = 2--><!--Device-BarState-On = 2-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full

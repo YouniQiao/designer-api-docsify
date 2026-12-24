@@ -20,7 +20,7 @@ CommonShapeMethod
 antiAlias(value: boolean): T
 ```
 
-设置是否开启抗锯齿效果，支持attributeModifier动态设置属性方法。
+设置是否开启抗锯齿效果，支持[attributeModifier](arkts-arkui-common-comp-commonmethod-c.md#attributemodifier)动态设置属性方法。
 
 **起始版本：** 7
 
@@ -52,7 +52,7 @@ antiAlias(value: boolean): T
 fill(value: ResourceColor): T
 ```
 
-设置填充区域的颜色，支持attributeModifier动态设置属性方法，异常值按照默认值处理。与通用属性foregroundColor同时设置时，后设置的属性生效。
+设置填充区域的颜色，支持[attributeModifier](arkts-arkui-common-comp-commonmethod-c.md#attributemodifier)动态设置属性方法，异常值按照默认值处理。与通用属性foregroundColor同时设置时，后设置的属性生效。
 
 **起始版本：** 7
 
@@ -84,7 +84,7 @@ fill(value: ResourceColor): T
 fillOpacity(value: number | string | Resource): T
 ```
 
-设置填充区域透明度，支持attributeModifier动态设置属性方法。
+设置填充区域透明度，支持[attributeModifier](arkts-arkui-common-comp-commonmethod-c.md#attributemodifier)动态设置属性方法。
 
 **起始版本：** 7
 
@@ -116,7 +116,7 @@ fillOpacity(value: number | string | Resource): T
 stroke(value: ResourceColor): T
 ```
 
-设置边框颜色，支持attributeModifier动态设置属性方法，不设置时，默认边框透明度为0，即无边框。
+设置边框颜色，支持[attributeModifier](arkts-arkui-common-comp-commonmethod-c.md#attributemodifier)动态设置属性方法，不设置时，默认边框透明度为0，即无边框。
 
 **起始版本：** 7
 
@@ -148,7 +148,7 @@ stroke(value: ResourceColor): T
 strokeDashArray(value: Array<any>): T
 ```
 
-设置边框的虚线长度和虚线间隙长度，支持attributeModifier动态设置属性方法。取值范围≥0。异常值将按默认值处理。
+设置边框的虚线长度和虚线间隙长度，支持[attributeModifier](arkts-arkui-common-comp-commonmethod-c.md#attributemodifier)动态设置属性方法。取值范围≥0。异常值将按默认值处理。
 
 **起始版本：** 7
 
@@ -180,7 +180,7 @@ strokeDashArray(value: Array<any>): T
 strokeDashOffset(value: number | string): T
 ```
 
-设置边框绘制起点的偏移量，支持attributeModifier动态设置属性方法。异常值undefined和null按照默认值处理，NaN和Infinity会导致strokeDashArray失效。
+设置边框绘制起点的偏移量，支持[attributeModifier](arkts-arkui-common-comp-commonmethod-c.md#attributemodifier)动态设置属性方法。异常值undefined和null按照默认值处理，NaN和Infinity会导致strokeDashArray失效。
 
 **起始版本：** 7
 
@@ -198,7 +198,7 @@ strokeDashOffset(value: number | string): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | number &#124; string | 是 | 边框绘制起点的偏移量。<br>默认值：0 <br>默认单位：vp <br>异常值undefined和null按照默认值处理，NaN和Infinity会导致strokeDashArray失效。 |
+| value | number &#124; string | 是 | 边框绘制起点的偏移量。<br>默认值：0<br>默认单位：vp <br> string类型可以显式指定像素单位（如'10px'、'10vp'），不指定单位时默认单位vp（如'10'等同于10vp）。<br>异常值undefined和null按照默认值处理，NaN和Infinity会导致strokeDashArray失效。 |
 
 **返回值：**
 
@@ -212,7 +212,7 @@ strokeDashOffset(value: number | string): T
 strokeLineCap(value: LineCapStyle): T
 ```
 
-设置边框端点绘制样式，支持attributeModifier动态设置属性方法。
+设置边框端点绘制样式，支持[attributeModifier](arkts-arkui-common-comp-commonmethod-c.md#attributemodifier)动态设置属性方法。
 
 **起始版本：** 7
 
@@ -244,7 +244,7 @@ strokeLineCap(value: LineCapStyle): T
 strokeLineJoin(value: LineJoinStyle): T
 ```
 
-设置边框拐角绘制样式，支持attributeModifier动态设置属性方法。
+设置边框拐角绘制样式，支持[attributeModifier](arkts-arkui-common-comp-commonmethod-c.md#attributemodifier)动态设置属性方法。
 
 **起始版本：** 7
 
@@ -276,7 +276,7 @@ strokeLineJoin(value: LineJoinStyle): T
 strokeMiterLimit(value: number | string): T
 ```
 
-设置斜接长度与边框宽度比值的极限值，支持attributeModifier动态设置属性方法。斜接长度表示外边框外边交点到内边交点的距离，边框宽度即strokeWidth属性的值。该属性取值需在strokeLineJoin属性取值LineJoinStyle.Miter时生效。该属性的合法值范围应当大于等于1.0，当取值范围在[0,1)时按1.0处理，其余异常值undefined、null和NaN按默认值处理，Infinity会导致stroke失效。
+设置斜接长度与边框宽度比值的极限值，支持[attributeModifier](arkts-arkui-common-comp-commonmethod-c.md#attributemodifier)动态设置属性方法。斜接长度表示外边框外边交点到内边交点的距离，边框宽度即strokeWidth属性的值。该属性取值需在strokeLineJoin属性取值LineJoinStyle.Miter时生效。该属性的合法值范围应当大于等于1.0，当取值范围在[0,1)时按1.0处理，其余异常值undefined、null和NaN按默认值处理，Infinity会导致stroke失效。
 
 **起始版本：** 7
 
@@ -308,7 +308,7 @@ strokeMiterLimit(value: number | string): T
 strokeOpacity(value: number | string | Resource): T
 ```
 
-设置边框透明度，支持attributeModifier动态设置属性方法。该属性的取值范围是[0.0, 1.0]，若给定值小于0.0，则取值为0.0；若给定值大于1.0，则取值为1.0。
+设置边框透明度，支持[attributeModifier](arkts-arkui-common-comp-commonmethod-c.md#attributemodifier)动态设置属性方法。该属性的取值范围是[0.0, 1.0]，若给定值小于0.0，则取值为0.0；若给定值大于1.0，则取值为1.0。
 
 **起始版本：** 7
 
@@ -340,7 +340,7 @@ strokeOpacity(value: number | string | Resource): T
 strokeWidth(value: Length): T
 ```
 
-设置边框宽度，支持attributeModifier动态设置属性方法。该属性若为string类型，暂不支持百分比，百分比按照1px处理。
+设置边框宽度，支持[attributeModifier](arkts-arkui-common-comp-commonmethod-c.md#attributemodifier)动态设置属性方法。该属性若为string类型，暂不支持百分比，百分比按照1px处理。
 
 **起始版本：** 7
 

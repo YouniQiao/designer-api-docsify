@@ -12,7 +12,7 @@ import { hiAppEvent } from '@kit.PerformanceAnalysisKit';
 function getUserProperty(name: string): string
 ```
 
-Obtains the value set through **setUserProperty**.
+Obtains the value set through **setUserProperty()**.
 
 **Since:** 11
 

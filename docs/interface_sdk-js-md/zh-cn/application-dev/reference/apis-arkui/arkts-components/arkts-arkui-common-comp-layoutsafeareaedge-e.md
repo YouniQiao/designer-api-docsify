@@ -4,7 +4,7 @@
 declare enum LayoutSafeAreaEdge
 ```
 
-扩展安全区域的边缘。
+扩展布局安全区域的边缘。
 
 **起始版本：** 12
 
@@ -18,7 +18,7 @@ declare enum LayoutSafeAreaEdge
 ALL = 6
 ```
 
-全部区域。
+全部边缘。
 
 **起始版本：** 20
 

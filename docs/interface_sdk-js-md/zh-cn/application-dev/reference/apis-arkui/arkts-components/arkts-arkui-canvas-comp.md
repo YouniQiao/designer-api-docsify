@@ -14,7 +14,7 @@ Canvas(context?: CanvasRenderingContext2D | DrawingRenderingContext)
 
 创建Canvas组件时，最大面积不超过10000px*10000px，超过最大面积则无法正常创建。
 
-使用本接口创建的Canvas组件在组件不可见时将不响应绘制指令。不可见场景主要包括组件所在的页面进入后台、组件滑到窗口外、设置[visibility](arkts-arkui-common-comp-commonmethod-c.md#visibility)属性为隐藏等，不包括组件被其他组件或是其他窗口遮挡导致不可见的场景。
+使用本接口创建的Canvas组件在组件不可见时将不响应绘制指令。不可见场景主要包括组件所在的页面进入后台、组件滑到窗口外、设置[visibility()](arkts-arkui-common-comp-commonmethod-c.md#visibility)属性为隐藏等，不包括组件被其他组件或是其他窗口遮挡导致不可见的场景。
 
 **起始版本：** 8
 
@@ -42,7 +42,7 @@ Canvas(context: CanvasRenderingContext2D | DrawingRenderingContext, imageAIOptio
 
 创建Canvas组件时，最大面积不超过10000px*10000px，超过最大面积则无法正常创建。支持设置CanvasRenderingContext2D对象或DrawingRenderingContext对象，支持设置AI分析选项。
 
-使用本接口创建的Canvas组件在组件不可见时将不响应绘制指令。不可见场景主要包括组件所在的页面进入后台、组件滑到窗口外、设置[visibility](arkts-arkui-common-comp-commonmethod-c.md#visibility)属性为隐藏等，不包括组件被其他组件或是其他窗口遮挡导致不可见的场景。
+使用本接口创建的Canvas组件在组件不可见时将不响应绘制指令。不可见场景主要包括组件所在的页面进入后台、组件滑到窗口外、设置[visibility()](arkts-arkui-common-comp-commonmethod-c.md#visibility)属性为隐藏等，不包括组件被其他组件或是其他窗口遮挡导致不可见的场景。
 
 **起始版本：** 12
 
@@ -75,7 +75,7 @@ Canvas(params: CanvasParams)
 > 
 > - 使用本接口创建的Canvas组件在组件不可见时将不响应绘制指令。
 > 
-> - 不可见场景主要包括组件所在的页面进入后台、组件滑到窗口外、设置[visibility](arkts-arkui-common-comp-commonmethod-c.md#visibility)属性为隐藏等，不包括组件被其他组件或是其他窗口遮挡导致不可见的场景。
+> - 不可见场景主要包括组件所在的页面进入后台、组件滑到窗口外、设置[visibility()](arkts-arkui-common-comp-commonmethod-c.md#visibility)属性为隐藏等，不包括组件被其他组件或是其他窗口遮挡导致不可见的场景。
 
 **起始版本：** 23
 
@@ -99,7 +99,7 @@ Canvas(params: CanvasParams)
 
 | 名称 | 说明 |
 | --- | --- |
-| [CanvasAttribute](arkts-arkui-canvas-comp-attribute.md) | 支持[通用属性](arkts-arkui-common-comp-commonmethod-c.md)。 |
+| [CanvasAttribute](arkts-arkui-canvas-comp-attribute.md) | 除支持[通用属性](arkts-arkui-common-comp-commonmethod-c.md)外，还支持以下属性： |
 | [CanvasGradient](arkts-arkui-canvas-comp-canvasgradient-c.md) | 渐变对象，可通过addColorStop方法设置多个颜色断点，实现平滑的颜色过渡，适用于Canvas填充和描边等场景。 |
 | [CanvasPath](arkts-arkui-canvas-comp-canvaspath-c.md) | 路径对象，提供基本的路径绘制方法。路径相关API的详细说明请参见CanvasRenderingContext2D中的描述。 |
 | [CanvasRenderer](arkts-arkui-canvas-comp-canvasrenderer-c.md) | CanvasRenderingContext2D对象与Canvas组件绑定后，可在Canvas组件上绘制，绘制对象可以是形状、文本、图片等。 |
@@ -117,7 +117,7 @@ Canvas(params: CanvasParams)
 | 名称 | 说明 |
 | --- | --- |
 | [CanvasParams](arkts-arkui-canvas-comp-canvasparams-i.md) | 定义Canvas的具体配置参数。 |
-| [CanvasPattern](arkts-arkui-canvas-comp-canvaspattern-i.md) | 一个Object对象，使用[createPattern](arkts-arkui-canvas-comp-canvasrenderer-c.md#createpattern)方法创建，通过指定图像和重复方式创建图片填充的模板。 |
+| [CanvasPattern](arkts-arkui-canvas-comp-canvaspattern-i.md) | CanvasPattern对象，使用[createPattern](arkts-arkui-canvas-comp-canvasrenderer-c.md#createpattern)方法创建，通过指定图像和重复方式生成图片填充的模板，适用于需要在Canvas中实现图案填充或背景纹理的场景，可简化图案填充的实现并提高绘制效率。 |
 | [RenderingContextOptions](arkts-arkui-canvas-comp-renderingcontextoptions-i.md) | 定义渲染上下文的具体配置参数。 |
 | [Size](arkts-arkui-canvas-comp-size-i.md) | DrawingRenderingContext的尺寸信息。 |
 | [TextMetrics](arkts-arkui-canvas-comp-textmetrics-i.md) |  |

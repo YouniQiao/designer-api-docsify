@@ -27,11 +27,11 @@
 | 名称 | 描述 |
 | -- | -- |
 | [OH_Crypto_ErrCode OH_CryptoDigest_Create(const char \*algoName, OH_CryptoDigest \*\*ctx)](#oh_cryptodigest_create) | 根据给定的算法名称创建摘要上下文。 |
-| [OH_Crypto_ErrCode OH_CryptoDigest_Update(OH_CryptoDigest \*ctx, Crypto_DataBlob \*in)](#oh_cryptodigest_update) | 更新摘要数据。 |
-| [OH_Crypto_ErrCode OH_CryptoDigest_Final(OH_CryptoDigest \*ctx, Crypto_DataBlob \*out)](#oh_cryptodigest_final) | 完成摘要操作，输出摘要结果。 |
-| [uint32_t OH_CryptoDigest_GetLength(OH_CryptoDigest \*ctx)](#oh_cryptodigest_getlength) | 获取摘要结果的长度。 |
-| [const char \*OH_CryptoDigest_GetAlgoName(OH_CryptoDigest \*ctx)](#oh_cryptodigest_getalgoname) | 获取摘要上下文的算法名称。 |
-| [void OH_DigestCrypto_Destroy(OH_CryptoDigest \*ctx)](#oh_digestcrypto_destroy) | 销毁摘要上下文。 |
+| [OH_Crypto_ErrCode OH_CryptoDigest_Update(OH_CryptoDigest \*ctx, Crypto_DataBlob \*in)](#oh_cryptodigest_update) | 更新摘要数据。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoDigest上下文上的调用串行化。 调用顺序：先调用OH_CryptoDigest_Create创建摘要上下文，再调用OH_CryptoDigest_Update更新摘要数据（0 次或多次）， 随后调用OH_CryptoDigest_Final完成摘要操作（1 次），最后调用OH_DigestCrypto_Destroy销毁摘要上下文（1 次）。 不同OH_CryptoDigest上下文可以并发使用。 |
+| [OH_Crypto_ErrCode OH_CryptoDigest_Final(OH_CryptoDigest \*ctx, Crypto_DataBlob \*out)](#oh_cryptodigest_final) | 完成摘要操作，输出摘要结果。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoDigest上下文上的调用串行化。 调用顺序：先调用OH_CryptoDigest_Create创建摘要上下文，再调用OH_CryptoDigest_Update更新摘要数据（0 次或多次）， 随后调用OH_CryptoDigest_Final完成摘要操作（1 次），最后调用OH_DigestCrypto_Destroy销毁摘要上下文（1 次）。 不同OH_CryptoDigest上下文可以并发使用。 |
+| [uint32_t OH_CryptoDigest_GetLength(OH_CryptoDigest \*ctx)](#oh_cryptodigest_getlength) | 获取摘要结果的长度。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoDigest上下文上的调用串行化。 该接口只能在OH_CryptoDigest_Create之后、OH_DigestCrypto_Destroy之前调用。 该接口可在上下文有效期内调用 0 次或多次。 不同OH_CryptoDigest上下文可以并发使用。 |
+| [const char \*OH_CryptoDigest_GetAlgoName(OH_CryptoDigest \*ctx)](#oh_cryptodigest_getalgoname) | 获取摘要上下文的算法名称。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoDigest上下文上的调用串行化。 该接口只能在OH_CryptoDigest_Create之后、OH_DigestCrypto_Destroy之前调用。 该接口可在上下文有效期内调用 0 次或多次。 不同OH_CryptoDigest上下文可以并发使用。 |
+| [void OH_DigestCrypto_Destroy(OH_CryptoDigest \*ctx)](#oh_digestcrypto_destroy) | 销毁摘要上下文。 该接口在同一上下文中不具备并发安全性。当不再需要使用该上下文时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后， 上下文将被销毁，不能再使用。 |
 
 ## 函数说明
 
@@ -79,7 +79,7 @@ OH_Crypto_ErrCode OH_CryptoDigest_Update(OH_CryptoDigest *ctx, Crypto_DataBlob *
 
 **描述：**
 
-更新摘要数据。
+更新摘要数据。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoDigest上下文上的调用串行化。 调用顺序：先调用OH_CryptoDigest_Create创建摘要上下文，再调用OH_CryptoDigest_Update更新摘要数据（0 次或多次）， 随后调用OH_CryptoDigest_Final完成摘要操作（1 次），最后调用OH_DigestCrypto_Destroy销毁摘要上下文（1 次）。 不同OH_CryptoDigest上下文可以并发使用。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoDigest_Update(OH_CryptoDigest *ctx, Crypto_DataBlob *in)--><!--Device-OH_Crypto_ErrCode OH_CryptoDigest_Update(OH_CryptoDigest *ctx, Crypto_DataBlob *in)-End-->
 
@@ -113,7 +113,7 @@ OH_Crypto_ErrCode OH_CryptoDigest_Final(OH_CryptoDigest *ctx, Crypto_DataBlob *o
 
 **描述：**
 
-完成摘要操作，输出摘要结果。
+完成摘要操作，输出摘要结果。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoDigest上下文上的调用串行化。 调用顺序：先调用OH_CryptoDigest_Create创建摘要上下文，再调用OH_CryptoDigest_Update更新摘要数据（0 次或多次）， 随后调用OH_CryptoDigest_Final完成摘要操作（1 次），最后调用OH_DigestCrypto_Destroy销毁摘要上下文（1 次）。 不同OH_CryptoDigest上下文可以并发使用。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoDigest_Final(OH_CryptoDigest *ctx, Crypto_DataBlob *out)--><!--Device-OH_Crypto_ErrCode OH_CryptoDigest_Final(OH_CryptoDigest *ctx, Crypto_DataBlob *out)-End-->
 
@@ -144,7 +144,7 @@ uint32_t OH_CryptoDigest_GetLength(OH_CryptoDigest *ctx)
 
 **描述：**
 
-获取摘要结果的长度。
+获取摘要结果的长度。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoDigest上下文上的调用串行化。 该接口只能在OH_CryptoDigest_Create之后、OH_DigestCrypto_Destroy之前调用。 该接口可在上下文有效期内调用 0 次或多次。 不同OH_CryptoDigest上下文可以并发使用。
 
 <!--Device-uint32_t OH_CryptoDigest_GetLength(OH_CryptoDigest *ctx)--><!--Device-uint32_t OH_CryptoDigest_GetLength(OH_CryptoDigest *ctx)-End-->
 
@@ -172,7 +172,7 @@ const char *OH_CryptoDigest_GetAlgoName(OH_CryptoDigest *ctx)
 
 **描述：**
 
-获取摘要上下文的算法名称。
+获取摘要上下文的算法名称。 该接口在同一上下文中不具备并发安全性。调用方必须将同一OH_CryptoDigest上下文上的调用串行化。 该接口只能在OH_CryptoDigest_Create之后、OH_DigestCrypto_Destroy之前调用。 该接口可在上下文有效期内调用 0 次或多次。 不同OH_CryptoDigest上下文可以并发使用。
 
 <!--Device-const char *OH_CryptoDigest_GetAlgoName(OH_CryptoDigest *ctx)--><!--Device-const char *OH_CryptoDigest_GetAlgoName(OH_CryptoDigest *ctx)-End-->
 
@@ -200,7 +200,7 @@ void OH_DigestCrypto_Destroy(OH_CryptoDigest *ctx)
 
 **描述：**
 
-销毁摘要上下文。
+销毁摘要上下文。 该接口在同一上下文中不具备并发安全性。当不再需要使用该上下文时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后， 上下文将被销毁，不能再使用。
 
 <!--Device-void OH_DigestCrypto_Destroy(OH_CryptoDigest *ctx)--><!--Device-void OH_DigestCrypto_Destroy(OH_CryptoDigest *ctx)-End-->
 

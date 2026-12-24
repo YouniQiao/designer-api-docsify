@@ -43,36 +43,36 @@
 | 名称 | 描述 |
 | -- | -- |
 | [OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Create(const char \*algoName, OH_CryptoAsymKeyGenerator \*\*ctx)](#oh_cryptoasymkeygenerator_create) | 根据给定的算法名称创建非对称密钥生成器。 |
-| [OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Generate(OH_CryptoAsymKeyGenerator \*ctx, OH_CryptoKeyPair \*\*keyCtx)](#oh_cryptoasymkeygenerator_generate) | 生成非对称密钥对。 |
-| [OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Convert(OH_CryptoAsymKeyGenerator \*ctx, Crypto_EncodingType type, Crypto_DataBlob \*pubKeyData, Crypto_DataBlob \*priKeyData, OH_CryptoKeyPair \*\*keyCtx)](#oh_cryptoasymkeygenerator_convert) | 将非对称密钥数据转换为密钥对。 |
-| [const char \*OH_CryptoAsymKeyGenerator_GetAlgoName(OH_CryptoAsymKeyGenerator \*ctx)](#oh_cryptoasymkeygenerator_getalgoname) | 获取非对称密钥生成器的算法名称。 |
-| [void OH_CryptoAsymKeyGenerator_Destroy(OH_CryptoAsymKeyGenerator \*ctx)](#oh_cryptoasymkeygenerator_destroy) | 销毁非对称密钥生成器。 |
-| [void OH_CryptoKeyPair_Destroy(OH_CryptoKeyPair \*keyCtx)](#oh_cryptokeypair_destroy) | 销毁密钥对。 |
-| [OH_CryptoPubKey \*OH_CryptoKeyPair_GetPubKey(OH_CryptoKeyPair \*keyCtx)](#oh_cryptokeypair_getpubkey) | 获取密钥对中的公钥。 |
-| [OH_CryptoPrivKey \*OH_CryptoKeyPair_GetPrivKey(OH_CryptoKeyPair \*keyCtx)](#oh_cryptokeypair_getprivkey) | 获取密钥对中的私钥。 |
-| [OH_Crypto_ErrCode OH_CryptoPubKey_Encode(OH_CryptoPubKey \*key, Crypto_EncodingType type, const char \*encodingStandard, Crypto_DataBlob \*out)](#oh_cryptopubkey_encode) | 对公钥进行编码。 |
-| [OH_Crypto_ErrCode OH_CryptoPubKey_GetParam(OH_CryptoPubKey \*key, CryptoAsymKey_ParamType item, Crypto_DataBlob \*value)](#oh_cryptopubkey_getparam) | 获取公钥的指定参数。 |
-| [OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_SetPassword(OH_CryptoAsymKeyGenerator \*ctx, const unsigned char \*password, uint32_t passwordLen)](#oh_cryptoasymkeygenerator_setpassword) | 设置非对称密钥生成器的密码。如果需要使用[OH_CryptoAsymKeyGenerator_Convert()](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert)将加密的私钥数据转换为密钥对，请调用此方法 设置密码。 |
+| [OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Generate(OH_CryptoAsymKeyGenerator \*ctx, OH_CryptoKeyPair \*\*keyCtx)](#oh_cryptoasymkeygenerator_generate) | 生成非对称密钥对。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoAsymKeyGenerator对象上的调用串行化。 该接口只能在OH_CryptoAsymKeyGenerator_Create之后、OH_CryptoAsymKeyGenerator_Destroy之前调用。 该接口可在生成器有效期内调用 0 次或多次。 不同OH_CryptoAsymKeyGenerator对象可以并发使用。 |
+| [OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Convert(OH_CryptoAsymKeyGenerator \*ctx, Crypto_EncodingType type, Crypto_DataBlob \*pubKeyData, Crypto_DataBlob \*priKeyData, OH_CryptoKeyPair \*\*keyCtx)](#oh_cryptoasymkeygenerator_convert) | 将非对称密钥数据转换为密钥对。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoAsymKeyGenerator对象上的调用串行化。 该接口只能在OH_CryptoAsymKeyGenerator_Create之后、OH_CryptoAsymKeyGenerator_Destroy之前调用。 该接口可在生成器有效期内调用 0 次或多次。 不同OH_CryptoAsymKeyGenerator对象可以并发使用。 |
+| [const char \*OH_CryptoAsymKeyGenerator_GetAlgoName(OH_CryptoAsymKeyGenerator \*ctx)](#oh_cryptoasymkeygenerator_getalgoname) | 获取非对称密钥生成器的算法名称。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoAsymKeyGenerator对象上的调用串行化。 该接口只能在OH_CryptoAsymKeyGenerator_Create之后、OH_CryptoAsymKeyGenerator_Destroy之前调用。 该接口可在对象有效期内调用 0 次或多次。 不同OH_CryptoAsymKeyGenerator对象可以并发使用。 |
+| [void OH_CryptoAsymKeyGenerator_Destroy(OH_CryptoAsymKeyGenerator \*ctx)](#oh_cryptoasymkeygenerator_destroy) | 销毁非对称密钥生成器。 该接口在同一对象上不具备并发安全性。当不再需要使用该对象时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，对象将被销毁，不能再使用。 |
+| [void OH_CryptoKeyPair_Destroy(OH_CryptoKeyPair \*keyCtx)](#oh_cryptokeypair_destroy) | 销毁密钥对。 该接口在同一对象上不具备并发安全性。当不再需要使用该对象时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，对象将被销毁，不能再使用。 |
+| [OH_CryptoPubKey \*OH_CryptoKeyPair_GetPubKey(OH_CryptoKeyPair \*keyCtx)](#oh_cryptokeypair_getpubkey) | 获取密钥对中的公钥。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoKeyPair对象上的调用串行化。 该接口只能在密钥对创建之后、OH_CryptoKeyPair_Destroy之前调用。 该接口可在对象有效期内调用 0 次或多次。 不同OH_CryptoKeyPair对象可以并发使用。 |
+| [OH_CryptoPrivKey \*OH_CryptoKeyPair_GetPrivKey(OH_CryptoKeyPair \*keyCtx)](#oh_cryptokeypair_getprivkey) | 获取密钥对中的私钥。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoKeyPair对象上的调用串行化。 该接口只能在密钥对创建之后、OH_CryptoKeyPair_Destroy之前调用。 该接口可在对象有效期内调用 0 次或多次。 不同OH_CryptoKeyPair对象可以并发使用。 |
+| [OH_Crypto_ErrCode OH_CryptoPubKey_Encode(OH_CryptoPubKey \*key, Crypto_EncodingType type, const char \*encodingStandard, Crypto_DataBlob \*out)](#oh_cryptopubkey_encode) | 对公钥进行编码。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoPubKey对象上的调用串行化。 该接口只能在由OH_CryptoKeyPair_GetPubKey返回的密钥对象有效期间调用 0 次或多次。 不同OH_CryptoPubKey对象可以并发使用。 |
+| [OH_Crypto_ErrCode OH_CryptoPubKey_GetParam(OH_CryptoPubKey \*key, CryptoAsymKey_ParamType item, Crypto_DataBlob \*value)](#oh_cryptopubkey_getparam) | 获取公钥的指定参数。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoPubKey对象上的调用串行化。 该接口只能在由OH_CryptoKeyPair_GetPubKey返回的密钥对象有效期间调用 0 次或多次。 不同OH_CryptoPubKey对象可以并发使用。 |
+| [OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_SetPassword(OH_CryptoAsymKeyGenerator \*ctx, const unsigned char \*password, uint32_t passwordLen)](#oh_cryptoasymkeygenerator_setpassword) | 设置非对称密钥生成器的密码。如果需要使用[OH_CryptoAsymKeyGenerator_Convert()](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert)将加密的私钥数据转换为密钥对，请调用此方法 设置密码。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoAsymKeyGenerator对象上的调用串行化。 该接口只能在OH_CryptoAsymKeyGenerator_Create之后、OH_CryptoAsymKeyGenerator_Destroy之前调用。 该接口可在生成器有效期内调用 0 次或多次，包括在两次OH_CryptoAsymKeyGenerator_Convert调用之间。 不同OH_CryptoAsymKeyGenerator对象可以并发使用。 |
 | [OH_Crypto_ErrCode OH_CryptoPrivKeyEncodingParams_Create(OH_CryptoPrivKeyEncodingParams \*\*ctx)](#oh_cryptoprivkeyencodingparams_create) | 创建私钥编码参数。 |
-| [OH_Crypto_ErrCode OH_CryptoPrivKeyEncodingParams_SetParam(OH_CryptoPrivKeyEncodingParams \*ctx, CryptoPrivKeyEncoding_ParamType type, Crypto_DataBlob \*value)](#oh_cryptoprivkeyencodingparams_setparam) | 设置私钥编码参数。 |
-| [void OH_CryptoPrivKeyEncodingParams_Destroy(OH_CryptoPrivKeyEncodingParams \*ctx)](#oh_cryptoprivkeyencodingparams_destroy) | 销毁私钥编码参数。 |
-| [OH_Crypto_ErrCode OH_CryptoPrivKey_Encode(OH_CryptoPrivKey \*key, Crypto_EncodingType type, const char \*encodingStandard, OH_CryptoPrivKeyEncodingParams \*params, Crypto_DataBlob \*out)](#oh_cryptoprivkey_encode) | 对私钥进行编码。 |
-| [OH_Crypto_ErrCode OH_CryptoPrivKey_GetParam(OH_CryptoPrivKey \*key, CryptoAsymKey_ParamType item, Crypto_DataBlob \*value)](#oh_cryptoprivkey_getparam) | 获取私钥的指定参数。 |
+| [OH_Crypto_ErrCode OH_CryptoPrivKeyEncodingParams_SetParam(OH_CryptoPrivKeyEncodingParams \*ctx, CryptoPrivKeyEncoding_ParamType type, Crypto_DataBlob \*value)](#oh_cryptoprivkeyencodingparams_setparam) | 设置私钥编码参数。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoPrivKeyEncodingParams对象上的调用串行化。 该接口只能在OH_CryptoPrivKeyEncodingParams_Create之后、OH_CryptoPrivKeyEncodingParams_Destroy之前调用。 该接口可在参数对象有效期内调用 0 次或多次，包括在两次OH_CryptoPrivKey_Encode调用之间。 不同OH_CryptoPrivKeyEncodingParams对象可以并发使用。 |
+| [void OH_CryptoPrivKeyEncodingParams_Destroy(OH_CryptoPrivKeyEncodingParams \*ctx)](#oh_cryptoprivkeyencodingparams_destroy) | 销毁私钥编码参数。 该接口在同一对象上不具备并发安全性。当不再需要使用该对象时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，对象将被销毁，不能再使用。 |
+| [OH_Crypto_ErrCode OH_CryptoPrivKey_Encode(OH_CryptoPrivKey \*key, Crypto_EncodingType type, const char \*encodingStandard, OH_CryptoPrivKeyEncodingParams \*params, Crypto_DataBlob \*out)](#oh_cryptoprivkey_encode) | 对私钥进行编码。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoPrivKey对象上的调用串行化。 该接口只能在由OH_CryptoKeyPair_GetPrivKey返回的密钥对象有效期间调用 0 次或多次。 不同OH_CryptoPrivKey对象可以并发使用，但不得共享密钥对象或编码参数对象。 |
+| [OH_Crypto_ErrCode OH_CryptoPrivKey_GetParam(OH_CryptoPrivKey \*key, CryptoAsymKey_ParamType item, Crypto_DataBlob \*value)](#oh_cryptoprivkey_getparam) | 获取私钥的指定参数。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoPrivKey对象上的调用串行化。 该接口只能在由OH_CryptoKeyPair_GetPrivKey返回的密钥对象有效期间调用 0 次或多次。 不同OH_CryptoPrivKey对象可以并发使用。 |
 | [OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GenEcCommonParamsSpec(const char \*curveName, OH_CryptoAsymKeySpec \*\*spec)](#oh_cryptoasymkeyspec_geneccommonparamsspec) | 生成EC通用参数规格。 |
 | [OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GenDhCommonParamsSpec(int pLen, int skLen, OH_CryptoAsymKeySpec \*\*spec)](#oh_cryptoasymkeyspec_gendhcommonparamsspec) | 生成DH通用参数规格。 |
 | [OH_Crypto_ErrCode OH_CryptoAsymKeySpec_Create(const char \*algoName, CryptoAsymKeySpec_Type type, OH_CryptoAsymKeySpec \*\*spec)](#oh_cryptoasymkeyspec_create) | 根据给定的算法名称和规格类型创建非对称密钥规格。 |
-| [OH_Crypto_ErrCode OH_CryptoAsymKeySpec_SetParam(OH_CryptoAsymKeySpec \*spec, CryptoAsymKey_ParamType type, Crypto_DataBlob \*value)](#oh_cryptoasymkeyspec_setparam) | 设置非对称密钥规格的指定参数。 |
-| [OH_Crypto_ErrCode OH_CryptoAsymKeySpec_SetCommonParamsSpec(OH_CryptoAsymKeySpec \*spec, OH_CryptoAsymKeySpec \*commonParamsSpec)](#oh_cryptoasymkeyspec_setcommonparamsspec) | 将通用参数规格设置到非对称密钥规格中。 |
-| [OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GetParam(OH_CryptoAsymKeySpec \*spec, CryptoAsymKey_ParamType type, Crypto_DataBlob \*value)](#oh_cryptoasymkeyspec_getparam) | 获取非对称密钥规格的指定参数。 |
-| [void OH_CryptoAsymKeySpec_Destroy(OH_CryptoAsymKeySpec \*spec)](#oh_cryptoasymkeyspec_destroy) | 销毁非对称密钥规格。 |
-| [OH_Crypto_ErrCode OH_CryptoAsymKeyGeneratorWithSpec_Create(OH_CryptoAsymKeySpec \*keySpec, OH_CryptoAsymKeyGeneratorWithSpec \*\*generator)](#oh_cryptoasymkeygeneratorwithspec_create) | 根据非对称密钥规格创建密钥生成器。 |
-| [OH_Crypto_ErrCode OH_CryptoAsymKeyGeneratorWithSpec_GenKeyPair(OH_CryptoAsymKeyGeneratorWithSpec \*generator, OH_CryptoKeyPair \*\*keyPair)](#oh_cryptoasymkeygeneratorwithspec_genkeypair) | 根据非对称密钥规格生成密钥对。 |
-| [void OH_CryptoAsymKeyGeneratorWithSpec_Destroy(OH_CryptoAsymKeyGeneratorWithSpec \*generator)](#oh_cryptoasymkeygeneratorwithspec_destroy) | 销毁根据规格创建的非对称密钥生成器。 |
+| [OH_Crypto_ErrCode OH_CryptoAsymKeySpec_SetParam(OH_CryptoAsymKeySpec \*spec, CryptoAsymKey_ParamType type, Crypto_DataBlob \*value)](#oh_cryptoasymkeyspec_setparam) | 设置非对称密钥规格的指定参数。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoAsymKeySpec对象上的调用串行化。 该接口只能在OH_CryptoAsymKeySpec对象创建后（例如通过OH_CryptoAsymKeySpec_Create、OH_CryptoAsymKeySpec_GenEcCommonParamsSpec 或OH_CryptoAsymKeySpec_GenDhCommonParamsSpec创建）、OH_CryptoAsymKeySpec_Destroy之前调用。 该接口可在规格对象有效期内调用 0 次或多次；请在OH_CryptoAsymKeyGeneratorWithSpec_Create之前完成配置，使配置生效。 不同OH_CryptoAsymKeySpec对象可以并发使用。 |
+| [OH_Crypto_ErrCode OH_CryptoAsymKeySpec_SetCommonParamsSpec(OH_CryptoAsymKeySpec \*spec, OH_CryptoAsymKeySpec \*commonParamsSpec)](#oh_cryptoasymkeyspec_setcommonparamsspec) | 将通用参数规格设置到非对称密钥规格中。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoAsymKeySpec对象上的调用串行化。 该接口只能在OH_CryptoAsymKeySpec对象创建后（例如通过OH_CryptoAsymKeySpec_Create、OH_CryptoAsymKeySpec_GenEcCommonParamsSpec 或OH_CryptoAsymKeySpec_GenDhCommonParamsSpec创建）、OH_CryptoAsymKeySpec_Destroy之前调用。 该接口可在规格对象有效期内调用 0 次或多次；请在OH_CryptoAsymKeyGeneratorWithSpec_Create之前完成配置，使配置生效。 不同OH_CryptoAsymKeySpec对象可以并发使用，但不得并发使用或修改同一commonParamsSpec对象。 |
+| [OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GetParam(OH_CryptoAsymKeySpec \*spec, CryptoAsymKey_ParamType type, Crypto_DataBlob \*value)](#oh_cryptoasymkeyspec_getparam) | 获取非对称密钥规格的指定参数。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoAsymKeySpec对象上的调用串行化。 该接口只能在OH_CryptoAsymKeySpec对象创建后（例如通过OH_CryptoAsymKeySpec_Create、OH_CryptoAsymKeySpec_GenEcCommonParamsSpec 或OH_CryptoAsymKeySpec_GenDhCommonParamsSpec创建）、OH_CryptoAsymKeySpec_Destroy之前调用。 该接口可在对象有效期内调用 0 次或多次。 不同OH_CryptoAsymKeySpec对象可以并发使用。 |
+| [void OH_CryptoAsymKeySpec_Destroy(OH_CryptoAsymKeySpec \*spec)](#oh_cryptoasymkeyspec_destroy) | 销毁非对称密钥规格。 该接口在同一对象上不具备并发安全性。当不再需要使用该对象时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，对象将被销毁，不能再使用。 |
+| [OH_Crypto_ErrCode OH_CryptoAsymKeyGeneratorWithSpec_Create(OH_CryptoAsymKeySpec \*keySpec, OH_CryptoAsymKeyGeneratorWithSpec \*\*generator)](#oh_cryptoasymkeygeneratorwithspec_create) | 根据非对称密钥规格创建密钥生成器。 该接口在同一密钥规格对象上不具备并发安全性。调用方必须将同一OH_CryptoAsymKeySpec对象上的调用串行化。 该接口可在密钥规格对象有效期内调用 0 次或多次。 不同OH_CryptoAsymKeySpec对象可以并发使用。 |
+| [OH_Crypto_ErrCode OH_CryptoAsymKeyGeneratorWithSpec_GenKeyPair(OH_CryptoAsymKeyGeneratorWithSpec \*generator, OH_CryptoKeyPair \*\*keyPair)](#oh_cryptoasymkeygeneratorwithspec_genkeypair) | 根据非对称密钥规格生成密钥对。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoAsymKeyGeneratorWithSpec对象上的调用串行化。 该接口只能在OH_CryptoAsymKeyGeneratorWithSpec_Create之后、OH_CryptoAsymKeyGeneratorWithSpec_Destroy之前调用。 该接口可在生成器有效期内调用 0 次或多次。 不同OH_CryptoAsymKeyGeneratorWithSpec对象可以并发使用。 |
+| [void OH_CryptoAsymKeyGeneratorWithSpec_Destroy(OH_CryptoAsymKeyGeneratorWithSpec \*generator)](#oh_cryptoasymkeygeneratorwithspec_destroy) | 销毁根据规格创建的非对称密钥生成器。 该接口在同一对象上不具备并发安全性。当不再需要使用该对象时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，对象将被销毁，不能再使用。 |
 | [OH_Crypto_ErrCode OH_CryptoEcPoint_Create(const char \*curveName, Crypto_DataBlob \*ecKeyData, OH_CryptoEcPoint \*\*point)](#oh_cryptoecpoint_create) | 创建椭圆曲线点。 |
-| [OH_Crypto_ErrCode OH_CryptoEcPoint_GetCoordinate(OH_CryptoEcPoint \*point, Crypto_DataBlob \*x, Crypto_DataBlob \*y)](#oh_cryptoecpoint_getcoordinate) | 获取椭圆曲线点的x和y坐标。 |
-| [OH_Crypto_ErrCode OH_CryptoEcPoint_SetCoordinate(OH_CryptoEcPoint \*point, Crypto_DataBlob \*x, Crypto_DataBlob \*y)](#oh_cryptoecpoint_setcoordinate) | 设置椭圆曲线点的x和y坐标。 |
-| [OH_Crypto_ErrCode OH_CryptoEcPoint_Encode(OH_CryptoEcPoint \*point, const char \*format, Crypto_DataBlob \*out)](#oh_cryptoecpoint_encode) | 将椭圆曲线点编码为指定格式。 |
-| [void OH_CryptoEcPoint_Destroy(OH_CryptoEcPoint \*point)](#oh_cryptoecpoint_destroy) | 销毁椭圆曲线点。 |
+| [OH_Crypto_ErrCode OH_CryptoEcPoint_GetCoordinate(OH_CryptoEcPoint \*point, Crypto_DataBlob \*x, Crypto_DataBlob \*y)](#oh_cryptoecpoint_getcoordinate) | 获取椭圆曲线点的x和y坐标。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoEcPoint对象上的调用串行化。 该接口只能在OH_CryptoEcPoint_Create之后、OH_CryptoEcPoint_Destroy之前调用。 该接口可在对象有效期内调用 0 次或多次。 不同OH_CryptoEcPoint对象可以并发使用。 |
+| [OH_Crypto_ErrCode OH_CryptoEcPoint_SetCoordinate(OH_CryptoEcPoint \*point, Crypto_DataBlob \*x, Crypto_DataBlob \*y)](#oh_cryptoecpoint_setcoordinate) | 设置椭圆曲线点的x和y坐标。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoEcPoint对象上的调用串行化。 该接口只能在OH_CryptoEcPoint_Create之后、OH_CryptoEcPoint_Destroy之前调用。 该接口可在对象有效期内调用 0 次或多次。 不同OH_CryptoEcPoint对象可以并发使用。 |
+| [OH_Crypto_ErrCode OH_CryptoEcPoint_Encode(OH_CryptoEcPoint \*point, const char \*format, Crypto_DataBlob \*out)](#oh_cryptoecpoint_encode) | 将椭圆曲线点编码为指定格式。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoEcPoint对象上的调用串行化。 该接口只能在OH_CryptoEcPoint_Create之后、OH_CryptoEcPoint_Destroy之前调用。 该接口可在对象有效期内调用 0 次或多次。 不同OH_CryptoEcPoint对象可以并发使用。 |
+| [void OH_CryptoEcPoint_Destroy(OH_CryptoEcPoint \*point)](#oh_cryptoecpoint_destroy) | 销毁椭圆曲线点。 该接口在同一对象上不具备并发安全性。当不再需要使用该对象时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，对象将被销毁，不能再使用。 |
 
 ## 枚举类型说明
 
@@ -238,7 +238,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Generate(OH_CryptoAsymKeyGenerator *
 
 **描述：**
 
-生成非对称密钥对。
+生成非对称密钥对。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoAsymKeyGenerator对象上的调用串行化。 该接口只能在OH_CryptoAsymKeyGenerator_Create之后、OH_CryptoAsymKeyGenerator_Destroy之前调用。 该接口可在生成器有效期内调用 0 次或多次。 不同OH_CryptoAsymKeyGenerator对象可以并发使用。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Generate(OH_CryptoAsymKeyGenerator *ctx, OH_CryptoKeyPair **keyCtx)--><!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Generate(OH_CryptoAsymKeyGenerator *ctx, OH_CryptoKeyPair **keyCtx)-End-->
 
@@ -269,7 +269,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Convert(OH_CryptoAsymKeyGenerator *c
 
 **描述：**
 
-将非对称密钥数据转换为密钥对。
+将非对称密钥数据转换为密钥对。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoAsymKeyGenerator对象上的调用串行化。 该接口只能在OH_CryptoAsymKeyGenerator_Create之后、OH_CryptoAsymKeyGenerator_Destroy之前调用。 该接口可在生成器有效期内调用 0 次或多次。 不同OH_CryptoAsymKeyGenerator对象可以并发使用。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Convert(OH_CryptoAsymKeyGenerator *ctx, Crypto_EncodingType type, Crypto_DataBlob *pubKeyData, Crypto_DataBlob *priKeyData, OH_CryptoKeyPair **keyCtx)--><!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_Convert(OH_CryptoAsymKeyGenerator *ctx, Crypto_EncodingType type, Crypto_DataBlob *pubKeyData, Crypto_DataBlob *priKeyData, OH_CryptoKeyPair **keyCtx)-End-->
 
@@ -303,7 +303,7 @@ const char *OH_CryptoAsymKeyGenerator_GetAlgoName(OH_CryptoAsymKeyGenerator *ctx
 
 **描述：**
 
-获取非对称密钥生成器的算法名称。
+获取非对称密钥生成器的算法名称。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoAsymKeyGenerator对象上的调用串行化。 该接口只能在OH_CryptoAsymKeyGenerator_Create之后、OH_CryptoAsymKeyGenerator_Destroy之前调用。 该接口可在对象有效期内调用 0 次或多次。 不同OH_CryptoAsymKeyGenerator对象可以并发使用。
 
 <!--Device-const char *OH_CryptoAsymKeyGenerator_GetAlgoName(OH_CryptoAsymKeyGenerator *ctx)--><!--Device-const char *OH_CryptoAsymKeyGenerator_GetAlgoName(OH_CryptoAsymKeyGenerator *ctx)-End-->
 
@@ -331,7 +331,7 @@ void OH_CryptoAsymKeyGenerator_Destroy(OH_CryptoAsymKeyGenerator *ctx)
 
 **描述：**
 
-销毁非对称密钥生成器。
+销毁非对称密钥生成器。 该接口在同一对象上不具备并发安全性。当不再需要使用该对象时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，对象将被销毁，不能再使用。
 
 <!--Device-void OH_CryptoAsymKeyGenerator_Destroy(OH_CryptoAsymKeyGenerator *ctx)--><!--Device-void OH_CryptoAsymKeyGenerator_Destroy(OH_CryptoAsymKeyGenerator *ctx)-End-->
 
@@ -353,7 +353,7 @@ void OH_CryptoKeyPair_Destroy(OH_CryptoKeyPair *keyCtx)
 
 **描述：**
 
-销毁密钥对。
+销毁密钥对。 该接口在同一对象上不具备并发安全性。当不再需要使用该对象时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，对象将被销毁，不能再使用。
 
 <!--Device-void OH_CryptoKeyPair_Destroy(OH_CryptoKeyPair *keyCtx)--><!--Device-void OH_CryptoKeyPair_Destroy(OH_CryptoKeyPair *keyCtx)-End-->
 
@@ -375,7 +375,7 @@ OH_CryptoPubKey *OH_CryptoKeyPair_GetPubKey(OH_CryptoKeyPair *keyCtx)
 
 **描述：**
 
-获取密钥对中的公钥。
+获取密钥对中的公钥。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoKeyPair对象上的调用串行化。 该接口只能在密钥对创建之后、OH_CryptoKeyPair_Destroy之前调用。 该接口可在对象有效期内调用 0 次或多次。 不同OH_CryptoKeyPair对象可以并发使用。
 
 <!--Device-OH_CryptoPubKey *OH_CryptoKeyPair_GetPubKey(OH_CryptoKeyPair *keyCtx)--><!--Device-OH_CryptoPubKey *OH_CryptoKeyPair_GetPubKey(OH_CryptoKeyPair *keyCtx)-End-->
 
@@ -403,7 +403,7 @@ OH_CryptoPrivKey *OH_CryptoKeyPair_GetPrivKey(OH_CryptoKeyPair *keyCtx)
 
 **描述：**
 
-获取密钥对中的私钥。
+获取密钥对中的私钥。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoKeyPair对象上的调用串行化。 该接口只能在密钥对创建之后、OH_CryptoKeyPair_Destroy之前调用。 该接口可在对象有效期内调用 0 次或多次。 不同OH_CryptoKeyPair对象可以并发使用。
 
 <!--Device-OH_CryptoPrivKey *OH_CryptoKeyPair_GetPrivKey(OH_CryptoKeyPair *keyCtx)--><!--Device-OH_CryptoPrivKey *OH_CryptoKeyPair_GetPrivKey(OH_CryptoKeyPair *keyCtx)-End-->
 
@@ -431,7 +431,7 @@ OH_Crypto_ErrCode OH_CryptoPubKey_Encode(OH_CryptoPubKey *key, Crypto_EncodingTy
 
 **描述：**
 
-对公钥进行编码。
+对公钥进行编码。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoPubKey对象上的调用串行化。 该接口只能在由OH_CryptoKeyPair_GetPubKey返回的密钥对象有效期间调用 0 次或多次。 不同OH_CryptoPubKey对象可以并发使用。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoPubKey_Encode(OH_CryptoPubKey *key, Crypto_EncodingType type, const char *encodingStandard, Crypto_DataBlob *out)--><!--Device-OH_Crypto_ErrCode OH_CryptoPubKey_Encode(OH_CryptoPubKey *key, Crypto_EncodingType type, const char *encodingStandard, Crypto_DataBlob *out)-End-->
 
@@ -447,7 +447,7 @@ OH_Crypto_ErrCode OH_CryptoPubKey_Encode(OH_CryptoPubKey *key, Crypto_EncodingTy
 | -- | -- |
 | [OH_CryptoPubKey](capi-cryptoasymkeyapi-oh-cryptopubkey.md) \*key | [in] 公钥。不能为NULL。 |
 | [Crypto_EncodingType](capi-crypto-asym-key-h.md#crypto_encodingtype) type | [in] 编码类型。 |
-| const char \*encodingStandard | [in] 编码标准，支持"X509"或"PKCS1"。"PKCS1"仅支持RSA公钥，自API version 26.0.0起支持。 对于PEM编码类型，该参数不能为NULL。对于DER编码类型，该参数可以为NULL，此时使用默认编码标准。 对于ECC密钥且编码类型为DER，若该参数不为NULL，取值必须为"X509\|COMPRESSED"或"X509\|UNCOMPRESSED"。 |
+| const char \*encodingStandard | [in] 编码标准，支持"X509"或"PKCS1"。"PKCS1"仅支持RSA公钥，自API版本26.0.0起支持。 对于PEM编码类型，该参数不能为NULL。对于DER编码类型，该参数可以为NULL，此时使用默认编码标准。 对于ECC密钥且编码类型为DER，若该参数不为NULL，取值必须为"X509\|COMPRESSED"或"X509\|UNCOMPRESSED"。 |
 | [Crypto_DataBlob](capi-cryptocommonapi-crypto-datablob.md) \*out | [out] 指向用于存储编码结果的Crypto_DataBlob结构体的指针。不能为NULL。调用前需将out初始化为{0}，不要预分配out->data内存。 |
 
 **返回值：**
@@ -464,7 +464,7 @@ OH_Crypto_ErrCode OH_CryptoPubKey_GetParam(OH_CryptoPubKey *key, CryptoAsymKey_P
 
 **描述：**
 
-获取公钥的指定参数。
+获取公钥的指定参数。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoPubKey对象上的调用串行化。 该接口只能在由OH_CryptoKeyPair_GetPubKey返回的密钥对象有效期间调用 0 次或多次。 不同OH_CryptoPubKey对象可以并发使用。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoPubKey_GetParam(OH_CryptoPubKey *key, CryptoAsymKey_ParamType item, Crypto_DataBlob *value)--><!--Device-OH_Crypto_ErrCode OH_CryptoPubKey_GetParam(OH_CryptoPubKey *key, CryptoAsymKey_ParamType item, Crypto_DataBlob *value)-End-->
 
@@ -496,7 +496,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_SetPassword(OH_CryptoAsymKeyGenerato
 
 **描述：**
 
-设置非对称密钥生成器的密码。如果需要使用[OH_CryptoAsymKeyGenerator_Convert()](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert)将加密的私钥数据转换为密钥对，请调用此方法 设置密码。
+设置非对称密钥生成器的密码。如果需要使用[OH_CryptoAsymKeyGenerator_Convert()](capi-crypto-asym-key-h.md#oh_cryptoasymkeygenerator_convert)将加密的私钥数据转换为密钥对，请调用此方法 设置密码。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoAsymKeyGenerator对象上的调用串行化。 该接口只能在OH_CryptoAsymKeyGenerator_Create之后、OH_CryptoAsymKeyGenerator_Destroy之前调用。 该接口可在生成器有效期内调用 0 次或多次，包括在两次OH_CryptoAsymKeyGenerator_Convert调用之间。 不同OH_CryptoAsymKeyGenerator对象可以并发使用。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_SetPassword(OH_CryptoAsymKeyGenerator *ctx, const unsigned char *password, uint32_t passwordLen)--><!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeyGenerator_SetPassword(OH_CryptoAsymKeyGenerator *ctx, const unsigned char *password, uint32_t passwordLen)-End-->
 
@@ -561,7 +561,7 @@ OH_Crypto_ErrCode OH_CryptoPrivKeyEncodingParams_SetParam(OH_CryptoPrivKeyEncodi
 
 **描述：**
 
-设置私钥编码参数。
+设置私钥编码参数。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoPrivKeyEncodingParams对象上的调用串行化。 该接口只能在OH_CryptoPrivKeyEncodingParams_Create之后、OH_CryptoPrivKeyEncodingParams_Destroy之前调用。 该接口可在参数对象有效期内调用 0 次或多次，包括在两次OH_CryptoPrivKey_Encode调用之间。 不同OH_CryptoPrivKeyEncodingParams对象可以并发使用。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoPrivKeyEncodingParams_SetParam(OH_CryptoPrivKeyEncodingParams *ctx, CryptoPrivKeyEncoding_ParamType type, Crypto_DataBlob *value)--><!--Device-OH_Crypto_ErrCode OH_CryptoPrivKeyEncodingParams_SetParam(OH_CryptoPrivKeyEncodingParams *ctx, CryptoPrivKeyEncoding_ParamType type, Crypto_DataBlob *value)-End-->
 
@@ -591,7 +591,7 @@ void OH_CryptoPrivKeyEncodingParams_Destroy(OH_CryptoPrivKeyEncodingParams *ctx)
 
 **描述：**
 
-销毁私钥编码参数。
+销毁私钥编码参数。 该接口在同一对象上不具备并发安全性。当不再需要使用该对象时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，对象将被销毁，不能再使用。
 
 <!--Device-void OH_CryptoPrivKeyEncodingParams_Destroy(OH_CryptoPrivKeyEncodingParams *ctx)--><!--Device-void OH_CryptoPrivKeyEncodingParams_Destroy(OH_CryptoPrivKeyEncodingParams *ctx)-End-->
 
@@ -613,7 +613,7 @@ OH_Crypto_ErrCode OH_CryptoPrivKey_Encode(OH_CryptoPrivKey *key, Crypto_Encoding
 
 **描述：**
 
-对私钥进行编码。
+对私钥进行编码。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoPrivKey对象上的调用串行化。 该接口只能在由OH_CryptoKeyPair_GetPrivKey返回的密钥对象有效期间调用 0 次或多次。 不同OH_CryptoPrivKey对象可以并发使用，但不得共享密钥对象或编码参数对象。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoPrivKey_Encode(OH_CryptoPrivKey *key, Crypto_EncodingType type, const char *encodingStandard, OH_CryptoPrivKeyEncodingParams *params, Crypto_DataBlob *out)--><!--Device-OH_Crypto_ErrCode OH_CryptoPrivKey_Encode(OH_CryptoPrivKey *key, Crypto_EncodingType type, const char *encodingStandard, OH_CryptoPrivKeyEncodingParams *params, Crypto_DataBlob *out)-End-->
 
@@ -647,7 +647,7 @@ OH_Crypto_ErrCode OH_CryptoPrivKey_GetParam(OH_CryptoPrivKey *key, CryptoAsymKey
 
 **描述：**
 
-获取私钥的指定参数。
+获取私钥的指定参数。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoPrivKey对象上的调用串行化。 该接口只能在由OH_CryptoKeyPair_GetPrivKey返回的密钥对象有效期间调用 0 次或多次。 不同OH_CryptoPrivKey对象可以并发使用。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoPrivKey_GetParam(OH_CryptoPrivKey *key, CryptoAsymKey_ParamType item, Crypto_DataBlob *value)--><!--Device-OH_Crypto_ErrCode OH_CryptoPrivKey_GetParam(OH_CryptoPrivKey *key, CryptoAsymKey_ParamType item, Crypto_DataBlob *value)-End-->
 
@@ -774,7 +774,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeySpec_SetParam(OH_CryptoAsymKeySpec *spec, Cryp
 
 **描述：**
 
-设置非对称密钥规格的指定参数。
+设置非对称密钥规格的指定参数。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoAsymKeySpec对象上的调用串行化。 该接口只能在OH_CryptoAsymKeySpec对象创建后（例如通过OH_CryptoAsymKeySpec_Create、OH_CryptoAsymKeySpec_GenEcCommonParamsSpec 或OH_CryptoAsymKeySpec_GenDhCommonParamsSpec创建）、OH_CryptoAsymKeySpec_Destroy之前调用。 该接口可在规格对象有效期内调用 0 次或多次；请在OH_CryptoAsymKeyGeneratorWithSpec_Create之前完成配置，使配置生效。 不同OH_CryptoAsymKeySpec对象可以并发使用。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeySpec_SetParam(OH_CryptoAsymKeySpec *spec, CryptoAsymKey_ParamType type, Crypto_DataBlob *value)--><!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeySpec_SetParam(OH_CryptoAsymKeySpec *spec, CryptoAsymKey_ParamType type, Crypto_DataBlob *value)-End-->
 
@@ -804,7 +804,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeySpec_SetCommonParamsSpec(OH_CryptoAsymKeySpec 
 
 **描述：**
 
-将通用参数规格设置到非对称密钥规格中。
+将通用参数规格设置到非对称密钥规格中。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoAsymKeySpec对象上的调用串行化。 该接口只能在OH_CryptoAsymKeySpec对象创建后（例如通过OH_CryptoAsymKeySpec_Create、OH_CryptoAsymKeySpec_GenEcCommonParamsSpec 或OH_CryptoAsymKeySpec_GenDhCommonParamsSpec创建）、OH_CryptoAsymKeySpec_Destroy之前调用。 该接口可在规格对象有效期内调用 0 次或多次；请在OH_CryptoAsymKeyGeneratorWithSpec_Create之前完成配置，使配置生效。 不同OH_CryptoAsymKeySpec对象可以并发使用，但不得并发使用或修改同一commonParamsSpec对象。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeySpec_SetCommonParamsSpec(OH_CryptoAsymKeySpec *spec, OH_CryptoAsymKeySpec *commonParamsSpec)--><!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeySpec_SetCommonParamsSpec(OH_CryptoAsymKeySpec *spec, OH_CryptoAsymKeySpec *commonParamsSpec)-End-->
 
@@ -833,7 +833,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GetParam(OH_CryptoAsymKeySpec *spec, Cryp
 
 **描述：**
 
-获取非对称密钥规格的指定参数。
+获取非对称密钥规格的指定参数。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoAsymKeySpec对象上的调用串行化。 该接口只能在OH_CryptoAsymKeySpec对象创建后（例如通过OH_CryptoAsymKeySpec_Create、OH_CryptoAsymKeySpec_GenEcCommonParamsSpec 或OH_CryptoAsymKeySpec_GenDhCommonParamsSpec创建）、OH_CryptoAsymKeySpec_Destroy之前调用。 该接口可在对象有效期内调用 0 次或多次。 不同OH_CryptoAsymKeySpec对象可以并发使用。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GetParam(OH_CryptoAsymKeySpec *spec, CryptoAsymKey_ParamType type, Crypto_DataBlob *value)--><!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeySpec_GetParam(OH_CryptoAsymKeySpec *spec, CryptoAsymKey_ParamType type, Crypto_DataBlob *value)-End-->
 
@@ -865,7 +865,7 @@ void OH_CryptoAsymKeySpec_Destroy(OH_CryptoAsymKeySpec *spec)
 
 **描述：**
 
-销毁非对称密钥规格。
+销毁非对称密钥规格。 该接口在同一对象上不具备并发安全性。当不再需要使用该对象时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，对象将被销毁，不能再使用。
 
 <!--Device-void OH_CryptoAsymKeySpec_Destroy(OH_CryptoAsymKeySpec *spec)--><!--Device-void OH_CryptoAsymKeySpec_Destroy(OH_CryptoAsymKeySpec *spec)-End-->
 
@@ -887,7 +887,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGeneratorWithSpec_Create(OH_CryptoAsymKeySpec 
 
 **描述：**
 
-根据非对称密钥规格创建密钥生成器。
+根据非对称密钥规格创建密钥生成器。 该接口在同一密钥规格对象上不具备并发安全性。调用方必须将同一OH_CryptoAsymKeySpec对象上的调用串行化。 该接口可在密钥规格对象有效期内调用 0 次或多次。 不同OH_CryptoAsymKeySpec对象可以并发使用。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeyGeneratorWithSpec_Create(OH_CryptoAsymKeySpec *keySpec, OH_CryptoAsymKeyGeneratorWithSpec **generator)--><!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeyGeneratorWithSpec_Create(OH_CryptoAsymKeySpec *keySpec, OH_CryptoAsymKeyGeneratorWithSpec **generator)-End-->
 
@@ -923,7 +923,7 @@ OH_Crypto_ErrCode OH_CryptoAsymKeyGeneratorWithSpec_GenKeyPair(OH_CryptoAsymKeyG
 
 **描述：**
 
-根据非对称密钥规格生成密钥对。
+根据非对称密钥规格生成密钥对。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoAsymKeyGeneratorWithSpec对象上的调用串行化。 该接口只能在OH_CryptoAsymKeyGeneratorWithSpec_Create之后、OH_CryptoAsymKeyGeneratorWithSpec_Destroy之前调用。 该接口可在生成器有效期内调用 0 次或多次。 不同OH_CryptoAsymKeyGeneratorWithSpec对象可以并发使用。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeyGeneratorWithSpec_GenKeyPair(OH_CryptoAsymKeyGeneratorWithSpec *generator, OH_CryptoKeyPair **keyPair)--><!--Device-OH_Crypto_ErrCode OH_CryptoAsymKeyGeneratorWithSpec_GenKeyPair(OH_CryptoAsymKeyGeneratorWithSpec *generator, OH_CryptoKeyPair **keyPair)-End-->
 
@@ -954,7 +954,7 @@ void OH_CryptoAsymKeyGeneratorWithSpec_Destroy(OH_CryptoAsymKeyGeneratorWithSpec
 
 **描述：**
 
-销毁根据规格创建的非对称密钥生成器。
+销毁根据规格创建的非对称密钥生成器。 该接口在同一对象上不具备并发安全性。当不再需要使用该对象时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，对象将被销毁，不能再使用。
 
 <!--Device-void OH_CryptoAsymKeyGeneratorWithSpec_Destroy(OH_CryptoAsymKeyGeneratorWithSpec *generator)--><!--Device-void OH_CryptoAsymKeyGeneratorWithSpec_Destroy(OH_CryptoAsymKeyGeneratorWithSpec *generator)-End-->
 
@@ -1014,7 +1014,7 @@ OH_Crypto_ErrCode OH_CryptoEcPoint_GetCoordinate(OH_CryptoEcPoint *point, Crypto
 
 **描述：**
 
-获取椭圆曲线点的x和y坐标。
+获取椭圆曲线点的x和y坐标。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoEcPoint对象上的调用串行化。 该接口只能在OH_CryptoEcPoint_Create之后、OH_CryptoEcPoint_Destroy之前调用。 该接口可在对象有效期内调用 0 次或多次。 不同OH_CryptoEcPoint对象可以并发使用。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoEcPoint_GetCoordinate(OH_CryptoEcPoint *point, Crypto_DataBlob *x, Crypto_DataBlob *y)--><!--Device-OH_Crypto_ErrCode OH_CryptoEcPoint_GetCoordinate(OH_CryptoEcPoint *point, Crypto_DataBlob *x, Crypto_DataBlob *y)-End-->
 
@@ -1046,7 +1046,7 @@ OH_Crypto_ErrCode OH_CryptoEcPoint_SetCoordinate(OH_CryptoEcPoint *point, Crypto
 
 **描述：**
 
-设置椭圆曲线点的x和y坐标。
+设置椭圆曲线点的x和y坐标。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoEcPoint对象上的调用串行化。 该接口只能在OH_CryptoEcPoint_Create之后、OH_CryptoEcPoint_Destroy之前调用。 该接口可在对象有效期内调用 0 次或多次。 不同OH_CryptoEcPoint对象可以并发使用。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoEcPoint_SetCoordinate(OH_CryptoEcPoint *point, Crypto_DataBlob *x, Crypto_DataBlob *y)--><!--Device-OH_Crypto_ErrCode OH_CryptoEcPoint_SetCoordinate(OH_CryptoEcPoint *point, Crypto_DataBlob *x, Crypto_DataBlob *y)-End-->
 
@@ -1081,7 +1081,7 @@ OH_Crypto_ErrCode OH_CryptoEcPoint_Encode(OH_CryptoEcPoint *point, const char *f
 
 **描述：**
 
-将椭圆曲线点编码为指定格式。
+将椭圆曲线点编码为指定格式。 该接口在同一对象上不具备并发安全性。调用方必须将同一OH_CryptoEcPoint对象上的调用串行化。 该接口只能在OH_CryptoEcPoint_Create之后、OH_CryptoEcPoint_Destroy之前调用。 该接口可在对象有效期内调用 0 次或多次。 不同OH_CryptoEcPoint对象可以并发使用。
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoEcPoint_Encode(OH_CryptoEcPoint *point, const char *format, Crypto_DataBlob *out)--><!--Device-OH_Crypto_ErrCode OH_CryptoEcPoint_Encode(OH_CryptoEcPoint *point, const char *format, Crypto_DataBlob *out)-End-->
 
@@ -1113,7 +1113,7 @@ void OH_CryptoEcPoint_Destroy(OH_CryptoEcPoint *point)
 
 **描述：**
 
-销毁椭圆曲线点。
+销毁椭圆曲线点。 该接口在同一对象上不具备并发安全性。当不再需要使用该对象时，应调用该接口释放资源，该接口仅能调用1次。调用该接口后，对象将被销毁，不能再使用。
 
 <!--Device-void OH_CryptoEcPoint_Destroy(OH_CryptoEcPoint *point)--><!--Device-void OH_CryptoEcPoint_Destroy(OH_CryptoEcPoint *point)-End-->
 

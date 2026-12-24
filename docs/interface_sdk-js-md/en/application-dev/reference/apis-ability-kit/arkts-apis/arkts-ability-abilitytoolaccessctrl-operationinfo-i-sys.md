@@ -4,7 +4,7 @@
 interface OperationInfo
 ```
 
-Operation information.
+Indicates the operation information.
 
 **Since:** 26.0.0
 
@@ -26,7 +26,7 @@ import { abilityToolAccessCtrl } from '@kit.AbilityKit';
 info: CliCmdInfo | Permissions
 ```
 
-Operation detail information.
+Operation details. When operationType is set to CLI, the value of info is CliCmdInfo. When operationType is set to API, info indicates the permission name. If the value of operationType does not match the value of info, the parameter is incorrect.
 
 **Type:** [CliCmdInfo](arkts-ability-abilitytoolaccessctrl-clicmdinfo-i.md) &#124; [Permissions](arkts-ability-permissions-t.md)
 
@@ -46,7 +46,7 @@ Operation detail information.
 operationType: OperationType
 ```
 
-Operation type.
+Operation type, which indicates whether the operation is a CLI command or an API interface.
 
 **Type:** OperationType
 

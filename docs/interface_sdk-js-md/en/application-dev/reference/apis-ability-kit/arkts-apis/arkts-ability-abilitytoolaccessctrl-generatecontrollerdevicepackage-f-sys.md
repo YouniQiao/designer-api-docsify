@@ -13,7 +13,7 @@ export function generateControllerDevicePackage(remoteUserAuthResult: RemoteUser
     Promise<RemoteAuthPackage[]>
 ```
 
-Generate the authorization package of the main control device. Generate a remote authorization package based on the remote user authorization result. The generated package can be sent to the controlled device for permission verification.
+On the control device, generate a remote authorization result package. The generated package can be sent to the controlled device. After the integrity check is complete, the permission is granted. Use Promise asynchronous callback.
 
 **Since:** 26.0.1
 
@@ -31,13 +31,13 @@ Generate the authorization package of the main control device. Generate a remote
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| remoteUserAuthResult | [RemoteUserAuthResults](arkts-ability-abilitytoolaccessctrl-remoteuserauthresults-i-sys.md)[] | Yes | Remote user authorization result list. |
+| remoteUserAuthResult | [RemoteUserAuthResults](arkts-ability-abilitytoolaccessctrl-remoteuserauthresults-i-sys.md)[] | Yes | List of remote user authorization results, including authorization results and permission information. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;[RemoteAuthPackage](arkts-ability-abilitytoolaccessctrl-remoteauthpackage-i-sys.md)[]&gt; | Promise object that returns ${RemoteAuthPackage[]}. |
+| Promise&lt;[RemoteAuthPackage](arkts-ability-abilitytoolaccessctrl-remoteauthpackage-i-sys.md)[]&gt; | Promise object, which returns the list of remote authorization result packages. |
 
 **Error codes:**
 

@@ -4,7 +4,7 @@
 enum OperationType
 ```
 
-Operation type.
+Indicates the operation type enumeration.
 
 **Since:** 26.0.0
 
@@ -38,7 +38,7 @@ API operation.
 CLI = 0x01
 ```
 
-CLI operation.
+Command-line interface (CLI) operation.
 
 **Since:** 26.0.0
 

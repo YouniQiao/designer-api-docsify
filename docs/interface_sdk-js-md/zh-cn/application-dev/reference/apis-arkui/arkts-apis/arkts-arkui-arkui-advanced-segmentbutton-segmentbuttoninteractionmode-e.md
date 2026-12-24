@@ -4,7 +4,7 @@
 declare enum SegmentButtonInteractionMode
 ```
 
-定义分段按钮的拖拽交互模式。
+拖拽交互模式枚举，用于设置单选分段按钮的拖拽方式。
 
 **起始版本：** 26.1.0
 
@@ -18,7 +18,7 @@ declare enum SegmentButtonInteractionMode
 FOLLOWING_DRAG = 0
 ```
 
-启用跟手拖拽。非系统材质场景仅启用跟手拖拽动画。
+跟手拖拽。从当前选中项开始拖拽时，选中项背景连续跟随手指移动，选中项下标在拖拽过程中保持不变，在手指抬起时更新。未配置backgroundSystemMaterial时，开启该模式不会增加材质形变或光源效果。
 
 **起始版本：** 26.1.0
 
@@ -36,7 +36,7 @@ FOLLOWING_DRAG = 0
 NORMAL_DRAG = 1
 ```
 
-启用普通拖拽。仅改变拖拽位移和选中更新方式；系统材质的外观、形变及已配置光效保持原有行为。
+普通拖拽。从当前选中项开始拖拽时，选中项背景按选项位置过渡，选中项下标在手指拖拽跨项时更新。配置backgroundSystemMaterial时，保留原材质反馈（包括配置的光源效果）。
 
 **起始版本：** 26.1.0
 

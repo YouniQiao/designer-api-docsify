@@ -34,11 +34,11 @@ Defines key derivation function (KDF) APIs.
 | Name | Description |
 | -- | -- |
 | [OH_Crypto_ErrCode OH_CryptoKdfParams_Create(const char \*algoName, OH_CryptoKdfParams \*\*params)](#oh_cryptokdfparams_create) | Creates KDF parameters. |
-| [OH_Crypto_ErrCode OH_CryptoKdfParams_SetParam(OH_CryptoKdfParams \*params, CryptoKdf_ParamType type, Crypto_DataBlob \*value)](#oh_cryptokdfparams_setparam) | Sets KDF parameters. |
-| [void OH_CryptoKdfParams_Destroy(OH_CryptoKdfParams \*params)](#oh_cryptokdfparams_destroy) | Destroys KDF parameters. |
+| [OH_Crypto_ErrCode OH_CryptoKdfParams_SetParam(OH_CryptoKdfParams \*params, CryptoKdf_ParamType type, Crypto_DataBlob \*value)](#oh_cryptokdfparams_setparam) | Sets KDF parameters. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoKdfParams object. This API can only be called after OH_CryptoKdfParams_Create and before OH_CryptoKdfParams_Destroy. This API can be called 0 or more times while the params object is valid, including between OH_CryptoKdf_Derive calls. Different OH_CryptoKdfParams objects may be used concurrently. |
+| [void OH_CryptoKdfParams_Destroy(OH_CryptoKdfParams \*params)](#oh_cryptokdfparams_destroy) | Destroys KDF parameters. This API is not concurrency-safe for the same object. Call this API to release the object when it is no longer needed. This API can be called only once. After this call, the object is destroyed and must not be used again. |
 | [OH_Crypto_ErrCode OH_CryptoKdf_Create(const char \*algoName, OH_CryptoKdf \*\*ctx)](#oh_cryptokdf_create) | Creates a KDF context based on the given algorithm name. |
-| [OH_Crypto_ErrCode OH_CryptoKdf_Derive(OH_CryptoKdf \*ctx, const OH_CryptoKdfParams \*params, int keyLen, Crypto_DataBlob \*key)](#oh_cryptokdf_derive) | Derives a key. |
-| [void OH_CryptoKdf_Destroy(OH_CryptoKdf \*ctx)](#oh_cryptokdf_destroy) | Destroys the KDF context. |
+| [OH_Crypto_ErrCode OH_CryptoKdf_Derive(OH_CryptoKdf \*ctx, const OH_CryptoKdfParams \*params, int keyLen, Crypto_DataBlob \*key)](#oh_cryptokdf_derive) | Derives a key. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoKdf context. Call order: first call OH_CryptoKdfParams_Create to create a KDF parameter object, then call OH_CryptoKdfParams_SetParam to set KDF parameters (0 or more times), then call OH_CryptoKdf_Create to create a KDF context, then call OH_CryptoKdf_Derive to derive a key (0 or more times), and finally call OH_CryptoKdf_Destroy to destroy the KDF context (once). Calling OH_CryptoKdfParams_SetParam to set KDF parameters may also occur between two OH_CryptoKdf_Derive calls, and OH_CryptoKdfParams_Destroy to destroy the KDF parameter object must be called after the last OH_CryptoKdf_Derive call that uses **params**. Different OH_CryptoKdf contexts may be used concurrently, provided they do not concurrently use or modify the same OH_CryptoKdfParams object. |
+| [void OH_CryptoKdf_Destroy(OH_CryptoKdf \*ctx)](#oh_cryptokdf_destroy) | Destroys the KDF context. This API is not concurrency-safe for the same context. Call this API to release the context when it is no longer needed. This API can be called only once. After this call, the context is destroyed and must not be used again. |
 
 ## Enum type description
 
@@ -116,7 +116,7 @@ OH_Crypto_ErrCode OH_CryptoKdfParams_SetParam(OH_CryptoKdfParams *params, Crypto
 
 **Description**
 
-Sets KDF parameters.
+Sets KDF parameters. This API is not concurrency-safe for the same object. The caller must serialize calls on the same OH_CryptoKdfParams object. This API can only be called after OH_CryptoKdfParams_Create and before OH_CryptoKdfParams_Destroy. This API can be called 0 or more times while the params object is valid, including between OH_CryptoKdf_Derive calls. Different OH_CryptoKdfParams objects may be used concurrently.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoKdfParams_SetParam(OH_CryptoKdfParams *params, CryptoKdf_ParamType type, Crypto_DataBlob *value)--><!--Device-OH_Crypto_ErrCode OH_CryptoKdfParams_SetParam(OH_CryptoKdfParams *params, CryptoKdf_ParamType type, Crypto_DataBlob *value)-End-->
 
@@ -146,7 +146,7 @@ void OH_CryptoKdfParams_Destroy(OH_CryptoKdfParams *params)
 
 **Description**
 
-Destroys KDF parameters.
+Destroys KDF parameters. This API is not concurrency-safe for the same object. Call this API to release the object when it is no longer needed. This API can be called only once. After this call, the object is destroyed and must not be used again.
 
 <!--Device-void OH_CryptoKdfParams_Destroy(OH_CryptoKdfParams *params)--><!--Device-void OH_CryptoKdfParams_Destroy(OH_CryptoKdfParams *params)-End-->
 
@@ -204,7 +204,7 @@ OH_Crypto_ErrCode OH_CryptoKdf_Derive(OH_CryptoKdf *ctx, const OH_CryptoKdfParam
 
 **Description**
 
-Derives a key.
+Derives a key. This API is not concurrency-safe for the same context. The caller must serialize calls on the same OH_CryptoKdf context. Call order: first call OH_CryptoKdfParams_Create to create a KDF parameter object, then call OH_CryptoKdfParams_SetParam to set KDF parameters (0 or more times), then call OH_CryptoKdf_Create to create a KDF context, then call OH_CryptoKdf_Derive to derive a key (0 or more times), and finally call OH_CryptoKdf_Destroy to destroy the KDF context (once). Calling OH_CryptoKdfParams_SetParam to set KDF parameters may also occur between two OH_CryptoKdf_Derive calls, and OH_CryptoKdfParams_Destroy to destroy the KDF parameter object must be called after the last OH_CryptoKdf_Derive call that uses **params**. Different OH_CryptoKdf contexts may be used concurrently, provided they do not concurrently use or modify the same OH_CryptoKdfParams object.
 
 <!--Device-OH_Crypto_ErrCode OH_CryptoKdf_Derive(OH_CryptoKdf *ctx, const OH_CryptoKdfParams *params, int keyLen, Crypto_DataBlob *key)--><!--Device-OH_Crypto_ErrCode OH_CryptoKdf_Derive(OH_CryptoKdf *ctx, const OH_CryptoKdfParams *params, int keyLen, Crypto_DataBlob *key)-End-->
 
@@ -237,7 +237,7 @@ void OH_CryptoKdf_Destroy(OH_CryptoKdf *ctx)
 
 **Description**
 
-Destroys the KDF context.
+Destroys the KDF context. This API is not concurrency-safe for the same context. Call this API to release the context when it is no longer needed. This API can be called only once. After this call, the context is destroyed and must not be used again.
 
 <!--Device-void OH_CryptoKdf_Destroy(OH_CryptoKdf *ctx)--><!--Device-void OH_CryptoKdf_Destroy(OH_CryptoKdf *ctx)-End-->
 

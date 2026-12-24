@@ -35,7 +35,7 @@ The file declares the APIs for image encoding.
 | [Image_ErrorCode OH_PackingOptions_Create(OH_PackingOptions \*\*options)](#oh_packingoptions_create) | Creates the pointer to an OH_PackingOptions struct. |
 | [Image_ErrorCode OH_PackingOptions_GetMimeType(OH_PackingOptions \*options, Image_MimeType \*format)](#oh_packingoptions_getmimetype) | Gets the MIME type in the encoding parameter. The format.data obtained through this interface does not contain the character string terminator '\ 0'. Exercise caution when running this command. <br>Restriction: Both options and format cannot be null pointers. If the value of format->size is not 0, the value of format->size must be greater than or equal to the length of the current MIME type. When the interface returns a failure, format.data should not be read. <br>Resource management: After the interface is successfully executed, the format.data is allocated by the interface. After the interface is used, the caller should use free() to release the format.data. The format.data returned by this interface does not end with the character string terminator '\ 0'. To process the character string as a C character string, you are advised to use [OH_PackingOptions_GetMimeTypeWithNull()](capi-image-packer-native-h.md#oh_packingoptions_getmimetypewithnull). |
 | [Image_ErrorCode OH_PackingOptions_GetMimeTypeWithNull(OH_PackingOptions \*options, Image_MimeType \*format)](#oh_packingoptions_getmimetypewithnull) | Obtains the MIME type in the packing options. The output **format.data** ends with the string terminator **\0**. |
-| [Image_ErrorCode OH_PackingOptions_SetMimeType(OH_PackingOptions \*options, Image_MimeType \*format)](#oh_packingoptions_setmimetype) | Sets the MIME type. |
+| [Image_ErrorCode OH_PackingOptions_SetMimeType(OH_PackingOptions \*options, Image_MimeType \*format)](#oh_packingoptions_setmimetype) | Sets the MIME type. <br>Application scenario: This parameter is used to set the target encoding format of OH_PackingOptions. Before using OH_PackingOptions to encode ImageSource, PixelMap, or Picture, you must call this interface to set the MIME type. If the MIME type is not set, the encoding interface returns a parameter error. <br>The options, format, and format->data cannot be null pointers, and format->size must be greater than 0. The MIME type required for subsequent encoding should be set. For API 20 or later, you can query the image formats supported by encoding by calling [OH_ImagePackerNative_GetSupportedFormats()](capi-image-packer-native-h.md#oh_imagepackernative_getsupportedformats). <br>Resource management: The interface copies the input MIME data and does not hold the format->data pointer transferred by the invoker. After the interface is returned, the invoker still needs to manage the life cycle of the format. |
 | [Image_ErrorCode OH_PackingOptions_GetQuality(OH_PackingOptions \*options, uint32_t \*quality)](#oh_packingoptions_getquality) | Obtains the encoding quality. |
 | [Image_ErrorCode OH_PackingOptions_SetQuality(OH_PackingOptions \*options, uint32_t quality)](#oh_packingoptions_setquality) | Sets the encoding quality. |
 | [Image_ErrorCode OH_PackingOptions_GetNeedsPackProperties(OH_PackingOptions \*options, bool \*needsPackProperties)](#oh_packingoptions_getneedspackproperties) | Obtains the **needsPackProperties** parameter in the OH_PackingOptions struct. |
@@ -54,14 +54,14 @@ The file declares the APIs for image encoding.
 | [Image_ErrorCode OH_PackingOptionsForSequence_GetLoopCount(OH_PackingOptionsForSequence \*options, uint32_t \*loopCount)](#oh_packingoptionsforsequence_getloopcount) | Obtains the number of loops for image sequence encoding. |
 | [Image_ErrorCode OH_PackingOptionsForSequence_Release(OH_PackingOptionsForSequence \*options)](#oh_packingoptionsforsequence_release) | Releases the pointer to an OH_PackingOptionsForSequence struct. |
 | [Image_ErrorCode OH_ImagePackerNative_Create(OH_ImagePackerNative \*\*imagePacker)](#oh_imagepackernative_create) | Creates the pointer to an OH_ImagePackerNative struct. |
-| [Image_ErrorCode OH_ImagePackerNative_PackToDataFromImageSource(OH_ImagePackerNative \*imagePacker, OH_PackingOptions \*options, OH_ImageSourceNative \*imageSource, uint8_t \*outData, size_t \*size)](#oh_imagepackernative_packtodatafromimagesource) | Encodes an image source into data in a given format. |
-| [Image_ErrorCode OH_ImagePackerNative_PackToDataFromPixelmap(OH_ImagePackerNative \*imagePacker, OH_PackingOptions \*options, OH_PixelmapNative \*pixelmap, uint8_t \*outData, size_t \*size)](#oh_imagepackernative_packtodatafrompixelmap) | Encodes a PixelMap into data in a given format. |
-| [Image_ErrorCode OH_ImagePackerNative_PackToDataFromPicture(OH_ImagePackerNative \*imagePacker, OH_PackingOptions \*options, OH_PictureNative \*picture, uint8_t \*outData, size_t \*size)](#oh_imagepackernative_packtodatafrompicture) | Encodes a picture into data in a given format. |
-| [Image_ErrorCode OH_ImagePackerNative_PackToDataFromPixelmapSequence(OH_ImagePackerNative \*imagePacker, OH_PackingOptionsForSequence \*options, OH_PixelmapNative \*\*pixelmapSequence, size_t sequenceLength, uint8_t \*outData, size_t \*outDataSize)](#oh_imagepackernative_packtodatafrompixelmapsequence) | Encodes a PixelMap sequence into data. |
-| [Image_ErrorCode OH_ImagePackerNative_PackToFileFromImageSource(OH_ImagePackerNative \*imagePacker, OH_PackingOptions \*options, OH_ImageSourceNative \*imageSource, int32_t fd)](#oh_imagepackernative_packtofilefromimagesource) | Encodes an image source into a file. |
-| [Image_ErrorCode OH_ImagePackerNative_PackToFileFromPixelmap(OH_ImagePackerNative \*imagePacker, OH_PackingOptions \*options, OH_PixelmapNative \*pixelmap, int32_t fd)](#oh_imagepackernative_packtofilefrompixelmap) | Encodes a PixelMap into a file. |
-| [Image_ErrorCode OH_ImagePackerNative_PackToFileFromPicture(OH_ImagePackerNative \*imagePacker, OH_PackingOptions \*options, OH_PictureNative \*picture, int32_t fd)](#oh_imagepackernative_packtofilefrompicture) | Encodes a picture into a file. |
-| [Image_ErrorCode OH_ImagePackerNative_PackToFileFromPixelmapSequence(OH_ImagePackerNative \*imagePacker, OH_PackingOptionsForSequence \*options, OH_PixelmapNative \*\*pixelmapSequence, size_t sequenceLength, int32_t fd)](#oh_imagepackernative_packtofilefrompixelmapsequence) | Encodes a PixelMap sequence into a file. |
+| [Image_ErrorCode OH_ImagePackerNative_PackToDataFromImageSource(OH_ImagePackerNative \*imagePacker, OH_PackingOptions \*options, OH_ImageSourceNative \*imageSource, uint8_t \*outData, size_t \*size)](#oh_imagepackernative_packtodatafromimagesource) |  |
+| [Image_ErrorCode OH_ImagePackerNative_PackToDataFromPixelmap(OH_ImagePackerNative \*imagePacker, OH_PackingOptions \*options, OH_PixelmapNative \*pixelmap, uint8_t \*outData, size_t \*size)](#oh_imagepackernative_packtodatafrompixelmap) | Encodes the PixelMap to data in the specified format. <br>Application scenario: This method is applicable to encoding the decoded, edited, drawn, or algorithm-processed PixelMap into memory data in JPEG, PNG, or WebP format for uploading, caching, or writing files. <br>The imagePacker, options, pixelmap, outData, and size cannot be null pointers. Before invoking, *size must be set to the capacity of outData. When the interface returns a failure, the content in outData or the size output value should not be used. <br>Resource management: The outData is applied for and released by the invoking party. Before calling, *size should be set to the size of the outData writable buffer. After the interface is called successfully, *size is updated to the length of the actually written encoded data. The life cycles of imagePacker, options, and pixelmap are still managed by the caller. This API does not release these objects. |
+| [Image_ErrorCode OH_ImagePackerNative_PackToDataFromPicture(OH_ImagePackerNative \*imagePacker, OH_PackingOptions \*options, OH_PictureNative \*picture, uint8_t \*outData, size_t \*size)](#oh_imagepackernative_packtodatafrompicture) | Encodes a picture into data in a specified format. <br>The imagePacker, options, picture, outData, and size cannot be null pointers. Before calling, *size should be set to the capacity of outData. When the interface returns a failure, the content in outData or the size output value should not be used. <br>Resource management: The outData is applied for and released by the invoking party. Before calling, *size should be set to the size of the outData writable buffer. After the interface is called successfully, *size is updated to the length of the actually written encoded data. The life cycles of imagePacker, options, and picture are still managed by the caller. This API does not release these objects. |
+| [Image_ErrorCode OH_ImagePackerNative_PackToDataFromPixelmapSequence(OH_ImagePackerNative \*imagePacker, OH_PackingOptionsForSequence \*options, OH_PixelmapNative \*\*pixelmapSequence, size_t sequenceLength, uint8_t \*outData, size_t \*outDataSize)](#oh_imagepackernative_packtodatafrompixelmapsequence) | Encodes a PixelMap sequence into data. <br>Application scenario: This scenario is applicable to encoding multiple frames of PixelMap into GIF animation. Before encoding, you need to set parameters such as the number of frames, delay time, and number of cycles by calling [OH_PackingOptionsForSequence](capi-image-nativemodule-oh-packingoptionsforsequence.md). <br>Restriction: When an interface returns a failure, the content in outData or outDataSize should not be used. <br>Resource management: The outData is applied for and released by the invoking party. The life cycle of the PixelMap objects in imagePacker, options, and pixelmapSequence is still managed by the caller. This API does not release these objects. |
+| [Image_ErrorCode OH_ImagePackerNative_PackToFileFromImageSource(OH_ImagePackerNative \*imagePacker, OH_PackingOptions \*options, OH_ImageSourceNative \*imageSource, int32_t fd)](#oh_imagepackernative_packtofilefromimagesource) |  |
+| [Image_ErrorCode OH_ImagePackerNative_PackToFileFromPixelmap(OH_ImagePackerNative \*imagePacker, OH_PackingOptions \*options, OH_PixelmapNative \*pixelmap, int32_t fd)](#oh_imagepackernative_packtofilefrompixelmap) | Encode a PixelMap into a file. <br>Application scenario: This scenario is applicable to saving the processed PixelMap as a file. Compared with [OH_ImagePackerNative_PackToDataFromPixelmap()](capi-image-packer-native-h.md#oh_imagepackernative_packtodatafrompixelmap), this interface does not require the caller to allocate the output data buffer in advance. <br>Restrictions: The imagePacker, options, and pixelmap cannot be null pointers. The fd must be a writable file descriptor. <br>Resource management: The fd must be a writable file descriptor. The caller is responsible for opening and closing the file descriptor. The interface does not release imagePacker, options, or pixelmap. |
+| [Image_ErrorCode OH_ImagePackerNative_PackToFileFromPicture(OH_ImagePackerNative \*imagePacker, OH_PackingOptions \*options, OH_PictureNative \*picture, int32_t fd)](#oh_imagepackernative_packtofilefrompicture) |  |
+| [Image_ErrorCode OH_ImagePackerNative_PackToFileFromPixelmapSequence(OH_ImagePackerNative \*imagePacker, OH_PackingOptionsForSequence \*options, OH_PixelmapNative \*\*pixelmapSequence, size_t sequenceLength, int32_t fd)](#oh_imagepackernative_packtofilefrompixelmapsequence) | Encodes a PixelMap sequence into a file. <br> usage restriction: When an interface returns a failure message, the content in the target file cannot be used. <br>Resource management: The caller is responsible for enabling and disabling the FD. The interface does not release the PixelMap object in imagePacker, options, or pixelmapSequence. |
 | [Image_ErrorCode OH_ImagePackerNative_Release(OH_ImagePackerNative \*imagePacker)](#oh_imagepackernative_release) | Releases the pointer to an OH_ImagePackerNative struct. |
 | [Image_ErrorCode OH_ImagePackerNative_GetSupportedFormats(Image_MimeType\*\* supportedFormats, size_t\* length)](#oh_imagepackernative_getsupportedformats) | Obtains the supported image formats that can be encoded. |
 
@@ -187,7 +187,7 @@ Image_ErrorCode OH_PackingOptions_SetMimeType(OH_PackingOptions *options, Image_
 
 **Description**
 
-Sets the MIME type.
+Sets the MIME type. <br>Application scenario: This parameter is used to set the target encoding format of OH_PackingOptions. Before using OH_PackingOptions to encode ImageSource, PixelMap, or Picture, you must call this interface to set the MIME type. If the MIME type is not set, the encoding interface returns a parameter error. <br>The options, format, and format->data cannot be null pointers, and format->size must be greater than 0. The MIME type required for subsequent encoding should be set. For API 20 or later, you can query the image formats supported by encoding by calling [OH_ImagePackerNative_GetSupportedFormats()](capi-image-packer-native-h.md#oh_imagepackernative_getsupportedformats). <br>Resource management: The interface copies the input MIME data and does not hold the format->data pointer transferred by the invoker. After the interface is returned, the invoker still needs to manage the life cycle of the format.
 
 <!--Device-Image_ErrorCode OH_PackingOptions_SetMimeType(OH_PackingOptions *options, Image_MimeType *format)--><!--Device-Image_ErrorCode OH_PackingOptions_SetMimeType(OH_PackingOptions *options, Image_MimeType *format)-End-->
 
@@ -199,14 +199,14 @@ Sets the MIME type.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_PackingOptions](capi-image-nativemodule-oh-packingoptions.md) \*options | Pointer to an OH_PackingOptions struct. |
-| [Image_MimeType](capi-image-nativemodule-image-string.md) \*format | Pointer to a MIME type string in the form "type/subtype". |
+| [OH_PackingOptions](capi-image-nativemodule-oh-packingoptions.md) \*options | Pointer to OH_PackingOptions to be operated. |
+| [Image_MimeType](capi-image-nativemodule-image-string.md) \*format |  |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | [IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode) if the execution is successful. <br>[IMAGE_BAD_PARAMETER](capi-image-common-h.md#image_errorcode) options is nullptr, or format is nullptr. <br>[IMAGE_ALLOC_FAILED](capi-image-common-h.md#image_errorcode) allocate memory failed. <br>[IMAGE_COPY_FAILED](capi-image-common-h.md#image_errorcode) copy memory failed. |
+| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | <ul> <li>[IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode) Execution succeeded. </li> <li>[IMAGE_BAD_PARAMETER](capi-image-common-h.md#image_errorcode) The parameter is incorrect. </li> <li>[IMAGE_ALLOC_FAILED](capi-image-common-h.md#image_errorcode) Memory allocation failed. </li> <li>[IMAGE_COPY_FAILED](capi-image-common-h.md#image_errorcode) Memory copy failed. </li> </ul> |
 
 ### OH_PackingOptions_GetQuality()
 
@@ -740,8 +740,6 @@ Image_ErrorCode OH_ImagePackerNative_PackToDataFromImageSource(OH_ImagePackerNat
 
 **Description**
 
-Encodes an image source into data in a given format.
-
 <!--Device-Image_ErrorCode OH_ImagePackerNative_PackToDataFromImageSource(OH_ImagePackerNative *imagePacker, OH_PackingOptions *options, OH_ImageSourceNative *imageSource, uint8_t *outData, size_t *size)--><!--Device-Image_ErrorCode OH_ImagePackerNative_PackToDataFromImageSource(OH_ImagePackerNative *imagePacker, OH_PackingOptions *options, OH_ImageSourceNative *imageSource, uint8_t *outData, size_t *size)-End-->
 
 **System capability**: SystemCapability.Multimedia.Image.ImagePacker
@@ -752,17 +750,18 @@ Encodes an image source into data in a given format.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_ImagePackerNative](capi-image-nativemodule-oh-imagepackernative.md) \*imagePacker | Pointer to OH_ImagePackerNative. |
-| [OH_PackingOptions](capi-image-nativemodule-oh-packingoptions.md) \*options | Pointer to an OH_PackingOptions struct. |
-| [OH_ImageSourceNative](capi-image-nativemodule-oh-imagesourcenative.md) \*imageSource | Pointer to the image source to encode. |
-| uint8_t \*outData | Pointer to the buffer used to store the output data. |
-| size_t \*size | Pointer to the size of the buffer. |
+| [OH_ImagePackerNative](capi-image-nativemodule-oh-imagepackernative.md) \*imagePacker | Pointer to OH_ImagePackerNative to be operated. |
+| [OH_ImagePackerNative](capi-image-nativemodule-oh-imagepackernative.md) \*imagePacker | Pointer to OH_ImagePackerNative to be operated. |
+| [OH_PackingOptions](capi-image-nativemodule-oh-packingoptions.md) \*options | Encoding option parameter. |
+| [OH_ImageSourceNative](capi-image-nativemodule-oh-imagesourcenative.md) \*imageSource | Pointer to the ImageSource used for encoding. |
+| uint8_t \*outData | Buffer for storing the output data of packed images. |
+| size_t \*size | Size of the buffer for storing the output data of packed images. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | [IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode) if the execution is successful. <br>[IMAGE_BAD_PARAMETER](capi-image-common-h.md#image_errorcode)imagePacker is nullptr, or options is nullptr, or imageSource is nullptr, or outData is nullptr. <br>[IMAGE_ENCODE_FAILED](capi-image-common-h.md#image_errorcode) encode failed. |
+| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | <ul> <li>[IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode) Execution succeeded. </li> <li>[IMAGE_BAD_PARAMETER](capi-image-common-h.md#image_errorcode) The parameter is incorrect. </li> <li>[IMAGE_ENCODE_FAILED](capi-image-common-h.md#image_errorcode) Encoding failed. </li> </ul> |
 
 ### OH_ImagePackerNative_PackToDataFromPixelmap()
 
@@ -772,7 +771,7 @@ Image_ErrorCode OH_ImagePackerNative_PackToDataFromPixelmap(OH_ImagePackerNative
 
 **Description**
 
-Encodes a PixelMap into data in a given format.
+Encodes the PixelMap to data in the specified format. <br>Application scenario: This method is applicable to encoding the decoded, edited, drawn, or algorithm-processed PixelMap into memory data in JPEG, PNG, or WebP format for uploading, caching, or writing files. <br>The imagePacker, options, pixelmap, outData, and size cannot be null pointers. Before invoking, *size must be set to the capacity of outData. When the interface returns a failure, the content in outData or the size output value should not be used. <br>Resource management: The outData is applied for and released by the invoking party. Before calling, *size should be set to the size of the outData writable buffer. After the interface is called successfully, *size is updated to the length of the actually written encoded data. The life cycles of imagePacker, options, and pixelmap are still managed by the caller. This API does not release these objects.
 
 <!--Device-Image_ErrorCode OH_ImagePackerNative_PackToDataFromPixelmap(OH_ImagePackerNative *imagePacker, OH_PackingOptions *options, OH_PixelmapNative *pixelmap, uint8_t *outData, size_t *size)--><!--Device-Image_ErrorCode OH_ImagePackerNative_PackToDataFromPixelmap(OH_ImagePackerNative *imagePacker, OH_PackingOptions *options, OH_PixelmapNative *pixelmap, uint8_t *outData, size_t *size)-End-->
 
@@ -784,17 +783,17 @@ Encodes a PixelMap into data in a given format.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_ImagePackerNative](capi-image-nativemodule-oh-imagepackernative.md) \*imagePacker | Pointer to OH_ImagePackerNative. |
-| [OH_PackingOptions](capi-image-nativemodule-oh-packingoptions.md) \*options | Pointer to an OH_PackingOptions struct. |
-| [OH_PixelmapNative](capi-image-nativemodule-oh-pixelmapnative.md) \*pixelmap | Pointer to the PixelMap to encode. |
-| uint8_t \*outData | Pointer to the buffer used to store the output data. |
-| size_t \*size | Pointer to the size of the buffer. |
+| [OH_ImagePackerNative](capi-image-nativemodule-oh-imagepackernative.md) \*imagePacker | Pointer to OH_ImagePackerNative to be operated. |
+| [OH_PackingOptions](capi-image-nativemodule-oh-packingoptions.md) \*options | Encoding option parameter. |
+| [OH_PixelmapNative](capi-image-nativemodule-oh-pixelmapnative.md) \*pixelmap |  |
+| uint8_t \*outData | Buffer for storing the output data of packed images. |
+| size_t \*size | Size of the buffer for storing the output data of packed images. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | [IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode) if the execution is successful. <br>[IMAGE_BAD_PARAMETER](capi-image-common-h.md#image_errorcode)imagePacker is nullptr, or options is nullptr, or pixelmap is nullptr, or outData is nullptr. <br>[IMAGE_ENCODE_FAILED](capi-image-common-h.md#image_errorcode) encode failed. |
+| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | <ul> <li>[IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode) Execution succeeded. </li> <li>[IMAGE_BAD_PARAMETER](capi-image-common-h.md#image_errorcode) The parameter is incorrect. </li> <li>[IMAGE_ENCODE_FAILED](capi-image-common-h.md#image_errorcode) Encoding failed. </li> </ul> |
 
 ### OH_ImagePackerNative_PackToDataFromPicture()
 
@@ -804,7 +803,7 @@ Image_ErrorCode OH_ImagePackerNative_PackToDataFromPicture(OH_ImagePackerNative 
 
 **Description**
 
-Encodes a picture into data in a given format.
+Encodes a picture into data in a specified format. <br>The imagePacker, options, picture, outData, and size cannot be null pointers. Before calling, *size should be set to the capacity of outData. When the interface returns a failure, the content in outData or the size output value should not be used. <br>Resource management: The outData is applied for and released by the invoking party. Before calling, *size should be set to the size of the outData writable buffer. After the interface is called successfully, *size is updated to the length of the actually written encoded data. The life cycles of imagePacker, options, and picture are still managed by the caller. This API does not release these objects.
 
 <!--Device-Image_ErrorCode OH_ImagePackerNative_PackToDataFromPicture(OH_ImagePackerNative *imagePacker, OH_PackingOptions *options, OH_PictureNative *picture, uint8_t *outData, size_t *size)--><!--Device-Image_ErrorCode OH_ImagePackerNative_PackToDataFromPicture(OH_ImagePackerNative *imagePacker, OH_PackingOptions *options, OH_PictureNative *picture, uint8_t *outData, size_t *size)-End-->
 
@@ -816,17 +815,17 @@ Encodes a picture into data in a given format.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_ImagePackerNative](capi-image-nativemodule-oh-imagepackernative.md) \*imagePacker | Pointer to OH_ImagePackerNative. |
-| [OH_PackingOptions](capi-image-nativemodule-oh-packingoptions.md) \*options | Pointer to an OH_PackingOptions struct. |
-| OH_PictureNative \*picture | Pointer to the picture to encode. |
-| uint8_t \*outData | Pointer to the buffer used to store the output data. |
-| size_t \*size | Pointer to the size of the buffer. |
+| [OH_ImagePackerNative](capi-image-nativemodule-oh-imagepackernative.md) \*imagePacker | Pointer to OH_ImagePackerNative to be operated. |
+| [OH_PackingOptions](capi-image-nativemodule-oh-packingoptions.md) \*options | Encoding option parameter. |
+| OH_PictureNative \*picture | Pointer to the picture used for encoding. |
+| uint8_t \*outData | Buffer for storing the output data of packed images. |
+| size_t \*size | Size of the buffer for storing the output data of packed images. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | [IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode) if the execution is successful. <br>[IMAGE_BAD_PARAMETER](capi-image-common-h.md#image_errorcode) imagePacker is nullptr, or picture is nullptr, or outData is nullptr, or size is invalid. <br>[IMAGE_ENCODE_FAILED](capi-image-common-h.md#image_errorcode) encode failed. |
+| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | <ul> <li>[IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode) Execution succeeded. </li> <li>[IMAGE_BAD_PARAMETER](capi-image-common-h.md#image_errorcode) The parameter is incorrect. </li> <li>[IMAGE_ENCODE_FAILED](capi-image-common-h.md#image_errorcode) Encoding failed. </li> </ul> |
 
 ### OH_ImagePackerNative_PackToDataFromPixelmapSequence()
 
@@ -836,7 +835,7 @@ Image_ErrorCode OH_ImagePackerNative_PackToDataFromPixelmapSequence(OH_ImagePack
 
 **Description**
 
-Encodes a PixelMap sequence into data.
+Encodes a PixelMap sequence into data. <br>Application scenario: This scenario is applicable to encoding multiple frames of PixelMap into GIF animation. Before encoding, you need to set parameters such as the number of frames, delay time, and number of cycles by calling [OH_PackingOptionsForSequence](capi-image-nativemodule-oh-packingoptionsforsequence.md). <br>Restriction: When an interface returns a failure, the content in outData or outDataSize should not be used. <br>Resource management: The outData is applied for and released by the invoking party. The life cycle of the PixelMap objects in imagePacker, options, and pixelmapSequence is still managed by the caller. This API does not release these objects.
 
 <!--Device-Image_ErrorCode OH_ImagePackerNative_PackToDataFromPixelmapSequence(OH_ImagePackerNative *imagePacker, OH_PackingOptionsForSequence *options, OH_PixelmapNative **pixelmapSequence, size_t sequenceLength, uint8_t *outData, size_t *outDataSize)--><!--Device-Image_ErrorCode OH_ImagePackerNative_PackToDataFromPixelmapSequence(OH_ImagePackerNative *imagePacker, OH_PackingOptionsForSequence *options, OH_PixelmapNative **pixelmapSequence, size_t sequenceLength, uint8_t *outData, size_t *outDataSize)-End-->
 
@@ -848,18 +847,18 @@ Encodes a PixelMap sequence into data.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_ImagePackerNative](capi-image-nativemodule-oh-imagepackernative.md) \*imagePacker | Pointer to OH_ImagePackerNative. |
-| [OH_PackingOptionsForSequence](capi-image-nativemodule-oh-packingoptionsforsequence.md) \*options | Pointer to an [OH_PackingOptionsForSequence](capi-image-nativemodule-oh-packingoptionsforsequence.md) struct. |
-| [OH_PixelmapNative](capi-image-nativemodule-oh-pixelmapnative.md) \*\*pixelmapSequence | Double pointer to the PixelMap sequence to encode. |
-| size_t sequenceLength | Length of the PixelMap sequence. |
-| uint8_t \*outData | Pointer to the buffer used to store the output data. |
-| size_t \*outDataSize | Pointer to the size of the buffer. |
+| [OH_ImagePackerNative](capi-image-nativemodule-oh-imagepackernative.md) \*imagePacker | Pointer to OH_ImagePackerNative to be operated. The value cannot be NULL. |
+| [OH_PackingOptionsForSequence](capi-image-nativemodule-oh-packingoptionsforsequence.md) \*options | Encoding option parameter, which cannot be null. The value of frameCount must be greater than 0. You need to set a valid delayTimeList. The value of loopCount ranges from 0 to 65535. Each delay in delayTimeList must be greater than 0 and less than or equal to 65535. The unit is 10 ms. Each value in disposalTypes must be less than or equal to 3. |
+| [OH_PixelmapNative](capi-image-nativemodule-oh-pixelmapnative.md) \*\*pixelmapSequence | Pointer to the PixelMap sequence used for encoding. The value cannot be NULL. The PixelMap pointer in the array is not allowed to be NULL. |
+| size_t sequenceLength | Length of the PixelMap sequence used for encoding. The value must be greater than 0. |
+| uint8_t \*outData | Buffer for storing encoded output data. The value cannot be NULL. |
+| size_t \*outDataSize | Pointer to the size of the output buffer, in bytes. Before calling, *outDataSize should be set to the size of the outData writeable buffer. After the interface is called successfully, *outDataSize is updated to the length of the actually written encoded data. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | [IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode) if the execution is successful. <br>[IMAGE_BAD_PARAMETER](capi-image-common-h.md#image_errorcode) one of the pointer type parameters is nullptr, or size/length is invalid <br>[IMAGE_ENCODE_FAILED](capi-image-common-h.md#image_errorcode) encode failed. |
+| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | <ul> <li>[IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode) Execution succeeded. </li> <li>[IMAGE_BAD_PARAMETER](capi-image-common-h.md#image_errorcode) The parameter is incorrect. </li> <li>[IMAGE_ENCODE_FAILED](capi-image-common-h.md#image_errorcode) Encoding failed. </li> </ul> |
 
 ### OH_ImagePackerNative_PackToFileFromImageSource()
 
@@ -868,8 +867,6 @@ Image_ErrorCode OH_ImagePackerNative_PackToFileFromImageSource(OH_ImagePackerNat
 ```
 
 **Description**
-
-Encodes an image source into a file.
 
 <!--Device-Image_ErrorCode OH_ImagePackerNative_PackToFileFromImageSource(OH_ImagePackerNative *imagePacker, OH_PackingOptions *options, OH_ImageSourceNative *imageSource, int32_t fd)--><!--Device-Image_ErrorCode OH_ImagePackerNative_PackToFileFromImageSource(OH_ImagePackerNative *imagePacker, OH_PackingOptions *options, OH_ImageSourceNative *imageSource, int32_t fd)-End-->
 
@@ -881,16 +878,16 @@ Encodes an image source into a file.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_ImagePackerNative](capi-image-nativemodule-oh-imagepackernative.md) \*imagePacker | Pointer to OH_ImagePackerNative. |
-| [OH_PackingOptions](capi-image-nativemodule-oh-packingoptions.md) \*options | Pointer to an OH_PackingOptions struct. |
-| [OH_ImageSourceNative](capi-image-nativemodule-oh-imagesourcenative.md) \*imageSource | Pointer to the image source to encode. |
-| int32_t fd | File descriptor, which is writable. |
+| [OH_ImagePackerNative](capi-image-nativemodule-oh-imagepackernative.md) \*imagePacker | Pointer to OH_ImagePackerNative to be operated. |
+| [OH_PackingOptions](capi-image-nativemodule-oh-packingoptions.md) \*options |  |
+| [OH_ImageSourceNative](capi-image-nativemodule-oh-imagesourcenative.md) \*imageSource | Pointer to the ImageSource used for encoding. |
+| int32_t fd | Writable file descriptor, opened and closed by the caller. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | [IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode) if the execution is successful. <br>[IMAGE_BAD_PARAMETER](capi-image-common-h.md#image_errorcode)imagePacker is nullptr, or options is nullptr, or imageSource is nullptr, or fd is invalid. <br>[IMAGE_ENCODE_FAILED](capi-image-common-h.md#image_errorcode) encode failed. |
+| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | <ul> <li>[IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode) Execution succeeded. </li> <li>[IMAGE_BAD_PARAMETER](capi-image-common-h.md#image_errorcode) The parameter is incorrect. </li> <li>[IMAGE_ENCODE_FAILED](capi-image-common-h.md#image_errorcode) Encoding failed. </li> </ul> |
 
 ### OH_ImagePackerNative_PackToFileFromPixelmap()
 
@@ -900,7 +897,7 @@ Image_ErrorCode OH_ImagePackerNative_PackToFileFromPixelmap(OH_ImagePackerNative
 
 **Description**
 
-Encodes a PixelMap into a file.
+Encode a PixelMap into a file. <br>Application scenario: This scenario is applicable to saving the processed PixelMap as a file. Compared with [OH_ImagePackerNative_PackToDataFromPixelmap()](capi-image-packer-native-h.md#oh_imagepackernative_packtodatafrompixelmap), this interface does not require the caller to allocate the output data buffer in advance. <br>Restrictions: The imagePacker, options, and pixelmap cannot be null pointers. The fd must be a writable file descriptor. <br>Resource management: The fd must be a writable file descriptor. The caller is responsible for opening and closing the file descriptor. The interface does not release imagePacker, options, or pixelmap.
 
 <!--Device-Image_ErrorCode OH_ImagePackerNative_PackToFileFromPixelmap(OH_ImagePackerNative *imagePacker, OH_PackingOptions *options, OH_PixelmapNative *pixelmap, int32_t fd)--><!--Device-Image_ErrorCode OH_ImagePackerNative_PackToFileFromPixelmap(OH_ImagePackerNative *imagePacker, OH_PackingOptions *options, OH_PixelmapNative *pixelmap, int32_t fd)-End-->
 
@@ -912,16 +909,16 @@ Encodes a PixelMap into a file.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_ImagePackerNative](capi-image-nativemodule-oh-imagepackernative.md) \*imagePacker | Pointer to OH_ImagePackerNative. |
-| [OH_PackingOptions](capi-image-nativemodule-oh-packingoptions.md) \*options | Pointer to an OH_PackingOptions struct. |
-| [OH_PixelmapNative](capi-image-nativemodule-oh-pixelmapnative.md) \*pixelmap | Pointer to the PixelMap to encode. |
-| int32_t fd | File descriptor, which is writable. |
+| [OH_ImagePackerNative](capi-image-nativemodule-oh-imagepackernative.md) \*imagePacker | Pointer to OH_ImagePackerNative to be operated. |
+| [OH_PackingOptions](capi-image-nativemodule-oh-packingoptions.md) \*options |  |
+| [OH_PixelmapNative](capi-image-nativemodule-oh-pixelmapnative.md) \*pixelmap |  |
+| int32_t fd | Writable file descriptor. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | [IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode) if the execution is successful. <br>[IMAGE_BAD_PARAMETER](capi-image-common-h.md#image_errorcode)imagePacker is nullptr, or options is nullptr, or pixelmap is nullptr, or fd is invalid. <br>[IMAGE_ENCODE_FAILED](capi-image-common-h.md#image_errorcode) encode failed. |
+| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | <ul> <li>[IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode) Execution succeeded. </li> <li>[IMAGE_BAD_PARAMETER](capi-image-common-h.md#image_errorcode) The parameter is incorrect. </li> <li>[IMAGE_ENCODE_FAILED](capi-image-common-h.md#image_errorcode) Encoding failed. </li> </ul> |
 
 ### OH_ImagePackerNative_PackToFileFromPicture()
 
@@ -930,8 +927,6 @@ Image_ErrorCode OH_ImagePackerNative_PackToFileFromPicture(OH_ImagePackerNative 
 ```
 
 **Description**
-
-Encodes a picture into a file.
 
 <!--Device-Image_ErrorCode OH_ImagePackerNative_PackToFileFromPicture(OH_ImagePackerNative *imagePacker, OH_PackingOptions *options, OH_PictureNative *picture, int32_t fd)--><!--Device-Image_ErrorCode OH_ImagePackerNative_PackToFileFromPicture(OH_ImagePackerNative *imagePacker, OH_PackingOptions *options, OH_PictureNative *picture, int32_t fd)-End-->
 
@@ -943,16 +938,16 @@ Encodes a picture into a file.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_ImagePackerNative](capi-image-nativemodule-oh-imagepackernative.md) \*imagePacker | Pointer to OH_ImagePackerNative. |
-| [OH_PackingOptions](capi-image-nativemodule-oh-packingoptions.md) \*options | Pointer to an OH_PackingOptions struct. |
-| OH_PictureNative \*picture | Pointer to the picture to encode. |
-| int32_t fd | File descriptor, which is writable. |
+| [OH_ImagePackerNative](capi-image-nativemodule-oh-imagepackernative.md) \*imagePacker | Pointer to OH_ImagePackerNative to be operated. |
+| [OH_PackingOptions](capi-image-nativemodule-oh-packingoptions.md) \*options |  |
+| OH_PictureNative \*picture | Pointer to the picture used for encoding. |
+| int32_t fd | Writable file descriptor. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | [IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode) if the execution is successful. <br>[IMAGE_BAD_PARAMETER](capi-image-common-h.md#image_errorcode) imagePacker is nullptr, or picture is nullptr, or fd is invalid. <br>[IMAGE_ENCODE_FAILED](capi-image-common-h.md#image_errorcode) encode failed. |
+| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | <ul> <li>[IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode) Execution succeeded. </li> <li>[IMAGE_BAD_PARAMETER](capi-image-common-h.md#image_errorcode) The parameter is incorrect. </li> <li>[IMAGE_ENCODE_FAILED](capi-image-common-h.md#image_errorcode) Encoding failed. </li> </ul> |
 
 ### OH_ImagePackerNative_PackToFileFromPixelmapSequence()
 
@@ -962,7 +957,7 @@ Image_ErrorCode OH_ImagePackerNative_PackToFileFromPixelmapSequence(OH_ImagePack
 
 **Description**
 
-Encodes a PixelMap sequence into a file.
+Encodes a PixelMap sequence into a file. <br> usage restriction: When an interface returns a failure message, the content in the target file cannot be used. <br>Resource management: The caller is responsible for enabling and disabling the FD. The interface does not release the PixelMap object in imagePacker, options, or pixelmapSequence.
 
 <!--Device-Image_ErrorCode OH_ImagePackerNative_PackToFileFromPixelmapSequence(OH_ImagePackerNative *imagePacker, OH_PackingOptionsForSequence *options, OH_PixelmapNative **pixelmapSequence, size_t sequenceLength, int32_t fd)--><!--Device-Image_ErrorCode OH_ImagePackerNative_PackToFileFromPixelmapSequence(OH_ImagePackerNative *imagePacker, OH_PackingOptionsForSequence *options, OH_PixelmapNative **pixelmapSequence, size_t sequenceLength, int32_t fd)-End-->
 
@@ -974,17 +969,17 @@ Encodes a PixelMap sequence into a file.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_ImagePackerNative](capi-image-nativemodule-oh-imagepackernative.md) \*imagePacker | Pointer to OH_ImagePackerNative. |
-| [OH_PackingOptionsForSequence](capi-image-nativemodule-oh-packingoptionsforsequence.md) \*options | Pointer to an [OH_PackingOptionsForSequence](capi-image-nativemodule-oh-packingoptionsforsequence.md) struct. |
-| [OH_PixelmapNative](capi-image-nativemodule-oh-pixelmapnative.md) \*\*pixelmapSequence | Double pointer to the PixelMap sequence to encode. |
-| size_t sequenceLength | Length of the PixelMap sequence. |
-| int32_t fd | File descriptor, which is writable. |
+| [OH_ImagePackerNative](capi-image-nativemodule-oh-imagepackernative.md) \*imagePacker | Pointer to OH_ImagePackerNative to be operated. The value cannot be NULL. |
+| [OH_PackingOptionsForSequence](capi-image-nativemodule-oh-packingoptionsforsequence.md) \*options | Encoding option parameter, which cannot be null. The value of frameCount must be greater than 0. You need to set a valid delayTimeList. The value of loopCount ranges from 0 to 65535. Each delay time in the delayTimeList must be greater than 0 and no more than 65535. Each value in disposalTypes must be less than or equal to 3. |
+| [OH_PixelmapNative](capi-image-nativemodule-oh-pixelmapnative.md) \*\*pixelmapSequence | 	Pointer to the Pixelmap sequence used for encoding. The value cannot be NULL. The Pixelmap pointer used for encoding in an array is not allowed to be NULL. |
+| size_t sequenceLength | Length of the Pixelmap sequence used for encoding. The value must be greater than 0. |
+| int32_t fd | Writable file descriptor. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | [IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode) if the execution is successful. <br>[IMAGE_BAD_PARAMETER](capi-image-common-h.md#image_errorcode) one of the pointer type parameters is nullptr, or length is invalid <br>[IMAGE_ENCODE_FAILED](capi-image-common-h.md#image_errorcode) encode failed. |
+| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | <ul> <li>[IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode) Execution succeeded. </li> <li>[IMAGE_BAD_PARAMETER](capi-image-common-h.md#image_errorcode) The parameter is incorrect. </li> <li>[IMAGE_ENCODE_FAILED](capi-image-common-h.md#image_errorcode) Encoding failed. </li> </ul> |
 
 ### OH_ImagePackerNative_Release()
 

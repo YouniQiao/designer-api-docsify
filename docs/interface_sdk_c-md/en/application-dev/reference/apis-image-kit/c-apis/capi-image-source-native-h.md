@@ -77,7 +77,7 @@ The file declares the APIs for image decoding.
 | [Image_ErrorCode OH_ImageSourceNative_CreatePictureAtIndex(OH_ImageSourceNative \*source, uint32_t index, OH_PictureNative \*\*picture)](#oh_imagesourcenative_createpictureatindex) | Creates the pointer to an OH_PictureNative object at the specified index. |
 | [Image_ErrorCode OH_ImageSourceNative_GetDelayTimeList(OH_ImageSourceNative \*source, int32_t \*delayTimeList, size_t size)](#oh_imagesourcenative_getdelaytimelist) | Obtains the image delay time list. |
 | [Image_ErrorCode OH_ImageSourceNative_GetImageInfo(OH_ImageSourceNative \*source, int32_t index, OH_ImageSource_Info \*info)](#oh_imagesourcenative_getimageinfo) | Obtains the information about an image with a given index. |
-| [Image_ErrorCode OH_ImageSourceNative_GetImageProperty(OH_ImageSourceNative \*source, Image_String \*key, Image_String \*value)](#oh_imagesourcenative_getimageproperty) | Obtains the value of an image property. |
+| [Image_ErrorCode OH_ImageSourceNative_GetImageProperty(OH_ImageSourceNative \*source, Image_String \*key, Image_String \*value)](#oh_imagesourcenative_getimageproperty) | Obtains the value of a specified attribute key of an image. The value.data obtained through this interface does not contain the character string terminator '\ 0'. Exercise caution when running this command. |
 | [Image_ErrorCode OH_ImageSourceNative_GetImagePropertyWithNull(OH_ImageSourceNative \*source, Image_String \*key, Image_String \*value)](#oh_imagesourcenative_getimagepropertywithnull) | Obtains the value of an image property from an <b>ImageSource</b> object. The output value.data is null-terminated. |
 | [Image_ErrorCode OH_ImageSourceNative_ModifyImageProperty(OH_ImageSourceNative \*source, Image_String \*key, Image_String \*value)](#oh_imagesourcenative_modifyimageproperty) | Obtains the value of an image property. The output **value.data** is terminated with a string terminator. |
 | [Image_ErrorCode OH_ImageSourceNative_GetFrameCount(OH_ImageSourceNative \*source, uint32_t \*frameCount)](#oh_imagesourcenative_getframecount) | Obtains the number of image frames. |
@@ -1377,7 +1377,7 @@ Image_ErrorCode OH_ImageSourceNative_GetImageProperty(OH_ImageSourceNative *sour
 
 **Description**
 
-Obtains the value of an image property.
+Obtains the value of a specified attribute key of an image. The value.data obtained through this interface does not contain the character string terminator '\ 0'. Exercise caution when running this command.
 
 <!--Device-Image_ErrorCode OH_ImageSourceNative_GetImageProperty(OH_ImageSourceNative *source, Image_String *key, Image_String *value)--><!--Device-Image_ErrorCode OH_ImageSourceNative_GetImageProperty(OH_ImageSourceNative *source, Image_String *key, Image_String *value)-End-->
 
@@ -1389,15 +1389,15 @@ Obtains the value of an image property.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_ImageSourceNative](capi-image-nativemodule-oh-imagesourcenative.md) \*source | Pointer to an OH_ImageSourceNative object. |
-| [Image_String](capi-image-nativemodule-image-string.md) \*key | Pointer to the property key. For details, see [Image_String](capi-image-nativemodule-image-string.md). For details about the value range of **key**, see the definition of OHOS_IMAGE_PROPERTY_XXX . The memory must be released after the image source is used. For details, see [OH_ImageSourceNative_Release()](capi-image-source-native-h.md#oh_imagesourcenative_release). |
-| [Image_String](capi-image-nativemodule-image-string.md) \*value | Pointer to the value obtained. You can pass in a null pointer with the size set to zero. In this case, the system will allocate memory, but you must release the memory after use. |
+| [OH_ImageSourceNative](capi-image-nativemodule-oh-imagesourcenative.md) \*source | Pointer to OH_ImageSourceNative to be operated. OH_ImageSourceNative needs to be released after being used. For details, see [OH_ImageSourceNative_Release()](capi-image-source-native-h.md#oh_imagesourcenative_release). |
+| [Image_String](capi-image-nativemodule-image-string.md) \*key | Pointer to the property. For details about the value range of key, see the OHOS_IMAGE_PROPERTY_ series variables defined in image_common.h. |
+| [Image_String](capi-image-nativemodule-image-string.md) \*value | Pointer to the obtained value(output parameter). Before calling this MPI, set value->data to a null pointer and value->size to 0. The interface automatically allocates the required memory for value->data and assigns a value to value->size. After using the memory, you must use the free() function provided by the C standard library to release the memory pointed to by value->data. Otherwise, memory leakage occurs. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | [IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode) if the execution is successful. <br>[IMAGE_BAD_PARAMETER](capi-image-common-h.md#image_errorcode) source is nullptr, or key is nullptr, or value is nullptr. <br>[IMAGE_ALLOC_FAILED](capi-image-common-h.md#image_errorcode) allocate memory failed. <br>[IMAGE_COPY_FAILED](capi-image-common-h.md#image_errorcode) copy memory failed. |
+| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | <ul> <li>[IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode) Execution succeeded. </li> <li>[IMAGE_BAD_PARAMETER](capi-image-common-h.md#image_errorcode) The parameter is incorrect. </li> <li>[IMAGE_ALLOC_FAILED](capi-image-common-h.md#image_errorcode) Memory allocation failed. </li> <li>[IMAGE_COPY_FAILED](capi-image-common-h.md#image_errorcode) Memory copy failed. </li> </ul> |
 
 ### OH_ImageSourceNative_GetImagePropertyWithNull()
 

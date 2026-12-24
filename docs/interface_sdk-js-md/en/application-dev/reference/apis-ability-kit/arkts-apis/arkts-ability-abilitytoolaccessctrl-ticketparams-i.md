@@ -4,7 +4,7 @@
 interface TicketParams
 ```
 
-Parameters for the ticket.
+Indicates the parameter for generating a ticket. All fields are optional. Use the default values for the fields that are not transferred.
 
 **Since:** 26.1.0
 
@@ -24,7 +24,7 @@ import { abilityToolAccessCtrl } from '@kit.AbilityKit';
 ticketExpireTimeMs?: number
 ```
 
-Ticket expiration time in milliseconds. Unit: milliseconds.
+Ticket expiration time, in milliseconds. The value ranges from 1 to 60000(60 seconds). The default value is 10000.
 
 **Type:** number
 

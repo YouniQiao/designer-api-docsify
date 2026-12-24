@@ -10,7 +10,7 @@ declare class OffscreenCanvasRenderingContext2D extends CanvasRenderer
 > 
 > * OffscreenCanvasRenderingContext2D使用时依赖UI上下文，无法在没有加载UI上下文时使用（如ServiceExtensionAbility，MDM企业设备管理服务等可能无UI页面的场景下使用需注意此约束），此类无UI上下文的场景建议使用绘制模块进行离屏绘制。
 > 
-> * beginPath、moveTo、lineTo、closePath、bezierCurveTo、quadraticCurveTo、arc、arcTo、ellipse、rect和roundRect接口只能对OffscreenCanvasRenderingContext2D中的路径生效，无法对[CanvasRenderingContext2D](arkts-arkui-canvas-comp-canvasrenderingcontext2d-c.md)和[Path2D](arkts-arkui-canvas-comp-path2d-c.md)对象中设置的路径生效。
+> * beginPath()、moveTo()、lineTo()、closePath()、bezierCurveTo()、quadraticCurveTo()、arc()、arcTo()、ellipse()、rect()和roundRect()接口只能对OffscreenCanvasRenderingContext2D中的路径生效，无法对[CanvasRenderingContext2D](arkts-arkui-canvas-comp-canvasrenderingcontext2d-c.md)和[Path2D](arkts-arkui-canvas-comp-path2d-c.md)对象中设置的路径生效。
 > 
 > * 支持使用画布绘制通用方法和设置画布绘制通用属性。
 

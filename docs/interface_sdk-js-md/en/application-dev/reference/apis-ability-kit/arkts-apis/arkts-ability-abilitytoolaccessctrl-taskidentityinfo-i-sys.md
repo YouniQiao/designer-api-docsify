@@ -4,7 +4,7 @@
 interface TaskIdentityInfo
 ```
 
-Task identity input info used to generate TaskIdentity.
+Input parameter of the task ID, including the task ID, expiration time, and execution type. This parameter is used to generate the challenge value or task ID.
 
 **Since:** 26.1.0
 
@@ -26,7 +26,7 @@ import { abilityToolAccessCtrl } from '@kit.AbilityKit';
 allowableDuration?: number
 ```
 
-Validity period of the trusted possession authentication credential. The unit is millisecond. Value range: (0, 86400000].
+Validity period of the trusted possession authentication credential. The unit is millisecond. Value range:(0, 86400000]. Default value: 600000.
 
 **Type:** number
 
@@ -66,7 +66,7 @@ Whether task is allowed to execute under screen locks.
 authToken?: Uint8Array
 ```
 
-Auth token of trusted device.
+Authentication credential for trusted holdings. The value contains a maximum of 4096 bytes. Default value: null.
 
 **Type:** Uint8Array
 
@@ -106,7 +106,7 @@ Task execute type.
 taskExpireTime: number
 ```
 
-Task expire time. Unit: seconds.
+Time when a task expires. The unit is second. Value range: -1 or a positive integer. - 1 indicates that there is no expiration time.
 
 **Type:** number
 

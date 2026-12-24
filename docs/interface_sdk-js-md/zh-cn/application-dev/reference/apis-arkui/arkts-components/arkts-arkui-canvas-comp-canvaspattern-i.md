@@ -4,7 +4,7 @@
 declare interface CanvasPattern
 ```
 
-一个Object对象，使用[createPattern](arkts-arkui-canvas-comp-canvasrenderer-c.md#createpattern)方法创建，通过指定图像和重复方式创建图片填充的模板。
+CanvasPattern对象，使用[createPattern](arkts-arkui-canvas-comp-canvasrenderer-c.md#createpattern)方法创建，通过指定图像和重复方式生成图片填充的模板，适用于需要在Canvas中实现图案填充或背景纹理的场景，可简化图案填充的实现并提高绘制效率。
 
 **起始版本：** 8
 
@@ -18,7 +18,7 @@ declare interface CanvasPattern
 setTransform(transform?: Matrix2D): void
 ```
 
-使用Matrix2D对象作为参数，对当前CanvasPattern进行矩阵变换。
+使用Matrix2D对象作为参数，对当前CanvasPattern进行矩阵变换。适用于需要对图案填充进行平移、缩放、旋转等几何变换的场景。不传参时，不对CanvasPattern做矩阵变换处理。
 
 **起始版本：** 8
 
@@ -36,4 +36,4 @@ setTransform(transform?: Matrix2D): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| transform | [Matrix2D](../arkts-apis/arkts-arkui-matrix2d-c.md) | 否 | 转换矩阵。<br>异常值undefined和null按无效值不做矩阵变换处理。<br>默认值：不做矩阵变换。 |
+| transform | [Matrix2D](../arkts-apis/arkts-arkui-matrix2d-c.md) | 否 | 转换矩阵，用于对CanvasPattern进行平移、缩放、旋转等几何变换。<br>说明：参数为undefined或null时不做矩阵变换处理。<br>默认值：null |

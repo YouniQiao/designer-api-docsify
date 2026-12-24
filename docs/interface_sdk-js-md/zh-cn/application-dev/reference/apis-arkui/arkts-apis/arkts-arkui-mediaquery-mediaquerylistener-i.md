@@ -76,6 +76,8 @@ on(type: 'change', callback: Callback<MediaQueryResult>): void
 > 
 > 注册的回调中不允许进一步调用on或off。
 
+详见off('change')示例。
+
 **起始版本：** 7
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。

@@ -188,9 +188,9 @@ Common()
 | [LinearGradient](arkts-arkui-common-comp-lineargradient-i.md) | Linear Gradient Interface |
 | [LinearGradientBlurOptions](arkts-arkui-common-comp-lineargradientbluroptions-i.md) |  |
 | [LinearGradientOptions](arkts-arkui-common-comp-lineargradientoptions-i.md) | 线性渐变的参数。 |
-| [LocalizedAlignRuleOptions](arkts-arkui-common-comp-localizedalignruleoptions-i.md) | 相对布局组件中子组件的对齐规则。 |
-| [LocalizedHorizontalAlignParam](arkts-arkui-common-comp-localizedhorizontalalignparam-i.md) | 定义相对容器的水平对齐规则。 |
-| [LocalizedVerticalAlignParam](arkts-arkui-common-comp-localizedverticalalignparam-i.md) | 定义相对容器的纵向对齐规则。 |
+| [LocalizedAlignRuleOptions](arkts-arkui-common-comp-localizedalignruleoptions-i.md) |  |
+| [LocalizedHorizontalAlignParam](arkts-arkui-common-comp-localizedhorizontalalignparam-i.md) |  |
+| [LocalizedVerticalAlignParam](arkts-arkui-common-comp-localizedverticalalignparam-i.md) |  |
 | [Measurable](arkts-arkui-common-comp-measurable-i.md) | 子组件测量信息。Measurable对象由ArkUI框架在onMeasureSize调用时创建并传入，用于测量阶段。与Layoutable（用于布局阶段）不同，Measurable主要用于测量子组件尺寸，开发者通过measure方法设置约束条件并获取测量结果。Measurable和Layoutable是同一子组件在不同布局阶段的两种表示形式。 |
 | [MeasureResult](arkts-arkui-common-comp-measureresult-i.md) | 测量后的组件布局信息。继承自SizeResult。 |
 | [MenuElement](arkts-arkui-common-comp-menuelement-i.md) | 菜单项的图标、文本和交互信息。 |
@@ -397,7 +397,7 @@ Common()
 | [HapticFeedbackMode](arkts-arkui-common-comp-hapticfeedbackmode-e.md) | 菜单弹出时振动效果。 |
 | [HoverModeAreaType](arkts-arkui-common-comp-hovermodeareatype-e.md) | 悬停态显示区域类型。 |
 | [KeyboardAvoidMode](arkts-arkui-common-comp-keyboardavoidmode-e.md) | 气泡避让键盘时，避让模式的枚举类型。 |
-| [LayoutSafeAreaEdge](arkts-arkui-common-comp-layoutsafeareaedge-e.md) | 扩展安全区域的边缘。 |
+| [LayoutSafeAreaEdge](arkts-arkui-common-comp-layoutsafeareaedge-e.md) | 扩展布局安全区域的边缘。 |
 | [LayoutSafeAreaType](arkts-arkui-common-comp-layoutsafeareatype-e.md) | 扩展布局安全区域的枚举类型。 |
 | [MenuGridPosition](arkts-arkui-common-comp-menugridposition-e.md) | 栅格菜单在菜单中的位置枚举值。 |
 | [MenuKeyboardAvoidMode](arkts-arkui-common-comp-menukeyboardavoidmode-e.md) | 菜单避让软键盘的模式。 |

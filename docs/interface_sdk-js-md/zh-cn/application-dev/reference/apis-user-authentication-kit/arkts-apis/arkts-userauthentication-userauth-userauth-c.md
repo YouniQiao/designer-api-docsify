@@ -60,7 +60,7 @@ auth(
 
 | 类型 | 说明 |
 | --- | --- |
-| Uint8Array | ContextId，作为取消认证[cancelAuth](#cancelauth)接口的入参。 |
+| Uint8Array | contextId，作为取消认证[cancelAuth](#cancelauth)接口的入参。 |
 
 **示例**
 

@@ -119,6 +119,7 @@ import { audio } from '@kit.AudioKit';
 | [AudioLoopbackAvailableStatus](arkts-audio-audio-audioloopbackavailablestatus-i-sys.md) | Defines the availability status of global audio loopback. |
 | [AudioManager](arkts-audio-audio-audiomanager-i-sys.md) | This interface implements audio volume and device management. |
 | [AudioPersonalizedSpatialEnabledChangeForAnyDevice](arkts-audio-audio-audiopersonalizedspatialenabledchangeforanydevice-i-sys.md) | This interface is used to notify the listener of personalized spatialization enabled state change of any device. |
+| [AudioPreferredDeviceInfo](arkts-audio-audio-audiopreferreddeviceinfo-i-sys.md) | Information about the preferred audio device. Contains the preferred device descriptor and the audio distribution status information of the device. |
 | [AudioRecordingManager](arkts-audio-audio-audiorecordingmanager-i-sys.md) | Provides recording strategy management, including collaborative recording and recording control capabilities. |
 | [AudioRenderer](arkts-audio-audio-audiorenderer-i-sys.md) | This interface provides APIs for audio rendering. |
 | [AudioRendererChangeInfo](arkts-audio-audio-audiorendererchangeinfo-i-sys.md) | Describes the audio renderer change event. |

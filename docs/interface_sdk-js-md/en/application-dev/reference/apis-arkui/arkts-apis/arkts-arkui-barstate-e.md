@@ -15,7 +15,7 @@ Sets the scroll bar status.
 ## Auto
 
 ```TypeScript
-Auto
+Auto = 1
 ```
 
 Displayed when the screen is touched and hidden after 2s.
@@ -28,14 +28,14 @@ Displayed when the screen is touched and hidden after 2s.
 
 **Widget capability:** This API can be used in ArkTS widgets since API version 9.
 
-<!--Device-BarState-Auto--><!--Device-BarState-Auto-End-->
+<!--Device-BarState-Auto = 1--><!--Device-BarState-Auto = 1-End-->
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
 
 ## Off
 
 ```TypeScript
-Off
+Off = 0
 ```
 
 Not displayed.
@@ -48,14 +48,14 @@ Not displayed.
 
 **Widget capability:** This API can be used in ArkTS widgets since API version 9.
 
-<!--Device-BarState-Off--><!--Device-BarState-Off-End-->
+<!--Device-BarState-Off = 0--><!--Device-BarState-Off = 0-End-->
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
 
 ## On
 
 ```TypeScript
-On
+On = 2
 ```
 
 Always displayed.
@@ -68,6 +68,6 @@ Always displayed.
 
 **Widget capability:** This API can be used in ArkTS widgets since API version 9.
 
-<!--Device-BarState-On--><!--Device-BarState-On-End-->
+<!--Device-BarState-On = 2--><!--Device-BarState-On = 2-End-->
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full

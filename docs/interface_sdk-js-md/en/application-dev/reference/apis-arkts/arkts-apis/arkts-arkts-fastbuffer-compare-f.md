@@ -33,7 +33,7 @@ Compares buf1 to buf2
 
 | Type | Description |
 | --- | --- |
-| -1 &#124; 0 &#124; 1 | 0 is returned if target is the same as buf 1 is returned if target should come before buf when sorted. -1 is returned if target should come after buf when sorted. |
+| -1 &#124; 0 &#124; 1 | 0 is returned if buf1 is the same as buf2.1 is returned if buf1 comes after buf2 when sorted. -1 is returned if buf1 comes before buf2 when sorted. |
 
 **Error codes:**
 

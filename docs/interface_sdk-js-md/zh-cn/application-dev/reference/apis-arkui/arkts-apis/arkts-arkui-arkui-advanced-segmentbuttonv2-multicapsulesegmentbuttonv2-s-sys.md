@@ -4,8 +4,6 @@
 export declare struct MultiCapsuleSegmentButtonV2
 ```
 
-创建多选胶囊型分段按钮。
-
 **起始版本：** 18
 
 **装饰器类型：** @ComponentV2

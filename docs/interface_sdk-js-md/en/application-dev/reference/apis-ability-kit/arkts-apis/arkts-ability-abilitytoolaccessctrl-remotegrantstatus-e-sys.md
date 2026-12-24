@@ -4,7 +4,7 @@
 enum RemoteGrantStatus
 ```
 
-Remote grant status.
+Indicates the enumeration of the remote authorization status.
 
 **Since:** 26.0.1
 
@@ -20,7 +20,7 @@ Remote grant status.
 DISABLE = 0x02
 ```
 
-Disable remote grant.
+Remote authorization is disabled. Remote authorization is not allowed.
 
 **Since:** 26.0.1
 
@@ -38,7 +38,7 @@ Disable remote grant.
 ENABLE = 0x01
 ```
 
-Enable remote grant.
+Enable remote authorization to allow the device to grant permissions to the remote device.
 
 **Since:** 26.0.1
 
