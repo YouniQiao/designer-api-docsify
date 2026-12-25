@@ -7200,7 +7200,7 @@ For the example, see [Invoking Application Functions on the Frontend Page](../..
 | name | string | Yes | Name of the object to be registered, which is the same as that invoked in the window. After registration, the window can use this name to access the JavaScript object at the application side. |
 | methodList | Array&lt;string&gt; | Yes | Synchronous methods of the JavaScript object to be registered at the application side. |
 | asyncMethodList | Array&lt;string&gt; | No | Asynchronous methods of the JavaScript object to be registered at the application side. The default value is null. Asynchronous methods cannot obtain return values. <br>If **undefined** or **null** is passed, error code **401** will be thrown.<br>**Since:** 12 |
-| permission | string | No | JSON string, which is empty by default. This string is used to configure JSBridge permission control and define the URL trustlist at the object and method levels. <br>1. The **scheme** and **host** parameters cannot be empty. The **host** does not support wildcards and can contain only complete host names. <br>2. You can configure only the object-level trustlist, which takes effect for all JSBridge methods. <br>3. If method-level trustlists are configured for JSBridge method A, the intersection of object-level and method-level trustlists takes effect. <br>If **undefined** or **null** is passed, error code **401** will be thrown.<br>**Since:** 12 |
+| permission | string | No | JSON string, which is empty by default. This string is used to configure JSBridge permission control and define the URL trustlist at the object and method levels. <br>1. The **scheme** and **host** parameters cannot be empty. The **host** does not support wildcards and can contain only complete host names. <br>2. You can configure only the object-level trustlist, which takes effect for all JSBridge methods. <br>3. If method-level trustlists are configured for JSBridge method A, the intersection of object-level and method-level trustlists takes effect. <br>4. This parameter is a JSON string in the following format: <br>{<br> "javascriptProxyPermission": {<br> "urlPermissionList": [ // Object-level permission. If the URL matches, all methods are authorized. <br> {<br> "scheme": "https", // Exact match. Mandatory and cannot be empty. Supports resource, http, and <br> // https protocols, but does not support file. <br> "host": "xxx.com", // Exact match. Mandatory and cannot be empty. <br> "port": "8080", // Exact match. Mandatory. If the value is empty, the port is not checked. <br> "path": "a/b/c" // Prefix match. Mandatory. If the value is empty, the path is not checked. <br> } <br> ], <br> "methodList": [<br> {<br> "methodName": "test", // Name of the JSBridge method. <br> "urlPermissionList": [ // Method-level permission. <br> {<br> "scheme": "https", <br> "host": "xxx.com", <br> "port": "", <br> "path": ""<br> } <br> ] <br> } <br> ] <br> } <br>} <br>If **undefined** or **null** is passed, error code **401** will be thrown.<br>**Since:** 12 |
 
 **Error codes:**
 
@@ -9918,6 +9918,13 @@ The provided suffix is appended to the data directory path to achieve data isola
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | suffix | string | Yes | The data directory suffix. <br>The maximum length is 128. <br>Must not contain a path separator. <br>This value cannot be null. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| 17100025 | Engine already initialized. The suffix must be set before the web engine is initialized. |
+| 17100026 | Data directory suffix has already been set. Only one suffix can be set per process. |
 
 ## setDeviceGuardPolicy
 

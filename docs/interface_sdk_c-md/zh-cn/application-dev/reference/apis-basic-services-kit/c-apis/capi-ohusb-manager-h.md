@@ -21,8 +21,8 @@ Declares the C APIs for USB device management.
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
 | [OH_UsbManager_UsbEndpoint](capi-usbmanager-oh-usbmanager-usbendpoint.md) | OH_UsbManager_UsbEndpoint | 定义用于发送或接收数据的USB端点。端点从[OH_UsbManager_UsbInterface](capi-usbmanager-oh-usbmanager-usbinterface.md)获取。 |
-| [OH_UsbManager_UsbInterface](capi-usbmanager-oh-usbmanager-usbinterface.md) | OH_UsbManager_UsbInterface | 定义USB接口。一个[OH_UsbManager_UsbConfig](capi-usbmanager-oh-usbmanager-usbconfig.md)可以包含多个 <br>OH_UsbManager_UsbInterface实例，每个实例提供特定功能。 |
-| [OH_UsbManager_UsbConfig](capi-usbmanager-oh-usbmanager-usbconfig.md) | OH_UsbManager_UsbConfig | 定义USB配置。一个[OH_UsbManager_UsbDevice](capi-usbmanager-oh-usbmanager-usbdevice.md)可以包含多个 <br>OH_UsbManager_UsbConfig实例。 |
+| [OH_UsbManager_UsbInterface](capi-usbmanager-oh-usbmanager-usbinterface.md) | OH_UsbManager_UsbInterface | 定义USB接口，表示USB设备的特定功能，包含接口类、子类、协议和端点等信息。一个[OH_UsbManager_UsbConfig](capi-usbmanager-oh-usbmanager-usbconfig.md)可以包含多个 <br>OH_UsbManager_UsbInterface实例，每个实例提供特定功能。 |
+| [OH_UsbManager_UsbConfig](capi-usbmanager-oh-usbmanager-usbconfig.md) | OH_UsbManager_UsbConfig | 定义USB配置。一个[OH_UsbManager_UsbDevice](capi-usbmanager-oh-usbmanager-usbdevice.md)可以包含多个 <br>OH_UsbManager_UsbConfig实例，每个USB配置描述了一组接口和电源属性。 |
 | [OH_UsbManager_UsbDevice](capi-usbmanager-oh-usbmanager-usbdevice.md) | OH_UsbManager_UsbDevice | 定义USB设备的扁平化表示。 |
 | [OH_UsbManager_UsbPipe](capi-usbmanager-oh-usbmanager-usbpipe.md) | OH_UsbManager_UsbPipe | 定义用于与已打开设备通信的USB设备管道。 |
 
@@ -39,11 +39,11 @@ Declares the C APIs for USB device management.
 | -- | -- | -- |
 | [OH_UsbManager_ErrorCode OH_UsbManager_GetUsbDeviceList(OH_UsbManager_UsbDevice \*\*devices, uint32_t \*deviceCount)](#oh_usbmanager_getusbdevicelist) | - | 获取所有已连接USB设备的列表。调用者必须调用[OH_UsbManager_FreeUsbDeviceList()](capi-ohusb-manager-h.md#oh_usbmanager_freeusbdevicelist) <br>释放返回的数组。 |
 | [void OH_UsbManager_FreeUsbDeviceList(OH_UsbManager_UsbDevice \*devices, uint32_t deviceCount)](#oh_usbmanager_freeusbdevicelist) | - | 释放之前由[OH_UsbManager_GetUsbDeviceList()](capi-ohusb-manager-h.md#oh_usbmanager_getusbdevicelist)返回的设备数组。<br> <br>调用后该指针失效，不得再使用。传入null或数量为0是安全的空操作。 |
-| [OH_UsbManager_ErrorCode OH_UsbManager_ConnectDevice(const OH_UsbManager_UsbDevice \*device, OH_UsbManager_UsbPipe \*pipe)](#oh_usbmanager_connectdevice) | - | 连接USB设备并打开用于通信的管道。返回的管道必须通过调用 <br>[OH_UsbManager_ClosePipe()](capi-ohusb-manager-h.md#oh_usbmanager_closepipe)关闭，以避免资源泄漏。<br> <br>仅需要设备结构体中的**busNum**和**devAddress**字段；其他字段将被忽略。 |
-| [OH_UsbManager_ErrorCode OH_UsbManager_HasPermission(const char \*deviceName, bool \*result)](#oh_usbmanager_haspermission) | - | 检查应用是否有权限访问指定设备。 |
+| [OH_UsbManager_ErrorCode OH_UsbManager_ConnectDevice(const OH_UsbManager_UsbDevice \*device, OH_UsbManager_UsbPipe \*pipe)](#oh_usbmanager_connectdevice) | - | 连接USB设备并打开用于通信的管道。返回的管道必须通过调用 <br>[OH_UsbManager_ClosePipe()](capi-ohusb-manager-h.md#oh_usbmanager_closepipe)关闭，以避免资源泄漏。<br> <br>仅需要设备结构体中的busNum和devAddress字段；其他字段将被忽略。 |
+| [OH_UsbManager_ErrorCode OH_UsbManager_HasPermission(const char \*deviceName, bool \*result)](#oh_usbmanager_haspermission) | - | 检查应用是否有权限访问指定设备。典型使用场景是在连接USB设备前进行权限预检查。 |
 | [typedef void (\*OH_UsbManager_PermissionCallback)(OH_UsbManager_ErrorCode errorCode, bool result, void \*userContext)](#oh_usbmanager_permissioncallback) | OH_UsbManager_PermissionCallback | 定义用于返回[OH_UsbManager_RequestPermission()](capi-ohusb-manager-h.md#oh_usbmanager_requestpermission)结果的 <br>回调类型。 |
-| [OH_UsbManager_ErrorCode OH_UsbManager_RequestPermission(const char \*deviceName, OH_UsbManager_PermissionCallback callback, void \*userContext)](#oh_usbmanager_requestpermission) | - | 异步请求访问指定USB设备的权限。这可能触发系统弹窗询问用户是否授权。 <br>函数立即返回，结果通过回调传递。 |
-| [OH_UsbManager_ErrorCode OH_UsbManager_GetFileDescriptor(const OH_UsbManager_UsbPipe \*pipe, int32_t \*fd)](#oh_usbmanager_getfiledescriptor) | - | 获取已打开USB设备管道的文件描述符。该fd可用于基于ioctl的 <br>底层USB传输。 |
+| [OH_UsbManager_ErrorCode OH_UsbManager_RequestPermission(const char \*deviceName, OH_UsbManager_PermissionCallback callback, void \*userContext)](#oh_usbmanager_requestpermission) | - | 异步请求访问指定USB设备的权限。这可能触发系统弹窗询问用户是否授权。 <br>函数立即返回，结果通过回调传递。 <br>权限授予后，可调用[OH_UsbManager_ConnectDevice()](capi-ohusb-manager-h.md#oh_usbmanager_connectdevice)连接设备并进行USB通信。典型使用场景是在连接USB设备前请求获取用户授权。 |
+| [OH_UsbManager_ErrorCode OH_UsbManager_GetFileDescriptor(const OH_UsbManager_UsbPipe \*pipe, int32_t \*fd)](#oh_usbmanager_getfiledescriptor) | - | 获取已打开USB设备管道的文件描述符。该管道必须从[OH_UsbManager_ConnectDevice()](capi-ohusb-manager-h.md#oh_usbmanager_connectdevice)获取。 <br>获取到的文件描述符可用于基于ioctl的底层USB传输。 |
 | [OH_UsbManager_ErrorCode OH_UsbManager_ClosePipe(const OH_UsbManager_UsbPipe \*pipe)](#oh_usbmanager_closepipe) | - | 关闭USB设备管道并释放底层资源。该管道必须从[OH_UsbManager_ConnectDevice()](capi-ohusb-manager-h.md#oh_usbmanager_connectdevice) <br>获取。 |
 
 ## 枚举类型说明
@@ -160,7 +160,7 @@ OH_UsbManager_ErrorCode OH_UsbManager_ConnectDevice(const OH_UsbManager_UsbDevic
 
 **描述：**
 
-连接USB设备并打开用于通信的管道。返回的管道必须通过调用 <br>[OH_UsbManager_ClosePipe()](capi-ohusb-manager-h.md#oh_usbmanager_closepipe)关闭，以避免资源泄漏。<br> <br>仅需要设备结构体中的**busNum**和**devAddress**字段；其他字段将被忽略。
+连接USB设备并打开用于通信的管道。返回的管道必须通过调用 <br>[OH_UsbManager_ClosePipe()](capi-ohusb-manager-h.md#oh_usbmanager_closepipe)关闭，以避免资源泄漏。<br> <br>仅需要设备结构体中的busNum和devAddress字段；其他字段将被忽略。
 
 <!--Device-OH_UsbManager_ErrorCode OH_UsbManager_ConnectDevice(const OH_UsbManager_UsbDevice *device, OH_UsbManager_UsbPipe *pipe)--><!--Device-OH_UsbManager_ErrorCode OH_UsbManager_ConnectDevice(const OH_UsbManager_UsbDevice *device, OH_UsbManager_UsbPipe *pipe)-End-->
 
@@ -172,8 +172,8 @@ OH_UsbManager_ErrorCode OH_UsbManager_ConnectDevice(const OH_UsbManager_UsbDevic
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const OH_UsbManager_UsbDevice](capi-usbmanager-oh-usbmanager-usbdevice.md) \*device | [入参] 指向要连接的[OH_UsbManager_UsbDevice](capi-usbmanager-oh-usbmanager-usbdevice.md)的指针。不得为空。 |
-| [OH_UsbManager_UsbPipe](capi-usbmanager-oh-usbmanager-usbpipe.md) \*pipe | [出参] 指向[OH_UsbManager_UsbPipe](capi-usbmanager-oh-usbmanager-usbpipe.md)的指针，成功时用于接收 <br>句柄。不得为空。 |
+| [const OH_UsbManager_UsbDevice](capi-usbmanager-oh-usbmanager-usbdevice.md) \*device | [入参] 指向从[OH_UsbManager_GetUsbDeviceList()](capi-ohusb-manager-h.md#oh_usbmanager_getusbdevicelist)获取的、要连接的 <br>[OH_UsbManager_UsbDevice](capi-usbmanager-oh-usbmanager-usbdevice.md)的指针。仅需要busNum和devAddress字段；其他字段将被忽略。不得为空。 |
+| [OH_UsbManager_UsbPipe](capi-usbmanager-oh-usbmanager-usbpipe.md) \*pipe | [出参] 指向[OH_UsbManager_UsbPipe](capi-usbmanager-oh-usbmanager-usbpipe.md)的指针，成功时用于接收 <br>句柄。该管道必须通过调用[OH_UsbManager_ClosePipe()](capi-ohusb-manager-h.md#oh_usbmanager_closepipe)关闭，以避免资源泄漏。不得为空。 |
 
 **返回值：**
 
@@ -189,7 +189,7 @@ OH_UsbManager_ErrorCode OH_UsbManager_HasPermission(const char *deviceName, bool
 
 **描述：**
 
-检查应用是否有权限访问指定设备。
+检查应用是否有权限访问指定设备。典型使用场景是在连接USB设备前进行权限预检查。
 
 <!--Device-OH_UsbManager_ErrorCode OH_UsbManager_HasPermission(const char *deviceName, bool *result)--><!--Device-OH_UsbManager_ErrorCode OH_UsbManager_HasPermission(const char *deviceName, bool *result)-End-->
 
@@ -201,7 +201,7 @@ OH_UsbManager_ErrorCode OH_UsbManager_HasPermission(const char *deviceName, bool
 
 | 参数项 | 描述 |
 | -- | -- |
-| const char \*deviceName | [入参] 设备名称，格式为<总线编号>-<设备地址>。不得为空。 |
+| const char \*deviceName | [入参] 设备名称，格式为<总线编号>-<设备地址>，从[OH_UsbManager_GetUsbDeviceList()](capi-ohusb-manager-h.md#oh_usbmanager_getusbdevicelist)获取。不得为空。 |
 | bool \*result | [出参] 用于接收结果的指针。如果应用已被授予访问设备的权限 <br>则为true；如果权限未被授予或未被请求则为false。不得为空。 |
 
 **返回值：**
@@ -242,7 +242,7 @@ OH_UsbManager_ErrorCode OH_UsbManager_RequestPermission(const char *deviceName, 
 
 **描述：**
 
-异步请求访问指定USB设备的权限。这可能触发系统弹窗询问用户是否授权。 <br>函数立即返回，结果通过回调传递。
+异步请求访问指定USB设备的权限。这可能触发系统弹窗询问用户是否授权。 <br>函数立即返回，结果通过回调传递。 <br>权限授予后，可调用[OH_UsbManager_ConnectDevice()](capi-ohusb-manager-h.md#oh_usbmanager_connectdevice)连接设备并进行USB通信。典型使用场景是在连接USB设备前请求获取用户授权。
 
 <!--Device-OH_UsbManager_ErrorCode OH_UsbManager_RequestPermission(const char *deviceName, OH_UsbManager_PermissionCallback callback, void *userContext)--><!--Device-OH_UsbManager_ErrorCode OH_UsbManager_RequestPermission(const char *deviceName, OH_UsbManager_PermissionCallback callback, void *userContext)-End-->
 
@@ -254,9 +254,9 @@ OH_UsbManager_ErrorCode OH_UsbManager_RequestPermission(const char *deviceName, 
 
 | 参数项 | 描述 |
 | -- | -- |
-| const char \*deviceName | [入参] 设备名称，格式为<总线编号>-<设备地址>。不得为空。 |
+| const char \*deviceName | [入参] 设备名称，格式为<总线编号>-<设备地址>，从[OH_UsbManager_GetUsbDeviceList()](capi-ohusb-manager-h.md#oh_usbmanager_getusbdevicelist)获取。不得为空。 |
 | [OH_UsbManager_PermissionCallback](capi-ohusb-manager-h.md#oh_usbmanager_permissioncallback) callback | [入参] 请求完成时调用的[OH_UsbManager_PermissionCallback](capi-ohusb-manager-h.md#oh_usbmanager_permissioncallback)。 <br>不得为空。 |
-| void \*userContext | [入参] 传递给回调的用户上下文指针。可以为空。 |
+| void \*userContext | [入参] 传递给回调的用户上下文指针。可以为空。如果传入null，回调函数中的userContext参数将为null。 |
 
 **返回值：**
 
@@ -272,7 +272,7 @@ OH_UsbManager_ErrorCode OH_UsbManager_GetFileDescriptor(const OH_UsbManager_UsbP
 
 **描述：**
 
-获取已打开USB设备管道的文件描述符。该fd可用于基于ioctl的 <br>底层USB传输。
+获取已打开USB设备管道的文件描述符。该管道必须从[OH_UsbManager_ConnectDevice()](capi-ohusb-manager-h.md#oh_usbmanager_connectdevice)获取。 <br>获取到的文件描述符可用于基于ioctl的底层USB传输。
 
 <!--Device-OH_UsbManager_ErrorCode OH_UsbManager_GetFileDescriptor(const OH_UsbManager_UsbPipe *pipe, int32_t *fd)--><!--Device-OH_UsbManager_ErrorCode OH_UsbManager_GetFileDescriptor(const OH_UsbManager_UsbPipe *pipe, int32_t *fd)-End-->
 
@@ -319,6 +319,6 @@ OH_UsbManager_ErrorCode OH_UsbManager_ClosePipe(const OH_UsbManager_UsbPipe *pip
 
 | 类型 | 说明 |
 | -- | -- |
-| [OH_UsbManager_ErrorCode](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) | [OH_USBMANAGER_SUCCESS](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) 表示管道关闭成功。<br>[OH_USBMANAGER_ERROR_PERMISSION_DENIED](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) 表示应用缺少设备访问权限。<br>可能原因：尚未请求访问权限、权限已被撤销，或用户拒绝了请求。<br>处理建议：调用[OH_UsbManager_RequestPermission()](capi-ohusb-manager-h.md#oh_usbmanager_requestpermission)请求访问权限。<br>[OH_USBMANAGER_ERROR_SERVICE_EXCEPTION](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) 表示关闭操作失败。<br>可能原因：USB服务故障，或管道无效或已被关闭。处理建议：如果管道无效或已关闭，<br>请通过[OH_UsbManager_ConnectDevice()](capi-ohusb-manager-h.md#oh_usbmanager_connectdevice)获取有效的打开管道后重试。<br>[OH_USBMANAGER_ERROR_INVALID_PARAMETER](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) 表示pipe为NULL。<br>可能原因：未提供必需的参数。处理建议：传入有效的非空指针。 |
+| [OH_UsbManager_ErrorCode](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) | [OH_USBMANAGER_SUCCESS](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) 表示管道关闭成功。<br>[OH_USBMANAGER_ERROR_PERMISSION_DENIED](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) 表示应用缺少设备访问权限。<br>可能原因：尚未请求访问权限、权限已被撤销，或用户拒绝了请求。<br>处理建议：调用[OH_UsbManager_RequestPermission()](capi-ohusb-manager-h.md#oh_usbmanager_requestpermission)请求访问权限。<br>[OH_USBMANAGER_ERROR_SERVICE_EXCEPTION](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) 表示关闭操作失败。<br>可能原因：USB服务故障，或管道无效或已被关闭。<br>处理建议：如果管道已关闭，无需进一步操作；如果管道无效，请确保使用从<br>[OH_UsbManager_ConnectDevice()](capi-ohusb-manager-h.md#oh_usbmanager_connectdevice)获取的正确管道；如果是USB服务故障，请稍后重试。<br>[OH_USBMANAGER_ERROR_INVALID_PARAMETER](capi-ohusb-manager-h.md#oh_usbmanager_errorcode) 表示pipe为NULL。<br>可能原因：未提供必需的参数。处理建议：传入有效的非空指针。 |
 
 

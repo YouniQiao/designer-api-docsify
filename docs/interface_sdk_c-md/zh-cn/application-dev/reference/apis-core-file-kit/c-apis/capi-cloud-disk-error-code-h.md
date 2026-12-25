@@ -2,7 +2,7 @@
 
 ## 概述
 
-提供云盘管理模块的错误码定义。
+提供网盘管理模块的错误码定义。
 
 **库：** libohclouddiskmanager.so
 
@@ -18,7 +18,7 @@
 
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
-| [CloudDisk_ErrorCode](#clouddisk_errorcode) | CloudDisk_ErrorCode | 定义云盘管理模块的错误码。 |
+| [CloudDisk_ErrorCode](#clouddisk_errorcode) | CloudDisk_ErrorCode | 定义网盘管理模块的错误码。 |
 
 ## 枚举类型说明
 
@@ -30,7 +30,7 @@ enum CloudDisk_ErrorCode
 
 **描述：**
 
-定义云盘管理模块的错误码。
+定义网盘管理模块的错误码。
 
 <!--Device-enum CloudDisk_ErrorCode--><!--Device-enum CloudDisk_ErrorCode-End-->
 
@@ -69,11 +69,13 @@ enum CloudDisk_ErrorCode
 | OH_CLOUD_DISK_FILE_NOT_EXIST = 34400024 | 目标路径不存在。<br>**起始版本：** 26.0.1<br><!--Device-OH_CLOUD_DISK_FILE_NOT_EXIST = 34400024--><!--Device-OH_CLOUD_DISK_FILE_NOT_EXIST = 34400024-End--> |
 | OH_CLOUD_DISK_NAME_TOO_LONG = 34400025 | 文件名或路径过长。<br>**起始版本：** 26.0.1<br><!--Device-OH_CLOUD_DISK_NAME_TOO_LONG = 34400025--><!--Device-OH_CLOUD_DISK_NAME_TOO_LONG = 34400025-End--> |
 | OH_CLOUD_DISK_FILE_TOO_LARGE = 34400026 | 文件过大。<br>**起始版本：** 26.0.1<br><!--Device-OH_CLOUD_DISK_FILE_TOO_LARGE = 34400026--><!--Device-OH_CLOUD_DISK_FILE_TOO_LARGE = 34400026-End--> |
+| OH_CLOUD_DISK_PLACEHOLDER_CUSTOM_INFO_NOT_FOUND = 34400027 | 未找到与占位符关联的自定义信息。<br>**起始版本：** 26.0.1<br><!--Device-OH_CLOUD_DISK_PLACEHOLDER_CUSTOM_INFO_NOT_FOUND = 34400027--><!--Device-OH_CLOUD_DISK_PLACEHOLDER_CUSTOM_INFO_NOT_FOUND = 34400027-End--> |
 | OH_CLOUD_DISK_PLACEHOLDER_NOT_FULLY_HYDRATED = 34400028 | 占位符文件未完全水合。<br>**起始版本：** 26.0.1<br><!--Device-OH_CLOUD_DISK_PLACEHOLDER_NOT_FULLY_HYDRATED = 34400028--><!--Device-OH_CLOUD_DISK_PLACEHOLDER_NOT_FULLY_HYDRATED = 34400028-End--> |
 | OH_CLOUD_DISK_DEHYDRATE_DENIED = 34400029 | 应用回调拒绝脱水操作。<br>**起始版本：** 26.0.1<br><!--Device-OH_CLOUD_DISK_DEHYDRATE_DENIED = 34400029--><!--Device-OH_CLOUD_DISK_DEHYDRATE_DENIED = 34400029-End--> |
 | OH_CLOUD_DISK_CANCELLED = 34400030 | 水合任务已取消。<br>**起始版本：** 26.0.1<br><!--Device-OH_CLOUD_DISK_CANCELLED = 34400030--><!--Device-OH_CLOUD_DISK_CANCELLED = 34400030-End--> |
 | OH_CLOUD_DISK_ALREADY_HYDRATED = 34400031 | 占位符文件已完全水合。<br>**起始版本：** 26.0.1<br><!--Device-OH_CLOUD_DISK_ALREADY_HYDRATED = 34400031--><!--Device-OH_CLOUD_DISK_ALREADY_HYDRATED = 34400031-End--> |
 | OH_CLOUD_DISK_NO_HYDRATION_IN_PROGRESS = 34400032 | 没有正在进行的水合任务。<br>**起始版本：** 26.0.1<br><!--Device-OH_CLOUD_DISK_NO_HYDRATION_IN_PROGRESS = 34400032--><!--Device-OH_CLOUD_DISK_NO_HYDRATION_IN_PROGRESS = 34400032-End--> |
-| OH_CLOUD_DISK_HYDRATION_TASK_LIMIT_REACHED = 34400034 | 待处理的占位符水合任务数量达到上限。<br>**起始版本：** 26.0.1<br><!--Device-OH_CLOUD_DISK_HYDRATION_TASK_LIMIT_REACHED = 34400034--><!--Device-OH_CLOUD_DISK_HYDRATION_TASK_LIMIT_REACHED = 34400034-End--> |
+| OH_CLOUD_DISK_INVALID_PLACEHOLDER_STATE = 34400033 | 占位符状态无效。<br>**起始版本：** 26.0.1<br><!--Device-OH_CLOUD_DISK_INVALID_PLACEHOLDER_STATE = 34400033--><!--Device-OH_CLOUD_DISK_INVALID_PLACEHOLDER_STATE = 34400033-End--> |
+| OH_CLOUD_DISK_HYDRATION_TASK_LIMIT_REACHED = 34400034 | 待处理的占位符水合任务数量已达到上限。<br>**起始版本：** 26.0.1<br><!--Device-OH_CLOUD_DISK_HYDRATION_TASK_LIMIT_REACHED = 34400034--><!--Device-OH_CLOUD_DISK_HYDRATION_TASK_LIMIT_REACHED = 34400034-End--> |
 
 

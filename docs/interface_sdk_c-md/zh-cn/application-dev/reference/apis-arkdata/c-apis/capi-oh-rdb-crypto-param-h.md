@@ -63,8 +63,8 @@ enum Rdb_EncryptionAlgo
 
 | 枚举项 | 描述 |
 | -- | -- |
-| RDB_AES_256_GCM = 0 | 表示数据库使用RDB_AES_256_GCM加密。<br><!--Device-RDB_AES_256_GCM = 0--><!--Device-RDB_AES_256_GCM = 0-End--> |
-| RDB_AES_256_CBC | 表示数据库使用RDB_AES_256_CBC加密。<br><!--Device-RDB_AES_256_CBC--><!--Device-RDB_AES_256_CBC-End--> |
+| RDB_AES_256_GCM = 0 | 表示数据库使用RDB_AES_256_GCM加密。<br>**起始版本：** 20<br><!--Device-RDB_AES_256_GCM = 0--><!--Device-RDB_AES_256_GCM = 0-End--> |
+| RDB_AES_256_CBC | 表示数据库使用RDB_AES_256_CBC加密。<br>**起始版本：** 20<br><!--Device-RDB_AES_256_CBC--><!--Device-RDB_AES_256_CBC-End--> |
 | RDB_PLAIN_TEXT | 表示数据库不加密。<br>**起始版本：** 22<br><!--Device-RDB_PLAIN_TEXT--><!--Device-RDB_PLAIN_TEXT-End--> |
 
 ### Rdb_HmacAlgo
@@ -85,9 +85,9 @@ enum Rdb_HmacAlgo
 
 | 枚举项 | 描述 |
 | -- | -- |
-| RDB_HMAC_SHA1 = 0 | RDB_HMAC_SHA1算法。<br><!--Device-RDB_HMAC_SHA1 = 0--><!--Device-RDB_HMAC_SHA1 = 0-End--> |
-| RDB_HMAC_SHA256 | RDB_HMAC_SHA256算法。<br><!--Device-RDB_HMAC_SHA256--><!--Device-RDB_HMAC_SHA256-End--> |
-| RDB_HMAC_SHA512 | RDB_HMAC_SHA512算法。<br><!--Device-RDB_HMAC_SHA512--><!--Device-RDB_HMAC_SHA512-End--> |
+| RDB_HMAC_SHA1 = 0 | RDB_HMAC_SHA1算法。<br>**起始版本：** 20<br><!--Device-RDB_HMAC_SHA1 = 0--><!--Device-RDB_HMAC_SHA1 = 0-End--> |
+| RDB_HMAC_SHA256 | RDB_HMAC_SHA256算法。<br>**起始版本：** 20<br><!--Device-RDB_HMAC_SHA256--><!--Device-RDB_HMAC_SHA256-End--> |
+| RDB_HMAC_SHA512 | RDB_HMAC_SHA512算法。<br>**起始版本：** 20<br><!--Device-RDB_HMAC_SHA512--><!--Device-RDB_HMAC_SHA512-End--> |
 
 ### Rdb_KdfAlgo
 
@@ -107,9 +107,9 @@ enum Rdb_KdfAlgo
 
 | 枚举项 | 描述 |
 | -- | -- |
-| RDB_KDF_SHA1 = 0 | RDB_KDF_SHA1算法。<br><!--Device-RDB_KDF_SHA1 = 0--><!--Device-RDB_KDF_SHA1 = 0-End--> |
-| RDB_KDF_SHA256 | RDB_KDF_SHA256算法。<br><!--Device-RDB_KDF_SHA256--><!--Device-RDB_KDF_SHA256-End--> |
-| RDB_KDF_SHA512 | RDB_KDF_SHA512算法。<br><!--Device-RDB_KDF_SHA512--><!--Device-RDB_KDF_SHA512-End--> |
+| RDB_KDF_SHA1 = 0 | RDB_KDF_SHA1算法。<br>**起始版本：** 20<br><!--Device-RDB_KDF_SHA1 = 0--><!--Device-RDB_KDF_SHA1 = 0-End--> |
+| RDB_KDF_SHA256 | RDB_KDF_SHA256算法。<br>**起始版本：** 20<br><!--Device-RDB_KDF_SHA256--><!--Device-RDB_KDF_SHA256-End--> |
+| RDB_KDF_SHA512 | RDB_KDF_SHA512算法。<br>**起始版本：** 20<br><!--Device-RDB_KDF_SHA512--><!--Device-RDB_KDF_SHA512-End--> |
 
 
 ## 函数说明
@@ -134,7 +134,7 @@ OH_Rdb_CryptoParam *OH_Rdb_CreateCryptoParam(void)
 
 | 类型 | 说明 |
 | -- | -- |
-| [OH_Rdb_CryptoParam \*](capi-rdb-oh-rdb-cryptoparam.md) | 成功时返回指向OH_Rdb_CryptoParam实例的指针。<br>否则返回nullptr。使用完成后，必须通过OH_Rdb_DestroyCryptoParam接口释放内存。 |
+| [OH_Rdb_CryptoParam \*](capi-rdb-oh-rdb-cryptoparam.md) | 成功时返回指向OH_Rdb_CryptoParam实例的指针。<br>否则返回NULL。使用完成后，必须通过OH_Rdb_DestroyCryptoParam接口释放内存。 |
 
 **参考：**
 
@@ -167,7 +167,7 @@ int OH_Rdb_DestroyCryptoParam(OH_Rdb_CryptoParam *param)
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回操作是否成功，出错时返回对应的错误码。<br>[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示成功。<br>[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示无效参数。详细信息请参阅OH_Rdb_ErrCode。 |
+| int | 返回操作是否成功，出错时返回对应的错误码。<br>RDB_OK 表示成功。<br>RDB_E_INVALID_ARGS 表示无效参数。详细信息请参阅OH_Rdb_ErrCode。 |
 
 ### OH_Crypto_SetEncryptionKey()
 
@@ -197,7 +197,7 @@ int OH_Crypto_SetEncryptionKey(OH_Rdb_CryptoParam *param, const uint8_t *key, in
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回操作是否成功，出错时返回对应的错误码。<br>[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示成功。<br>[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示无效参数。详细信息请参阅OH_Rdb_ErrCode。 |
+| int | 返回操作是否成功，出错时返回对应的错误码。<br>RDB_OK 表示成功。<br>RDB_E_INVALID_ARGS 表示无效参数。详细信息请参阅OH_Rdb_ErrCode。 |
 
 ### OH_Crypto_SetIteration()
 
@@ -226,7 +226,7 @@ int OH_Crypto_SetIteration(OH_Rdb_CryptoParam *param, int64_t iteration)
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回操作是否成功，出错时返回对应的错误码。<br>[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示成功。<br>[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示无效参数。详细信息请参阅OH_Rdb_ErrCode。 |
+| int | 返回操作是否成功，出错时返回对应的错误码。<br>RDB_OK 表示成功。<br>RDB_E_INVALID_ARGS 表示无效参数。详细信息请参阅OH_Rdb_ErrCode。 |
 
 ### OH_Crypto_SetEncryptionAlgo()
 
@@ -255,7 +255,7 @@ int OH_Crypto_SetEncryptionAlgo(OH_Rdb_CryptoParam *param, int32_t algo)
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回操作是否成功，出错时返回对应的错误码。<br>[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示成功。<br>[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示无效参数。详细信息请参阅OH_Rdb_ErrCode。 |
+| int | 返回操作是否成功，出错时返回对应的错误码。<br>RDB_OK 表示成功。<br>RDB_E_INVALID_ARGS 表示无效参数。详细信息请参阅OH_Rdb_ErrCode。 |
 
 ### OH_Crypto_SetHmacAlgo()
 
@@ -284,7 +284,7 @@ int OH_Crypto_SetHmacAlgo(OH_Rdb_CryptoParam *param, int32_t algo)
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回操作是否成功，出错时返回对应的错误码。<br>[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示成功。<br>[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示无效参数。详细信息请参阅OH_Rdb_ErrCode。 |
+| int | 返回操作是否成功，出错时返回对应的错误码。<br>RDB_OK 表示成功。<br>RDB_E_INVALID_ARGS 表示无效参数。详细信息请参阅OH_Rdb_ErrCode。 |
 
 ### OH_Crypto_SetKdfAlgo()
 
@@ -313,7 +313,7 @@ int OH_Crypto_SetKdfAlgo(OH_Rdb_CryptoParam *param, int32_t algo)
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回操作是否成功，出错时返回对应的错误码。<br>[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示成功。<br>[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示无效参数。详细信息请参阅OH_Rdb_ErrCode。 |
+| int | 返回操作是否成功，出错时返回对应的错误码。<br>RDB_OK 表示成功。<br>RDB_E_INVALID_ARGS 表示无效参数。详细信息请参阅OH_Rdb_ErrCode。 |
 
 ### OH_Crypto_SetCryptoPageSize()
 
@@ -342,6 +342,6 @@ int OH_Crypto_SetCryptoPageSize(OH_Rdb_CryptoParam *param, int64_t size)
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回操作是否成功，出错时返回对应的错误码。<br>[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示成功。<br>[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) 表示无效参数。详细信息请参阅OH_Rdb_ErrCode。 |
+| int | 返回操作是否成功，出错时返回对应的错误码。<br>RDB_OK 表示成功。<br>RDB_E_INVALID_ARGS 表示无效参数。详细信息请参阅OH_Rdb_ErrCode。 |
 
 

@@ -59,12 +59,12 @@ enum Rdb_ConflictResolution
 
 | 枚举项 | 描述 |
 | -- | -- |
-| RDB_CONFLICT_NONE = 1 | 发生冲突时不执行任何操作。<br><!--Device-RDB_CONFLICT_NONE = 1--><!--Device-RDB_CONFLICT_NONE = 1-End--> |
-| RDB_CONFLICT_ROLLBACK | 发生冲突时抛出错误码，同时回滚本次事务。<br><!--Device-RDB_CONFLICT_ROLLBACK--><!--Device-RDB_CONFLICT_ROLLBACK-End--> |
-| RDB_CONFLICT_ABORT | 发生冲突时抛出错误码，同时回滚本次修改。<br><!--Device-RDB_CONFLICT_ABORT--><!--Device-RDB_CONFLICT_ABORT-End--> |
-| RDB_CONFLICT_FAIL | 发生冲突时抛出错误码，不回滚冲突前的修改同时终止本次修改。<br><!--Device-RDB_CONFLICT_FAIL--><!--Device-RDB_CONFLICT_FAIL-End--> |
-| RDB_CONFLICT_IGNORE | 发生冲突时忽略冲突的数据，继续执行后续修改。<br><!--Device-RDB_CONFLICT_IGNORE--><!--Device-RDB_CONFLICT_IGNORE-End--> |
-| RDB_CONFLICT_REPLACE | 发生冲突时，尝试删除后插入，如果还是冲突则等同于RDB_CONFLICT_ABORT。<br><!--Device-RDB_CONFLICT_REPLACE--><!--Device-RDB_CONFLICT_REPLACE-End--> |
+| RDB_CONFLICT_NONE = 1 | 发生冲突时不执行任何操作。<br>**起始版本：** 18<br><!--Device-RDB_CONFLICT_NONE = 1--><!--Device-RDB_CONFLICT_NONE = 1-End--> |
+| RDB_CONFLICT_ROLLBACK | 发生冲突时抛出错误码，同时回滚本次事务。<br>**起始版本：** 18<br><!--Device-RDB_CONFLICT_ROLLBACK--><!--Device-RDB_CONFLICT_ROLLBACK-End--> |
+| RDB_CONFLICT_ABORT | 发生冲突时抛出错误码，同时回滚本次修改。<br>**起始版本：** 18<br><!--Device-RDB_CONFLICT_ABORT--><!--Device-RDB_CONFLICT_ABORT-End--> |
+| RDB_CONFLICT_FAIL | 发生冲突时抛出错误码，不回滚冲突前的修改同时终止本次修改。<br>**起始版本：** 18<br><!--Device-RDB_CONFLICT_FAIL--><!--Device-RDB_CONFLICT_FAIL-End--> |
+| RDB_CONFLICT_IGNORE | 发生冲突时忽略冲突的数据，继续执行后续修改。<br>**起始版本：** 18<br><!--Device-RDB_CONFLICT_IGNORE--><!--Device-RDB_CONFLICT_IGNORE-End--> |
+| RDB_CONFLICT_REPLACE | 发生冲突时，尝试删除后插入，如果还是冲突则等同于RDB_CONFLICT_ABORT。<br>**起始版本：** 18<br><!--Device-RDB_CONFLICT_REPLACE--><!--Device-RDB_CONFLICT_REPLACE-End--> |
 
 
 ## 函数说明
@@ -89,7 +89,7 @@ OH_RDB_ReturningContext *OH_RDB_CreateReturningContext(void)
 
 | 类型 | 说明 |
 | -- | -- |
-| [OH_RDB_ReturningContext \*](capi-rdb-oh-rdb-returningcontext.md) | 执行成功时返回指向OH_RDB_ReturningContext实例的指针。<br>否则返回nullptr。使用完成后必须通过OH_RDB_DestroyReturningContext接口释放内存。 |
+| [OH_RDB_ReturningContext \*](capi-rdb-oh-rdb-returningcontext.md) | 执行成功时返回指向OH_RDB_ReturningContext实例的指针。<br>否则返回NULL。使用完成后必须通过OH_RDB_DestroyReturningContext接口释放内存。 |
 
 **参考：**
 
@@ -146,7 +146,7 @@ int OH_RDB_SetReturningFields(OH_RDB_ReturningContext *context, const char *cons
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回执行结果。<br>执行成功返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)。<br>输入参数无效返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)。 |
+| int | 返回执行结果。<br>执行成功返回RDB_OK。<br>输入参数无效返回RDB_E_INVALID_ARGS。 |
 
 ### OH_RDB_SetMaxReturningCount()
 
@@ -175,7 +175,7 @@ int OH_RDB_SetMaxReturningCount(OH_RDB_ReturningContext *context, int32_t count)
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回执行结果。<br>执行成功返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)。<br>输入参数无效返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)。 |
+| int | 返回执行结果。<br>执行成功返回RDB_OK。<br>输入参数无效返回RDB_E_INVALID_ARGS。 |
 
 ### OH_RDB_GetReturningValues()
 
@@ -203,7 +203,7 @@ OH_Cursor *OH_RDB_GetReturningValues(OH_RDB_ReturningContext *context)
 
 | 类型 | 说明 |
 | -- | -- |
-| [OH_Cursor \*](capi-rdb-oh-cursor.md) | 返回指向[OH_Cursor](capi-rdb-oh-cursor.md)结构体实例的指针。<br>如果获取游标失败，则返回nullptr。使用OH_RDB_DestroyReturningContext接口释放内存时会销毁游标，无需单独释放。 |
+| [OH_Cursor \*](capi-rdb-oh-cursor.md) | 返回指向[OH_Cursor](capi-rdb-oh-cursor.md)结构体实例的指针。<br>如果获取游标失败，则返回NULL。使用OH_RDB_DestroyReturningContext接口释放内存时会销毁游标，无需单独释放。 |
 
 ### OH_RDB_GetChangedCount()
 

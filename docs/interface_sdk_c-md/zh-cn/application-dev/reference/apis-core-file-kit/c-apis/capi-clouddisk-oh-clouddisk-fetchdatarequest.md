@@ -6,7 +6,7 @@ typedef struct OH_CloudDisk_FetchDataRequest {...} OH_CloudDisk_FetchDataRequest
 
 ## 概述
 
-获取数据请求信息。
+取数请求信息。
 
 <!--Device-struct OH_CloudDisk_FetchDataRequest {...}--><!--Device-struct OH_CloudDisk_FetchDataRequest {...}-End-->
 

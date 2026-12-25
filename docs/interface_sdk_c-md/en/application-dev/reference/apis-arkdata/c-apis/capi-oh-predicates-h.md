@@ -89,7 +89,7 @@ Sets the OH_Predicates to match the field whose data type is string and value is
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. |
 
 ### OH_Predicates_Glob()
 
@@ -119,7 +119,7 @@ Sets the OH_Predicates to match the specified field whose data type is string an
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. |
 
 ### OH_Predicates_NotGlob()
 
@@ -149,7 +149,7 @@ Sets the OH_Predicates to not match the specified field whose data type is strin
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. |
 
 ### OH_Predicates_Having()
 
@@ -179,6 +179,6 @@ Sets the OH_Predicates to specify conditions to filter grouped results that will
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. |
 
 

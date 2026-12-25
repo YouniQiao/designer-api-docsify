@@ -10,6 +10,7 @@
     - [NativeFence](capi-arkgraphics2d-nativefence.md)
     - [NativeDisplaySoloist](capi-arkgraphics2d-nativedisplaysoloist.md)
     - [Drawing](capi-arkgraphics2d-drawing.md)
+    - [Canvas](capi-arkgraphics2d-canvas.md)
     - [effectKit](capi-arkgraphics2d-effectkit.md)
 - Header file<!--arkgraphics2d-headerfile-->
     - [vulkan_ohos.h](capi-vulkan-ohos-h.md)
@@ -66,6 +67,7 @@
     - [drawing_image_filter.h](capi-drawing-image-filter-h.md)
     - [drawing_path_effect.h](capi-drawing-path-effect-h.md)
     - [drawing_region.h](capi-drawing-region-h.md)
+    - [canvas_api.h](capi-canvas-api-h.md)
     - [effect_types.h](capi-effect-types-h.md)
     - [effect_filter.h](capi-effect-filter-h.md)
 - Struct<!--arkgraphics2d-struct-->
@@ -192,6 +194,9 @@
     - [OH_Drawing_FontFeature](capi-drawing-oh-drawing-fontfeature.md)
     - [OH_Drawing_StrutStyle](capi-drawing-oh-drawing-strutstyle.md)
     - [OH_Drawing_RectSize](capi-drawing-oh-drawing-rectsize.md)
+    - [OH_Canvas_TextSize](capi-canvas-oh-canvas-textsize.md)
+    - [OH_Canvas_Rect](capi-canvas-oh-canvas-rect.md)
+    - [OH_Canvas_ImageInfo](capi-canvas-oh-canvas-imageinfo.md)
     - [OH_Filter_ColorMatrix](capi-effectkit-oh-filter-colormatrix.md)
     - [OH_Filter](capi-effectkit-oh-filter.md)
     - [OH_PixelmapNative](capi-effectkit-oh-pixelmapnative.md)

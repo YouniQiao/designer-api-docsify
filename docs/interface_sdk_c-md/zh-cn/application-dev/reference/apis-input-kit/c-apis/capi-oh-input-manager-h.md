@@ -98,7 +98,7 @@
 | [void OH_Input_SetKeyEventDisplayId(struct Input_KeyEvent\* keyEvent, int32_t displayId)](#oh_input_setkeyeventdisplayid) | - | 设置按键事件的屏幕ID。 |
 | [int32_t OH_Input_GetKeyEventDisplayId(const struct Input_KeyEvent\* keyEvent)](#oh_input_getkeyeventdisplayid) | - | 获取按键事件的屏幕ID。 |
 | [Input_Result OH_Input_GetKeyEventId(const struct Input_KeyEvent\* keyEvent, int32_t\* eventId)](#oh_input_getkeyeventid) | - | 获取按键事件的ID。 |
-| [Input_Result OH_Input_AddKeyEventHook(Input_KeyEventCallback callback)](#oh_input_addkeyeventhook) | - | 添加一个按键事件拦截钩子函数。 <br>添加后可以通过[OH_Input_RemoveKeyEventHook()](capi-oh-input-manager-h.md#oh_input_removekeyeventhook)接口移除。一个进程仅支持设置一个钩子，一个应用支持多个钩子函数，后添加的生效优先级更高。 |
+| [Input_Result OH_Input_AddKeyEventHook(Input_KeyEventCallback callback)](#oh_input_addkeyeventhook) | - | 添加一个按键事件拦截钩子函数。 <br>添加后可以通过[OH_Input_RemoveKeyEventHook()](capi-oh-input-manager-h.md#oh_input_removekeyeventhook)接口移除。一个进程仅支持设置一个钩子，一个应用支持多个钩子函数，后添加的生效优先级更高。 <!--RP1--><!--RP1End--> |
 | [Input_Result OH_Input_RemoveKeyEventHook(Input_KeyEventCallback callback)](#oh_input_removekeyeventhook) | - | 移除按键事件拦截钩子函数。 <br>通常与[OH_Input_AddKeyEventHook()](capi-oh-input-manager-h.md#oh_input_addkeyeventhook)接口配合使用。 |
 | [Input_Result OH_Input_DispatchToNextHandler(int32_t eventId)](#oh_input_dispatchtonexthandler) | - | 重新分发按键事件。 <br>只有被钩子拦截的按键事件才能被重新分发，重新分发的事件必须保持原有优先级顺序。 <br>调用该接口后，按键事件可在3秒内重新分发。如果超过3秒，将返回[INPUT_PARAMETER_ERROR](capi-oh-input-manager-h.md#input_result)。 <br>重新分发的事件需要保证配对关系。如果重新分发了一个或多个按键按下事件[KEY_ACTION_DOWN](capi-oh-input-manager-h.md#input_keyeventaction)，再重新分发按键抬起事件[KEY_ACTION_UP](capi-oh-input-manager-h.md#input_keyeventaction)或按键动作取消事件 [KEY_ACTION_CANCEL](capi-oh-input-manager-h.md#input_keyeventaction)可以成功。 <br>如果仅分发[KEY_ACTION_UP](capi-oh-input-manager-h.md#input_keyeventaction)或[KEY_ACTION_CANCEL](capi-oh-input-manager-h.md#input_keyeventaction)按键事件，接口可以调用成功，但不会执行实际的分发动作。 <br>如果分发的事件未被钩子拦截，函数调用会成功，但不会执行实际的分发动作。 |
 | [int32_t OH_Input_InjectMouseEvent(const struct Input_MouseEvent\* mouseEvent)](#oh_input_injectmouseevent) | - | 使用以指定屏幕左上角为原点的相对坐标系的坐标注入鼠标事件。 <br>如果当前处于用户未授权状态，且调用方未持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限，调用该接口注入事件不生效。 <br>从API version 20开始，建议先使用[OH_Input_RequestInjection()](capi-oh-input-manager-h.md#oh_input_requestinjection)请求授权。然后通过[OH_Input_QueryAuthorizedStatus()](capi-oh-input-manager-h.md#oh_input_queryauthorizedstatus)查询授权状态， 当授权状态为[AUTHORIZED](capi-oh-input-manager-h.md#input_injectionstatus)时，再使用该接口。 <br>从API版本26.0.0开始，持有ohos.permission.CONTROL_DEVICE权限的调用方也可以直接使用本接口。 <br>从API版本26.1.0开始，持有ohos.permission.CONTROL_DEVICE或ohos.permission.ENTERPRISE_CONTROL_DEVICE权限的调用方可以直接使用本接口。 |
@@ -1342,7 +1342,7 @@ Input_Result OH_Input_AddKeyEventHook(Input_KeyEventCallback callback)
 
 **描述：**
 
-添加一个按键事件拦截钩子函数。 <br>添加后可以通过[OH_Input_RemoveKeyEventHook()](capi-oh-input-manager-h.md#oh_input_removekeyeventhook)接口移除。一个进程仅支持设置一个钩子，一个应用支持多个钩子函数，后添加的生效优先级更高。
+添加一个按键事件拦截钩子函数。 <br>添加后可以通过[OH_Input_RemoveKeyEventHook()](capi-oh-input-manager-h.md#oh_input_removekeyeventhook)接口移除。一个进程仅支持设置一个钩子，一个应用支持多个钩子函数，后添加的生效优先级更高。 <!--RP1--><!--RP1End-->
 
 <!--Device-Input_Result OH_Input_AddKeyEventHook(Input_KeyEventCallback callback)--><!--Device-Input_Result OH_Input_AddKeyEventHook(Input_KeyEventCallback callback)-End-->
 

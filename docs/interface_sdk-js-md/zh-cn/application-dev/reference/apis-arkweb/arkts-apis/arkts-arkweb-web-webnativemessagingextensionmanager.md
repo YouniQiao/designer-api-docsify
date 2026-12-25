@@ -32,7 +32,7 @@ import { webNativeMessagingExtensionManager } from '@kit.ArkWeb';
 | 名称 | 说明 |
 | --- | --- |
 | [ConnectionNativeInfo](arkts-arkweb-webnativemessagingextensionmanager-connectionnativeinfo-i.md) | 表示Web原生消息连接的连接信息。 |
-| [WebExtensionConnectionCallback](arkts-arkweb-webnativemessagingextensionmanager-webextensionconnectioncallback-i.md) | 作为连接网络原生消息扩展时的输入参数，它用于接收连接期间的状态变化。 |
+| [WebExtensionConnectionCallback](arkts-arkweb-webnativemessagingextensionmanager-webextensionconnectioncallback-i.md) | 作为连接原生消息扩展时的输入参数，它用于接收连接期间的状态变化。 |
 
 ### 枚举
 

@@ -42,58 +42,58 @@ enum OH_Rdb_ErrCode
 
 | 枚举项 | 描述 |
 | -- | -- |
-| RDB_ERR = -1 | 执行出错。<br><!--Device-RDB_ERR = -1--><!--Device-RDB_ERR = -1-End--> |
-| RDB_OK = 0 | 执行成功。<br><!--Device-RDB_OK = 0--><!--Device-RDB_OK = 0-End--> |
+| RDB_ERR = -1 | 执行出错。<br>**起始版本：** 10<br><!--Device-RDB_ERR = -1--><!--Device-RDB_ERR = -1-End--> |
+| RDB_OK = 0 | 执行成功。<br>**起始版本：** 10<br><!--Device-RDB_OK = 0--><!--Device-RDB_OK = 0-End--> |
 | E_BASE = 14800000 | 异常错误代码的基础。<br><!--Device-E_BASE = 14800000--><!--Device-E_BASE = 14800000-End--> |
-| RDB_E_NOT_SUPPORTED = 801 | RDB不具备该能力。<br><!--Device-RDB_E_NOT_SUPPORTED = 801--><!--Device-RDB_E_NOT_SUPPORTED = 801-End--> |
-| RDB_E_ERROR = E_BASE | 常见异常的错误代码。<br><!--Device-RDB_E_ERROR = E_BASE--><!--Device-RDB_E_ERROR = E_BASE-End--> |
-| RDB_E_INVALID_ARGS = (E_BASE + 1) | 参数非法。<br><!--Device-RDB_E_INVALID_ARGS = (E_BASE + 1)--><!--Device-RDB_E_INVALID_ARGS = (E_BASE + 1)-End--> |
-| RDB_E_CANNOT_UPDATE_READONLY = (E_BASE + 2) | 无法更新只读数据库。<br><!--Device-RDB_E_CANNOT_UPDATE_READONLY = (E_BASE + 2)--><!--Device-RDB_E_CANNOT_UPDATE_READONLY = (E_BASE + 2)-End--> |
-| RDB_E_REMOVE_FILE = (E_BASE + 3) | 删除文件失败。<br><!--Device-RDB_E_REMOVE_FILE = (E_BASE + 3)--><!--Device-RDB_E_REMOVE_FILE = (E_BASE + 3)-End--> |
-| RDB_E_EMPTY_TABLE_NAME = (E_BASE + 5) | 表名为空。<br><!--Device-RDB_E_EMPTY_TABLE_NAME = (E_BASE + 5)--><!--Device-RDB_E_EMPTY_TABLE_NAME = (E_BASE + 5)-End--> |
-| RDB_E_EMPTY_VALUES_BUCKET = (E_BASE + 6) | 键值对内容为空。<br><!--Device-RDB_E_EMPTY_VALUES_BUCKET = (E_BASE + 6)--><!--Device-RDB_E_EMPTY_VALUES_BUCKET = (E_BASE + 6)-End--> |
-| RDB_E_EXECUTE_IN_STEP_QUERY = (E_BASE + 7) | 查询时执行的SQL语句错误。<br><!--Device-RDB_E_EXECUTE_IN_STEP_QUERY = (E_BASE + 7)--><!--Device-RDB_E_EXECUTE_IN_STEP_QUERY = (E_BASE + 7)-End--> |
-| RDB_E_INVALID_COLUMN_INDEX = (E_BASE + 8) | 列索引非法。<br><!--Device-RDB_E_INVALID_COLUMN_INDEX = (E_BASE + 8)--><!--Device-RDB_E_INVALID_COLUMN_INDEX = (E_BASE + 8)-End--> |
-| RDB_E_INVALID_COLUMN_TYPE = (E_BASE + 9) | 列类型非法。<br><!--Device-RDB_E_INVALID_COLUMN_TYPE = (E_BASE + 9)--><!--Device-RDB_E_INVALID_COLUMN_TYPE = (E_BASE + 9)-End--> |
-| RDB_E_EMPTY_FILE_NAME = (E_BASE + 10) | 文件名称为空。<br><!--Device-RDB_E_EMPTY_FILE_NAME = (E_BASE + 10)--><!--Device-RDB_E_EMPTY_FILE_NAME = (E_BASE + 10)-End--> |
-| RDB_E_INVALID_FILE_PATH = (E_BASE + 11) | 文件路径非法。<br><!--Device-RDB_E_INVALID_FILE_PATH = (E_BASE + 11)--><!--Device-RDB_E_INVALID_FILE_PATH = (E_BASE + 11)-End--> |
-| RDB_E_TRANSACTION_IN_EXECUTE = (E_BASE + 12) | 开启事务执行出错。<br><!--Device-RDB_E_TRANSACTION_IN_EXECUTE = (E_BASE + 12)--><!--Device-RDB_E_TRANSACTION_IN_EXECUTE = (E_BASE + 12)-End--> |
-| RDB_E_INVALID_STATEMENT = (E_BASE + 13) | SQL语句预编译出错。<br><!--Device-RDB_E_INVALID_STATEMENT = (E_BASE + 13)--><!--Device-RDB_E_INVALID_STATEMENT = (E_BASE + 13)-End--> |
-| RDB_E_EXECUTE_WRITE_IN_READ_CONNECTION = (E_BASE + 14) | 在读连接中执行写操作。<br><!--Device-RDB_E_EXECUTE_WRITE_IN_READ_CONNECTION = (E_BASE + 14)--><!--Device-RDB_E_EXECUTE_WRITE_IN_READ_CONNECTION = (E_BASE + 14)-End--> |
-| RDB_E_BEGIN_TRANSACTION_IN_READ_CONNECTION = (E_BASE + 15) | 在读连接中开启事务。<br><!--Device-RDB_E_BEGIN_TRANSACTION_IN_READ_CONNECTION = (E_BASE + 15)--><!--Device-RDB_E_BEGIN_TRANSACTION_IN_READ_CONNECTION = (E_BASE + 15)-End--> |
-| RDB_E_NO_TRANSACTION_IN_SESSION = (E_BASE + 16) | 在数据库会话中不存在开启的事务。<br><!--Device-RDB_E_NO_TRANSACTION_IN_SESSION = (E_BASE + 16)--><!--Device-RDB_E_NO_TRANSACTION_IN_SESSION = (E_BASE + 16)-End--> |
-| RDB_E_MORE_STEP_QUERY_IN_ONE_SESSION = (E_BASE + 17) | 在一个数据库会话中执行多次查询。<br><!--Device-RDB_E_MORE_STEP_QUERY_IN_ONE_SESSION = (E_BASE + 17)--><!--Device-RDB_E_MORE_STEP_QUERY_IN_ONE_SESSION = (E_BASE + 17)-End--> |
-| RDB_E_NO_ROW_IN_QUERY = (E_BASE + 18) | 查询得到的结果集不存在任何记录。<br><!--Device-RDB_E_NO_ROW_IN_QUERY = (E_BASE + 18)--><!--Device-RDB_E_NO_ROW_IN_QUERY = (E_BASE + 18)-End--> |
-| RDB_E_INVALID_BIND_ARGS_COUNT = (E_BASE + 19) | SQL语句中绑定的参数个数非法。<br><!--Device-RDB_E_INVALID_BIND_ARGS_COUNT = (E_BASE + 19)--><!--Device-RDB_E_INVALID_BIND_ARGS_COUNT = (E_BASE + 19)-End--> |
-| RDB_E_INVALID_OBJECT_TYPE = (E_BASE + 20) | 对象类型非法。<br><!--Device-RDB_E_INVALID_OBJECT_TYPE = (E_BASE + 20)--><!--Device-RDB_E_INVALID_OBJECT_TYPE = (E_BASE + 20)-End--> |
-| RDB_E_INVALID_CONFLICT_FLAG = (E_BASE + 21) | 冲突解决类型非法。<br><!--Device-RDB_E_INVALID_CONFLICT_FLAG = (E_BASE + 21)--><!--Device-RDB_E_INVALID_CONFLICT_FLAG = (E_BASE + 21)-End--> |
-| RDB_E_HAVING_CLAUSE_NOT_IN_GROUP_BY = (E_BASE + 22) | HAVING关键字只能用于GROUP BY之后。<br><!--Device-RDB_E_HAVING_CLAUSE_NOT_IN_GROUP_BY = (E_BASE + 22)--><!--Device-RDB_E_HAVING_CLAUSE_NOT_IN_GROUP_BY = (E_BASE + 22)-End--> |
-| RDB_E_NOT_SUPPORTED_BY_STEP_RESULT_SET = (E_BASE + 23) | 不支持step形式数据库结果集。<br><!--Device-RDB_E_NOT_SUPPORTED_BY_STEP_RESULT_SET = (E_BASE + 23)--><!--Device-RDB_E_NOT_SUPPORTED_BY_STEP_RESULT_SET = (E_BASE + 23)-End--> |
-| RDB_E_STEP_RESULT_SET_CROSS_THREADS = (E_BASE + 24) | 跨线程使用结果集查询出错。<br><!--Device-RDB_E_STEP_RESULT_SET_CROSS_THREADS = (E_BASE + 24)--><!--Device-RDB_E_STEP_RESULT_SET_CROSS_THREADS = (E_BASE + 24)-End--> |
-| RDB_E_STEP_RESULT_QUERY_NOT_EXECUTED = (E_BASE + 25) | 结果集查询语句未被执行。<br><!--Device-RDB_E_STEP_RESULT_QUERY_NOT_EXECUTED = (E_BASE + 25)--><!--Device-RDB_E_STEP_RESULT_QUERY_NOT_EXECUTED = (E_BASE + 25)-End--> |
-| RDB_E_STEP_RESULT_IS_AFTER_LAST = (E_BASE + 26) | 结果集的游标已经处于最后一行。<br><!--Device-RDB_E_STEP_RESULT_IS_AFTER_LAST = (E_BASE + 26)--><!--Device-RDB_E_STEP_RESULT_IS_AFTER_LAST = (E_BASE + 26)-End--> |
-| RDB_E_STEP_RESULT_QUERY_EXCEEDED = (E_BASE + 27) | 结果集查询次数已经超过上限。<br><!--Device-RDB_E_STEP_RESULT_QUERY_EXCEEDED = (E_BASE + 27)--><!--Device-RDB_E_STEP_RESULT_QUERY_EXCEEDED = (E_BASE + 27)-End--> |
-| RDB_E_STATEMENT_NOT_PREPARED = (E_BASE + 28) | SQL语句未被预编译。<br><!--Device-RDB_E_STATEMENT_NOT_PREPARED = (E_BASE + 28)--><!--Device-RDB_E_STATEMENT_NOT_PREPARED = (E_BASE + 28)-End--> |
-| RDB_E_EXECUTE_RESULT_INCORRECT = (E_BASE + 29) | 数据库执行结果异常。<br><!--Device-RDB_E_EXECUTE_RESULT_INCORRECT = (E_BASE + 29)--><!--Device-RDB_E_EXECUTE_RESULT_INCORRECT = (E_BASE + 29)-End--> |
-| RDB_E_STEP_RESULT_CLOSED = (E_BASE + 30) | 结果集已经关闭。<br><!--Device-RDB_E_STEP_RESULT_CLOSED = (E_BASE + 30)--><!--Device-RDB_E_STEP_RESULT_CLOSED = (E_BASE + 30)-End--> |
-| RDB_E_RELATIVE_PATH = (E_BASE + 31) | 相对路径。<br><!--Device-RDB_E_RELATIVE_PATH = (E_BASE + 31)--><!--Device-RDB_E_RELATIVE_PATH = (E_BASE + 31)-End--> |
-| RDB_E_EMPTY_NEW_ENCRYPT_KEY = (E_BASE + 32) | 新的密钥文件为空。<br><!--Device-RDB_E_EMPTY_NEW_ENCRYPT_KEY = (E_BASE + 32)--><!--Device-RDB_E_EMPTY_NEW_ENCRYPT_KEY = (E_BASE + 32)-End--> |
-| RDB_E_CHANGE_UNENCRYPTED_TO_ENCRYPTED = (E_BASE + 33) | 将非加密的数据库更改为加密数据库。<br><!--Device-RDB_E_CHANGE_UNENCRYPTED_TO_ENCRYPTED = (E_BASE + 33)--><!--Device-RDB_E_CHANGE_UNENCRYPTED_TO_ENCRYPTED = (E_BASE + 33)-End--> |
-| RDB_E_CHANGE_ENCRYPT_KEY_IN_BUSY = (E_BASE + 34) | 在数据库繁忙时更新数据库密钥。<br><!--Device-RDB_E_CHANGE_ENCRYPT_KEY_IN_BUSY = (E_BASE + 34)--><!--Device-RDB_E_CHANGE_ENCRYPT_KEY_IN_BUSY = (E_BASE + 34)-End--> |
-| RDB_E_STEP_STATEMENT_NOT_INIT = (E_BASE + 35) | 预编译的SQL语句未被初始化。<br><!--Device-RDB_E_STEP_STATEMENT_NOT_INIT = (E_BASE + 35)--><!--Device-RDB_E_STEP_STATEMENT_NOT_INIT = (E_BASE + 35)-End--> |
-| RDB_E_NOT_SUPPORTED_ATTACH_IN_WAL_MODE = (E_BASE + 36) | 在WAL日志模式下不支持ATTACH操作。<br><!--Device-RDB_E_NOT_SUPPORTED_ATTACH_IN_WAL_MODE = (E_BASE + 36)--><!--Device-RDB_E_NOT_SUPPORTED_ATTACH_IN_WAL_MODE = (E_BASE + 36)-End--> |
-| RDB_E_CREATE_FOLDER_FAIL = (E_BASE + 37) | 创建文件夹失败。<br><!--Device-RDB_E_CREATE_FOLDER_FAIL = (E_BASE + 37)--><!--Device-RDB_E_CREATE_FOLDER_FAIL = (E_BASE + 37)-End--> |
-| RDB_E_SQLITE_SQL_BUILDER_NORMALIZE_FAIL = (E_BASE + 38) | SQL语句构建失败。<br><!--Device-RDB_E_SQLITE_SQL_BUILDER_NORMALIZE_FAIL = (E_BASE + 38)--><!--Device-RDB_E_SQLITE_SQL_BUILDER_NORMALIZE_FAIL = (E_BASE + 38)-End--> |
-| RDB_E_STORE_SESSION_NOT_GIVE_CONNECTION_TEMPORARILY = (E_BASE + 39) | 数据库会话暂未提供连接。<br><!--Device-RDB_E_STORE_SESSION_NOT_GIVE_CONNECTION_TEMPORARILY = (E_BASE + 39)--><!--Device-RDB_E_STORE_SESSION_NOT_GIVE_CONNECTION_TEMPORARILY = (E_BASE + 39)-End--> |
-| RDB_E_STORE_SESSION_NO_CURRENT_TRANSACTION = (E_BASE + 40) | 数据库会话不具有当前的事务。<br><!--Device-RDB_E_STORE_SESSION_NO_CURRENT_TRANSACTION = (E_BASE + 40)--><!--Device-RDB_E_STORE_SESSION_NO_CURRENT_TRANSACTION = (E_BASE + 40)-End--> |
-| RDB_E_NOT_SUPPORT = (E_BASE + 41) | 不支持当前操作。<br><!--Device-RDB_E_NOT_SUPPORT = (E_BASE + 41)--><!--Device-RDB_E_NOT_SUPPORT = (E_BASE + 41)-End--> |
-| RDB_E_INVALID_PARCEL = (E_BASE + 42) | 当前PARCEL非法。<br><!--Device-RDB_E_INVALID_PARCEL = (E_BASE + 42)--><!--Device-RDB_E_INVALID_PARCEL = (E_BASE + 42)-End--> |
-| RDB_E_QUERY_IN_EXECUTE = (E_BASE + 43) | 执行query查询出错。<br><!--Device-RDB_E_QUERY_IN_EXECUTE = (E_BASE + 43)--><!--Device-RDB_E_QUERY_IN_EXECUTE = (E_BASE + 43)-End--> |
-| RDB_E_SET_PERSIST_WAL = (E_BASE + 44) | 设置WAL模式下数据库文件的持久化时出错。<br><!--Device-RDB_E_SET_PERSIST_WAL = (E_BASE + 44)--><!--Device-RDB_E_SET_PERSIST_WAL = (E_BASE + 44)-End--> |
-| RDB_E_DB_NOT_EXIST = (E_BASE + 45) | 数据库不存在。<br><!--Device-RDB_E_DB_NOT_EXIST = (E_BASE + 45)--><!--Device-RDB_E_DB_NOT_EXIST = (E_BASE + 45)-End--> |
-| RDB_E_ARGS_READ_CON_OVERLOAD = (E_BASE + 46) | 设置的读连接数大于上限。<br><!--Device-RDB_E_ARGS_READ_CON_OVERLOAD = (E_BASE + 46)--><!--Device-RDB_E_ARGS_READ_CON_OVERLOAD = (E_BASE + 46)-End--> |
-| RDB_E_WAL_SIZE_OVER_LIMIT = (E_BASE + 47) | WAL日志文件大小超过默认值。<br><!--Device-RDB_E_WAL_SIZE_OVER_LIMIT = (E_BASE + 47)--><!--Device-RDB_E_WAL_SIZE_OVER_LIMIT = (E_BASE + 47)-End--> |
-| RDB_E_CON_OVER_LIMIT = (E_BASE + 48) | 数据库连接数已用完。<br><!--Device-RDB_E_CON_OVER_LIMIT = (E_BASE + 48)--><!--Device-RDB_E_CON_OVER_LIMIT = (E_BASE + 48)-End--> |
+| RDB_E_NOT_SUPPORTED = 801 | RDB不具备该能力。<br>**起始版本：** 10<br><!--Device-RDB_E_NOT_SUPPORTED = 801--><!--Device-RDB_E_NOT_SUPPORTED = 801-End--> |
+| RDB_E_ERROR = E_BASE | 常见异常的错误代码。<br>**起始版本：** 10<br><!--Device-RDB_E_ERROR = E_BASE--><!--Device-RDB_E_ERROR = E_BASE-End--> |
+| RDB_E_INVALID_ARGS = (E_BASE + 1) | 参数非法。<br>**起始版本：** 10<br><!--Device-RDB_E_INVALID_ARGS = (E_BASE + 1)--><!--Device-RDB_E_INVALID_ARGS = (E_BASE + 1)-End--> |
+| RDB_E_CANNOT_UPDATE_READONLY = (E_BASE + 2) | 无法更新只读数据库。<br>**起始版本：** 10<br><!--Device-RDB_E_CANNOT_UPDATE_READONLY = (E_BASE + 2)--><!--Device-RDB_E_CANNOT_UPDATE_READONLY = (E_BASE + 2)-End--> |
+| RDB_E_REMOVE_FILE = (E_BASE + 3) | 删除文件失败。<br>**起始版本：** 10<br><!--Device-RDB_E_REMOVE_FILE = (E_BASE + 3)--><!--Device-RDB_E_REMOVE_FILE = (E_BASE + 3)-End--> |
+| RDB_E_EMPTY_TABLE_NAME = (E_BASE + 5) | 表名为空。<br>**起始版本：** 10<br><!--Device-RDB_E_EMPTY_TABLE_NAME = (E_BASE + 5)--><!--Device-RDB_E_EMPTY_TABLE_NAME = (E_BASE + 5)-End--> |
+| RDB_E_EMPTY_VALUES_BUCKET = (E_BASE + 6) | 键值对内容为空。<br>**起始版本：** 10<br><!--Device-RDB_E_EMPTY_VALUES_BUCKET = (E_BASE + 6)--><!--Device-RDB_E_EMPTY_VALUES_BUCKET = (E_BASE + 6)-End--> |
+| RDB_E_EXECUTE_IN_STEP_QUERY = (E_BASE + 7) | 查询时执行的SQL语句错误。<br>**起始版本：** 10<br><!--Device-RDB_E_EXECUTE_IN_STEP_QUERY = (E_BASE + 7)--><!--Device-RDB_E_EXECUTE_IN_STEP_QUERY = (E_BASE + 7)-End--> |
+| RDB_E_INVALID_COLUMN_INDEX = (E_BASE + 8) | 列索引非法。<br>**起始版本：** 10<br><!--Device-RDB_E_INVALID_COLUMN_INDEX = (E_BASE + 8)--><!--Device-RDB_E_INVALID_COLUMN_INDEX = (E_BASE + 8)-End--> |
+| RDB_E_INVALID_COLUMN_TYPE = (E_BASE + 9) | 列类型非法。<br>**起始版本：** 10<br><!--Device-RDB_E_INVALID_COLUMN_TYPE = (E_BASE + 9)--><!--Device-RDB_E_INVALID_COLUMN_TYPE = (E_BASE + 9)-End--> |
+| RDB_E_EMPTY_FILE_NAME = (E_BASE + 10) | 文件名称为空。<br>**起始版本：** 10<br><!--Device-RDB_E_EMPTY_FILE_NAME = (E_BASE + 10)--><!--Device-RDB_E_EMPTY_FILE_NAME = (E_BASE + 10)-End--> |
+| RDB_E_INVALID_FILE_PATH = (E_BASE + 11) | 文件路径非法。<br>**起始版本：** 10<br><!--Device-RDB_E_INVALID_FILE_PATH = (E_BASE + 11)--><!--Device-RDB_E_INVALID_FILE_PATH = (E_BASE + 11)-End--> |
+| RDB_E_TRANSACTION_IN_EXECUTE = (E_BASE + 12) | 开启事务执行出错。<br>**起始版本：** 10<br><!--Device-RDB_E_TRANSACTION_IN_EXECUTE = (E_BASE + 12)--><!--Device-RDB_E_TRANSACTION_IN_EXECUTE = (E_BASE + 12)-End--> |
+| RDB_E_INVALID_STATEMENT = (E_BASE + 13) | SQL语句预编译出错。<br>**起始版本：** 10<br><!--Device-RDB_E_INVALID_STATEMENT = (E_BASE + 13)--><!--Device-RDB_E_INVALID_STATEMENT = (E_BASE + 13)-End--> |
+| RDB_E_EXECUTE_WRITE_IN_READ_CONNECTION = (E_BASE + 14) | 在读连接中执行写操作。<br>**起始版本：** 10<br><!--Device-RDB_E_EXECUTE_WRITE_IN_READ_CONNECTION = (E_BASE + 14)--><!--Device-RDB_E_EXECUTE_WRITE_IN_READ_CONNECTION = (E_BASE + 14)-End--> |
+| RDB_E_BEGIN_TRANSACTION_IN_READ_CONNECTION = (E_BASE + 15) | 在读连接中开启事务。<br>**起始版本：** 10<br><!--Device-RDB_E_BEGIN_TRANSACTION_IN_READ_CONNECTION = (E_BASE + 15)--><!--Device-RDB_E_BEGIN_TRANSACTION_IN_READ_CONNECTION = (E_BASE + 15)-End--> |
+| RDB_E_NO_TRANSACTION_IN_SESSION = (E_BASE + 16) | 在数据库会话中不存在开启的事务。<br>**起始版本：** 10<br><!--Device-RDB_E_NO_TRANSACTION_IN_SESSION = (E_BASE + 16)--><!--Device-RDB_E_NO_TRANSACTION_IN_SESSION = (E_BASE + 16)-End--> |
+| RDB_E_MORE_STEP_QUERY_IN_ONE_SESSION = (E_BASE + 17) | 在一个数据库会话中执行多次查询。<br>**起始版本：** 10<br><!--Device-RDB_E_MORE_STEP_QUERY_IN_ONE_SESSION = (E_BASE + 17)--><!--Device-RDB_E_MORE_STEP_QUERY_IN_ONE_SESSION = (E_BASE + 17)-End--> |
+| RDB_E_NO_ROW_IN_QUERY = (E_BASE + 18) | 查询得到的结果集不存在任何记录。<br>**起始版本：** 10<br><!--Device-RDB_E_NO_ROW_IN_QUERY = (E_BASE + 18)--><!--Device-RDB_E_NO_ROW_IN_QUERY = (E_BASE + 18)-End--> |
+| RDB_E_INVALID_BIND_ARGS_COUNT = (E_BASE + 19) | SQL语句中绑定的参数个数非法。<br>**起始版本：** 10<br><!--Device-RDB_E_INVALID_BIND_ARGS_COUNT = (E_BASE + 19)--><!--Device-RDB_E_INVALID_BIND_ARGS_COUNT = (E_BASE + 19)-End--> |
+| RDB_E_INVALID_OBJECT_TYPE = (E_BASE + 20) | 对象类型非法。<br>**起始版本：** 10<br><!--Device-RDB_E_INVALID_OBJECT_TYPE = (E_BASE + 20)--><!--Device-RDB_E_INVALID_OBJECT_TYPE = (E_BASE + 20)-End--> |
+| RDB_E_INVALID_CONFLICT_FLAG = (E_BASE + 21) | 冲突解决类型非法。<br>**起始版本：** 10<br><!--Device-RDB_E_INVALID_CONFLICT_FLAG = (E_BASE + 21)--><!--Device-RDB_E_INVALID_CONFLICT_FLAG = (E_BASE + 21)-End--> |
+| RDB_E_HAVING_CLAUSE_NOT_IN_GROUP_BY = (E_BASE + 22) | HAVING关键字只能用于GROUP BY之后。<br>**起始版本：** 10<br><!--Device-RDB_E_HAVING_CLAUSE_NOT_IN_GROUP_BY = (E_BASE + 22)--><!--Device-RDB_E_HAVING_CLAUSE_NOT_IN_GROUP_BY = (E_BASE + 22)-End--> |
+| RDB_E_NOT_SUPPORTED_BY_STEP_RESULT_SET = (E_BASE + 23) | 不支持step形式数据库结果集。<br>**起始版本：** 10<br><!--Device-RDB_E_NOT_SUPPORTED_BY_STEP_RESULT_SET = (E_BASE + 23)--><!--Device-RDB_E_NOT_SUPPORTED_BY_STEP_RESULT_SET = (E_BASE + 23)-End--> |
+| RDB_E_STEP_RESULT_SET_CROSS_THREADS = (E_BASE + 24) | 跨线程使用结果集查询出错。<br>**起始版本：** 10<br><!--Device-RDB_E_STEP_RESULT_SET_CROSS_THREADS = (E_BASE + 24)--><!--Device-RDB_E_STEP_RESULT_SET_CROSS_THREADS = (E_BASE + 24)-End--> |
+| RDB_E_STEP_RESULT_QUERY_NOT_EXECUTED = (E_BASE + 25) | 结果集查询语句未被执行。<br>**起始版本：** 10<br><!--Device-RDB_E_STEP_RESULT_QUERY_NOT_EXECUTED = (E_BASE + 25)--><!--Device-RDB_E_STEP_RESULT_QUERY_NOT_EXECUTED = (E_BASE + 25)-End--> |
+| RDB_E_STEP_RESULT_IS_AFTER_LAST = (E_BASE + 26) | 结果集的游标已经处于最后一行。<br>**起始版本：** 10<br><!--Device-RDB_E_STEP_RESULT_IS_AFTER_LAST = (E_BASE + 26)--><!--Device-RDB_E_STEP_RESULT_IS_AFTER_LAST = (E_BASE + 26)-End--> |
+| RDB_E_STEP_RESULT_QUERY_EXCEEDED = (E_BASE + 27) | 结果集查询次数已经超过上限。<br>**起始版本：** 10<br><!--Device-RDB_E_STEP_RESULT_QUERY_EXCEEDED = (E_BASE + 27)--><!--Device-RDB_E_STEP_RESULT_QUERY_EXCEEDED = (E_BASE + 27)-End--> |
+| RDB_E_STATEMENT_NOT_PREPARED = (E_BASE + 28) | SQL语句未被预编译。<br>**起始版本：** 10<br><!--Device-RDB_E_STATEMENT_NOT_PREPARED = (E_BASE + 28)--><!--Device-RDB_E_STATEMENT_NOT_PREPARED = (E_BASE + 28)-End--> |
+| RDB_E_EXECUTE_RESULT_INCORRECT = (E_BASE + 29) | 数据库执行结果异常。<br>**起始版本：** 10<br><!--Device-RDB_E_EXECUTE_RESULT_INCORRECT = (E_BASE + 29)--><!--Device-RDB_E_EXECUTE_RESULT_INCORRECT = (E_BASE + 29)-End--> |
+| RDB_E_STEP_RESULT_CLOSED = (E_BASE + 30) | 结果集已经关闭。<br>**起始版本：** 10<br><!--Device-RDB_E_STEP_RESULT_CLOSED = (E_BASE + 30)--><!--Device-RDB_E_STEP_RESULT_CLOSED = (E_BASE + 30)-End--> |
+| RDB_E_RELATIVE_PATH = (E_BASE + 31) | 相对路径。<br>**起始版本：** 10<br><!--Device-RDB_E_RELATIVE_PATH = (E_BASE + 31)--><!--Device-RDB_E_RELATIVE_PATH = (E_BASE + 31)-End--> |
+| RDB_E_EMPTY_NEW_ENCRYPT_KEY = (E_BASE + 32) | 新的密钥文件为空。<br>**起始版本：** 10<br><!--Device-RDB_E_EMPTY_NEW_ENCRYPT_KEY = (E_BASE + 32)--><!--Device-RDB_E_EMPTY_NEW_ENCRYPT_KEY = (E_BASE + 32)-End--> |
+| RDB_E_CHANGE_UNENCRYPTED_TO_ENCRYPTED = (E_BASE + 33) | 将非加密的数据库更改为加密数据库。<br>**起始版本：** 10<br><!--Device-RDB_E_CHANGE_UNENCRYPTED_TO_ENCRYPTED = (E_BASE + 33)--><!--Device-RDB_E_CHANGE_UNENCRYPTED_TO_ENCRYPTED = (E_BASE + 33)-End--> |
+| RDB_E_CHANGE_ENCRYPT_KEY_IN_BUSY = (E_BASE + 34) | 在数据库繁忙时更新数据库密钥。<br>**起始版本：** 10<br><!--Device-RDB_E_CHANGE_ENCRYPT_KEY_IN_BUSY = (E_BASE + 34)--><!--Device-RDB_E_CHANGE_ENCRYPT_KEY_IN_BUSY = (E_BASE + 34)-End--> |
+| RDB_E_STEP_STATEMENT_NOT_INIT = (E_BASE + 35) | 预编译的SQL语句未被初始化。<br>**起始版本：** 10<br><!--Device-RDB_E_STEP_STATEMENT_NOT_INIT = (E_BASE + 35)--><!--Device-RDB_E_STEP_STATEMENT_NOT_INIT = (E_BASE + 35)-End--> |
+| RDB_E_NOT_SUPPORTED_ATTACH_IN_WAL_MODE = (E_BASE + 36) | 在WAL日志模式下不支持ATTACH操作。<br>**起始版本：** 10<br><!--Device-RDB_E_NOT_SUPPORTED_ATTACH_IN_WAL_MODE = (E_BASE + 36)--><!--Device-RDB_E_NOT_SUPPORTED_ATTACH_IN_WAL_MODE = (E_BASE + 36)-End--> |
+| RDB_E_CREATE_FOLDER_FAIL = (E_BASE + 37) | 创建文件夹失败。<br>**起始版本：** 10<br><!--Device-RDB_E_CREATE_FOLDER_FAIL = (E_BASE + 37)--><!--Device-RDB_E_CREATE_FOLDER_FAIL = (E_BASE + 37)-End--> |
+| RDB_E_SQLITE_SQL_BUILDER_NORMALIZE_FAIL = (E_BASE + 38) | SQL语句构建失败。<br>**起始版本：** 10<br><!--Device-RDB_E_SQLITE_SQL_BUILDER_NORMALIZE_FAIL = (E_BASE + 38)--><!--Device-RDB_E_SQLITE_SQL_BUILDER_NORMALIZE_FAIL = (E_BASE + 38)-End--> |
+| RDB_E_STORE_SESSION_NOT_GIVE_CONNECTION_TEMPORARILY = (E_BASE + 39) | 数据库会话暂未提供连接。<br>**起始版本：** 10<br><!--Device-RDB_E_STORE_SESSION_NOT_GIVE_CONNECTION_TEMPORARILY = (E_BASE + 39)--><!--Device-RDB_E_STORE_SESSION_NOT_GIVE_CONNECTION_TEMPORARILY = (E_BASE + 39)-End--> |
+| RDB_E_STORE_SESSION_NO_CURRENT_TRANSACTION = (E_BASE + 40) | 数据库会话不具有当前的事务。<br>**起始版本：** 10<br><!--Device-RDB_E_STORE_SESSION_NO_CURRENT_TRANSACTION = (E_BASE + 40)--><!--Device-RDB_E_STORE_SESSION_NO_CURRENT_TRANSACTION = (E_BASE + 40)-End--> |
+| RDB_E_NOT_SUPPORT = (E_BASE + 41) | 不支持当前操作。<br>**起始版本：** 10<br><!--Device-RDB_E_NOT_SUPPORT = (E_BASE + 41)--><!--Device-RDB_E_NOT_SUPPORT = (E_BASE + 41)-End--> |
+| RDB_E_INVALID_PARCEL = (E_BASE + 42) | 当前PARCEL非法。<br>**起始版本：** 10<br><!--Device-RDB_E_INVALID_PARCEL = (E_BASE + 42)--><!--Device-RDB_E_INVALID_PARCEL = (E_BASE + 42)-End--> |
+| RDB_E_QUERY_IN_EXECUTE = (E_BASE + 43) | 执行query查询出错。<br>**起始版本：** 10<br><!--Device-RDB_E_QUERY_IN_EXECUTE = (E_BASE + 43)--><!--Device-RDB_E_QUERY_IN_EXECUTE = (E_BASE + 43)-End--> |
+| RDB_E_SET_PERSIST_WAL = (E_BASE + 44) | 设置WAL模式下数据库文件的持久化时出错。<br>**起始版本：** 10<br><!--Device-RDB_E_SET_PERSIST_WAL = (E_BASE + 44)--><!--Device-RDB_E_SET_PERSIST_WAL = (E_BASE + 44)-End--> |
+| RDB_E_DB_NOT_EXIST = (E_BASE + 45) | 数据库不存在。<br>**起始版本：** 10<br><!--Device-RDB_E_DB_NOT_EXIST = (E_BASE + 45)--><!--Device-RDB_E_DB_NOT_EXIST = (E_BASE + 45)-End--> |
+| RDB_E_ARGS_READ_CON_OVERLOAD = (E_BASE + 46) | 设置的读连接数大于上限。<br>**起始版本：** 10<br><!--Device-RDB_E_ARGS_READ_CON_OVERLOAD = (E_BASE + 46)--><!--Device-RDB_E_ARGS_READ_CON_OVERLOAD = (E_BASE + 46)-End--> |
+| RDB_E_WAL_SIZE_OVER_LIMIT = (E_BASE + 47) | WAL日志文件大小超过默认值。<br>**起始版本：** 10<br><!--Device-RDB_E_WAL_SIZE_OVER_LIMIT = (E_BASE + 47)--><!--Device-RDB_E_WAL_SIZE_OVER_LIMIT = (E_BASE + 47)-End--> |
+| RDB_E_CON_OVER_LIMIT = (E_BASE + 48) | 数据库连接数已用完。<br>**起始版本：** 10<br><!--Device-RDB_E_CON_OVER_LIMIT = (E_BASE + 48)--><!--Device-RDB_E_CON_OVER_LIMIT = (E_BASE + 48)-End--> |
 | RDB_E_ALREADY_CLOSED = (E_BASE + 50) | 数据库已关闭。<br>**起始版本：** 18<br><!--Device-RDB_E_ALREADY_CLOSED = (E_BASE + 50)--><!--Device-RDB_E_ALREADY_CLOSED = (E_BASE + 50)-End--> |
 | RDB_E_DATABASE_BUSY = (E_BASE + 51) | 数据库繁忙。<br>**起始版本：** 18<br><!--Device-RDB_E_DATABASE_BUSY = (E_BASE + 51)--><!--Device-RDB_E_DATABASE_BUSY = (E_BASE + 51)-End--> |
 | RDB_E_SQLITE_CORRUPT = (E_BASE + 52) | 数据库损坏。<br>**起始版本：** 18<br><!--Device-RDB_E_SQLITE_CORRUPT = (E_BASE + 52)--><!--Device-RDB_E_SQLITE_CORRUPT = (E_BASE + 52)-End--> |

@@ -58,6 +58,7 @@ import { BackPressActionProposal, BaseGestureHandlingProposal, ClickActionPropos
 | [DragController](arkts-arkui-arkui-uicontext-dragcontroller-c-sys.md) | Provides drag-and-drag control capabilities, supporting the proactive initiation of dragging with attached drag information when the application receives events such as touch or long press. It also supports creating drag actions, obtaining the drag preview, controlling drag event reporting and drag start requests, canceling drag data loading, and displaying the drop-disallowed badge when dropping onto a target area is not allowed. |
 | [LuminanceSampler](arkts-arkui-arkui-uicontext-luminancesampler-c-sys.md) | Sets the background luminance color picking parameters, registers the luminance change listening callback, and unregisters the listening callback. |
 | [UIContext](arkts-arkui-arkui-uicontext-uicontext-c-sys.md) | Implements a **UIContext** instance. |
+| [UIObserver](arkts-arkui-arkui-uicontext-uiobserver-c-sys.md) | Provides APIs for listening for UI component behavior changes. |
 <!--DelEnd-->
 
 ### Interfaces

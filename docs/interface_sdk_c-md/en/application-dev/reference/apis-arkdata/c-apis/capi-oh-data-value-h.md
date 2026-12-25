@@ -2,7 +2,7 @@
 
 ## Overview
 
-Provides functions and enumerations related to the data value.
+Provides functions and enumerations related to the data value. <br>Since API version 18, OH_ColumnType has been moved from oh_cursor.h to this header file. This type was already supported before API version 18 and can be used normally in all versions.
 
 **Library**: libnative_rdb_ndk.z.so
 
@@ -38,7 +38,7 @@ Provides functions and enumerations related to the data value.
 | [int OH_Value_PutText(OH_Data_Value \*value, const char \*val)](#oh_value_puttext) | Set string data to the OH_Data_Value object. |
 | [int OH_Value_PutBlob(OH_Data_Value \*value, const unsigned char \*val, size_t length)](#oh_value_putblob) | Set binary data to the OH_Data_Value object. |
 | [int OH_Value_PutAsset(OH_Data_Value \*value, const Data_Asset \*val)](#oh_value_putasset) | Set Data_Asset data to the OH_Data_Value object. |
-| [int OH_Value_PutAssets(OH_Data_Value \*value, const Data_Asset \* const \* val, size_t length)](#oh_value_putassets) | Set multiple Data_Asset data to the OH_Data_Value object. |
+| [int OH_Value_PutAssets(OH_Data_Value \*value, const Data_Asset \*const \*val, size_t length)](#oh_value_putassets) | Set multiple Data_Asset data to the OH_Data_Value object. |
 | [int OH_Value_PutFloatVector(OH_Data_Value \*value, const float \*val, size_t length)](#oh_value_putfloatvector) | Set float array data to the OH_Data_Value object. |
 | [int OH_Value_PutUnlimitedInt(OH_Data_Value \*value, int sign, const uint64_t \*trueForm, size_t length)](#oh_value_putunlimitedint) | Set an integer of any length data to the OH_Data_Value object. |
 | [int OH_Value_GetType(OH_Data_Value \*value, OH_ColumnType \*type)](#oh_value_gettype) | Get data type from OH_Data_Value object. |
@@ -108,7 +108,7 @@ Creates an OH_Data_Value instance object.
 
 | Type | Description |
 | -- | -- |
-| [OH_Data_Value \*](capi-rdb-oh-data-value.md) | Returns a pointer to OH_Data_Value instance when the execution is successful. Otherwise, nullptr is returned. The memory must be released through the OH_Value_Destroy interface after the use is complete. |
+| [OH_Data_Value \*](capi-rdb-oh-data-value.md) | Returns a pointer to OH_Data_Value instance when the execution is successful. <br>Otherwise, NULL is returned. The memory must be released through the OH_Value_Destroy interface after the use is complete. |
 
 **Reference**:
 
@@ -141,7 +141,7 @@ Destroys an OH_Data_Value instance object.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. |
 
 ### OH_Value_PutNull()
 
@@ -169,7 +169,7 @@ Set empty data to the OH_Data_Value object.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. |
 
 ### OH_Value_PutInt()
 
@@ -198,7 +198,7 @@ Set integer data to the OH_Data_Value object.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. |
 
 ### OH_Value_PutReal()
 
@@ -227,7 +227,7 @@ Set decimal data to the OH_Data_Value object.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. |
 
 ### OH_Value_PutText()
 
@@ -256,7 +256,7 @@ Set string data to the OH_Data_Value object.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. |
 
 ### OH_Value_PutBlob()
 
@@ -286,7 +286,7 @@ Set binary data to the OH_Data_Value object.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. |
 
 ### OH_Value_PutAsset()
 
@@ -315,19 +315,19 @@ Set Data_Asset data to the OH_Data_Value object.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. |
 
 ### OH_Value_PutAssets()
 
 ```c
-int OH_Value_PutAssets(OH_Data_Value *value, const Data_Asset * const * val, size_t length)
+int OH_Value_PutAssets(OH_Data_Value *value, const Data_Asset *const *val, size_t length)
 ```
 
 **Description**
 
 Set multiple Data_Asset data to the OH_Data_Value object.
 
-<!--Device-int OH_Value_PutAssets(OH_Data_Value *value, const Data_Asset * const * val, size_t length)--><!--Device-int OH_Value_PutAssets(OH_Data_Value *value, const Data_Asset * const * val, size_t length)-End-->
+<!--Device-int OH_Value_PutAssets(OH_Data_Value *value, const Data_Asset *const *val, size_t length)--><!--Device-int OH_Value_PutAssets(OH_Data_Value *value, const Data_Asset *const *val, size_t length)-End-->
 
 **System capability**: SystemCapability.DistributedDataManager.RelationalStore.Core
 
@@ -338,14 +338,14 @@ Set multiple Data_Asset data to the OH_Data_Value object.
 | Parameter | Description |
 | -- | -- |
 | [OH_Data_Value](capi-rdb-oh-data-value.md) \*value | Represents a pointer to an instance of OH_Data_Value. |
-| [const Data_Asset \* const ](capi-rdb-data-asset.md)\* val | Represents a pointer to multiple Data_Asset. |
+| const [Data_Asset](capi-rdb-data-asset.md) \*const \*val | Represents a pointer to multiple Data_Asset. |
 | size_t length | Represents the count of multiple data. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. |
 
 ### OH_Value_PutFloatVector()
 
@@ -375,7 +375,7 @@ Set float array data to the OH_Data_Value object.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. |
 
 ### OH_Value_PutUnlimitedInt()
 
@@ -406,7 +406,7 @@ Set an integer of any length data to the OH_Data_Value object.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. |
 
 ### OH_Value_GetType()
 
@@ -435,7 +435,7 @@ Get data type from OH_Data_Value object.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. |
 
 ### OH_Value_IsNull()
 
@@ -464,7 +464,7 @@ Check whether the data is empty from OH_Data_Value object.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. |
 
 ### OH_Value_GetInt()
 
@@ -493,7 +493,7 @@ Get integer data from OH_Data_Value object.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. Returns [RDB_E_DATA_TYPE_NULL](capi-relational-store-error-code-h.md#oh_rdb_errcode) the content stored in parameter value is null. Returns [RDB_E_TYPE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode) storage data type mismatch. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. <br>Returns RDB_E_DATA_TYPE_NULL the content stored in parameter value is null. <br>Returns RDB_E_TYPE_MISMATCH storage data type mismatch. |
 
 ### OH_Value_GetReal()
 
@@ -522,7 +522,7 @@ Get decimal data from OH_Data_Value object.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. Returns [RDB_E_DATA_TYPE_NULL](capi-relational-store-error-code-h.md#oh_rdb_errcode) the content stored in parameter value is null. Returns [RDB_E_TYPE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode) storage data type mismatch. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. <br>Returns RDB_E_DATA_TYPE_NULL the content stored in parameter value is null. <br>Returns RDB_E_TYPE_MISMATCH storage data type mismatch. |
 
 ### OH_Value_GetText()
 
@@ -551,7 +551,7 @@ Get string data from OH_Data_Value object.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. Returns [RDB_E_DATA_TYPE_NULL](capi-relational-store-error-code-h.md#oh_rdb_errcode) the content stored in parameter value is null. Returns [RDB_E_TYPE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode) storage data type mismatch. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. <br>Returns RDB_E_DATA_TYPE_NULL the content stored in parameter value is null. <br>Returns RDB_E_TYPE_MISMATCH storage data type mismatch. |
 
 ### OH_Value_GetBlob()
 
@@ -581,7 +581,7 @@ Get binary data from OH_Data_Value object.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. Returns [RDB_E_DATA_TYPE_NULL](capi-relational-store-error-code-h.md#oh_rdb_errcode) the content stored in parameter value is null. Returns [RDB_E_TYPE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode) storage data type mismatch. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. <br>Returns RDB_E_DATA_TYPE_NULL the content stored in parameter value is null. <br>Returns RDB_E_TYPE_MISMATCH storage data type mismatch. |
 
 ### OH_Value_GetAsset()
 
@@ -610,7 +610,7 @@ Get Data_Asset data from OH_Data_Value object.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. Returns [RDB_E_DATA_TYPE_NULL](capi-relational-store-error-code-h.md#oh_rdb_errcode) the content stored in parameter value is null. Returns [RDB_E_TYPE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode) storage data type mismatch. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. <br>Returns RDB_E_DATA_TYPE_NULL the content stored in parameter value is null. <br>Returns RDB_E_TYPE_MISMATCH storage data type mismatch. |
 
 ### OH_Value_GetAssetsCount()
 
@@ -639,7 +639,7 @@ Get multiple Data_Asset size from OH_Data_Value object.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. Returns [RDB_E_DATA_TYPE_NULL](capi-relational-store-error-code-h.md#oh_rdb_errcode) the content stored in parameter value is null. Returns [RDB_E_TYPE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode) storage data type mismatch. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. <br>Returns RDB_E_DATA_TYPE_NULL the content stored in parameter value is null. <br>Returns RDB_E_TYPE_MISMATCH storage data type mismatch. |
 
 ### OH_Value_GetAssets()
 
@@ -670,7 +670,7 @@ Get multiple Data_Asset data from OH_Data_Value object.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. Returns [RDB_E_DATA_TYPE_NULL](capi-relational-store-error-code-h.md#oh_rdb_errcode) the content stored in parameter value is null. Returns [RDB_E_TYPE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode) storage data type mismatch. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. <br>Returns RDB_E_DATA_TYPE_NULL the content stored in parameter value is null. <br>Returns RDB_E_TYPE_MISMATCH storage data type mismatch. |
 
 **Reference**:
 
@@ -704,7 +704,7 @@ Get float array data size from OH_Data_Value object.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. Returns [RDB_E_DATA_TYPE_NULL](capi-relational-store-error-code-h.md#oh_rdb_errcode) the content stored in parameter value is null. Returns [RDB_E_TYPE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode) storage data type mismatch. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. <br>Returns RDB_E_DATA_TYPE_NULL the content stored in parameter value is null. <br>Returns RDB_E_TYPE_MISMATCH storage data type mismatch. |
 
 ### OH_Value_GetFloatVector()
 
@@ -735,7 +735,7 @@ Get float array from OH_Data_Value object.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. Returns [RDB_E_DATA_TYPE_NULL](capi-relational-store-error-code-h.md#oh_rdb_errcode) the content stored in parameter value is null. Returns [RDB_E_TYPE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode) storage data type mismatch. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. <br>Returns RDB_E_DATA_TYPE_NULL the content stored in parameter value is null. <br>Returns RDB_E_TYPE_MISMATCH storage data type mismatch. |
 
 **Reference**:
 
@@ -769,7 +769,7 @@ Get an integer of any length data size from OH_Data_Value object.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. Returns [RDB_E_DATA_TYPE_NULL](capi-relational-store-error-code-h.md#oh_rdb_errcode) the content stored in parameter value is null. Returns [RDB_E_TYPE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode) storage data type mismatch. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. <br>Returns RDB_E_DATA_TYPE_NULL the content stored in parameter value is null. <br>Returns RDB_E_TYPE_MISMATCH storage data type mismatch. |
 
 ### OH_Value_GetUnlimitedInt()
 
@@ -801,7 +801,7 @@ Get an integer of any length data from OH_Data_Value object.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. Returns [RDB_E_DATA_TYPE_NULL](capi-relational-store-error-code-h.md#oh_rdb_errcode) the content stored in parameter value is null. Returns [RDB_E_TYPE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode) storage data type mismatch. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. <br>Returns RDB_E_DATA_TYPE_NULL the content stored in parameter value is null. <br>Returns RDB_E_TYPE_MISMATCH storage data type mismatch. |
 
 **Reference**:
 

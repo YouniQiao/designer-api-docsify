@@ -6,7 +6,7 @@ typedef struct CloudDisk_FailedList {...} CloudDisk_FailedList
 
 ## 概述
 
-同步操作中失败的文件列表信息。该结构包含文件路径信息以及失败的具体错误原因。
+同步操作中失败的文件列表信息。该结构体包含文件路径信息以及失败的具体错误原因。
 
 <!--Device-struct CloudDisk_FailedList {...}--><!--Device-struct CloudDisk_FailedList {...}-End-->
 

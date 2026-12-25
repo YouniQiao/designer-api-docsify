@@ -2,7 +2,7 @@
 
 ## Overview
 
-Provides numeric type conversion functions.
+Provides type conversion functions.
 
 **Library**: libnative_rdb_ndk.z.so
 

@@ -20,7 +20,7 @@ function claimInterface(pipe: USBDevicePipe, iface: USBInterface, force?: boolea
 > 
 > 在USB编程中，claim interface是一个常见操作，指的是应用请求操作系统将某个USB接口从内核驱动中释放并交由用户空间程序控制。
 
-> 下面用到的claim通信接口都表示claim interface操作。
+> 下面提到的claim相关接口都表示claim interface操作。
 
 **起始版本：** 9
 

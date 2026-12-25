@@ -40,7 +40,7 @@
 | [int OH_RdbTrans_Rollback(OH_Rdb_Transaction \*trans)](#oh_rdbtrans_rollback) | 回滚事务。 |
 | [int OH_RdbTrans_Insert(OH_Rdb_Transaction \*trans, const char \*table, const OH_VBucket \*row, int64_t \*rowId)](#oh_rdbtrans_insert) | 将一行数据插入到目标表中。 |
 | [int OH_RdbTrans_InsertWithConflictResolution(OH_Rdb_Transaction \*trans, const char \*table, const OH_VBucket \*row, Rdb_ConflictResolution resolution, int64_t \*rowId)](#oh_rdbtrans_insertwithconflictresolution) | 将一行数据插入到目标表中，支持冲突解决。 |
-| [int OH_RdbTrans_BatchInsert(OH_Rdb_Transaction \*trans, const char \*table, const OH_Data_VBuckets \*rows, Rdb_ConflictResolution resolution, int64_t \*changes)](#oh_rdbtrans_batchinsert) | 将一组数据批量插入到目标表中。 <br>单次插入参数的最大数量限制为32766，超出上限会返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)错误码。参数数量计算方式为插入数据条数乘以插入数据的所有字段的并集大小。 <br>例如：插入数据的所有字段的并集大小为10，则最多可以插入3276条数据（3276*10=32760）。 <br>请确保在调用接口时遵守此限制，以避免因参数数量过多而导致错误。 |
+| [int OH_RdbTrans_BatchInsert(OH_Rdb_Transaction \*trans, const char \*table, const OH_Data_VBuckets \*rows, Rdb_ConflictResolution resolution, int64_t \*changes)](#oh_rdbtrans_batchinsert) | 将一组数据批量插入到目标表中。 <br>单次插入参数的最大数量限制为32766，超出上限会返回RDB_E_INVALID_ARGS错误码。参数数量计算方式为插入数据条数乘以插入数据的所有字段的并集大小。 <br>例如：插入数据的所有字段的并集大小为10，则最多可以插入3276条数据（3276*10=32760）。 <br>请确保在调用接口时遵守此限制，以避免因参数数量过多而导致错误。 |
 | [int OH_RdbTrans_Update(OH_Rdb_Transaction \*trans, const OH_VBucket \*row, const OH_Predicates \*predicates, int64_t \*changes)](#oh_rdbtrans_update) | 根据指定的条件更新数据库中的数据。 |
 | [int OH_RdbTrans_UpdateWithConflictResolution(OH_Rdb_Transaction \*trans, const OH_VBucket \*row, const OH_Predicates \*predicates, Rdb_ConflictResolution resolution, int64_t \*changes)](#oh_rdbtrans_updatewithconflictresolution) | 根据指定条件更新数据库中的数据，并支持冲突解决。 |
 | [int OH_RdbTrans_Delete(OH_Rdb_Transaction \*trans, const OH_Predicates \*predicates, int64_t \*changes)](#oh_rdbtrans_delete) | 根据指定条件从数据库中删除数据。 |
@@ -50,7 +50,7 @@
 | [OH_Cursor \*OH_RdbTrans_QuerySqlWithoutRowCount(OH_Rdb_Transaction \*trans, const char \*sql, const OH_Data_Values \*args)](#oh_rdbtrans_querysqlwithoutrowcount) | 根据SQL语句查询数据库中的数据，不计算行数。 |
 | [int OH_RdbTrans_Execute(OH_Rdb_Transaction \*trans, const char \*sql, const OH_Data_Values \*args, OH_Data_Value \*\*result)](#oh_rdbtrans_execute) | 执行包含指定参数的SQL语句。 <br>不支持开头包含注释的语句。 |
 | [int OH_RdbTrans_Destroy(OH_Rdb_Transaction \*trans)](#oh_rdbtrans_destroy) | 销毁事务对象。 |
-| [int OH_RdbTrans_BatchInsertWithReturning(OH_Rdb_Transaction \*trans, const char \*table, const OH_Data_VBuckets \*rows, Rdb_ConflictResolution resolution, OH_RDB_ReturningContext \*context)](#oh_rdbtrans_batchinsertwithreturning) | 将批量数据插入目标表，并将变更信息输出到上下文中。 <br>一次最多可以插入32766个参数。如果参数数量超过上限，则返回错误代码[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)。 <br>参数数量计算方式为插入数据条数乘以插入数据时所有字段的并集大小。 <br>例如：插入数据的所有字段的并集大小为10则最多可以插入3276条数据（3276*10=32760）。 <br>请确保在调用接口时遵守此限制，以避免因参数数量过多而导致错误。 |
+| [int OH_RdbTrans_BatchInsertWithReturning(OH_Rdb_Transaction \*trans, const char \*table, const OH_Data_VBuckets \*rows, Rdb_ConflictResolution resolution, OH_RDB_ReturningContext \*context)](#oh_rdbtrans_batchinsertwithreturning) | 将批量数据插入目标表，并将变更信息输出到上下文中。 <br>一次最多可以插入32766个参数。如果参数数量超过上限，则返回错误代码RDB_E_INVALID_ARGS。 <br>参数数量计算方式为插入数据条数乘以插入数据时所有字段的并集大小。 <br>例如：插入数据的所有字段的并集大小为10则最多可以插入3276条数据（3276*10=32760）。 <br>请确保在调用接口时遵守此限制，以避免因参数数量过多而导致错误。 |
 | [int OH_RdbTrans_UpdateWithReturning(OH_Rdb_Transaction \*trans, OH_VBucket \*row, OH_Predicates \*predicates, Rdb_ConflictResolution resolution, OH_RDB_ReturningContext \*context)](#oh_rdbtrans_updatewithreturning) | 根据指定条件更新数据库中的数据并输出更改信息到上下文。 |
 | [int OH_RdbTrans_DeleteWithReturning(OH_Rdb_Transaction \*trans, OH_Predicates \*predicates, OH_RDB_ReturningContext \*context)](#oh_rdbtrans_deletewithreturning) | 根据指定条件从数据库中删除数据并输出更改信息到上下文。 |
 
@@ -74,10 +74,10 @@ enum OH_RDB_TransType
 
 | 枚举项 | 描述 |
 | -- | -- |
-| RDB_TRANS_DEFERRED = 0 | 在首次访问数据库之前，事务默认设置不会启动。<br><!--Device-RDB_TRANS_DEFERRED = 0--><!--Device-RDB_TRANS_DEFERRED = 0-End--> |
-| RDB_TRANS_IMMEDIATE | 数据库连接立即开始新的写入，而无需等待写入语句。<br><!--Device-RDB_TRANS_IMMEDIATE--><!--Device-RDB_TRANS_IMMEDIATE-End--> |
-| RDB_TRANS_EXCLUSIVE | 与RDB_TRANS_IMMEDIATE类型相似，写事务会立即启动。 <br>RDB_TRANS_EXCLUSIVE和RDB_TRANS_IMMEDIATE类型在WAL模式下相同，但在其他日志模式下，RDB_TRANS_EXCLUSIVE会阻止其他数据库连接在事务进行时读取数据库。<br><!--Device-RDB_TRANS_EXCLUSIVE--><!--Device-RDB_TRANS_EXCLUSIVE-End--> |
-| RDB_TRANS_BUTT | RDB事务类型的最大值。<br><!--Device-RDB_TRANS_BUTT--><!--Device-RDB_TRANS_BUTT-End--> |
+| RDB_TRANS_DEFERRED = 0 | 在首次访问数据库之前，事务默认设置不会启动。<br>**起始版本：** 18<br><!--Device-RDB_TRANS_DEFERRED = 0--><!--Device-RDB_TRANS_DEFERRED = 0-End--> |
+| RDB_TRANS_IMMEDIATE | 数据库连接立即开始新的写入，而无需等待写入语句。<br>**起始版本：** 18<br><!--Device-RDB_TRANS_IMMEDIATE--><!--Device-RDB_TRANS_IMMEDIATE-End--> |
+| RDB_TRANS_EXCLUSIVE | 与RDB_TRANS_IMMEDIATE类型相似，写事务会立即启动。 <br>RDB_TRANS_EXCLUSIVE和RDB_TRANS_IMMEDIATE类型在WAL模式下相同，但在其他日志模式下，RDB_TRANS_EXCLUSIVE会阻止其他数据库连接在事务进行时读取数据库。<br>**起始版本：** 18<br><!--Device-RDB_TRANS_EXCLUSIVE--><!--Device-RDB_TRANS_EXCLUSIVE-End--> |
+| RDB_TRANS_BUTT | RDB事务类型的最大值。<br>**起始版本：** 18<br><!--Device-RDB_TRANS_BUTT--><!--Device-RDB_TRANS_BUTT-End--> |
 
 
 ## 函数说明
@@ -102,7 +102,7 @@ OH_RDB_TransOptions *OH_RdbTrans_CreateOptions(void)
 
 | 类型 | 说明 |
 | -- | -- |
-| [OH_RDB_TransOptions \*](capi-rdb-oh-rdb-transoptions.md) | 执行成功时返回指向OH_RDB_TransOptions实例的指针。否则返回nullptr。<br>使用完成后，必须通过OH_RdbTrans_DestroyOptions接口释放内存。 |
+| [OH_RDB_TransOptions \*](capi-rdb-oh-rdb-transoptions.md) | 执行成功时返回指向OH_RDB_TransOptions实例的指针。否则返回NULL。<br>使用完成后，必须通过OH_RdbTrans_DestroyOptions接口释放内存。 |
 
 **参考：**
 
@@ -135,7 +135,7 @@ int OH_RdbTrans_DestroyOptions(OH_RDB_TransOptions *options)
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回错误码。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。 |
+| int | 返回错误码。<br>返回RDB_OK表示成功。<br>返回RDB_E_INVALID_ARGS表示无效参数。 |
 
 ### OH_RdbTransOption_SetType()
 
@@ -164,7 +164,7 @@ int OH_RdbTransOption_SetType(OH_RDB_TransOptions *options, OH_RDB_TransType typ
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回错误码。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。 |
+| int | 返回错误码。<br>返回RDB_OK表示成功。<br>返回RDB_E_INVALID_ARGS表示无效参数。 |
 
 ### OH_RdbTrans_Commit()
 
@@ -192,7 +192,7 @@ int OH_RdbTrans_Commit(OH_Rdb_Transaction *trans)
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回执行结果。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_ERROR](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库常见错误。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。<br>返回[RDB_E_ALREADY_CLOSED](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库已经关闭。<br>返回[RDB_E_SQLITE_FULL](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库已满。<br>返回[RDB_E_SQLITE_CORRUPT](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库损坏。<br>返回[RDB_E_SQLITE_PERM](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：访问权限被拒绝。<br>返回[RDB_E_SQLITE_BUSY](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库文件被锁定。<br>返回[RDB_E_SQLITE_NOMEM](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库内存不足。<br>返回[RDB_E_SQLITE_READONLY](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：尝试写入只读数据库。<br>返回[RDB_E_SQLITE_IOERR](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：磁盘I/O错误。 |
+| int | 返回执行结果。<br>返回RDB_OK表示成功。<br>返回RDB_E_ERROR表示数据库常见错误。<br>返回RDB_E_INVALID_ARGS表示无效参数。<br>返回RDB_E_ALREADY_CLOSED表示数据库已经关闭。<br>返回RDB_E_SQLITE_FULL表示SQLite错误码：数据库已满。<br>返回RDB_E_SQLITE_CORRUPT表示数据库损坏。<br>返回RDB_E_SQLITE_PERM表示SQLite错误码：访问权限被拒绝。<br>返回RDB_E_SQLITE_BUSY表示SQLite错误码：数据库文件被锁定。<br>返回RDB_E_SQLITE_NOMEM表示SQLite错误码：数据库内存不足。<br>返回RDB_E_SQLITE_READONLY表示SQLite错误码：尝试写入只读数据库。<br>返回RDB_E_SQLITE_IOERR表示SQLite错误码：磁盘I/O错误。 |
 
 ### OH_RdbTrans_Rollback()
 
@@ -220,7 +220,7 @@ int OH_RdbTrans_Rollback(OH_Rdb_Transaction *trans)
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回执行结果。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_ERROR](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库常见错误。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。<br>返回[RDB_E_ALREADY_CLOSED](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库已经关闭。<br>返回[RDB_E_SQLITE_FULL](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库已满。<br>返回[RDB_E_SQLITE_CORRUPT](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库损坏。<br>返回[RDB_E_SQLITE_PERM](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：访问权限被拒绝。<br>返回[RDB_E_SQLITE_BUSY](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库文件被锁定。<br>返回[RDB_E_SQLITE_NOMEM](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库内存不足。<br>返回[RDB_E_SQLITE_READONLY](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：尝试写入只读数据库。<br>返回[RDB_E_SQLITE_IOERR](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：磁盘I/O错误。 |
+| int | 返回执行结果。<br>返回RDB_OK表示成功。<br>返回RDB_E_ERROR表示数据库常见错误。<br>返回RDB_E_INVALID_ARGS表示无效参数。<br>返回RDB_E_ALREADY_CLOSED表示数据库已经关闭。<br>返回RDB_E_SQLITE_FULL表示SQLite错误码：数据库已满。<br>返回RDB_E_SQLITE_CORRUPT表示数据库损坏。<br>返回RDB_E_SQLITE_PERM表示SQLite错误码：访问权限被拒绝。<br>返回RDB_E_SQLITE_BUSY表示SQLite错误码：数据库文件被锁定。<br>返回RDB_E_SQLITE_NOMEM表示SQLite错误码：数据库内存不足。<br>返回RDB_E_SQLITE_READONLY表示SQLite错误码：尝试写入只读数据库。<br>返回RDB_E_SQLITE_IOERR表示SQLite错误码：磁盘I/O错误。 |
 
 ### OH_RdbTrans_Insert()
 
@@ -251,7 +251,7 @@ int OH_RdbTrans_Insert(OH_Rdb_Transaction *trans, const char *table, const OH_VB
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回执行结果。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_ERROR](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库常见错误。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。<br>返回[RDB_E_ALREADY_CLOSED](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库已经关闭。<br>返回[RDB_E_WAL_SIZE_OVER_LIMIT](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示WAL日志文件大小超过默认值。<br>返回[RDB_E_SQLITE_FULL](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库已满。<br>返回[RDB_E_SQLITE_CORRUPT](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库损坏。<br>返回[RDB_E_SQLITE_PERM](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：访问权限被拒绝。<br>返回[RDB_E_SQLITE_BUSY](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库文件被锁定。<br>返回[RDB_E_SQLITE_LOCKED](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库中的表被锁定。<br>返回[RDB_E_SQLITE_NOMEM](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库内存不足。<br>返回[RDB_E_SQLITE_READONLY](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：尝试写入只读数据库。<br>返回[RDB_E_SQLITE_IOERR](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：磁盘I/O错误。<br>返回[RDB_E_SQLITE_TOO_BIG](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：TEXT或BLOB超出大小限制。<br>返回[RDB_E_SQLITE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据类型不匹配。 |
+| int | 返回执行结果。<br>返回RDB_OK表示成功。<br>返回RDB_E_ERROR表示数据库常见错误。<br>返回RDB_E_INVALID_ARGS表示无效参数。<br>返回RDB_E_ALREADY_CLOSED表示数据库已经关闭。<br>返回RDB_E_WAL_SIZE_OVER_LIMIT表示WAL日志文件大小超过默认值。<br>返回RDB_E_SQLITE_FULL表示SQLite错误码：数据库已满。<br>返回RDB_E_SQLITE_CORRUPT表示数据库损坏。<br>返回RDB_E_SQLITE_PERM表示SQLite错误码：访问权限被拒绝。<br>返回RDB_E_SQLITE_BUSY表示SQLite错误码：数据库文件被锁定。<br>返回RDB_E_SQLITE_LOCKED表示SQLite错误码：数据库中的表被锁定。<br>返回RDB_E_SQLITE_NOMEM表示SQLite错误码：数据库内存不足。<br>返回RDB_E_SQLITE_READONLY表示SQLite错误码：尝试写入只读数据库。<br>返回RDB_E_SQLITE_IOERR表示SQLite错误码：磁盘I/O错误。<br>返回RDB_E_SQLITE_TOO_BIG表示SQLite错误码：TEXT或BLOB超出大小限制。<br>返回RDB_E_SQLITE_MISMATCH表示SQLite错误码：数据类型不匹配。 |
 
 ### OH_RdbTrans_InsertWithConflictResolution()
 
@@ -283,7 +283,7 @@ int OH_RdbTrans_InsertWithConflictResolution(OH_Rdb_Transaction *trans, const ch
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回执行结果。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_ERROR](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库常见错误。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示输入参数无效。<br>返回[RDB_E_ALREADY_CLOSED](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库已关闭。<br>返回[RDB_E_WAL_SIZE_OVER_LIMIT](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示WAL日志文件大小超过默认值。<br>返回[RDB_E_SQLITE_FULL](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库已满。<br>返回[RDB_E_SQLITE_CORRUPT](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库损坏。<br>返回[RDB_E_SQLITE_PERM](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：访问权限被拒绝。<br>返回[RDB_E_SQLITE_BUSY](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库文件被锁定。<br>返回[RDB_E_SQLITE_LOCKED](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库中的表被锁定。<br>返回[RDB_E_SQLITE_NOMEM](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库内存不足。<br>返回[RDB_E_SQLITE_READONLY](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：尝试写入只读数据库。<br>返回[RDB_E_SQLITE_IOERR](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：磁盘I/O错误。<br>返回[RDB_E_SQLITE_TOO_BIG](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：TEXT或BLOB超出大小限制。<br>返回[RDB_E_SQLITE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据类型不匹配。<br>返回[RDB_E_SQLITE_CONSTRAINT](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：违反约束导致操作中止。 |
+| int | 返回执行结果。<br>返回RDB_OK表示成功。<br>返回RDB_E_ERROR表示数据库常见错误。<br>返回RDB_E_INVALID_ARGS表示输入参数无效。<br>返回RDB_E_ALREADY_CLOSED表示数据库已关闭。<br>返回RDB_E_WAL_SIZE_OVER_LIMIT表示WAL日志文件大小超过默认值。<br>返回RDB_E_SQLITE_FULL表示SQLite错误码：数据库已满。<br>返回RDB_E_SQLITE_CORRUPT表示数据库损坏。<br>返回RDB_E_SQLITE_PERM表示SQLite错误码：访问权限被拒绝。<br>返回RDB_E_SQLITE_BUSY表示SQLite错误码：数据库文件被锁定。<br>返回RDB_E_SQLITE_LOCKED表示SQLite错误码：数据库中的表被锁定。<br>返回RDB_E_SQLITE_NOMEM表示SQLite错误码：数据库内存不足。<br>返回RDB_E_SQLITE_READONLY表示SQLite错误码：尝试写入只读数据库。<br>返回RDB_E_SQLITE_IOERR表示SQLite错误码：磁盘I/O错误。<br>返回RDB_E_SQLITE_TOO_BIG表示SQLite错误码：TEXT或BLOB超出大小限制。<br>返回RDB_E_SQLITE_MISMATCH表示SQLite错误码：数据类型不匹配。<br>返回RDB_E_SQLITE_CONSTRAINT表示SQLite错误码：违反约束导致操作中止。 |
 
 ### OH_RdbTrans_BatchInsert()
 
@@ -293,7 +293,7 @@ int OH_RdbTrans_BatchInsert(OH_Rdb_Transaction *trans, const char *table, const 
 
 **描述：**
 
-将一组数据批量插入到目标表中。 <br>单次插入参数的最大数量限制为32766，超出上限会返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)错误码。参数数量计算方式为插入数据条数乘以插入数据的所有字段的并集大小。 <br>例如：插入数据的所有字段的并集大小为10，则最多可以插入3276条数据（3276*10=32760）。 <br>请确保在调用接口时遵守此限制，以避免因参数数量过多而导致错误。
+将一组数据批量插入到目标表中。 <br>单次插入参数的最大数量限制为32766，超出上限会返回RDB_E_INVALID_ARGS错误码。参数数量计算方式为插入数据条数乘以插入数据的所有字段的并集大小。 <br>例如：插入数据的所有字段的并集大小为10，则最多可以插入3276条数据（3276*10=32760）。 <br>请确保在调用接口时遵守此限制，以避免因参数数量过多而导致错误。
 
 <!--Device-int OH_RdbTrans_BatchInsert(OH_Rdb_Transaction *trans, const char *table, const OH_Data_VBuckets *rows, Rdb_ConflictResolution resolution, int64_t *changes)--><!--Device-int OH_RdbTrans_BatchInsert(OH_Rdb_Transaction *trans, const char *table, const OH_Data_VBuckets *rows, Rdb_ConflictResolution resolution, int64_t *changes)-End-->
 
@@ -315,7 +315,7 @@ int OH_RdbTrans_BatchInsert(OH_Rdb_Transaction *trans, const char *table, const 
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回执行结果。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_ERROR](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库常见错误。<br>返回RDB_E_INVALID_ARGS表示无效参数。<br>返回[RDB_E_ALREADY_CLOSED](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库已经关闭。<br>返回[RDB_E_WAL_SIZE_OVER_LIMIT](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示WAL日志文件大小超过默认值。<br>返回[RDB_E_SQLITE_FULL](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库已满。<br>返回[RDB_E_SQLITE_CORRUPT](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库损坏。<br>返回[RDB_E_SQLITE_PERM](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：访问权限被拒绝。<br>返回[RDB_E_SQLITE_BUSY](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库文件被锁定。<br>返回[RDB_E_SQLITE_LOCKED](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库中的表被锁定。<br>返回[RDB_E_SQLITE_NOMEM](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库内存不足。<br>返回[RDB_E_SQLITE_READONLY](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：尝试写入只读数据库。<br>返回[RDB_E_SQLITE_IOERR](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：磁盘I/O错误。<br>返回[RDB_E_SQLITE_TOO_BIG](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：TEXT或BLOB超出大小限制。<br>返回[RDB_E_SQLITE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据类型不匹配。<br>返回[RDB_E_SQLITE_CONSTRAINT](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：SQLite约束。 |
+| int | 返回执行结果。<br>返回RDB_OK表示成功。<br>返回RDB_E_ERROR表示数据库常见错误。<br>返回RDB_E_INVALID_ARGS表示无效参数。<br>返回RDB_E_ALREADY_CLOSED表示数据库已经关闭。<br>返回RDB_E_WAL_SIZE_OVER_LIMIT表示WAL日志文件大小超过默认值。<br>返回RDB_E_SQLITE_FULL表示SQLite错误码：数据库已满。<br>返回RDB_E_SQLITE_CORRUPT表示数据库损坏。<br>返回RDB_E_SQLITE_PERM表示SQLite错误码：访问权限被拒绝。<br>返回RDB_E_SQLITE_BUSY表示SQLite错误码：数据库文件被锁定。<br>返回RDB_E_SQLITE_LOCKED表示SQLite错误码：数据库中的表被锁定。<br>返回RDB_E_SQLITE_NOMEM表示SQLite错误码：数据库内存不足。<br>返回RDB_E_SQLITE_READONLY表示SQLite错误码：尝试写入只读数据库。<br>返回RDB_E_SQLITE_IOERR表示SQLite错误码：磁盘I/O错误。<br>返回RDB_E_SQLITE_TOO_BIG表示SQLite错误码：TEXT或BLOB超出大小限制。<br>返回RDB_E_SQLITE_MISMATCH表示SQLite错误码：数据类型不匹配。<br>返回RDB_E_SQLITE_CONSTRAINT表示SQLite错误码：SQLite约束。 |
 
 ### OH_RdbTrans_Update()
 
@@ -346,7 +346,7 @@ int OH_RdbTrans_Update(OH_Rdb_Transaction *trans, const OH_VBucket *row, const O
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回执行结果。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_ERROR](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库常见错误。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。<br>返回[RDB_E_ALREADY_CLOSED](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库已经关闭。<br>返回[RDB_E_WAL_SIZE_OVER_LIMIT](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示WAL日志文件大小超过默认值。<br>返回[RDB_E_SQLITE_FULL](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库已满。<br>返回[RDB_E_SQLITE_CORRUPT](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库损坏。<br>返回[RDB_E_SQLITE_PERM](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：访问权限被拒绝。<br>返回[RDB_E_SQLITE_BUSY](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库文件被锁定。<br>返回[RDB_E_SQLITE_LOCKED](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库中的表被锁定。<br>返回[RDB_E_SQLITE_NOMEM](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库内存不足。<br>返回[RDB_E_SQLITE_READONLY](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：尝试写入只读数据库。<br>返回[RDB_E_SQLITE_IOERR](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：磁盘I/O错误。<br>返回[RDB_E_SQLITE_TOO_BIG](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：TEXT或BLOB超出大小限制。<br>返回[RDB_E_SQLITE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据类型不匹配。 |
+| int | 返回执行结果。<br>返回RDB_OK表示成功。<br>返回RDB_E_ERROR表示数据库常见错误。<br>返回RDB_E_INVALID_ARGS表示无效参数。<br>返回RDB_E_ALREADY_CLOSED表示数据库已经关闭。<br>返回RDB_E_WAL_SIZE_OVER_LIMIT表示WAL日志文件大小超过默认值。<br>返回RDB_E_SQLITE_FULL表示SQLite错误码：数据库已满。<br>返回RDB_E_SQLITE_CORRUPT表示数据库损坏。<br>返回RDB_E_SQLITE_PERM表示SQLite错误码：访问权限被拒绝。<br>返回RDB_E_SQLITE_BUSY表示SQLite错误码：数据库文件被锁定。<br>返回RDB_E_SQLITE_LOCKED表示SQLite错误码：数据库中的表被锁定。<br>返回RDB_E_SQLITE_NOMEM表示SQLite错误码：数据库内存不足。<br>返回RDB_E_SQLITE_READONLY表示SQLite错误码：尝试写入只读数据库。<br>返回RDB_E_SQLITE_IOERR表示SQLite错误码：磁盘I/O错误。<br>返回RDB_E_SQLITE_TOO_BIG表示SQLite错误码：TEXT或BLOB超出大小限制。<br>返回RDB_E_SQLITE_MISMATCH表示SQLite错误码：数据类型不匹配。 |
 
 ### OH_RdbTrans_UpdateWithConflictResolution()
 
@@ -378,7 +378,7 @@ int OH_RdbTrans_UpdateWithConflictResolution(OH_Rdb_Transaction *trans, const OH
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回执行结果。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_ERROR](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库常见错误。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示输入参数无效。<br>返回[RDB_E_ALREADY_CLOSED](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库已关闭。<br>返回[RDB_E_WAL_SIZE_OVER_LIMIT](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示WAL日志文件大小超过默认值。<br>返回[RDB_E_SQLITE_FULL](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库已满。<br>返回[RDB_E_SQLITE_CORRUPT](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库损坏。<br>返回[RDB_E_SQLITE_PERM](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：访问权限被拒绝。<br>返回[RDB_E_SQLITE_BUSY](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库文件被锁定。<br>返回[RDB_E_SQLITE_LOCKED](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库中的表被锁定。<br>返回[RDB_E_SQLITE_NOMEM](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库内存不足。<br>返回[RDB_E_SQLITE_READONLY](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：尝试写入只读数据库。<br>返回[RDB_E_SQLITE_IOERR](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：磁盘I/O错误。<br>返回[RDB_E_SQLITE_TOO_BIG](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：TEXT或BLOB超出大小限制。<br>返回[RDB_E_SQLITE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据类型不匹配。<br>返回[RDB_E_SQLITE_CONSTRAINT](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：违反约束导致操作中止。 |
+| int | 返回执行结果。<br>返回RDB_OK表示成功。<br>返回RDB_E_ERROR表示数据库常见错误。<br>返回RDB_E_INVALID_ARGS表示输入参数无效。<br>返回RDB_E_ALREADY_CLOSED表示数据库已关闭。<br>返回RDB_E_WAL_SIZE_OVER_LIMIT表示WAL日志文件大小超过默认值。<br>返回RDB_E_SQLITE_FULL表示SQLite错误码：数据库已满。<br>返回RDB_E_SQLITE_CORRUPT表示数据库损坏。<br>返回RDB_E_SQLITE_PERM表示SQLite错误码：访问权限被拒绝。<br>返回RDB_E_SQLITE_BUSY表示SQLite错误码：数据库文件被锁定。<br>返回RDB_E_SQLITE_LOCKED表示SQLite错误码：数据库中的表被锁定。<br>返回RDB_E_SQLITE_NOMEM表示SQLite错误码：数据库内存不足。<br>返回RDB_E_SQLITE_READONLY表示SQLite错误码：尝试写入只读数据库。<br>返回RDB_E_SQLITE_IOERR表示SQLite错误码：磁盘I/O错误。<br>返回RDB_E_SQLITE_TOO_BIG表示SQLite错误码：TEXT或BLOB超出大小限制。<br>返回RDB_E_SQLITE_MISMATCH表示SQLite错误码：数据类型不匹配。<br>返回RDB_E_SQLITE_CONSTRAINT表示SQLite错误码：违反约束导致操作中止。 |
 
 ### OH_RdbTrans_Delete()
 
@@ -408,7 +408,7 @@ int OH_RdbTrans_Delete(OH_Rdb_Transaction *trans, const OH_Predicates *predicate
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回执行结果。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_ERROR](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库常见错误。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。<br>返回[RDB_E_ALREADY_CLOSED](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库已经关闭。<br>返回[RDB_E_WAL_SIZE_OVER_LIMIT](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示WAL日志文件大小超过默认值。<br>返回[RDB_E_SQLITE_FULL](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库已满。<br>返回[RDB_E_SQLITE_CORRUPT](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库损坏。<br>返回[RDB_E_SQLITE_PERM](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：访问权限被拒绝。<br>返回[RDB_E_SQLITE_BUSY](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库文件被锁定。<br>返回[RDB_E_SQLITE_LOCKED](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库中的表被锁定。<br>返回[RDB_E_SQLITE_NOMEM](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库内存不足。<br>返回[RDB_E_SQLITE_READONLY](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：尝试写入只读数据库。<br>返回[RDB_E_SQLITE_IOERR](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：磁盘I/O错误。<br>返回[RDB_E_SQLITE_TOO_BIG](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：TEXT或BLOB超出大小限制。<br>返回[RDB_E_SQLITE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据类型不匹配。 |
+| int | 返回执行结果。<br>返回RDB_OK表示成功。<br>返回RDB_E_ERROR表示数据库常见错误。<br>返回RDB_E_INVALID_ARGS表示无效参数。<br>返回RDB_E_ALREADY_CLOSED表示数据库已经关闭。<br>返回RDB_E_WAL_SIZE_OVER_LIMIT表示WAL日志文件大小超过默认值。<br>返回RDB_E_SQLITE_FULL表示SQLite错误码：数据库已满。<br>返回RDB_E_SQLITE_CORRUPT表示数据库损坏。<br>返回RDB_E_SQLITE_PERM表示SQLite错误码：访问权限被拒绝。<br>返回RDB_E_SQLITE_BUSY表示SQLite错误码：数据库文件被锁定。<br>返回RDB_E_SQLITE_LOCKED表示SQLite错误码：数据库中的表被锁定。<br>返回RDB_E_SQLITE_NOMEM表示SQLite错误码：数据库内存不足。<br>返回RDB_E_SQLITE_READONLY表示SQLite错误码：尝试写入只读数据库。<br>返回RDB_E_SQLITE_IOERR表示SQLite错误码：磁盘I/O错误。<br>返回RDB_E_SQLITE_TOO_BIG表示SQLite错误码：TEXT或BLOB超出大小限制。<br>返回RDB_E_SQLITE_MISMATCH表示SQLite错误码：数据类型不匹配。 |
 
 ### OH_RdbTrans_QueryWithoutRowCount()
 
@@ -439,7 +439,7 @@ OH_Cursor *OH_RdbTrans_QueryWithoutRowCount(OH_Rdb_Transaction *trans, const OH_
 
 | 类型 | 说明 |
 | -- | -- |
-| [OH_Cursor \*](capi-rdb-oh-cursor.md) | 如果执行成功，则返回指向OH_Cursor实例的指针。如果数据库已关闭或数据库没有响应，则返回nullptr。 |
+| [OH_Cursor \*](capi-rdb-oh-cursor.md) | 如果执行成功，则返回指向OH_Cursor实例的指针。如果数据库已关闭或数据库没有响应，则返回NULL。 |
 
 ### OH_RdbTrans_Query()
 
@@ -530,7 +530,7 @@ OH_Cursor *OH_RdbTrans_QuerySqlWithoutRowCount(OH_Rdb_Transaction *trans, const 
 
 | 类型 | 说明 |
 | -- | -- |
-| [OH_Cursor \*](capi-rdb-oh-cursor.md) | 如果执行成功，则返回指向OH_Cursor实例的指针。如果数据库已关闭或数据库没有响应，则返回nullptr。 |
+| [OH_Cursor \*](capi-rdb-oh-cursor.md) | 如果执行成功，则返回指向OH_Cursor实例的指针。如果数据库已关闭或数据库没有响应，则返回NULL。 |
 
 ### OH_RdbTrans_Execute()
 
@@ -561,7 +561,7 @@ int OH_RdbTrans_Execute(OH_Rdb_Transaction *trans, const char *sql, const OH_Dat
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回执行结果。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_ERROR](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库常见错误。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。<br>返回[RDB_E_ALREADY_CLOSED](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库已经关闭。<br>返回[RDB_E_WAL_SIZE_OVER_LIMIT](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示WAL日志文件大小超过默认值。<br>返回[RDB_E_SQLITE_FULL](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库已满。<br>返回[RDB_E_SQLITE_CORRUPT](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库损坏。<br>返回[RDB_E_SQLITE_PERM](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：访问权限被拒绝。<br>返回[RDB_E_SQLITE_BUSY](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库文件被锁定。<br>返回[RDB_E_SQLITE_LOCKED](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库中的表被锁定。<br>返回[RDB_E_SQLITE_NOMEM](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据库内存不足。<br>返回[RDB_E_SQLITE_READONLY](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：尝试写入只读数据库。<br>返回[RDB_E_SQLITE_IOERR](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：磁盘I/O错误。<br>返回[RDB_E_SQLITE_TOO_BIG](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：TEXT或BLOB超出大小限制。<br>返回[RDB_E_SQLITE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误码：数据类型不匹配。 |
+| int | 返回执行结果。<br>返回RDB_OK表示成功。<br>返回RDB_E_ERROR表示数据库常见错误。<br>返回RDB_E_INVALID_ARGS表示无效参数。<br>返回RDB_E_ALREADY_CLOSED表示数据库已经关闭。<br>返回RDB_E_WAL_SIZE_OVER_LIMIT表示WAL日志文件大小超过默认值。<br>返回RDB_E_SQLITE_FULL表示SQLite错误码：数据库已满。<br>返回RDB_E_SQLITE_CORRUPT表示数据库损坏。<br>返回RDB_E_SQLITE_PERM表示SQLite错误码：访问权限被拒绝。<br>返回RDB_E_SQLITE_BUSY表示SQLite错误码：数据库文件被锁定。<br>返回RDB_E_SQLITE_LOCKED表示SQLite错误码：数据库中的表被锁定。<br>返回RDB_E_SQLITE_NOMEM表示SQLite错误码：数据库内存不足。<br>返回RDB_E_SQLITE_READONLY表示SQLite错误码：尝试写入只读数据库。<br>返回RDB_E_SQLITE_IOERR表示SQLite错误码：磁盘I/O错误。<br>返回RDB_E_SQLITE_TOO_BIG表示SQLite错误码：TEXT或BLOB超出大小限制。<br>返回RDB_E_SQLITE_MISMATCH表示SQLite错误码：数据类型不匹配。 |
 
 **参考：**
 
@@ -594,7 +594,7 @@ int OH_RdbTrans_Destroy(OH_Rdb_Transaction *trans)
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回错误码。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。 |
+| int | 返回错误码。<br>返回RDB_OK表示成功。<br>返回RDB_E_INVALID_ARGS表示无效参数。 |
 
 ### OH_RdbTrans_BatchInsertWithReturning()
 
@@ -604,7 +604,7 @@ int OH_RdbTrans_BatchInsertWithReturning(OH_Rdb_Transaction *trans, const char *
 
 **描述：**
 
-将批量数据插入目标表，并将变更信息输出到上下文中。 <br>一次最多可以插入32766个参数。如果参数数量超过上限，则返回错误代码[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)。 <br>参数数量计算方式为插入数据条数乘以插入数据时所有字段的并集大小。 <br>例如：插入数据的所有字段的并集大小为10则最多可以插入3276条数据（3276*10=32760）。 <br>请确保在调用接口时遵守此限制，以避免因参数数量过多而导致错误。
+将批量数据插入目标表，并将变更信息输出到上下文中。 <br>一次最多可以插入32766个参数。如果参数数量超过上限，则返回错误代码RDB_E_INVALID_ARGS。 <br>参数数量计算方式为插入数据条数乘以插入数据时所有字段的并集大小。 <br>例如：插入数据的所有字段的并集大小为10则最多可以插入3276条数据（3276*10=32760）。 <br>请确保在调用接口时遵守此限制，以避免因参数数量过多而导致错误。
 
 <!--Device-int OH_RdbTrans_BatchInsertWithReturning(OH_Rdb_Transaction *trans, const char *table, const OH_Data_VBuckets *rows, Rdb_ConflictResolution resolution, OH_RDB_ReturningContext *context)--><!--Device-int OH_RdbTrans_BatchInsertWithReturning(OH_Rdb_Transaction *trans, const char *table, const OH_Data_VBuckets *rows, Rdb_ConflictResolution resolution, OH_RDB_ReturningContext *context)-End-->
 
@@ -626,7 +626,7 @@ int OH_RdbTrans_BatchInsertWithReturning(OH_Rdb_Transaction *trans, const char *
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回执行结果。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示执行成功。<br>返回RDB_E_INVALID_ARGS表示输入参数无效。<br>返回[RDB_E_WAL_SIZE_OVER_LIMIT](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示WAL文件大小超过默认限制。<br>返回[RDB_E_NOT_SUPPORTED](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示不支持的操作。<br>返回[RDB_E_DATABASE_BUSY](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库忙。<br>返回[RDB_E_ALREADY_CLOSED](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库已关闭。<br>返回[RDB_E_SQLITE_FULL](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误：数据库已满。<br>返回[RDB_E_SQLITE_CORRUPT](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库损坏。<br>返回[RDB_E_SQLITE_BUSY](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误：数据库文件被锁定。<br>返回[RDB_E_SQLITE_LOCKED](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误：数据库中的表被锁定。<br>返回[RDB_E_SQLITE_IOERR](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误：发生某种磁盘I/O错误。<br>返回[RDB_E_SQLITE_TOO_BIG](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误：TEXT或BLOB超出大小限制。<br>返回[RDB_E_SQLITE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误：数据类型不匹配。<br>返回[RDB_E_SQLITE_CONSTRAINT](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误：由于违反约束而中止。<br>返回[RDB_E_SQLITE_ERROR](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误。可能原因：语法错误，例如表或列不存在。<br>具体错误码可参考[OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode)。 |
+| int | 返回执行结果。<br>返回RDB_OK表示执行成功。<br>返回RDB_E_INVALID_ARGS表示输入参数无效。<br>返回RDB_E_WAL_SIZE_OVER_LIMIT表示WAL文件大小超过默认限制。<br>返回RDB_E_NOT_SUPPORTED表示不支持的操作。<br>返回RDB_E_DATABASE_BUSY表示数据库忙。<br>返回RDB_E_ALREADY_CLOSED表示数据库已关闭。<br>返回RDB_E_SQLITE_FULL表示SQLite错误：数据库已满。<br>返回RDB_E_SQLITE_CORRUPT表示数据库损坏。<br>返回RDB_E_SQLITE_BUSY表示SQLite错误：数据库文件被锁定。<br>返回RDB_E_SQLITE_LOCKED表示SQLite错误：数据库中的表被锁定。<br>返回RDB_E_SQLITE_IOERR表示SQLite错误：发生某种磁盘I/O错误。<br>返回RDB_E_SQLITE_TOO_BIG表示SQLite错误：TEXT或BLOB超出大小限制。<br>返回RDB_E_SQLITE_MISMATCH表示SQLite错误：数据类型不匹配。<br>返回RDB_E_SQLITE_CONSTRAINT表示SQLite错误：由于违反约束而中止。<br>返回RDB_E_SQLITE_ERROR表示SQLite错误。可能原因：语法错误，例如表或列不存在。<br>具体错误码可参考OH_Rdb_ErrCode。 |
 
 **参考：**
 
@@ -663,7 +663,7 @@ int OH_RdbTrans_UpdateWithReturning(OH_Rdb_Transaction *trans, OH_VBucket *row, 
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回执行结果。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示执行成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示输入参数无效。<br>返回[RDB_E_WAL_SIZE_OVER_LIMIT](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示WAL文件大小超过默认限制。<br>返回[RDB_E_NOT_SUPPORTED](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示不支持的操作。<br>返回[RDB_E_EMPTY_VALUES_BUCKET](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示值桶为空。<br>返回[RDB_E_DATABASE_BUSY](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库忙。<br>返回[RDB_E_ALREADY_CLOSED](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库已关闭。<br>返回[RDB_E_SQLITE_FULL](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误：数据库已满。<br>返回[RDB_E_SQLITE_CORRUPT](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库损坏。<br>返回[RDB_E_SQLITE_BUSY](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误：数据库文件被锁定。<br>返回[RDB_E_SQLITE_LOCKED](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误：数据库中的表被锁定。<br>返回[RDB_E_SQLITE_IOERR](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误：发生某种磁盘I/O错误。<br>返回[RDB_E_SQLITE_TOO_BIG](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误：TEXT或BLOB超出大小限制。<br>返回[RDB_E_SQLITE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误：数据类型不匹配。<br>返回[RDB_E_SQLITE_CONSTRAINT](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误：由于违反约束而中止。<br>返回[RDB_E_SQLITE_ERROR](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误。可能原因：语法错误，例如表或列不存在。<br>具体错误码可参考[OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode)。 |
+| int | 返回执行结果。<br>返回RDB_OK表示执行成功。<br>返回RDB_E_INVALID_ARGS表示输入参数无效。<br>返回RDB_E_WAL_SIZE_OVER_LIMIT表示WAL文件大小超过默认限制。<br>返回RDB_E_NOT_SUPPORTED表示不支持的操作。<br>返回RDB_E_EMPTY_VALUES_BUCKET表示值桶为空。<br>返回RDB_E_DATABASE_BUSY表示数据库忙。<br>返回RDB_E_ALREADY_CLOSED表示数据库已关闭。<br>返回RDB_E_SQLITE_FULL表示SQLite错误：数据库已满。<br>返回RDB_E_SQLITE_CORRUPT表示数据库损坏。<br>返回RDB_E_SQLITE_BUSY表示SQLite错误：数据库文件被锁定。<br>返回RDB_E_SQLITE_LOCKED表示SQLite错误：数据库中的表被锁定。<br>返回RDB_E_SQLITE_IOERR表示SQLite错误：发生某种磁盘I/O错误。<br>返回RDB_E_SQLITE_TOO_BIG表示SQLite错误：TEXT或BLOB超出大小限制。<br>返回RDB_E_SQLITE_MISMATCH表示SQLite错误：数据类型不匹配。<br>返回RDB_E_SQLITE_CONSTRAINT表示SQLite错误：由于违反约束而中止。<br>返回RDB_E_SQLITE_ERROR表示SQLite错误。可能原因：语法错误，例如表或列不存在。<br>具体错误码可参考OH_Rdb_ErrCode。 |
 
 **参考：**
 
@@ -698,7 +698,7 @@ int OH_RdbTrans_DeleteWithReturning(OH_Rdb_Transaction *trans, OH_Predicates *pr
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回执行结果。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示执行成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示输入参数无效。<br>返回[RDB_E_WAL_SIZE_OVER_LIMIT](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示WAL文件大小超过默认限制。<br>返回[RDB_E_NOT_SUPPORTED](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示不支持的操作。<br>返回[RDB_E_DATABASE_BUSY](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库忙。<br>返回[RDB_E_ALREADY_CLOSED](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库已关闭。<br>返回[RDB_E_SQLITE_FULL](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误：数据库已满。<br>返回[RDB_E_SQLITE_CORRUPT](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据库损坏。<br>返回[RDB_E_SQLITE_BUSY](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误：数据库文件被锁定。<br>返回[RDB_E_SQLITE_LOCKED](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误：数据库中的表被锁定。<br>返回[RDB_E_SQLITE_IOERR](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误：发生某种磁盘I/O错误。<br>返回[RDB_E_SQLITE_TOO_BIG](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误：TEXT或BLOB超出大小限制。<br>返回[RDB_E_SQLITE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误：数据类型不匹配。<br>返回[RDB_E_SQLITE_ERROR](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示SQLite错误。可能原因：语法错误，例如表或列不存在。<br>具体错误码可参考[OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode)。 |
+| int | 返回执行结果。<br>返回RDB_OK表示执行成功。<br>返回RDB_E_INVALID_ARGS表示输入参数无效。<br>返回RDB_E_WAL_SIZE_OVER_LIMIT表示WAL文件大小超过默认限制。<br>返回RDB_E_NOT_SUPPORTED表示不支持的操作。<br>返回RDB_E_DATABASE_BUSY表示数据库忙。<br>返回RDB_E_ALREADY_CLOSED表示数据库已关闭。<br>返回RDB_E_SQLITE_FULL表示SQLite错误：数据库已满。<br>返回RDB_E_SQLITE_CORRUPT表示数据库损坏。<br>返回RDB_E_SQLITE_BUSY表示SQLite错误：数据库文件被锁定。<br>返回RDB_E_SQLITE_LOCKED表示SQLite错误：数据库中的表被锁定。<br>返回RDB_E_SQLITE_IOERR表示SQLite错误：发生某种磁盘I/O错误。<br>返回RDB_E_SQLITE_TOO_BIG表示SQLite错误：TEXT或BLOB超出大小限制。<br>返回RDB_E_SQLITE_MISMATCH表示SQLite错误：数据类型不匹配。<br>返回RDB_E_SQLITE_ERROR表示SQLite错误。可能原因：语法错误，例如表或列不存在。<br>具体错误码可参考OH_Rdb_ErrCode。 |
 
 **参考：**
 

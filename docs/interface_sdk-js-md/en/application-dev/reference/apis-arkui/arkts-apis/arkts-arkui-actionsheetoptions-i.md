@@ -92,7 +92,7 @@ backgroundBlurStyle?: BlurStyle
 
 Blur material of the dialog box background.
 
-Default value: **BlurStyle.NONE** since API version 26.0.0, and **BlurStyle.COMPONENT_ULTRA_THICK** before API version 26.0.0.
+Default value: **BlurStyle.COMPONENT_ULTRA_THICK**
 
 **NOTE:** 
 

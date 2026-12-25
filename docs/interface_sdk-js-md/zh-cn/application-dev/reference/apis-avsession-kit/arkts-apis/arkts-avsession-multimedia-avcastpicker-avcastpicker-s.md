@@ -188,7 +188,7 @@ pickerStyle?: AVCastPickerStyle
 sessionType?: string
 ```
 
-会话类型，可参考[AVSessionType](arkts-avsession-avsession-avsessiontype-t.md)。默认值为当前应用创建的AVSessionType。
+会话类型，有效值参考[AVSessionType](arkts-avsession-avsession-avsessiontype-t.md)。默认值为'audio'。
 
 **类型：** string
 

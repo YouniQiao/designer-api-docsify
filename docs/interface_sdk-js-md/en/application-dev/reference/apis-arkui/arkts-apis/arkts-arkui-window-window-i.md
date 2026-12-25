@@ -20,6 +20,44 @@ In the following API examples, you must use [getLastWindow()](arkts-arkui-window
 import { window } from '@kit.ArkUI';
 ```
 
+## bindWindowCrossProcess
+
+```TypeScript
+bindWindowCrossProcess(parentWindowId: number): Promise<void>
+```
+
+Bind the current child window to the main window of different processes of the same application. After binding, the child window follows the lifecycle of the main window(show, hide, and destroy). The independent subwindows and subwindows created by UIExtension do not support this API.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-Window-bindWindowCrossProcess(parentWindowId: int): Promise<void>--><!--Device-Window-bindWindowCrossProcess(parentWindowId: int): Promise<void>-End-->
+
+**System capability:** SystemCapability.Window.SessionManager
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| parentWindowId | number | Yes | Parent window ID, which must be the main window created by another process of the same application. |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| Promise&lt;void&gt; | Promise object. No result is returned. |
+
+**Error codes:**
+
+| Error Code ID | Error Message |
+| --- | --- |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1. The hardware does not support the capability. <br>2. The chip does not support the capability. <br>3. A dependent service feature is not supported. |
+| [1300002](../errorcode-window.md#1300002-abnormal-window-state) | This window state is abnormal. Possible cause: <br>1. The window is not created or destroyed; <br>2. Internal task error. |
+| [1300003](../errorcode-window.md#1300003-abnormal-window-manager-service) | This window manager service works abnormally. |
+| [1300004](../errorcode-window.md#1300004-unauthorized-operation) | Unauthorized operation. Possible cause: The caller is not a subwindow, or the subwindow is an independent subwindow or a UIExtension subwindow. |
+| [1300009](../errorcode-window.md#1300009-invalid-parent-window) | The parent window is invalid. Possible cause: <br>1. The parent window does not exist or has been destroyed; <br>2. The parent window is in the same process as the subwindow; <br>3. The parent window is not a main window, or does not belong to the same application as the subwindow application with the subwindow; <br>4. The previous parent window of the subwindow has been destroyed. |
+
 ## clearWindowMask
 
 ```TypeScript

@@ -13,7 +13,6 @@
 | 名称 | 说明 |
 | --- | --- |
 | [AccessibilityHoverType](arkts-arkui-accessibilityhovertype-e.md) | 辅助功能悬停事件的类型。 |
-| [AgentControlMode](arkts-arkui-agentcontrolmode-e.md) | 定义Agent生成事件的输入管控模式。 |
 | [Alignment](arkts-arkui-alignment-e.md) | 定义容器元素绘制区域内的子元素的对齐方式。 |
 | [AnimationPropertyType](arkts-arkui-animationpropertytype-e.md) | 用于动画的属性类型。 |
 | [AnimationStatus](arkts-arkui-animationstatus-e.md) | 用于动画播放状态。 |
@@ -125,6 +124,7 @@
 
 | 名称 | 说明 |
 | --- | --- |
+| [AgentControlMode](arkts-arkui-agentcontrolmode-e-sys.md) | 定义Agent生成事件的输入管控模式。 |
 | [ColoringStrategy](arkts-arkui-coloringstrategy-e-sys.md) | 智能取色枚举类型。 |
 | [ColorSpace](arkts-arkui-colorspace-e-sys.md) | 定义了颜色空间的类型，用于指定颜色显示的模式。 |
 | [EdgeLightPosition](arkts-arkui-edgelightposition-e-sys.md) | 边缘流光位置。 |

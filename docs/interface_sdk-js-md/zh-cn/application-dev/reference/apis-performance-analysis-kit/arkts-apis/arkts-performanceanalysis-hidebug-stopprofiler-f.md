@@ -32,5 +32,5 @@ function stopProfiler(): Promise<void>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 11400422 | Failed to stop resource profiling because it is not started. |
-| 11400430 | Other profiling errors. |
+| [11400422](../errorcode-hiviewdfx-hidebug-profiler.md#11400422-资源采集未启动导致停止失败) | Failed to stop resource profiling because it is not started. |
+| [11400430](../errorcode-hiviewdfx-hidebug-profiler.md#11400430-资源采集启动或停止失败) | Other profiling errors. |

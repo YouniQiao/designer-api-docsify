@@ -52,7 +52,7 @@ Creates an OH_Data_VBuckets instance object.
 
 | Type | Description |
 | -- | -- |
-| [OH_Data_VBuckets \*](capi-rdb-oh-data-vbuckets.md) | Returns a pointer to OH_Data_VBuckets instance when the execution is successful. Otherwise, nullptr is returned. The memory must be released through the OH_VBuckets_Destroy interface after the use is complete. |
+| [OH_Data_VBuckets \*](capi-rdb-oh-data-vbuckets.md) | Returns a pointer to OH_Data_VBuckets instance when the execution is successful. <br>Otherwise, NULL is returned. The memory must be released through the OH_VBuckets_Destroy interface after the use is complete. |
 
 **Reference**:
 
@@ -85,7 +85,7 @@ Destroys an OH_Data_VBuckets instance object.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. |
 
 ### OH_VBuckets_PutRow()
 
@@ -114,7 +114,7 @@ Add an OH_VBucket to OH_Data_VBuckets object.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. |
 
 ### OH_VBuckets_PutRows()
 
@@ -143,7 +143,7 @@ Add an OH_Data_VBuckets to OH_Data_VBuckets object.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. |
 
 ### OH_VBuckets_RowCount()
 
@@ -172,6 +172,6 @@ Gets the number of rows in OH_Data_VBuckets object.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. |
 
 

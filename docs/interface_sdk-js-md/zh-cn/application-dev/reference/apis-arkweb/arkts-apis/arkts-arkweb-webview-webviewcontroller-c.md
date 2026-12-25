@@ -7167,7 +7167,7 @@ registerJavaScriptProxy提供了应用与Web组件加载的网页之间强大的
 | name | string | 是 | 注册对象的名称，与window中调用的对象名一致。注册后window对象可以通过此名字访问应用侧JavaScript对象。 |
 | methodList | Array&lt;string&gt; | 是 | 参与注册的应用侧JavaScript对象的同步方法。 |
 | asyncMethodList | Array&lt;string&gt; | 否 | 参与注册的应用侧JavaScript对象的异步方法，默认为空。异步方法无法获取返回值。<br>传入undefined或null会抛出异常错误码401。<br>**适用版本：** 12 |
-| permission | string | 否 | JSON字符串，默认为空，通过该字符串配置JSBridge的权限管控，可以定义object和method级别的URL白名单。<br>1. scheme（协议）和host（域名）参数不可为空，且host不支持通配符，只能填写完整的host。<br>2. 可以仅配置object级别的白名单，该白名单对所有JSBridge方法生效。<br>3. 若JSBridge方法A设置了method级别的白名单，那么方法A最终的白名单是object级别白名单与method级别白名单的交集。<br>传入undefined或null会抛出异常错误码401。<br>**适用版本：** 12 |
+| permission | string | 否 | JSON字符串，默认为空，通过该字符串配置JSBridge的权限管控，可以定义object和method级别的URL白名单。<br>1. scheme（协议）和host（域名）参数不可为空，且host不支持通配符，只能填写完整的host。<br>2. 可以仅配置object级别的白名单，该白名单对所有JSBridge方法生效。<br>3. 若JSBridge方法A设置了method级别的白名单，那么方法A最终的白名单是object级别白名单与method级别白名单的交集。<br>4. JSON字符串格式如下：<br>{<br> "javascriptProxyPermission": {<br> "urlPermissionList": [ // Object级权限，URL匹配时所有方法均授权。<br> {<br> "scheme": "https", // 精确匹配，不能为空，必填。支持resource、http、https协议，不支持file协议。<br> "host": "xxx.com", // 精确匹配，不能为空，必填。<br> "port": "8080", // 精确匹配，为空不检查，必填。<br> "path": "a/b/c" // 前缀匹配，为空不检查，必填。<br> } <br> ], <br> "methodList": [<br> {<br> "methodName": "test", // JSBridge方法名。<br> "urlPermissionList": [ // Method级权限。<br> {<br> "scheme": "https", <br> "host": "xxx.com", <br> "port": "", <br> "path": ""<br> } <br> ] <br> } <br> ] <br> } <br>} <br>传入undefined或null会抛出异常错误码401。<br>**适用版本：** 12 |
 
 **错误码：**
 
@@ -9882,6 +9882,13 @@ static setDataDirectorySuffix(suffix: string): void
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | suffix | string | 是 | 数据目录后缀。<br>最大长度为128。<br>不能包含路径分隔符。<br>该值不能为空。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [17100025](../errorcode-webview.md#17100025-web引擎已初始化) | Engine already initialized. The suffix must be set before the web engine is initialized. |
+| [17100026](../errorcode-webview.md#17100026-数据目录后缀已设置) | Data directory suffix has already been set. Only one suffix can be set per process. |
 
 ## setDeviceGuardPolicy
 

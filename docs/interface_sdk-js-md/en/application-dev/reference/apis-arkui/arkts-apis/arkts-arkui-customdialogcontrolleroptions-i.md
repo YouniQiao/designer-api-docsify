@@ -397,7 +397,7 @@ Note: The default corner radius of the background is 32 vp. This attribute must 
 customStyle?: boolean
 ```
 
-Whether to use a custom style for the dialog box. **true** means a custom style cannot be used for the dialog box, and **false** means the opposite.
+Whether to use a custom style for the dialog box. **true** means a custom style can be used for the dialog box, and **false** means the opposite.
 
 Default value: **false**
 

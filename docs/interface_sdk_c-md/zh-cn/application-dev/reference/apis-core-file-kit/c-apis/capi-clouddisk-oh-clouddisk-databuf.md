@@ -6,7 +6,7 @@ typedef struct OH_CloudDisk_DataBuf {...} OH_CloudDisk_DataBuf
 
 ## 概述
 
-云盘数据缓冲区信息。
+网盘数据缓冲区信息。
 
 <!--Device-struct OH_CloudDisk_DataBuf {...}--><!--Device-struct OH_CloudDisk_DataBuf {...}-End-->
 

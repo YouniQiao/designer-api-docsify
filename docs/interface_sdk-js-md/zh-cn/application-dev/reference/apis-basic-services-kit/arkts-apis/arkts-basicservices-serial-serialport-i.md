@@ -390,7 +390,7 @@ onDataRead(callback: Callback<Uint8Array>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [Callback](arkts-basicservices-base-callback-i.md)&lt;Uint8Array&gt; | 是 | 回调函数，返回串口接收到的数据。用于监听串口数据接收事件，注册回调后，串口接收到数据时会触发该回调函数。 |
+| callback | [Callback](arkts-basicservices-base-callback-i.md)&lt;Uint8Array&gt; | 是 | 回调函数，返回串口接收到的数据。用于监听串口接收数据事件，注册回调后，串口接收到数据时会触发该回调函数。 |
 
 **错误码：**
 
@@ -416,7 +416,7 @@ port.onDataRead((data: Uint8Array) => {
 onDisconnect(callback: Callback<void>): void
 ```
 
-监听串口断开事件。使用callback异步回调。调用close后，所有回调将被清除。用于监听串口连接断开事件，如USB虚拟串口拔出、设备断电、连接中断时及时处理异常状态、提示用户或尝试重连等场景。
+监听串口断开事件。使用callback异步回调。调用close后，所有回调将被清除。用于监听串口断开事件，如USB虚拟串口拔出、设备断电、连接中断时及时处理异常状态、提示用户或尝试重连等场景。
 
 **配对调用：** 
 - 与offDisconnect()方法配对使用，offDisconnect()用于取消监听 

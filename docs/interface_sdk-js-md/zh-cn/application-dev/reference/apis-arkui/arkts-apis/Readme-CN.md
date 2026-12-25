@@ -749,6 +749,8 @@
   - [UIContext（系统接口）](arkts-arkui-arkui-uicontext-uicontext-c-sys.md)<!--DelEnd-->
   - [UIInspector](arkts-arkui-arkui-uicontext-uiinspector-c.md)
   - [UIObserver](arkts-arkui-arkui-uicontext-uiobserver-c.md)
+  <!--Del-->
+  - [UIObserver（系统接口）](arkts-arkui-arkui-uicontext-uiobserver-c-sys.md)<!--DelEnd-->
   - [ApplicationShortcutCallbackInfo](arkts-arkui-arkui-uicontext-applicationshortcutcallbackinfo-i.md)
   - [AtomicServiceBar](arkts-arkui-arkui-uicontext-atomicservicebar-i.md)
   <!--Del-->
@@ -1480,7 +1482,8 @@
 - [enums（枚举值）](arkts-arkui-enums.md)
   - [Nullable](arkts-arkui-nullable-t.md)
   - [AccessibilityHoverType](arkts-arkui-accessibilityhovertype-e.md)
-  - [AgentControlMode](arkts-arkui-agentcontrolmode-e.md)
+  <!--Del-->
+  - [AgentControlMode（系统接口）](arkts-arkui-agentcontrolmode-e-sys.md)<!--DelEnd-->
   - [Alignment](arkts-arkui-alignment-e.md)
   - [AnimationPropertyType](arkts-arkui-animationpropertytype-e.md)
   - [AnimationStatus](arkts-arkui-animationstatus-e.md)

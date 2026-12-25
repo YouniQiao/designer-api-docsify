@@ -408,7 +408,9 @@
   - [getIfaceTxBytes](arkts-network-statistics-getifacetxbytes-f.md)
   <!--Del-->
   - [getMonthTrafficStats(system api)](arkts-network-statistics-getmonthtrafficstats-f-sys.md)<!--DelEnd-->
+  - [getSelfRxBytesByBearType](arkts-network-statistics-getselfrxbytesbybeartype-f.md)
   - [getSelfTrafficStats](arkts-network-statistics-getselftrafficstats-f.md)
+  - [getSelfTxBytesByBearType](arkts-network-statistics-getselftxbytesbybeartype-f.md)
   - [getSockfdRxBytes](arkts-network-statistics-getsockfdrxbytes-f.md)
   - [getSockfdTxBytes](arkts-network-statistics-getsockfdtxbytes-f.md)
   <!--Del-->
@@ -422,9 +424,7 @@
   <!--Del-->
   - [getTrafficStatsByUidNetwork(system api)](arkts-network-statistics-gettrafficstatsbyuidnetwork-f-sys.md)<!--DelEnd-->
   - [getUidRxBytes](arkts-network-statistics-getuidrxbytes-f.md)
-  - [getUidRxBytesByBearType](arkts-network-statistics-getuidrxbytesbybeartype-f.md)
   - [getUidTxBytes](arkts-network-statistics-getuidtxbytes-f.md)
-  - [getUidTxBytesByBearType](arkts-network-statistics-getuidtxbytesbybeartype-f.md)
   <!--Del-->
   - [off(system api)](arkts-network-statistics-off-f-sys.md)<!--DelEnd-->
   <!--Del-->

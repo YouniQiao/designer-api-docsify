@@ -35,7 +35,7 @@
 | [int OH_Values_PutText(OH_Data_Values \*values, const char \*val)](#oh_values_puttext) | 添加字符串类型数据给OH_Data_Values对象。 |
 | [int OH_Values_PutBlob(OH_Data_Values \*values, const unsigned char \*val, size_t length)](#oh_values_putblob) | 添加BLOB类型数据给OH_Data_Values对象。 |
 | [int OH_Values_PutAsset(OH_Data_Values \*values, const Data_Asset \*val)](#oh_values_putasset) | 添加ASSET类型数据给OH_Data_Values对象。 |
-| [int OH_Values_PutAssets(OH_Data_Values \*values, const Data_Asset \* const \* val, size_t length)](#oh_values_putassets) | 添加ASSETS类型数据给OH_Data_Values对象。 |
+| [int OH_Values_PutAssets(OH_Data_Values \*values, const Data_Asset \*const \*val, size_t length)](#oh_values_putassets) | 添加ASSETS类型数据给OH_Data_Values对象。 |
 | [int OH_Values_PutFloatVector(OH_Data_Values \*values, const float \*val, size_t length)](#oh_values_putfloatvector) | 添加float数组类型数据给OH_Data_Values对象。 |
 | [int OH_Values_PutUnlimitedInt(OH_Data_Values \*values, int sign, const uint64_t \*trueForm, size_t length)](#oh_values_putunlimitedint) | 添加任意长度的整型数组数据给OH_Data_Values对象。 |
 | [int OH_Values_Count(OH_Data_Values \*values, size_t \*count)](#oh_values_count) | 获取数据个数。 |
@@ -76,7 +76,7 @@ OH_Data_Values *OH_Values_Create(void)
 
 | 类型 | 说明 |
 | -- | -- |
-| [OH_Data_Values \*](capi-rdb-oh-data-values.md) | 执行成功时返回指向OH_Data_Values实例的指针，否则返回nullptr。<br>使用完成后，必须通过OH_Values_Destroy接口释放内存。 |
+| [OH_Data_Values \*](capi-rdb-oh-data-values.md) | 执行成功时返回指向OH_Data_Values实例的指针，否则返回NULL。<br>使用完成后，必须通过OH_Values_Destroy接口释放内存。 |
 
 **参考：**
 
@@ -109,7 +109,7 @@ int OH_Values_Destroy(OH_Data_Values *values)
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回错误码。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。 |
+| int | 返回错误码。<br>返回RDB_OK表示成功。<br>返回RDB_E_INVALID_ARGS表示无效参数。 |
 
 ### OH_Values_Put()
 
@@ -138,7 +138,7 @@ int OH_Values_Put(OH_Data_Values *values, const OH_Data_Value *val)
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回错误码。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。 |
+| int | 返回错误码。<br>返回RDB_OK表示成功。<br>返回RDB_E_INVALID_ARGS表示无效参数。 |
 
 ### OH_Values_PutNull()
 
@@ -166,7 +166,7 @@ int OH_Values_PutNull(OH_Data_Values *values)
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回错误码。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。 |
+| int | 返回错误码。<br>返回RDB_OK表示成功。<br>返回RDB_E_INVALID_ARGS表示无效参数。 |
 
 ### OH_Values_PutInt()
 
@@ -195,7 +195,7 @@ int OH_Values_PutInt(OH_Data_Values *values, int64_t val)
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回错误码。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。 |
+| int | 返回错误码。<br>返回RDB_OK表示成功。<br>返回RDB_E_INVALID_ARGS表示无效参数。 |
 
 ### OH_Values_PutReal()
 
@@ -224,7 +224,7 @@ int OH_Values_PutReal(OH_Data_Values *values, double val)
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回错误码。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。 |
+| int | 返回错误码。<br>返回RDB_OK表示成功。<br>返回RDB_E_INVALID_ARGS表示无效参数。 |
 
 ### OH_Values_PutText()
 
@@ -253,7 +253,7 @@ int OH_Values_PutText(OH_Data_Values *values, const char *val)
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回错误码。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。 |
+| int | 返回错误码。<br>返回RDB_OK表示成功。<br>返回RDB_E_INVALID_ARGS表示无效参数。 |
 
 ### OH_Values_PutBlob()
 
@@ -283,7 +283,7 @@ int OH_Values_PutBlob(OH_Data_Values *values, const unsigned char *val, size_t l
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回错误码。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。 |
+| int | 返回错误码。<br>返回RDB_OK表示成功。<br>返回RDB_E_INVALID_ARGS表示无效参数。 |
 
 ### OH_Values_PutAsset()
 
@@ -312,19 +312,19 @@ int OH_Values_PutAsset(OH_Data_Values *values, const Data_Asset *val)
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回错误码。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。 |
+| int | 返回错误码。<br>返回RDB_OK表示成功。<br>返回RDB_E_INVALID_ARGS表示无效参数。 |
 
 ### OH_Values_PutAssets()
 
 ```c
-int OH_Values_PutAssets(OH_Data_Values *values, const Data_Asset * const * val, size_t length)
+int OH_Values_PutAssets(OH_Data_Values *values, const Data_Asset *const *val, size_t length)
 ```
 
 **描述：**
 
 添加ASSETS类型数据给OH_Data_Values对象。
 
-<!--Device-int OH_Values_PutAssets(OH_Data_Values *values, const Data_Asset * const * val, size_t length)--><!--Device-int OH_Values_PutAssets(OH_Data_Values *values, const Data_Asset * const * val, size_t length)-End-->
+<!--Device-int OH_Values_PutAssets(OH_Data_Values *values, const Data_Asset *const *val, size_t length)--><!--Device-int OH_Values_PutAssets(OH_Data_Values *values, const Data_Asset *const *val, size_t length)-End-->
 
 **系统能力：** SystemCapability.DistributedDataManager.RelationalStore.Core
 
@@ -335,14 +335,14 @@ int OH_Values_PutAssets(OH_Data_Values *values, const Data_Asset * const * val, 
 | 参数项 | 描述 |
 | -- | -- |
 | [OH_Data_Values](capi-rdb-oh-data-values.md) \*values | 表示指向OH_Data_Values实例的指针。 |
-| [const Data_Asset \* const ](capi-rdb-data-asset.md)\* val | 表示指向Data_Asset对象的指针。 |
+| const [Data_Asset](capi-rdb-data-asset.md) \*const \*val | 表示指向Data_Asset对象的指针。 |
 | size_t length | 该参数为输入参数，表示开发者传入的Data_Asset对象数组元素的个数。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回错误码。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。 |
+| int | 返回错误码。<br>返回RDB_OK表示成功。<br>返回RDB_E_INVALID_ARGS表示无效参数。 |
 
 ### OH_Values_PutFloatVector()
 
@@ -372,7 +372,7 @@ int OH_Values_PutFloatVector(OH_Data_Values *values, const float *val, size_t le
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回错误码。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。 |
+| int | 返回错误码。<br>返回RDB_OK表示成功。<br>返回RDB_E_INVALID_ARGS表示无效参数。 |
 
 ### OH_Values_PutUnlimitedInt()
 
@@ -403,7 +403,7 @@ int OH_Values_PutUnlimitedInt(OH_Data_Values *values, int sign, const uint64_t *
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回错误码。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。 |
+| int | 返回错误码。<br>返回RDB_OK表示成功。<br>返回RDB_E_INVALID_ARGS表示无效参数。 |
 
 ### OH_Values_Count()
 
@@ -432,7 +432,7 @@ int OH_Values_Count(OH_Data_Values *values, size_t *count)
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回错误码。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。 |
+| int | 返回错误码。<br>返回RDB_OK表示成功。<br>返回RDB_E_INVALID_ARGS表示无效参数。 |
 
 ### OH_Values_GetType()
 
@@ -462,7 +462,7 @@ int OH_Values_GetType(OH_Data_Values *values, int index, OH_ColumnType *type)
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回错误码。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。 |
+| int | 返回错误码。<br>返回RDB_OK表示成功。<br>返回RDB_E_INVALID_ARGS表示无效参数。 |
 
 ### OH_Values_Get()
 
@@ -492,7 +492,7 @@ int OH_Values_Get(OH_Data_Values *values, int index, OH_Data_Value **val)
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回错误码。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。 |
+| int | 返回错误码。<br>返回RDB_OK表示成功。<br>返回RDB_E_INVALID_ARGS表示无效参数。 |
 
 ### OH_Values_IsNull()
 
@@ -522,7 +522,7 @@ int OH_Values_IsNull(OH_Data_Values *values, int index, bool *val)
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回错误码。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。 |
+| int | 返回错误码。<br>返回RDB_OK表示成功。<br>返回RDB_E_INVALID_ARGS表示无效参数。 |
 
 ### OH_Values_GetInt()
 
@@ -552,7 +552,7 @@ int OH_Values_GetInt(OH_Data_Values *values, int index, int64_t *val)
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回错误码。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。<br>返回[RDB_E_DATA_TYPE_NULL](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示存储数据为空。<br>返回[RDB_E_TYPE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据类型不匹配。 |
+| int | 返回错误码。<br>返回RDB_OK表示成功。<br>返回RDB_E_INVALID_ARGS表示无效参数。<br>返回RDB_E_DATA_TYPE_NULL表示存储数据为空。<br>返回RDB_E_TYPE_MISMATCH表示数据类型不匹配。 |
 
 ### OH_Values_GetReal()
 
@@ -582,7 +582,7 @@ int OH_Values_GetReal(OH_Data_Values *values, int index, double *val)
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回错误码。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。<br>返回[RDB_E_DATA_TYPE_NULL](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示存储数据为空。<br>返回[RDB_E_TYPE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据类型不匹配。 |
+| int | 返回错误码。<br>返回RDB_OK表示成功。<br>返回RDB_E_INVALID_ARGS表示无效参数。<br>返回RDB_E_DATA_TYPE_NULL表示存储数据为空。<br>返回RDB_E_TYPE_MISMATCH表示数据类型不匹配。 |
 
 ### OH_Values_GetText()
 
@@ -612,7 +612,7 @@ int OH_Values_GetText(OH_Data_Values *values, int index, const char **val)
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回错误码。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。<br>返回[RDB_E_DATA_TYPE_NULL](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示存储数据为空。<br>返回[RDB_E_TYPE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据类型不匹配。 |
+| int | 返回错误码。<br>返回RDB_OK表示成功。<br>返回RDB_E_INVALID_ARGS表示无效参数。<br>返回RDB_E_DATA_TYPE_NULL表示存储数据为空。<br>返回RDB_E_TYPE_MISMATCH表示数据类型不匹配。 |
 
 ### OH_Values_GetBlob()
 
@@ -643,7 +643,7 @@ int OH_Values_GetBlob(OH_Data_Values *values, int index, const uint8_t **val, si
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回错误码。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。<br>返回[RDB_E_DATA_TYPE_NULL](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示存储数据为空。<br>返回[RDB_E_TYPE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据类型不匹配。 |
+| int | 返回错误码。<br>返回RDB_OK表示成功。<br>返回RDB_E_INVALID_ARGS表示无效参数。<br>返回RDB_E_DATA_TYPE_NULL表示存储数据为空。<br>返回RDB_E_TYPE_MISMATCH表示数据类型不匹配。 |
 
 ### OH_Values_GetAsset()
 
@@ -673,7 +673,7 @@ int OH_Values_GetAsset(OH_Data_Values *values, int index, Data_Asset *val)
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回错误码。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。<br>返回[RDB_E_DATA_TYPE_NULL](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示存储数据为空。<br>返回[RDB_E_TYPE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据类型不匹配。 |
+| int | 返回错误码。<br>返回RDB_OK表示成功。<br>返回RDB_E_INVALID_ARGS表示无效参数。<br>返回RDB_E_DATA_TYPE_NULL表示存储数据为空。<br>返回RDB_E_TYPE_MISMATCH表示数据类型不匹配。 |
 
 ### OH_Values_GetAssetsCount()
 
@@ -703,7 +703,7 @@ int OH_Values_GetAssetsCount(OH_Data_Values *values, int index, size_t *length)
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回错误码。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。<br>返回[RDB_E_DATA_TYPE_NULL](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示存储数据为空。<br>返回[RDB_E_TYPE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据类型不匹配。 |
+| int | 返回错误码。<br>返回RDB_OK表示成功。<br>返回RDB_E_INVALID_ARGS表示无效参数。<br>返回RDB_E_DATA_TYPE_NULL表示存储数据为空。<br>返回RDB_E_TYPE_MISMATCH表示数据类型不匹配。 |
 
 ### OH_Values_GetAssets()
 
@@ -735,7 +735,7 @@ int OH_Values_GetAssets(OH_Data_Values *values, int index, Data_Asset **val, siz
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回错误码。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。<br>返回[RDB_E_DATA_TYPE_NULL](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示存储数据为空。<br>返回[RDB_E_TYPE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据类型不匹配。 |
+| int | 返回错误码。<br>返回RDB_OK表示成功。<br>返回RDB_E_INVALID_ARGS表示无效参数。<br>返回RDB_E_DATA_TYPE_NULL表示存储数据为空。<br>返回RDB_E_TYPE_MISMATCH表示数据类型不匹配。 |
 
 **参考：**
 
@@ -770,7 +770,7 @@ int OH_Values_GetFloatVectorCount(OH_Data_Values *values, int index, size_t *len
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回错误码。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。<br>返回[RDB_E_DATA_TYPE_NULL](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示存储数据为空。<br>返回[RDB_E_TYPE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据类型不匹配。 |
+| int | 返回错误码。<br>返回RDB_OK表示成功。<br>返回RDB_E_INVALID_ARGS表示无效参数。<br>返回RDB_E_DATA_TYPE_NULL表示存储数据为空。<br>返回RDB_E_TYPE_MISMATCH表示数据类型不匹配。 |
 
 ### OH_Values_GetFloatVector()
 
@@ -802,7 +802,7 @@ int OH_Values_GetFloatVector(OH_Data_Values *values, int index, float *val, size
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回错误码。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。<br>返回[RDB_E_DATA_TYPE_NULL](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示存储数据为空。<br>返回[RDB_E_TYPE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据类型不匹配。 |
+| int | 返回错误码。<br>返回RDB_OK表示成功。<br>返回RDB_E_INVALID_ARGS表示无效参数。<br>返回RDB_E_DATA_TYPE_NULL表示存储数据为空。<br>返回RDB_E_TYPE_MISMATCH表示数据类型不匹配。 |
 
 **参考：**
 
@@ -837,7 +837,7 @@ int OH_Values_GetUnlimitedIntBand(OH_Data_Values *values, int index, size_t *len
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回错误码。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。<br>返回[RDB_E_DATA_TYPE_NULL](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示存储数据为空。<br>返回[RDB_E_TYPE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据类型不匹配。 |
+| int | 返回错误码。<br>返回RDB_OK表示成功。<br>返回RDB_E_INVALID_ARGS表示无效参数。<br>返回RDB_E_DATA_TYPE_NULL表示存储数据为空。<br>返回RDB_E_TYPE_MISMATCH表示数据类型不匹配。 |
 
 ### OH_Values_GetUnlimitedInt()
 
@@ -870,7 +870,7 @@ int OH_Values_GetUnlimitedInt(OH_Data_Values *values, int index, int *sign, uint
 
 | 类型 | 说明 |
 | -- | -- |
-| int | 返回错误码。<br>返回[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示成功。<br>返回[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示无效参数。<br>返回[RDB_E_DATA_TYPE_NULL](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示存储数据为空。<br>返回[RDB_E_TYPE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode)表示数据类型不匹配。 |
+| int | 返回错误码。<br>返回RDB_OK表示成功。<br>返回RDB_E_INVALID_ARGS表示无效参数。<br>返回RDB_E_DATA_TYPE_NULL表示存储数据为空。<br>返回RDB_E_TYPE_MISMATCH表示数据类型不匹配。 |
 
 **参考：**
 

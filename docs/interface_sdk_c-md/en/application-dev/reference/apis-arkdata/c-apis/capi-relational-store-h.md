@@ -2,7 +2,7 @@
 
 ## Overview
 
-Provides database related functions and enumerations.
+Provides interfaces for managing the relational database (RDB). Interfaces that are not marked as supporting vector databases support only relational databases.
 
 **Library**: libnative_rdb_ndk.z.so
 
@@ -179,10 +179,10 @@ Describe the security area of the database.
 
 | Enum item | Description |
 | -- | -- |
-| RDB_SECURITY_AREA_EL1 = 1 | Security Area 1.<br><!--Device-RDB_SECURITY_AREA_EL1 = 1--><!--Device-RDB_SECURITY_AREA_EL1 = 1-End--> |
-| RDB_SECURITY_AREA_EL2 | Security Area 2.<br><!--Device-RDB_SECURITY_AREA_EL2--><!--Device-RDB_SECURITY_AREA_EL2-End--> |
-| RDB_SECURITY_AREA_EL3 | Security Area 3.<br><!--Device-RDB_SECURITY_AREA_EL3--><!--Device-RDB_SECURITY_AREA_EL3-End--> |
-| RDB_SECURITY_AREA_EL4 | Security Area 4.<br><!--Device-RDB_SECURITY_AREA_EL4--><!--Device-RDB_SECURITY_AREA_EL4-End--> |
+| RDB_SECURITY_AREA_EL1 = 1 | Security Area 1.<br>**Since**: 11<br><!--Device-RDB_SECURITY_AREA_EL1 = 1--><!--Device-RDB_SECURITY_AREA_EL1 = 1-End--> |
+| RDB_SECURITY_AREA_EL2 | Security Area 2.<br>**Since**: 11<br><!--Device-RDB_SECURITY_AREA_EL2--><!--Device-RDB_SECURITY_AREA_EL2-End--> |
+| RDB_SECURITY_AREA_EL3 | Security Area 3.<br>**Since**: 11<br><!--Device-RDB_SECURITY_AREA_EL3--><!--Device-RDB_SECURITY_AREA_EL3-End--> |
+| RDB_SECURITY_AREA_EL4 | Security Area 4.<br>**Since**: 11<br><!--Device-RDB_SECURITY_AREA_EL4--><!--Device-RDB_SECURITY_AREA_EL4-End--> |
 | RDB_SECURITY_AREA_EL5 | Security Area 5.<br>**Since**: 12<br><!--Device-RDB_SECURITY_AREA_EL5--><!--Device-RDB_SECURITY_AREA_EL5-End--> |
 
 ### Rdb_DBType
@@ -247,7 +247,7 @@ Describes the distribution type of the tables.
 
 | Enum item | Description |
 | -- | -- |
-| RDB_DISTRIBUTED_CLOUD | Indicates the table is distributed among the devices.<br><!--Device-RDB_DISTRIBUTED_CLOUD--><!--Device-RDB_DISTRIBUTED_CLOUD-End--> |
+| RDB_DISTRIBUTED_CLOUD | Indicates the table is distributed among the devices.<br>**Since**: 11<br><!--Device-RDB_DISTRIBUTED_CLOUD--><!--Device-RDB_DISTRIBUTED_CLOUD-End--> |
 
 ### Rdb_ChangeType
 
@@ -267,8 +267,8 @@ Describes the change type.
 
 | Enum item | Description |
 | -- | -- |
-| RDB_DATA_CHANGE | Means the change type is data change.<br><!--Device-RDB_DATA_CHANGE--><!--Device-RDB_DATA_CHANGE-End--> |
-| RDB_ASSET_CHANGE | Means the change type is asset change.<br><!--Device-RDB_ASSET_CHANGE--><!--Device-RDB_ASSET_CHANGE-End--> |
+| RDB_DATA_CHANGE | Means the change type is data change.<br>**Since**: 11<br><!--Device-RDB_DATA_CHANGE--><!--Device-RDB_DATA_CHANGE-End--> |
+| RDB_ASSET_CHANGE | Means the change type is asset change.<br>**Since**: 11<br><!--Device-RDB_ASSET_CHANGE--><!--Device-RDB_ASSET_CHANGE-End--> |
 
 ### Rdb_SubscribeType
 
@@ -288,8 +288,8 @@ Indicates the subscribe type.
 
 | Enum item | Description |
 | -- | -- |
-| RDB_SUBSCRIBE_TYPE_CLOUD | Subscription to cloud data changes.<br><!--Device-RDB_SUBSCRIBE_TYPE_CLOUD--><!--Device-RDB_SUBSCRIBE_TYPE_CLOUD-End--> |
-| RDB_SUBSCRIBE_TYPE_CLOUD_DETAILS | Subscription to cloud data change details.<br><!--Device-RDB_SUBSCRIBE_TYPE_CLOUD_DETAILS--><!--Device-RDB_SUBSCRIBE_TYPE_CLOUD_DETAILS-End--> |
+| RDB_SUBSCRIBE_TYPE_CLOUD | Subscription to cloud data changes.<br>**Since**: 11<br><!--Device-RDB_SUBSCRIBE_TYPE_CLOUD--><!--Device-RDB_SUBSCRIBE_TYPE_CLOUD-End--> |
+| RDB_SUBSCRIBE_TYPE_CLOUD_DETAILS | Subscription to cloud data change details.<br>**Since**: 11<br><!--Device-RDB_SUBSCRIBE_TYPE_CLOUD_DETAILS--><!--Device-RDB_SUBSCRIBE_TYPE_CLOUD_DETAILS-End--> |
 | RDB_SUBSCRIBE_TYPE_LOCAL_DETAILS | Subscription to local data change details.<br>**Since**: 12<br><!--Device-RDB_SUBSCRIBE_TYPE_LOCAL_DETAILS--><!--Device-RDB_SUBSCRIBE_TYPE_LOCAL_DETAILS-End--> |
 
 ### Rdb_SyncMode
@@ -310,9 +310,9 @@ Indicates the database synchronization mode.
 
 | Enum item | Description |
 | -- | -- |
-| RDB_SYNC_MODE_TIME_FIRST | Indicates that data is synchronized from the end with the closest modification time to the end with a more distant modification time.<br><!--Device-RDB_SYNC_MODE_TIME_FIRST--><!--Device-RDB_SYNC_MODE_TIME_FIRST-End--> |
-| RDB_SYNC_MODE_NATIVE_FIRST | Indicates that data is synchronized from local to cloud.<br><!--Device-RDB_SYNC_MODE_NATIVE_FIRST--><!--Device-RDB_SYNC_MODE_NATIVE_FIRST-End--> |
-| RDB_SYNC_MODE_CLOUD_FIRST | Indicates that data is synchronized from cloud to local.<br><!--Device-RDB_SYNC_MODE_CLOUD_FIRST--><!--Device-RDB_SYNC_MODE_CLOUD_FIRST-End--> |
+| RDB_SYNC_MODE_TIME_FIRST | Indicates that data is synchronized from the end with the closest modification time to the end with a more distant modification time.<br>**Since**: 11<br><!--Device-RDB_SYNC_MODE_TIME_FIRST--><!--Device-RDB_SYNC_MODE_TIME_FIRST-End--> |
+| RDB_SYNC_MODE_NATIVE_FIRST | Indicates that data is synchronized from local to cloud.<br>**Since**: 11<br><!--Device-RDB_SYNC_MODE_NATIVE_FIRST--><!--Device-RDB_SYNC_MODE_NATIVE_FIRST-End--> |
+| RDB_SYNC_MODE_CLOUD_FIRST | Indicates that data is synchronized from cloud to local.<br>**Since**: 11<br><!--Device-RDB_SYNC_MODE_CLOUD_FIRST--><!--Device-RDB_SYNC_MODE_CLOUD_FIRST-End--> |
 
 ### Rdb_Progress
 
@@ -332,9 +332,9 @@ The cloud sync progress
 
 | Enum item | Description |
 | -- | -- |
-| RDB_SYNC_BEGIN | Means the sync process begin.<br><!--Device-RDB_SYNC_BEGIN--><!--Device-RDB_SYNC_BEGIN-End--> |
-| RDB_SYNC_IN_PROGRESS | Means the sync process is in progress<br><!--Device-RDB_SYNC_IN_PROGRESS--><!--Device-RDB_SYNC_IN_PROGRESS-End--> |
-| RDB_SYNC_FINISH | Means the sync process is finished<br><!--Device-RDB_SYNC_FINISH--><!--Device-RDB_SYNC_FINISH-End--> |
+| RDB_SYNC_BEGIN | Means the sync process begin.<br>**Since**: 11<br><!--Device-RDB_SYNC_BEGIN--><!--Device-RDB_SYNC_BEGIN-End--> |
+| RDB_SYNC_IN_PROGRESS | Means the sync process is in progress<br>**Since**: 11<br><!--Device-RDB_SYNC_IN_PROGRESS--><!--Device-RDB_SYNC_IN_PROGRESS-End--> |
+| RDB_SYNC_FINISH | Means the sync process is finished<br>**Since**: 11<br><!--Device-RDB_SYNC_FINISH--><!--Device-RDB_SYNC_FINISH-End--> |
 
 ### Rdb_ProgressCode
 
@@ -354,13 +354,13 @@ Describes the status of cloud sync progress.
 
 | Enum item | Description |
 | -- | -- |
-| RDB_SUCCESS | Means the status of progress is success.<br><!--Device-RDB_SUCCESS--><!--Device-RDB_SUCCESS-End--> |
-| RDB_UNKNOWN_ERROR | Means the progress meets unknown error.<br><!--Device-RDB_UNKNOWN_ERROR--><!--Device-RDB_UNKNOWN_ERROR-End--> |
-| RDB_NETWORK_ERROR | Means the progress meets network error.<br><!--Device-RDB_NETWORK_ERROR--><!--Device-RDB_NETWORK_ERROR-End--> |
-| RDB_CLOUD_DISABLED | Means cloud is disabled.<br><!--Device-RDB_CLOUD_DISABLED--><!--Device-RDB_CLOUD_DISABLED-End--> |
-| RDB_LOCKED_BY_OTHERS | Means the progress is locked by others.<br><!--Device-RDB_LOCKED_BY_OTHERS--><!--Device-RDB_LOCKED_BY_OTHERS-End--> |
-| RDB_RECORD_LIMIT_EXCEEDED | Means the record exceeds the limit.<br><!--Device-RDB_RECORD_LIMIT_EXCEEDED--><!--Device-RDB_RECORD_LIMIT_EXCEEDED-End--> |
-| RDB_NO_SPACE_FOR_ASSET | Means the cloud has no space for the asset.<br><!--Device-RDB_NO_SPACE_FOR_ASSET--><!--Device-RDB_NO_SPACE_FOR_ASSET-End--> |
+| RDB_SUCCESS | Means the status of progress is success.<br>**Since**: 11<br><!--Device-RDB_SUCCESS--><!--Device-RDB_SUCCESS-End--> |
+| RDB_UNKNOWN_ERROR | Means the progress meets unknown error.<br>**Since**: 11<br><!--Device-RDB_UNKNOWN_ERROR--><!--Device-RDB_UNKNOWN_ERROR-End--> |
+| RDB_NETWORK_ERROR | Means the progress meets network error.<br>**Since**: 11<br><!--Device-RDB_NETWORK_ERROR--><!--Device-RDB_NETWORK_ERROR-End--> |
+| RDB_CLOUD_DISABLED | Means cloud is disabled.<br>**Since**: 11<br><!--Device-RDB_CLOUD_DISABLED--><!--Device-RDB_CLOUD_DISABLED-End--> |
+| RDB_LOCKED_BY_OTHERS | Means the progress is locked by others.<br>**Since**: 11<br><!--Device-RDB_LOCKED_BY_OTHERS--><!--Device-RDB_LOCKED_BY_OTHERS-End--> |
+| RDB_RECORD_LIMIT_EXCEEDED | Means the record exceeds the limit.<br>**Since**: 11<br><!--Device-RDB_RECORD_LIMIT_EXCEEDED--><!--Device-RDB_RECORD_LIMIT_EXCEEDED-End--> |
+| RDB_NO_SPACE_FOR_ASSET | Means the cloud has no space for the asset.<br>**Since**: 11<br><!--Device-RDB_NO_SPACE_FOR_ASSET--><!--Device-RDB_NO_SPACE_FOR_ASSET-End--> |
 
 
 ## Function description
@@ -385,7 +385,7 @@ Create OH_Rdb_ConfigV2 which is used to open store
 
 | Type | Description |
 | -- | -- |
-| [OH_Rdb_ConfigV2 \*](capi-rdb-oh-rdb-configv2.md) | Returns the newly created OH_Rdb_ConfigV2 object. If NULL is returned, the creation fails. The possible cause is that the address space of the application is full, As a result, the space cannot be allocated. |
+| [OH_Rdb_ConfigV2 \*](capi-rdb-oh-rdb-configv2.md) | Returns the newly created OH_Rdb_ConfigV2 object. If NULL is returned, the creation fails. <br>The possible cause is that the address space of the application is full, As a result, the space cannot be allocated. |
 
 **Reference**:
 
@@ -418,7 +418,7 @@ Destroy OH_Rdb_ConfigV2 which is created by OH_Rdb_CreateConfig
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. Successful execution returns RDB_OK, [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. |
+| int | Returns the status code of the execution. Successful execution returns RDB_OK, <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. |
 
 ### OH_Rdb_SetDatabaseDir()
 
@@ -447,7 +447,7 @@ Set property databaseDir into config
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. Successful execution returns RDB_OK, [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. |
+| int | Returns the status code of the execution. Successful execution returns RDB_OK, <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. |
 
 ### OH_Rdb_SetStoreName()
 
@@ -476,7 +476,7 @@ Set property storeName into config
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. Successful execution returns RDB_OK, [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. |
+| int | Returns the status code of the execution. Successful execution returns RDB_OK, <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. |
 
 ### OH_Rdb_SetBundleName()
 
@@ -505,7 +505,7 @@ Set property bundleName into config
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. Successful execution returns RDB_OK, [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. |
+| int | Returns the status code of the execution. Successful execution returns RDB_OK, <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. |
 
 ### OH_Rdb_SetModuleName()
 
@@ -534,7 +534,7 @@ Set property moduleName into config
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. Successful execution returns RDB_OK, [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. |
+| int | Returns the status code of the execution. Successful execution returns RDB_OK, <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. |
 
 ### OH_Rdb_SetEncrypted()
 
@@ -563,7 +563,7 @@ Set property isEncrypted into config
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. Successful execution returns RDB_OK, [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. |
+| int | Returns the status code of the execution. Successful execution returns RDB_OK, <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. |
 
 ### OH_Rdb_SetSecurityLevel()
 
@@ -592,7 +592,7 @@ Set property securityLevel into config
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. Successful execution returns RDB_OK, [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. |
+| int | Returns the status code of the execution. Successful execution returns RDB_OK, <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. |
 
 ### OH_Rdb_SetArea()
 
@@ -621,7 +621,7 @@ Set property area into config
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. Successful execution returns RDB_OK, [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. |
+| int | Returns the status code of the execution. Successful execution returns RDB_OK, <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. |
 
 ### OH_Rdb_SetDbType()
 
@@ -650,7 +650,7 @@ Set property dbType into config
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. Successful execution returns RDB_OK, [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. [RDB_E_NOT_SUPPORTED](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for not support db types. |
+| int | Returns the status code of the execution. Successful execution returns RDB_OK, <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. <br>RDB_E_NOT_SUPPORTED - The error code for not support db types. |
 
 ### OH_Rdb_SetCustomDir()
 
@@ -679,7 +679,7 @@ Sets the customized directory relative to the database.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. |
 
 ### OH_Rdb_SetReadOnly()
 
@@ -708,7 +708,7 @@ Sets the relation database store is read-only mode.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. |
 
 ### OH_Rdb_SetPlugins()
 
@@ -738,7 +738,7 @@ Sets the dynamic libraries with capabilities such as Full-Text Search (FTS).
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. |
 
 ### OH_Rdb_SetCryptoParam()
 
@@ -767,7 +767,7 @@ Sets the custom encryption parameters.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. |
 
 ### OH_Rdb_SetTokenizer()
 
@@ -796,7 +796,7 @@ Set property tokenizer into config
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. Successful execution returns RDB_OK, [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. [RDB_E_NOT_SUPPORTED](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for not support tokenizer. |
+| int | Returns the status code of the execution. Successful execution returns RDB_OK, <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. <br>RDB_E_NOT_SUPPORTED - The error code for not support tokenizer. |
 
 ### OH_Rdb_SetPersistent()
 
@@ -825,7 +825,7 @@ Set property persist into config
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. Successful execution returns RDB_OK, [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. |
+| int | Returns the status code of the execution. Successful execution returns RDB_OK, <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. |
 
 ### OH_Rdb_SetSemanticIndex()
 
@@ -854,7 +854,7 @@ Set whether the database enable the capabilities for semantic indexing processin
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. Successful execution returns RDB_OK, [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. |
+| int | Returns the status code of the execution. Successful execution returns RDB_OK, <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. |
 
 ### OH_Rdb_IsTokenizerSupported()
 
@@ -883,7 +883,7 @@ Check if a tokenizer is supported or not.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) indicates the operation is successful. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) indicates invalid args are passed in. |
+| int | Returns the status code of the execution. <br>RDB_OK indicates the operation is successful. <br>RDB_E_INVALID_ARGS indicates invalid args are passed in. |
 
 ### OH_Rdb_GetSupportedDbType()
 
@@ -933,7 +933,7 @@ Creates an [OH_VObject](capi-rdb-oh-vobject.md) instance.
 
 | Type | Description |
 | -- | -- |
-| [OH_VObject \*](capi-rdb-oh-vobject.md) | If the creation is successful, a pointer to the instance of the @link OH_VObject} structure is returned, otherwise NULL is returned. |
+| [OH_VObject \*](capi-rdb-oh-vobject.md) | If the creation is successful, a pointer to the instance of the [OH_VObject](capi-rdb-oh-vobject.md) structure is returned, otherwise NULL is returned. |
 
 **Reference**:
 
@@ -960,7 +960,7 @@ Creates an [OH_VBucket](capi-rdb-oh-vbucket.md) object.
 
 | Type | Description |
 | -- | -- |
-| [OH_VBucket \*](capi-rdb-oh-vbucket.md) | If the creation is successful, a pointer to the instance of the @link OH_VBucket} structure is returned, otherwise NULL is returned. |
+| [OH_VBucket \*](capi-rdb-oh-vbucket.md) | If the creation is successful, a pointer to the instance of the [OH_VBucket](capi-rdb-oh-vbucket.md) structure is returned, otherwise NULL is returned. |
 
 **Reference**:
 
@@ -993,7 +993,7 @@ Creates an [OH_Predicates](capi-rdb-oh-predicates.md) instance.
 
 | Type | Description |
 | -- | -- |
-| [OH_Predicates \*](capi-rdb-oh-predicates.md) | If the creation is successful, a pointer to the instance of the @link OH_Predicates} structure is returned. If the table name is nullptr, Nullptr is returned. |
+| [OH_Predicates \*](capi-rdb-oh-predicates.md) | If the creation is successful, a pointer to the instance of the [OH_Predicates](capi-rdb-oh-predicates.md) structure is returned. <br>If the table name is NULL, NULL is returned. |
 
 **Reference**:
 
@@ -1027,7 +1027,7 @@ Obtains an RDB store.<br> You can set parameters of the RDB store as required. I
 
 | Type | Description |
 | -- | -- |
-| [OH_Rdb_Store \*](capi-rdb-oh-rdb-store.md) | If the creation is successful, a pointer to the instance of the @link OH_Rdb_Store} structure is returned. If the Config is empty, config.size does not match, or errCode is empty. Get database path failed.Get RDB Store fail. Nullptr is returned. |
+| [OH_Rdb_Store \*](capi-rdb-oh-rdb-store.md) | If the creation is successful, a pointer to the instance of the [OH_Rdb_Store](capi-rdb-oh-rdb-store.md) structure is returned. <br>If the Config is empty, config.size does not match, or errCode is empty. <br>Get database path failed.Get RDB Store fail. NULL is returned. |
 
 **Reference**:
 
@@ -1061,7 +1061,7 @@ Obtains an RDB store with OH_Rdb_ConfigV2.<br> You can set parameters of the RDB
 
 | Type | Description |
 | -- | -- |
-| [OH_Rdb_Store \*](capi-rdb-oh-rdb-store.md) | If the creation is successful, a pointer to the instance of the @link OH_Rdb_Store} structure is returned. If the Config is empty, config.size does not match, or errCode is empty. Get database path failed.Get RDB Store fail. Nullptr is returned. |
+| [OH_Rdb_Store \*](capi-rdb-oh-rdb-store.md) | If the creation is successful, a pointer to the instance of the [OH_Rdb_Store](capi-rdb-oh-rdb-store.md) structure is returned. <br>If the Config is empty, config.size does not match, or errCode is empty. <br>Get database path failed.Get RDB Store fail. NULL is returned. |
 
 **Reference**:
 
@@ -1094,7 +1094,7 @@ Close the [OH_Rdb_Store](capi-rdb-oh-rdb-store.md) object and reclaim the memory
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. Successful execution returns RDB_OK, [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. while failure returns a specific error code. Specific error codes can be referenced [OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode). |
+| int | Returns the status code of the execution. Successful execution returns RDB_OK, <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. while failure returns a specific error code. Specific error codes can be referenced OH_Rdb_ErrCode. |
 
 **Reference**:
 
@@ -1127,7 +1127,7 @@ Deletes the database with a specified path.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. Successful execution returns RDB_OK, [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. while failure returns a specific error code. Specific error codes can be referenced [OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode). |
+| int | Returns the status code of the execution. Successful execution returns RDB_OK, <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. while failure returns a specific error code. Specific error codes can be referenced OH_Rdb_ErrCode. |
 
 **Reference**:
 
@@ -1160,7 +1160,7 @@ Deletes the database with a specified path.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. Successful execution returns RDB_OK, [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. while failure returns a specific error code. Specific error codes can be referenced [OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode). |
+| int | Returns the status code of the execution. Successful execution returns RDB_OK, <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. while failure returns a specific error code. Specific error codes can be referenced OH_Rdb_ErrCode. |
 
 **Reference**:
 
@@ -1195,7 +1195,7 @@ Inserts a row of data into the target table.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the rowId if success, returns a specific error code. [RDB_ERR](capi-relational-store-error-code-h.md#oh_rdb_errcode) - Indicates that the function execution exception. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. Specific error codes can be referenced [OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode). |
+| int | Returns the rowId if success, returns a specific error code. <br>RDB_ERR - Indicates that the function execution exception. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. <br>Specific error codes can be referenced OH_Rdb_ErrCode. |
 
 **Reference**:
 
@@ -1232,7 +1232,7 @@ Inserts a row of data into the target table and support conflict resolution.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_ERROR](capi-relational-store-error-code-h.md#oh_rdb_errcode) database common error. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. Returns [RDB_E_ALREADY_CLOSED](capi-relational-store-error-code-h.md#oh_rdb_errcode) database already closed. Returns [RDB_E_WAL_SIZE_OVER_LIMIT](capi-relational-store-error-code-h.md#oh_rdb_errcode) the WAL file size over default limit. Returns [RDB_E_SQLITE_FULL](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: The database is full. Returns [RDB_E_SQLITE_CORRUPT](capi-relational-store-error-code-h.md#oh_rdb_errcode) database corrupted. Returns [RDB_E_SQLITE_PERM](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Access permission denied. Returns [RDB_E_SQLITE_BUSY](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: The database file is locked. Returns [RDB_E_SQLITE_LOCKED](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: A table in the database is locked. Returns [RDB_E_SQLITE_NOMEM](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: The database is out of memory. Returns [RDB_E_SQLITE_READONLY](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Attempt to write a readonly database. Returns [RDB_E_SQLITE_IOERR](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Some kind of disk I/O error occurred. Returns [RDB_E_SQLITE_TOO_BIG](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: TEXT or BLOB exceeds size limit. Returns [RDB_E_SQLITE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Data type mismatch. Returns [RDB_E_SQLITE_CONSTRAINT](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Abort due to constraint violation. |
+| int | Returns the status code of the execution. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_ERROR database common error. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. <br>Returns RDB_E_ALREADY_CLOSED database already closed. <br>Returns RDB_E_WAL_SIZE_OVER_LIMIT the WAL file size over default limit. <br>Returns RDB_E_SQLITE_FULL SQLite: The database is full. <br>Returns RDB_E_SQLITE_CORRUPT database corrupted. <br>Returns RDB_E_SQLITE_PERM SQLite: Access permission denied. <br>Returns RDB_E_SQLITE_BUSY SQLite: The database file is locked. <br>Returns RDB_E_SQLITE_LOCKED SQLite: A table in the database is locked. <br>Returns RDB_E_SQLITE_NOMEM SQLite: The database is out of memory. <br>Returns RDB_E_SQLITE_READONLY SQLite: Attempt to write a readonly database. <br>Returns RDB_E_SQLITE_IOERR SQLite: Some kind of disk I/O error occurred. <br>Returns RDB_E_SQLITE_TOO_BIG SQLite: TEXT or BLOB exceeds size limit. <br>Returns RDB_E_SQLITE_MISMATCH SQLite: Data type mismatch. <br>Returns RDB_E_SQLITE_CONSTRAINT SQLite: Abort due to constraint violation. |
 
 ### OH_Rdb_BatchInsert()
 
@@ -1264,7 +1264,7 @@ Inserts a batch of data into the target table.<br> A maximum of 32766 parameters
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_ERROR](capi-relational-store-error-code-h.md#oh_rdb_errcode) database common error. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. Returns [RDB_E_ALREADY_CLOSED](capi-relational-store-error-code-h.md#oh_rdb_errcode) database already closed. Returns [RDB_E_WAL_SIZE_OVER_LIMIT](capi-relational-store-error-code-h.md#oh_rdb_errcode) the WAL file size over default limit. Returns [RDB_E_SQLITE_FULL](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: The database is full. Returns [RDB_E_SQLITE_CORRUPT](capi-relational-store-error-code-h.md#oh_rdb_errcode) database corrupted. Returns [RDB_E_SQLITE_PERM](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Access permission denied. Returns [RDB_E_SQLITE_BUSY](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: The database file is locked. Returns [RDB_E_SQLITE_LOCKED](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: A table in the database is locked. Returns [RDB_E_SQLITE_NOMEM](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: The database is out of memory. Returns [RDB_E_SQLITE_READONLY](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Attempt to write a readonly database. Returns [RDB_E_SQLITE_IOERR](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Some kind of disk I/O error occurred. Returns [RDB_E_SQLITE_TOO_BIG](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: TEXT or BLOB exceeds size limit. Returns [RDB_E_SQLITE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Data type mismatch. Returns [RDB_E_SQLITE_CONSTRAINT](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Abort due to constraint violation. |
+| int | Returns the status code of the execution. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_ERROR database common error. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. <br>Returns RDB_E_ALREADY_CLOSED database already closed. <br>Returns RDB_E_WAL_SIZE_OVER_LIMIT the WAL file size over default limit. <br>Returns RDB_E_SQLITE_FULL SQLite: The database is full. <br>Returns RDB_E_SQLITE_CORRUPT database corrupted. <br>Returns RDB_E_SQLITE_PERM SQLite: Access permission denied. <br>Returns RDB_E_SQLITE_BUSY SQLite: The database file is locked. <br>Returns RDB_E_SQLITE_LOCKED SQLite: A table in the database is locked. <br>Returns RDB_E_SQLITE_NOMEM SQLite: The database is out of memory. <br>Returns RDB_E_SQLITE_READONLY SQLite: Attempt to write a readonly database. <br>Returns RDB_E_SQLITE_IOERR SQLite: Some kind of disk I/O error occurred. <br>Returns RDB_E_SQLITE_TOO_BIG SQLite: TEXT or BLOB exceeds size limit. <br>Returns RDB_E_SQLITE_MISMATCH SQLite: Data type mismatch. <br>Returns RDB_E_SQLITE_CONSTRAINT SQLite: Abort due to constraint violation. |
 
 ### OH_Rdb_Update()
 
@@ -1294,7 +1294,7 @@ Updates data in the database based on specified conditions.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the number of rows changed if success, otherwise, returns a specific error code. [RDB_ERR](capi-relational-store-error-code-h.md#oh_rdb_errcode) - Indicates that the function execution exception. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. Specific error codes can be referenced [OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode). |
+| int | Returns the number of rows changed if success, otherwise, returns a specific error code. <br>RDB_ERR - Indicates that the function execution exception. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. <br>Specific error codes can be referenced OH_Rdb_ErrCode. |
 
 **Reference**:
 
@@ -1331,7 +1331,7 @@ Updates data in the database based on specified conditions and support conflict 
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_ERROR](capi-relational-store-error-code-h.md#oh_rdb_errcode) database common error. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. Returns [RDB_E_ALREADY_CLOSED](capi-relational-store-error-code-h.md#oh_rdb_errcode) database already closed. Returns [RDB_E_WAL_SIZE_OVER_LIMIT](capi-relational-store-error-code-h.md#oh_rdb_errcode) the WAL file size over default limit. Returns [RDB_E_SQLITE_FULL](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: The database is full. Returns [RDB_E_SQLITE_CORRUPT](capi-relational-store-error-code-h.md#oh_rdb_errcode) database corrupted. Returns [RDB_E_SQLITE_PERM](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Access permission denied. Returns [RDB_E_SQLITE_BUSY](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: The database file is locked. Returns [RDB_E_SQLITE_LOCKED](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: A table in the database is locked. Returns [RDB_E_SQLITE_NOMEM](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: The database is out of memory. Returns [RDB_E_SQLITE_READONLY](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Attempt to write a readonly database. Returns [RDB_E_SQLITE_IOERR](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Some kind of disk I/O error occurred. Returns [RDB_E_SQLITE_TOO_BIG](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: TEXT or BLOB exceeds size limit. Returns [RDB_E_SQLITE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Data type mismatch. Returns [RDB_E_SQLITE_CONSTRAINT](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Abort due to constraint violation. |
+| int | Returns the status code of the execution. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_ERROR database common error. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. <br>Returns RDB_E_ALREADY_CLOSED database already closed. <br>Returns RDB_E_WAL_SIZE_OVER_LIMIT the WAL file size over default limit. <br>Returns RDB_E_SQLITE_FULL SQLite: The database is full. <br>Returns RDB_E_SQLITE_CORRUPT database corrupted. <br>Returns RDB_E_SQLITE_PERM SQLite: Access permission denied. <br>Returns RDB_E_SQLITE_BUSY SQLite: The database file is locked. <br>Returns RDB_E_SQLITE_LOCKED SQLite: A table in the database is locked. <br>Returns RDB_E_SQLITE_NOMEM SQLite: The database is out of memory. <br>Returns RDB_E_SQLITE_READONLY SQLite: Attempt to write a readonly database. <br>Returns RDB_E_SQLITE_IOERR SQLite: Some kind of disk I/O error occurred. <br>Returns RDB_E_SQLITE_TOO_BIG SQLite: TEXT or BLOB exceeds size limit. <br>Returns RDB_E_SQLITE_MISMATCH SQLite: Data type mismatch. <br>Returns RDB_E_SQLITE_CONSTRAINT SQLite: Abort due to constraint violation. |
 
 ### OH_Rdb_Delete()
 
@@ -1360,7 +1360,7 @@ Deletes data from the database based on specified conditions.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the number of rows changed if success, otherwise, returns a specific error code. [RDB_ERR](capi-relational-store-error-code-h.md#oh_rdb_errcode) - Indicates that the function execution exception. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. Specific error codes can be referenced [OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode). |
+| int | Returns the number of rows changed if success, otherwise, returns a specific error code. <br>RDB_ERR - Indicates that the function execution exception. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. <br>Specific error codes can be referenced OH_Rdb_ErrCode. |
 
 **Reference**:
 
@@ -1396,7 +1396,7 @@ Queries data in the database based on specified conditions.
 
 | Type | Description |
 | -- | -- |
-| [OH_Cursor \*](capi-rdb-oh-cursor.md) | If the query is successful, a pointer to the instance of the @link OH_Cursor} structure is returned. If Get store failed or resultSet is nullptr, nullptr is returned. |
+| [OH_Cursor \*](capi-rdb-oh-cursor.md) | If the query is successful, a pointer to the instance of the [OH_Cursor](capi-rdb-oh-cursor.md) structure is returned. <br>If Get store failed or resultSet is NULL, NULL is returned. |
 
 **Reference**:
 
@@ -1432,7 +1432,7 @@ Queries data in the database based on specified conditions without row count.
 
 | Type | Description |
 | -- | -- |
-| [OH_Cursor \*](capi-rdb-oh-cursor.md) | If the query is successful, a pointer to the instance of the [OH_Cursor](capi-rdb-oh-cursor.md) structure is returned. If Get store failed or resultSet is nullptr, nullptr is returned. |
+| [OH_Cursor \*](capi-rdb-oh-cursor.md) | If the query is successful, a pointer to the instance of the [OH_Cursor](capi-rdb-oh-cursor.md) structure is returned. <br>If Get store failed or resultSet is NULL, NULL is returned. |
 
 **Reference**:
 
@@ -1467,7 +1467,7 @@ Queries data in the database based on an SQL statement without row count.
 
 | Type | Description |
 | -- | -- |
-| [OH_Cursor \*](capi-rdb-oh-cursor.md) | If the query is successful, a pointer to the instance of the [OH_Cursor](capi-rdb-oh-cursor.md) structure is returned. If sql statement is invalid or the memory allocate failed, nullptr is returned. |
+| [OH_Cursor \*](capi-rdb-oh-cursor.md) | If the query is successful, a pointer to the instance of the [OH_Cursor](capi-rdb-oh-cursor.md) structure is returned. <br>If sql statement is invalid or the memory allocate failed, NULL is returned. |
 
 **Reference**:
 
@@ -1501,7 +1501,7 @@ Executes an SQL statement.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. |
+| int | Returns the status code of the execution. <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. |
 
 **Reference**:
 
@@ -1537,7 +1537,7 @@ Executes an SQL statement.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_ERROR](capi-relational-store-error-code-h.md#oh_rdb_errcode) database common error. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. Returns [RDB_E_ALREADY_CLOSED](capi-relational-store-error-code-h.md#oh_rdb_errcode) database already closed. Returns [RDB_E_WAL_SIZE_OVER_LIMIT](capi-relational-store-error-code-h.md#oh_rdb_errcode) the WAL file size over default limit. Returns [RDB_E_SQLITE_FULL](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: The database is full. Returns [RDB_E_SQLITE_CORRUPT](capi-relational-store-error-code-h.md#oh_rdb_errcode) database corrupted. Returns [RDB_E_SQLITE_PERM](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Access permission denied. Returns [RDB_E_SQLITE_BUSY](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: The database file is locked. Returns [RDB_E_SQLITE_LOCKED](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: A table in the database is locked. Returns [RDB_E_SQLITE_NOMEM](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: The database is out of memory. Returns [RDB_E_SQLITE_READONLY](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Attempt to write a readonly database. Returns [RDB_E_SQLITE_IOERR](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Some kind of disk I/O error occurred. Returns [RDB_E_SQLITE_TOO_BIG](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: TEXT or BLOB exceeds size limit. Returns [RDB_E_SQLITE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Data type mismatch. |
+| int | Returns the status code of the execution. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_ERROR database common error. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. <br>Returns RDB_E_ALREADY_CLOSED database already closed. <br>Returns RDB_E_WAL_SIZE_OVER_LIMIT the WAL file size over default limit. <br>Returns RDB_E_SQLITE_FULL SQLite: The database is full. <br>Returns RDB_E_SQLITE_CORRUPT database corrupted. <br>Returns RDB_E_SQLITE_PERM SQLite: Access permission denied. <br>Returns RDB_E_SQLITE_BUSY SQLite: The database file is locked. <br>Returns RDB_E_SQLITE_LOCKED SQLite: A table in the database is locked. <br>Returns RDB_E_SQLITE_NOMEM SQLite: The database is out of memory. <br>Returns RDB_E_SQLITE_READONLY SQLite: Attempt to write a readonly database. <br>Returns RDB_E_SQLITE_IOERR SQLite: Some kind of disk I/O error occurred. <br>Returns RDB_E_SQLITE_TOO_BIG SQLite: TEXT or BLOB exceeds size limit. <br>Returns RDB_E_SQLITE_MISMATCH SQLite: Data type mismatch. |
 
 **Reference**:
 
@@ -1572,7 +1572,7 @@ Write operations are performed using the specified transaction represented by th
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. [RDB_E_NOT_SUPPORTED](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for not support. |
+| int | Returns the status code of the execution. <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. <br>RDB_E_NOT_SUPPORTED - The error code for not support. |
 
 **Reference**:
 
@@ -1606,7 +1606,7 @@ Queries data in the database based on an SQL statement.
 
 | Type | Description |
 | -- | -- |
-| [OH_Cursor \*](capi-rdb-oh-cursor.md) | If the query is successful, a pointer to the instance of the @link OH_Cursor} structure is returned. If Get store failed,sql is nullptr or resultSet is nullptr, nullptr is returned. |
+| [OH_Cursor \*](capi-rdb-oh-cursor.md) | If the query is successful, a pointer to the instance of the [OH_Cursor](capi-rdb-oh-cursor.md) structure is returned. <br>If Get store failed,sql is NULL or resultSet is NULL, NULL is returned. |
 
 **Reference**:
 
@@ -1641,7 +1641,7 @@ Queries data in the database based on an SQL statement.
 
 | Type | Description |
 | -- | -- |
-| [OH_Cursor \*](capi-rdb-oh-cursor.md) | If the query is successful, a pointer to the instance of the @link OH_Cursor} structure is returned. If sql statement is invalid or the memory allocate failed, nullptr is returned. |
+| [OH_Cursor \*](capi-rdb-oh-cursor.md) | If the query is successful, a pointer to the instance of the [OH_Cursor](capi-rdb-oh-cursor.md) structure is returned. <br>If sql statement is invalid or the memory allocate failed, NULL is returned. |
 
 **Reference**:
 
@@ -1674,7 +1674,7 @@ Begins a transaction in EXCLUSIVE mode.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. |
+| int | Returns the status code of the execution. <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. |
 
 **Reference**:
 
@@ -1707,7 +1707,7 @@ Rolls back a transaction in EXCLUSIVE mode.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. |
+| int | Returns the status code of the execution. <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. |
 
 **Reference**:
 
@@ -1740,7 +1740,7 @@ Commits a transaction in EXCLUSIVE mode.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. |
+| int | Returns the status code of the execution. <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. |
 
 **Reference**:
 
@@ -1774,7 +1774,7 @@ Begin a transaction and the transaction ID corresponding to the transaction.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. [RDB_E_NOT_SUPPORTED](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for not support. |
+| int | Returns the status code of the execution. <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. <br>RDB_E_NOT_SUPPORTED - The error code for not support. |
 
 **Reference**:
 
@@ -1808,7 +1808,7 @@ Roll back a transaction that is represented by a specified transaction ID
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. [RDB_E_NOT_SUPPORTED](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for not support. |
+| int | Returns the status code of the execution. <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. <br>RDB_E_NOT_SUPPORTED - The error code for not support. |
 
 **Reference**:
 
@@ -1842,7 +1842,7 @@ Commit a transaction that is represented by a specified transaction ID
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. [RDB_E_NOT_SUPPORTED](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for not support. |
+| int | Returns the status code of the execution. <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. <br>RDB_E_NOT_SUPPORTED - The error code for not support. |
 
 **Reference**:
 
@@ -1876,7 +1876,7 @@ Backs up a database on specified path.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. |
+| int | Returns the status code of the execution. <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. |
 
 **Reference**:
 
@@ -1910,7 +1910,7 @@ Restores a database from a specified database file.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. |
+| int | Returns the status code of the execution. <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. |
 
 **Reference**:
 
@@ -1944,7 +1944,7 @@ Gets the version of a database.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. |
+| int | Returns the status code of the execution. <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. |
 
 **Reference**:
 
@@ -1978,7 +1978,7 @@ Sets the version of a database.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. |
+| int | Returns the status code of the execution. <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. |
 
 **Reference**:
 
@@ -2015,7 +2015,7 @@ Set table to be distributed table.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. See [OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode). [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. |
+| int | Returns the status code of the execution. See OH_Rdb_ErrCode. <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. |
 
 **Reference**:
 
@@ -2052,7 +2052,7 @@ Set table to be distributed table.
 
 | Type | Description |
 | -- | -- |
-| [OH_Cursor \*](capi-rdb-oh-cursor.md) | If the operation is successful, a pointer to the instance of the @link OH_Cursor} structure is returned. If Get store failed, NULL is returned. There are two columns, "data_key" and "timestamp". Otherwise NULL is returned. |
+| [OH_Cursor \*](capi-rdb-oh-cursor.md) | If the operation is successful, a pointer to the instance of the [OH_Cursor](capi-rdb-oh-cursor.md) structure is returned. <br>If Get store failed, NULL is returned. <br>There are two columns, "data_key" and "timestamp". Otherwise NULL is returned. |
 
 **Reference**:
 
@@ -2142,7 +2142,7 @@ Registers an observer for the database. When data in the distributed database or
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. See [OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode). [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. |
+| int | Returns the status code of the execution. See OH_Rdb_ErrCode. <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. |
 
 **Reference**:
 
@@ -2172,13 +2172,13 @@ Remove specified observer of specified type from the database.
 | -- | -- |
 | [OH_Rdb_Store](capi-rdb-oh-rdb-store.md) \*store | Represents a pointer to an [OH_Rdb_Store](capi-rdb-oh-rdb-store.md) instance. |
 | [Rdb_SubscribeType](capi-relational-store-h.md#rdb_subscribetype) type | Indicates the subscription type, which is defined in [Rdb_SubscribeType](capi-relational-store-h.md#rdb_subscribetype). |
-| [const Rdb_DataObserver](capi-rdb-rdb-dataobserver.md) \*observer | The [Rdb_DataObserver](capi-rdb-rdb-dataobserver.md) of change events in the database. If this is nullptr, remove all observers of the type. |
+| [const Rdb_DataObserver](capi-rdb-rdb-dataobserver.md) \*observer | The [Rdb_DataObserver](capi-rdb-rdb-dataobserver.md) of change events in the database. If this is NULL, remove all observers of the type. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. See [OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode). [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. |
+| int | Returns the status code of the execution. See OH_Rdb_ErrCode. <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. |
 
 **Reference**:
 
@@ -2213,7 +2213,7 @@ Get table details from progress details.
 
 | Type | Description |
 | -- | -- |
-| [Rdb_TableDetails \*](capi-rdb-rdb-tabledetails.md) | If the operation is successful, a pointer to the instance of the [Rdb_TableDetails](capi-rdb-rdb-tabledetails.md) structure is returned.If get details is failed, nullptr is returned. |
+| [Rdb_TableDetails \*](capi-rdb-rdb-tabledetails.md) | If the operation is successful, a pointer to the instance of the [Rdb_TableDetails](capi-rdb-rdb-tabledetails.md) structure is returned. If get details is failed, NULL is returned. |
 
 **Reference**:
 
@@ -2306,7 +2306,7 @@ Sync data to cloud.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. See [OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode). [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. |
+| int | Returns the status code of the execution. See OH_Rdb_ErrCode. <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. |
 
 **Reference**:
 
@@ -2341,7 +2341,7 @@ Subscribes to the automatic synchronization progress of an RDB store. A callback
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. See [OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode). [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. |
+| int | Returns the status code of the execution. See OH_Rdb_ErrCode. <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. |
 
 **Reference**:
 
@@ -2376,7 +2376,7 @@ Unsubscribes from the automatic synchronization progress of an RDB store.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. See [OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode). [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. |
+| int | Returns the status code of the execution. See OH_Rdb_ErrCode. <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. |
 
 **Reference**:
 
@@ -2411,7 +2411,7 @@ Lock data from the database based on specified conditions.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. See [OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode). [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. |
+| int | Returns the status code of the execution. See OH_Rdb_ErrCode. <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. |
 
 **Reference**:
 
@@ -2445,7 +2445,7 @@ Unlock data from the database based on specified conditions.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. See [OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode). [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) - success. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. |
+| int | Returns the status code of the execution. See OH_Rdb_ErrCode. <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. |
 
 **Reference**:
 
@@ -2481,7 +2481,7 @@ Queries locked data in the database based on specified conditions.
 
 | Type | Description |
 | -- | -- |
-| [OH_Cursor \*](capi-rdb-oh-cursor.md) | If the query is successful, a pointer to the instance of the @link OH_Cursor} structure is returned. If Get store failed or resultSet is nullptr, nullptr is returned. |
+| [OH_Cursor \*](capi-rdb-oh-cursor.md) | If the query is successful, a pointer to the instance of the [OH_Cursor](capi-rdb-oh-cursor.md) structure is returned. <br>If Get store failed or resultSet is NULL, NULL is returned. |
 
 **Reference**:
 
@@ -2510,13 +2510,13 @@ Creates an OH_Rdb_Transaction instance object.
 | -- | -- |
 | [OH_Rdb_Store](capi-rdb-oh-rdb-store.md) \*store | Represents a pointer to an instance of OH_Rdb_Store. |
 | [const OH_RDB_TransOptions](capi-rdb-oh-rdb-transoptions.md) \*options | Represents a pointer to an instance of OH_RDB_TransOptions. |
-| [OH_Rdb_Transaction](capi-rdb-oh-rdb-transaction.md) \*\*trans | Represents a pointer to OH_Rdb_Transaction instance when the execution is successful. Otherwise, nullptr is returned. The memory must be released through the OH_RdbTrans_Destroy interface after the use is complete. |
+| [OH_Rdb_Transaction](capi-rdb-oh-rdb-transaction.md) \*\*trans | Represents a pointer to OH_Rdb_Transaction instance when the execution is successful. Otherwise, NULL is returned. The memory must be released through the OH_RdbTrans_Destroy interface after the use is complete. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| int | Returns the error code. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_ERROR](capi-relational-store-error-code-h.md#oh_rdb_errcode) database common error. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. Returns [RDB_E_ALREADY_CLOSED](capi-relational-store-error-code-h.md#oh_rdb_errcode) database already closed. Returns [RDB_E_DATABASE_BUSY](capi-relational-store-error-code-h.md#oh_rdb_errcode) database does not respond. Returns [RDB_E_SQLITE_FULL](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: The database is full. Returns [RDB_E_SQLITE_CORRUPT](capi-relational-store-error-code-h.md#oh_rdb_errcode) database corrupted. Returns [RDB_E_SQLITE_PERM](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Access permission denied. Returns [RDB_E_SQLITE_BUSY](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: The database file is locked. Returns [RDB_E_SQLITE_NOMEM](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: The database is out of memory. Returns [RDB_E_SQLITE_IOERR](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Some kind of disk I/O error occurred. Returns [RDB_E_SQLITE_CANT_OPEN](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Unable to open the database file. |
+| int | Returns the error code. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_ERROR database common error. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. <br>Returns RDB_E_ALREADY_CLOSED database already closed. <br>Returns RDB_E_DATABASE_BUSY database does not respond. <br>Returns RDB_E_SQLITE_FULL SQLite: The database is full. <br>Returns RDB_E_SQLITE_CORRUPT database corrupted. <br>Returns RDB_E_SQLITE_PERM SQLite: Access permission denied. <br>Returns RDB_E_SQLITE_BUSY SQLite: The database file is locked. <br>Returns RDB_E_SQLITE_NOMEM SQLite: The database is out of memory. <br>Returns RDB_E_SQLITE_IOERR SQLite: Some kind of disk I/O error occurred. <br>Returns RDB_E_SQLITE_CANT_OPEN SQLite: Unable to open the database file. |
 
 **Reference**:
 
@@ -2553,7 +2553,7 @@ Attaches a database file to the currently linked database.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_ERROR](capi-relational-store-error-code-h.md#oh_rdb_errcode) database common error. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. Returns [RDB_E_ALREADY_CLOSED](capi-relational-store-error-code-h.md#oh_rdb_errcode) database already closed. Returns [RDB_E_NOT_SUPPORTED](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for not support. Returns [RDB_E_DATABASE_BUSY](capi-relational-store-error-code-h.md#oh_rdb_errcode) database does not respond. Returns [RDB_E_SQLITE_FULL](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: The database is full. Returns [RDB_E_SQLITE_CORRUPT](capi-relational-store-error-code-h.md#oh_rdb_errcode) database corrupted. Returns [RDB_E_SQLITE_PERM](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Access permission denied. Returns [RDB_E_SQLITE_BUSY](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: The database file is locked. Returns [RDB_E_SQLITE_LOCKED](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: A table in the database is locked. Returns [RDB_E_SQLITE_NOMEM](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: The database is out of memory. Returns [RDB_E_SQLITE_READONLY](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Attempt to write a readonly database. Returns [RDB_E_SQLITE_IOERR](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Some kind of disk I/O error occurred. Returns [RDB_E_SQLITE_TOO_BIG](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: TEXT or BLOB exceeds size limit. Returns [RDB_E_SQLITE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Data type mismatch. Returns [RDB_E_SQLITE_CONSTRAINT](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Abort due to constraint violation. |
+| int | Returns the status code of the execution. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_ERROR database common error. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. <br>Returns RDB_E_ALREADY_CLOSED database already closed. <br>Returns RDB_E_NOT_SUPPORTED - The error code for not support. <br>Returns RDB_E_DATABASE_BUSY database does not respond. <br>Returns RDB_E_SQLITE_FULL SQLite: The database is full. <br>Returns RDB_E_SQLITE_CORRUPT database corrupted. <br>Returns RDB_E_SQLITE_PERM SQLite: Access permission denied. <br>Returns RDB_E_SQLITE_BUSY SQLite: The database file is locked. <br>Returns RDB_E_SQLITE_LOCKED SQLite: A table in the database is locked. <br>Returns RDB_E_SQLITE_NOMEM SQLite: The database is out of memory. <br>Returns RDB_E_SQLITE_READONLY SQLite: Attempt to write a readonly database. <br>Returns RDB_E_SQLITE_IOERR SQLite: Some kind of disk I/O error occurred. <br>Returns RDB_E_SQLITE_TOO_BIG SQLite: TEXT or BLOB exceeds size limit. <br>Returns RDB_E_SQLITE_MISMATCH SQLite: Data type mismatch. <br>Returns RDB_E_SQLITE_CONSTRAINT SQLite: Abort due to constraint violation. |
 
 ### OH_Rdb_Detach()
 
@@ -2584,7 +2584,7 @@ Detaches a database from this database.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_ERROR](capi-relational-store-error-code-h.md#oh_rdb_errcode) database common error. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. Returns [RDB_E_ALREADY_CLOSED](capi-relational-store-error-code-h.md#oh_rdb_errcode) database already closed. Returns [RDB_E_NOT_SUPPORTED](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for not support. Returns [RDB_E_DATABASE_BUSY](capi-relational-store-error-code-h.md#oh_rdb_errcode) database does not respond. Returns [RDB_E_SQLITE_FULL](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: The database is full. Returns [RDB_E_SQLITE_CORRUPT](capi-relational-store-error-code-h.md#oh_rdb_errcode) database corrupted. Returns [RDB_E_SQLITE_PERM](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Access permission denied. Returns [RDB_E_SQLITE_BUSY](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: The database file is locked. Returns [RDB_E_SQLITE_LOCKED](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: A table in the database is locked. Returns [RDB_E_SQLITE_NOMEM](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: The database is out of memory. Returns [RDB_E_SQLITE_READONLY](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Attempt to write a readonly database. Returns [RDB_E_SQLITE_IOERR](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Some kind of disk I/O error occurred. Returns [RDB_E_SQLITE_TOO_BIG](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: TEXT or BLOB exceeds size limit. Returns [RDB_E_SQLITE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Data type mismatch. Returns [RDB_E_SQLITE_CONSTRAINT](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Abort due to constraint violation. |
+| int | Returns the status code of the execution. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_ERROR database common error. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. <br>Returns RDB_E_ALREADY_CLOSED database already closed. <br>Returns RDB_E_NOT_SUPPORTED - The error code for not support. <br>Returns RDB_E_DATABASE_BUSY database does not respond. <br>Returns RDB_E_SQLITE_FULL SQLite: The database is full. <br>Returns RDB_E_SQLITE_CORRUPT database corrupted. <br>Returns RDB_E_SQLITE_PERM SQLite: Access permission denied. <br>Returns RDB_E_SQLITE_BUSY SQLite: The database file is locked. <br>Returns RDB_E_SQLITE_LOCKED SQLite: A table in the database is locked. <br>Returns RDB_E_SQLITE_NOMEM SQLite: The database is out of memory. <br>Returns RDB_E_SQLITE_READONLY SQLite: Attempt to write a readonly database. <br>Returns RDB_E_SQLITE_IOERR SQLite: Some kind of disk I/O error occurred. <br>Returns RDB_E_SQLITE_TOO_BIG SQLite: TEXT or BLOB exceeds size limit. <br>Returns RDB_E_SQLITE_MISMATCH SQLite: Data type mismatch. <br>Returns RDB_E_SQLITE_CONSTRAINT SQLite: Abort due to constraint violation. |
 
 **Reference**:
 
@@ -2618,7 +2618,7 @@ Support for collations in different languages.
 
 | Type | Description |
 | -- | -- |
-| int | Returns a specific error code. <br>[RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. <br>[RDB_ERR](capi-relational-store-error-code-h.md#oh_rdb_errcode) - Indicates that the function execution exception. <br>[RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. <br>[RDB_E_ALREADY_CLOSED](capi-relational-store-error-code-h.md#oh_rdb_errcode) database already closed. <br>[RDB_E_SQLITE_BUSY](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: The database file is locked. <br>[RDB_E_SQLITE_NOMEM](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: The database is out of memory. <br>Specific error codes can be referenced [OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode). |
+| int | Returns a specific error code. <br>RDB_OK if the execution is successful. <br>RDB_ERR - Indicates that the function execution exception. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. <br>RDB_E_ALREADY_CLOSED database already closed. <br>RDB_E_SQLITE_BUSY SQLite: The database file is locked. <br>RDB_E_SQLITE_NOMEM SQLite: The database is out of memory. <br>Specific error codes can be referenced OH_Rdb_ErrCode. |
 
 **Reference**:
 
@@ -2677,7 +2677,7 @@ Registers corrupted handler for the database.
 
 | Type | Description |
 | -- | -- |
-| int | Returns a specific error code. [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. [RDB_E_SUB_LIMIT_REACHED](capi-relational-store-error-code-h.md#oh_rdb_errcode) - Indicates the number of subscriptions exceeds the limit. Specific error codes can be referenced [OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode). |
+| int | Returns a specific error code. <br>RDB_OK if the execution is successful. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. <br>RDB_E_SUB_LIMIT_REACHED - Indicates the number of subscriptions exceeds the limit. <br>Specific error codes can be referenced OH_Rdb_ErrCode. |
 
 **Reference**:
 
@@ -2712,7 +2712,7 @@ Unregisters corrupted handler for the database.
 
 | Type | Description |
 | -- | -- |
-| int | Returns a specific error code. [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) - The error code for common invalid args. Specific error codes can be referenced [OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode). |
+| int | Returns a specific error code. <br>RDB_OK if the execution is successful. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. <br>Specific error codes can be referenced OH_Rdb_ErrCode. |
 
 **Reference**:
 
@@ -2746,7 +2746,7 @@ Change the encrypted database key.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_ERROR](capi-relational-store-error-code-h.md#oh_rdb_errcode) database common error. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. Returns [RDB_E_ALREADY_CLOSED](capi-relational-store-error-code-h.md#oh_rdb_errcode) database already closed. Returns [RDB_E_SQLITE_CORRUPT](capi-relational-store-error-code-h.md#oh_rdb_errcode) database corrupted. Returns [RDB_E_SQLITE_PERM](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Access permission denied. Returns [RDB_E_SQLITE_BUSY](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: The database file is locked. Returns [RDB_E_SQLITE_NOMEM](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: The database is out of memory. Returns [RDB_E_SQLITE_READONLY](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Attempt to write a readonly database. Returns [RDB_E_SQLITE_IOERR](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Some kind of disk I/O error occurred. Returns [RDB_E_SQLITE_FULL](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: The database is full. |
+| int | Returns the status code of the execution. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_ERROR database common error. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. <br>Returns RDB_E_ALREADY_CLOSED database already closed. <br>Returns RDB_E_SQLITE_CORRUPT database corrupted. <br>Returns RDB_E_SQLITE_PERM SQLite: Access permission denied. <br>Returns RDB_E_SQLITE_BUSY SQLite: The database file is locked. <br>Returns RDB_E_SQLITE_NOMEM SQLite: The database is out of memory. <br>Returns RDB_E_SQLITE_READONLY SQLite: Attempt to write a readonly database. <br>Returns RDB_E_SQLITE_IOERR SQLite: Some kind of disk I/O error occurred. <br>Returns RDB_E_SQLITE_FULL SQLite: The database is full. |
 
 ### OH_Rdb_BatchInsertWithReturning()
 
@@ -2778,7 +2778,7 @@ Inserts a batch of data into the target table and output change info to context.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. Returns [RDB_E_WAL_SIZE_OVER_LIMIT](capi-relational-store-error-code-h.md#oh_rdb_errcode) the WAL file size over default limit. Returns [RDB_E_NOT_SUPPORTED](capi-relational-store-error-code-h.md#oh_rdb_errcode) The error code for not support. Returns [RDB_E_DATABASE_BUSY](capi-relational-store-error-code-h.md#oh_rdb_errcode) The error code for database busy. Returns [RDB_E_SQLITE_FULL](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: The database is full. Returns [RDB_E_SQLITE_CORRUPT](capi-relational-store-error-code-h.md#oh_rdb_errcode) database corrupted. Returns [RDB_E_SQLITE_BUSY](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: The database file is locked. Returns [RDB_E_SQLITE_LOCKED](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: A table in the database is locked. Returns [RDB_E_SQLITE_READONLY](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Attempt to write a readonly database. Returns [RDB_E_SQLITE_IOERR](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Some kind of disk I/O error occurred. Returns [RDB_E_SQLITE_TOO_BIG](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: TEXT or BLOB exceeds size limit. Returns [RDB_E_SQLITE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Data type mismatch. Returns [RDB_E_SQLITE_CONSTRAINT](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Abort due to constraint violation. Returns [RDB_E_SQLITE_ERROR](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite error. Possible causes: syntax error, such as a table or column not existing. Specific error codes can be referenced [OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode). |
+| int | Returns the status code of the execution. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. <br>Returns RDB_E_WAL_SIZE_OVER_LIMIT the WAL file size over default limit. <br>Returns RDB_E_NOT_SUPPORTED The error code for not support. <br>Returns RDB_E_DATABASE_BUSY The error code for database busy. <br>Returns RDB_E_SQLITE_FULL SQLite: The database is full. <br>Returns RDB_E_SQLITE_CORRUPT database corrupted. <br>Returns RDB_E_SQLITE_BUSY SQLite: The database file is locked. <br>Returns RDB_E_SQLITE_LOCKED SQLite: A table in the database is locked. <br>Returns RDB_E_SQLITE_READONLY SQLite: Attempt to write a readonly database. <br>Returns RDB_E_SQLITE_IOERR SQLite: Some kind of disk I/O error occurred. <br>Returns RDB_E_SQLITE_TOO_BIG SQLite: TEXT or BLOB exceeds size limit. <br>Returns RDB_E_SQLITE_MISMATCH SQLite: Data type mismatch. <br>Returns RDB_E_SQLITE_CONSTRAINT SQLite: Abort due to constraint violation. <br>Returns RDB_E_SQLITE_ERROR SQLite error. <br>Possible causes: syntax error, such as a table or column not existing. <br>Specific error codes can be referenced OH_Rdb_ErrCode. |
 
 **Reference**:
 
@@ -2815,7 +2815,7 @@ Updates data in the database based on specified conditions and output change inf
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. Returns [RDB_E_WAL_SIZE_OVER_LIMIT](capi-relational-store-error-code-h.md#oh_rdb_errcode) the WAL file size over default limit. Returns [RDB_E_NOT_SUPPORTED](capi-relational-store-error-code-h.md#oh_rdb_errcode) The error code for not support. Returns [RDB_E_EMPTY_VALUES_BUCKET](capi-relational-store-error-code-h.md#oh_rdb_errcode) The error code for a values bucket is empty. Returns [RDB_E_DATABASE_BUSY](capi-relational-store-error-code-h.md#oh_rdb_errcode) The error code for database busy. Returns [RDB_E_SQLITE_FULL](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: The database is full. Returns [RDB_E_SQLITE_CORRUPT](capi-relational-store-error-code-h.md#oh_rdb_errcode) database corrupted. Returns [RDB_E_SQLITE_BUSY](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: The database file is locked. Returns [RDB_E_SQLITE_LOCKED](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: A table in the database is locked. Returns [RDB_E_SQLITE_READONLY](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Attempt to write a readonly database. Returns [RDB_E_SQLITE_IOERR](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Some kind of disk I/O error occurred. Returns [RDB_E_SQLITE_TOO_BIG](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: TEXT or BLOB exceeds size limit. Returns [RDB_E_SQLITE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Data type mismatch. Returns [RDB_E_SQLITE_CONSTRAINT](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Abort due to constraint violation. Returns [RDB_E_SQLITE_ERROR](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite error. Possible causes: syntax error, such as a table or column not existing. Specific error codes can be referenced [OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode). |
+| int | Returns the status code of the execution. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. <br>Returns RDB_E_WAL_SIZE_OVER_LIMIT the WAL file size over default limit. <br>Returns RDB_E_NOT_SUPPORTED The error code for not support. <br>Returns RDB_E_EMPTY_VALUES_BUCKET The error code for a values bucket is empty. <br>Returns RDB_E_DATABASE_BUSY The error code for database busy. <br>Returns RDB_E_SQLITE_FULL SQLite: The database is full. <br>Returns RDB_E_SQLITE_CORRUPT database corrupted. <br>Returns RDB_E_SQLITE_BUSY SQLite: The database file is locked. <br>Returns RDB_E_SQLITE_LOCKED SQLite: A table in the database is locked. <br>Returns RDB_E_SQLITE_READONLY SQLite: Attempt to write a readonly database. <br>Returns RDB_E_SQLITE_IOERR SQLite: Some kind of disk I/O error occurred. <br>Returns RDB_E_SQLITE_TOO_BIG SQLite: TEXT or BLOB exceeds size limit. <br>Returns RDB_E_SQLITE_MISMATCH SQLite: Data type mismatch. <br>Returns RDB_E_SQLITE_CONSTRAINT SQLite: Abort due to constraint violation. <br>Returns RDB_E_SQLITE_ERROR SQLite error. <br>Possible causes: syntax error, such as a table or column not existing. <br>Specific error codes can be referenced OH_Rdb_ErrCode. |
 
 **Reference**:
 
@@ -2850,7 +2850,7 @@ Deletes data from the database based on specified conditions and output change i
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. Returns [RDB_OK](capi-relational-store-error-code-h.md#oh_rdb_errcode) if the execution is successful. Returns [RDB_E_INVALID_ARGS](capi-relational-store-error-code-h.md#oh_rdb_errcode) if invalid input parameter. Returns [RDB_E_WAL_SIZE_OVER_LIMIT](capi-relational-store-error-code-h.md#oh_rdb_errcode) the WAL file size over default limit. Returns [RDB_E_NOT_SUPPORTED](capi-relational-store-error-code-h.md#oh_rdb_errcode) The error code for not support. Returns [RDB_E_DATABASE_BUSY](capi-relational-store-error-code-h.md#oh_rdb_errcode) The error code for database busy. Returns [RDB_E_SQLITE_FULL](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: The database is full. Returns [RDB_E_SQLITE_CORRUPT](capi-relational-store-error-code-h.md#oh_rdb_errcode) database corrupted. Returns [RDB_E_SQLITE_BUSY](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: The database file is locked. Returns [RDB_E_SQLITE_LOCKED](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: A table in the database is locked. Returns [RDB_E_SQLITE_READONLY](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Attempt to write a readonly database. Returns [RDB_E_SQLITE_IOERR](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Some kind of disk I/O error occurred. Returns [RDB_E_SQLITE_TOO_BIG](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: TEXT or BLOB exceeds size limit. Returns [RDB_E_SQLITE_MISMATCH](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite: Data type mismatch. Returns [RDB_E_SQLITE_ERROR](capi-relational-store-error-code-h.md#oh_rdb_errcode) SQLite error. Possible causes: syntax error, such as a table or column not existing. Specific error codes can be referenced [OH_Rdb_ErrCode](capi-relational-store-error-code-h.md#oh_rdb_errcode). |
+| int | Returns the status code of the execution. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. <br>Returns RDB_E_WAL_SIZE_OVER_LIMIT the WAL file size over default limit. <br>Returns RDB_E_NOT_SUPPORTED The error code for not support. <br>Returns RDB_E_DATABASE_BUSY The error code for database busy. <br>Returns RDB_E_SQLITE_FULL SQLite: The database is full. <br>Returns RDB_E_SQLITE_CORRUPT database corrupted. <br>Returns RDB_E_SQLITE_BUSY SQLite: The database file is locked. <br>Returns RDB_E_SQLITE_LOCKED SQLite: A table in the database is locked. <br>Returns RDB_E_SQLITE_READONLY SQLite: Attempt to write a readonly database. <br>Returns RDB_E_SQLITE_IOERR SQLite: Some kind of disk I/O error occurred. <br>Returns RDB_E_SQLITE_TOO_BIG SQLite: TEXT or BLOB exceeds size limit. <br>Returns RDB_E_SQLITE_MISMATCH SQLite: Data type mismatch. <br>Returns RDB_E_SQLITE_ERROR SQLite error. <br>Possible causes: syntax error, such as a table or column not existing. <br>Specific error codes can be referenced OH_Rdb_ErrCode. |
 
 **Reference**:
 

@@ -20,6 +20,46 @@ interface Window
 import { window } from '@kit.ArkUI';
 ```
 
+## bindWindowCrossProcess
+
+```TypeScript
+bindWindowCrossProcess(parentWindowId: number): Promise<void>
+```
+
+将当前子窗口绑定到同一应用不同进程的主窗口下。绑定后，子窗口跟随主窗口的生命周期(显示、隐藏和销毁)。
+
+UIExtension创建的子窗口、独立子窗口不支持此API。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-Window-bindWindowCrossProcess(parentWindowId: int): Promise<void>--><!--Device-Window-bindWindowCrossProcess(parentWindowId: int): Promise<void>-End-->
+
+**系统能力：** SystemCapability.Window.SessionManager
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| parentWindowId | number | 是 | 父窗口ID，必须为同应用其他进程创建的主窗。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
+
+**错误码：**
+
+| 错误码ID | 错误信息 |
+| --- | --- |
+| [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: <br>1. The hardware does not support the capability. <br>2. The chip does not support the capability. <br>3. A dependent service feature is not supported. |
+| [1300002](../errorcode-window.md#1300002-窗口状态异常) | This window state is abnormal. Possible cause: <br>1. The window is not created or destroyed; <br>2. Internal task error. |
+| [1300003](../errorcode-window.md#1300003-系统服务工作异常) | This window manager service works abnormally. |
+| [1300004](../errorcode-window.md#1300004-无权限操作) | Unauthorized operation. Possible cause: The caller is not a subwindow, or the subwindow is an independent subwindow or a UIExtension subwindow. |
+| [1300009](../errorcode-window.md#1300009-父窗口无效) | The parent window is invalid. Possible cause: <br>1. The parent window does not exist or has been destroyed; <br>2. The parent window is in the same process as the subwindow; <br>3. The parent window is not a main window, or does not belong to the same application as the subwindow application with the subwindow; <br>4. The previous parent window of the subwindow has been destroyed. |
+
 ## clearWindowMask
 
 ```TypeScript

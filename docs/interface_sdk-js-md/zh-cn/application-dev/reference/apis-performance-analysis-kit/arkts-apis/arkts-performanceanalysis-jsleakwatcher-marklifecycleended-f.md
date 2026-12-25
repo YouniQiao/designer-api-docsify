@@ -35,4 +35,4 @@ function markLifecycleEnded(obj: object): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 10801004 | Parameter invalid. The input parameter cannot be extended to add a marker. |
+| [10801004](../errorcode-jsleakwatcher.md#10801004-参数obj无效) | Parameter invalid. The input parameter cannot be extended to add a marker. |
