@@ -806,7 +806,7 @@ COMMON_EVENT_SMS_WAPPUSH_RECEIVE_COMPLETED = 'usual.event.SMS_WAPPUSH_RECEIVE_CO
 
 When the device receives a WAP push message, the common event service is triggered to publish this event.
 
-To subscribe to this common event, your application must have the ohos.permission.RECEIVE_SMS permission.(This permission is available only for system applications.)
+To subscribe to this common event, your application must have the ohos.permission.RECEIVE_MMS permission.(This permission is available only for system applications.)
 
 **Since:** 10
 

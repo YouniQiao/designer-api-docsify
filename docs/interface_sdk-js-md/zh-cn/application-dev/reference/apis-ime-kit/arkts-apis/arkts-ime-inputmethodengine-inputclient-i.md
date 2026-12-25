@@ -859,6 +859,7 @@ getLeftRichText(length: number): Promise<InputMethodRichText>
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [12800003](../errorcode-inputmethod-framework.md#12800003-客户端应用异常) | 输入法客户端错误。可能原因：1.编辑框没有焦点。2.当前输入法应用没有绑定编辑框。3.ipc由于传输数据量过大或其他原因导致失败。 |
+| [12800016](../errorcode-inputmethod-framework.md#12800016-输入法客户端未处于编辑状态) | 输入法客户端不可编辑。 |
 
 ## getLeftRichTextSync
 
@@ -894,6 +895,7 @@ getLeftRichTextSync(length: number): InputMethodRichText
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [12800003](../errorcode-inputmethod-framework.md#12800003-客户端应用异常) | 输入法客户端错误。可能原因：1.编辑框没有焦点。2.当前输入法应用没有绑定编辑框。3.ipc由于传输数据量过大或其他原因导致失败。 |
+| [12800016](../errorcode-inputmethod-framework.md#12800016-输入法客户端未处于编辑状态) | 输入法客户端不可编辑。 |
 
 ## getRightRichText
 
@@ -929,6 +931,7 @@ getRightRichText(length: number): Promise<InputMethodRichText>
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [12800003](../errorcode-inputmethod-framework.md#12800003-客户端应用异常) | 输入法客户端错误。可能原因：1.编辑框没有焦点。2.当前输入法应用没有绑定编辑框。3.ipc由于传输数据量过大或其他原因导致失败。 |
+| [12800016](../errorcode-inputmethod-framework.md#12800016-输入法客户端未处于编辑状态) | 输入法客户端不可编辑。 |
 
 ## getRightRichTextSync
 
@@ -964,6 +967,7 @@ getRightRichTextSync(length: number): InputMethodRichText
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [12800003](../errorcode-inputmethod-framework.md#12800003-客户端应用异常) | 输入法客户端错误。可能原因：1.编辑框没有焦点。2.当前输入法应用没有绑定编辑框。3.ipc由于传输数据量过大或其他原因导致失败。 |
+| [12800016](../errorcode-inputmethod-framework.md#12800016-输入法客户端未处于编辑状态) | 输入法客户端不可编辑。 |
 
 ## getTextIndexAtCursor
 
@@ -2191,6 +2195,7 @@ setPreviewTextWithStyle(text: string, range: Range, style: PreviewTextStyle): Pr
 | --- | --- |
 | [12800003](../errorcode-inputmethod-framework.md#12800003-客户端应用异常) | input method client error. Possible causes: 1.the edit box is not focused. 2.no edit box is bound to current input method application. 3.ipc failed due to the large amount of data transferred or other reasons. |
 | [12800011](../errorcode-inputmethod-framework.md#12800011-当前输入框不支持预上屏) | text preview not supported. |
+| [12800016](../errorcode-inputmethod-framework.md#12800016-输入法客户端未处于编辑状态) | 输入法客户端不可编辑。 |
 
 ## setPreviewTextWithStyleSync
 
@@ -2222,3 +2227,4 @@ setPreviewTextWithStyleSync(text: string, range: Range, style: PreviewTextStyle)
 | --- | --- |
 | [12800003](../errorcode-inputmethod-framework.md#12800003-客户端应用异常) | input method client error. Possible causes: 1.the edit box is not focused. 2.no edit box is bound to current input method application. 3.ipc failed due to the large amount of data transferred or other reasons. |
 | [12800011](../errorcode-inputmethod-framework.md#12800011-当前输入框不支持预上屏) | text preview not supported. |
+| [12800016](../errorcode-inputmethod-framework.md#12800016-输入法客户端未处于编辑状态) | 输入法客户端不可编辑。 |

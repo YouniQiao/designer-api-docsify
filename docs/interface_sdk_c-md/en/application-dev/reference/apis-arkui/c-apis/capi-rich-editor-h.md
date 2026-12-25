@@ -4,6 +4,8 @@
 
 Defines structs, enumerations, and APIs related to <b>RichEditor</b>. <b>RichEditor</b> provides rich text editing capabilities, supporting custom text selection menus, styled string controllers, paragraph and text style settings, and haptic feedback control. It is suitable for scenarios where rich text editing and custom interaction menus need to be implemented in applications.
 
+**File to Include**: <arkui/node_attributes/rich_editor.h>
+
 **Library**: libace_ndk.z.so
 
 **System capability**: SystemCapability.ArkUI.ArkUI.Full

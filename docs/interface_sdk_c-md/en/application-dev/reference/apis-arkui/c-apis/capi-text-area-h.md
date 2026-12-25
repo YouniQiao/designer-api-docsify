@@ -4,7 +4,7 @@
 
 Defines enumerations related to **TextArea**. The **TextArea** component is used for receiving multi-line text input. The enumerated values specify different input types, which affect the validation rules for input content, such as basic input, pure numbers, phone numbers, email addresses, and verification codes. You can select the appropriate enumerated value based on the form type, and the system will automatically provide corresponding content validation, thereby optimizing the user input experience and ensuring the correctness of the data format.
 
-**File to Include**: <arkui/text_area.h>
+**File to Include**: <arkui/node_attributes/text_area.h>
 
 **Library**: libace_ndk.z.so
 

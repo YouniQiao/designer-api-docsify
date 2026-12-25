@@ -4,7 +4,7 @@
 
 Defines enumerations and APIs related to **CustomSpan**, which is used to implement precise size measurement, layout typesetting, and drawing effects for custom spans. It supports you in implementing text and image layout, emoji embedding, custom markers, and other features in scenarios such as rich text editors, chat applications, and document applications, providing flexible custom span capabilities to help improve development efficiency and achieve richer text layout effects.
 
-**File to Include**: <arkui/custom_span.h>
+**File to Include**: <arkui/node_attributes/custom_span.h>
 
 **Library**: libace_ndk.z.so
 

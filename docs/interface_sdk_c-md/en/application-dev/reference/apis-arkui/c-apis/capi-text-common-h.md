@@ -4,7 +4,7 @@
 
 Defines common text enumerations and APIs, covering text alignment, decoration line styles, copy and paste, overflow handling, line break policies, and menu customization. It is applicable to scenarios such as text boxes and text display, helping you flexibly control text styles and interaction behavior while reducing development complexity.
 
-**File to Include**: <arkui/text_common.h>
+**File to Include**: <arkui/node_attributes/text_common.h>
 
 **Library**: libace_ndk.z.so
 

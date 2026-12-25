@@ -4,7 +4,7 @@
 
 Defines enumerations and APIs related to **Text** for configuring text styles, controlling marquee effects, implementing text entity recognition, and managing text controllers. It is applicable to scenarios such as customizing text display effects, implementing dynamic text interaction, recognizing special entities in text (such as addresses and phone numbers), and precisely controlling text font weight. With these configuration APIs, you can flexibly control the display effects and interaction behaviors of text components to improve user experience.
 
-**File to Include**: <arkui/text.h>
+**File to Include**: <arkui/node_attributes/text.h>
 
 **Library**: libace_ndk.z.so
 

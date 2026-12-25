@@ -38,5 +38,6 @@ function registerInAppProxyIme(options?: RegisterOptions): Promise<void>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
+| [12800008](../errorcode-inputmethod-framework.md#12800008-输入法管理服务异常) | input method manager service error. Possible cause: a system error, such as null pointer, IPC exception. |
 | [12800027](../errorcode-inputmethod-framework.md#12800027-调用者不是获焦应用) | The caller is not a focused application. |
 | [12800028](../errorcode-inputmethod-framework.md#12800028-输入法extension不允许调用) | The input method extension is not allowed. |

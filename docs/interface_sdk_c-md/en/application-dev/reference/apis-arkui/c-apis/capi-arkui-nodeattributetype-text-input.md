@@ -900,7 +900,7 @@ NODE_TEXT_AREA_BLUR_ON_SUBMIT
 
 **Description**
 
-Sets whether the multi-line text box loses focus after the **Enter** key is pressed to submit information. **Format of the [ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md) parameter for setting the attribute:** <ul> <li>.value[0].i32: Whether the multi-line text box loses focus after the **Enter** key is pressed to submit information. **0**: The multi-line text box does not lose focus. **1**: The multi-line text box loses focus. When [NODE_TEXT_AREA_ENTER_KEY_TYPE](capi-arkui-nodeattributetype.md#arkui_nodeattributetype) is **ARKUI_ENTER_KEY_TYPE_NEW_LINE**, the default value is **0**; for other Enter key types, the default value is **1**.</li> </ul> **Format of the return value [ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md):** <ul> <li>.value[0].i32: Whether the multi-line text box loses focus after the **Enter** key is pressed to submit information. The value **0** indicates the multi-line text box does not lose focus, and **1** indicates the multi-line text box loses focus.</li> </ul>
+Whether the multi-line text box loses focus after the **Enter** key is pressed to submit information.<br> **Format of the [ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md) parameter for setting the attribute:** <ul> <li>.value[0].i32: Whether the text box loses focus after the **Enter** key is pressed to submit information. **1**: The text box loses focus. **0**: The text box does not lose focus. When [NODE_TEXT_AREA_ENTER_KEY_TYPE](capi-arkui-nodeattributetype.md#arkui_nodeattributetype) is set to **ARKUI_ENTER_KEY_TYPE_NEW_LINE**, the default value is **0**. For other **Enter** key types, the default value is **1**.</li> </ul> **Format of the return value [ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md):** <ul> <li>.value[0].i32: Whether the text box loses focus after the **Enter** key is pressed to submit information. **1**: The text box loses focus. **0**: The text box does not lose focus.</li> </ul>
 
 <!--Device-NODE_TEXT_AREA_BLUR_ON_SUBMIT--><!--Device-NODE_TEXT_AREA_BLUR_ON_SUBMIT-End-->
 
@@ -942,7 +942,7 @@ NODE_TEXT_AREA_ENTER_KEY_TYPE
 
 **Description**
 
-Defines the type of the Enter key. This attribute can be set, reset, and obtained as required through APIs.<br> **Format of the [ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md) parameter for setting the attribute:** <ul> <li>.value[0].i32: type of the Enter key[ArkUI_EnterKeyType](capi-text-common-h.md#arkui_enterkeytype). The default value is <b>ARKUI_ENTER_KEY_TYPE_NEW_LINE</b>.</li> </ul> **Format of the return value [ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md):** <ul> <li>.value[0].i32: type of the Enter key[ArkUI_EnterKeyType](capi-text-common-h.md#arkui_enterkeytype).</li> </ul>
+Type of the **Enter** key.<br> This attribute can be set, reset, and obtained as required through APIs.<br> **Format of the [ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md) parameter for setting the attribute:** <ul> <li>.value[0].i32: Type of the **Enter** key. The value is an enumerated value of [ArkUI_EnterKeyType](capi-text-common-h.md#arkui_enterkeytype). The default value is **ARKUI_ENTER_KEY_TYPE_NEW_LINE**, indicating the **Enter** key is labeled "New line".</li> </ul> **Format of the return value [ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md):** <ul> <li>.value[0].i32: Type of the **Enter** key. The value is an enumerated value of [ArkUI_EnterKeyType](capi-text-common-h.md#arkui_enterkeytype).</li> </ul>
 
 <!--Device-NODE_TEXT_AREA_ENTER_KEY_TYPE--><!--Device-NODE_TEXT_AREA_ENTER_KEY_TYPE-End-->
 
@@ -1124,7 +1124,7 @@ NODE_TEXT_AREA_KEYBOARD_APPEARANCE = 8026
 
 **Description**
 
-Set the keyboard style of textArea<br> **Format of the [ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md) parameter for setting the attribute:** <ul> <li>.value[0].i32: keyboard style, the parameter type is ArkUI_KeyboardAppearanceType.</li> </ul> **Format of the return value [ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md):** <ul> <li>.value[0].i32: keyboard style, the parameter type is ArkUI_KeyboardAppearanceType.</li> </ul>
+Appearance of the keyboard when the text box is started.<br> **Format of the [ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md) parameter for setting the attribute:** <ul> <li>.value[0].i32: keyboard appearance. The parameter type is ArkUI_KeyboardAppearanceType. For specific enumerated values, see **ArkUI_KeyboardAppearance**. The default value is **ARKUI_KEYBOARD_APPEARANCE_NONE_IMMERSIVE**, which indicates no immersive style is used.</li> </ul> <ul> <li>.value[0].i32: keyboard appearance. The parameter type is ArkUI_KeyboardAppearanceType. For specific </ul>
 
 <!--Device-NODE_TEXT_AREA_KEYBOARD_APPEARANCE = 8026--><!--Device-NODE_TEXT_AREA_KEYBOARD_APPEARANCE = 8026-End-->
 

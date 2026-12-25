@@ -37,6 +37,7 @@
 - [滑动选择文本选择器](capi-arkui-nodeattributetype-textpicker.md)
 - [滑动条](capi-arkui-nodeattributetype-slider.md)
 - [单选框](capi-arkui-nodeattributetype-radio.md)
+- [单选框](capi-arkui-nodeattributetype-radio.md)
 - [图片帧动画](capi-arkui-nodeattributetype-imageanimator.md)
 - [复选框群组](capi-arkui-nodeattributetype-checkboxgroup.md)
 - [富文本](capi-arkui-nodeattributetype-text-editor.md)

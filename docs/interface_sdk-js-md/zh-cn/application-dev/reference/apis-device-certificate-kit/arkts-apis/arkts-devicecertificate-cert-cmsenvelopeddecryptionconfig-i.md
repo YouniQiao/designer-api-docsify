@@ -62,7 +62,7 @@ contentDataFormat?: CmsContentDataFormat
 encryptedContentData?: Uint8Array
 ```
 
-加密的内容数据，如果CMS不包含指定数据。
+加密的内容数据。如果CMS中不包含内容数据，可以指定该数据。默认为空。
 
 **类型：** Uint8Array
 
