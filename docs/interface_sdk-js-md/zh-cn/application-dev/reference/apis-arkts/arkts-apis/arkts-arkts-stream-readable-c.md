@@ -571,7 +571,7 @@ console.info("Readable result", result); // Readable result true
 unpipe(destination?: Writable): Readable
 ```
 
-从可写流中移除所有或指定的已连接的可读流。
+从当前可读流中移除指定的已连接的可写流。
 
 **起始版本：** 12
 
@@ -585,7 +585,7 @@ unpipe(destination?: Writable): Readable
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| destination | [Writable](arkts-arkts-stream-writable-c.md) | 否 | 从当前可写流中移除指定的这个可读流。默认为undefined。 |
+| destination | [Writable](arkts-arkts-stream-writable-c.md) | 否 | 从当前可读流中移除指定的这个可写流。默认为undefined。 |
 
 **返回值：**
 

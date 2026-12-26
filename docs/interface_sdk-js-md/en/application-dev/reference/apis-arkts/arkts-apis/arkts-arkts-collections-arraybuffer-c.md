@@ -45,7 +45,7 @@ A constructor used to create an ArkTS ArrayBuffer of a given length.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| byteLength | number | Yes | Number of bytes occupied by the buffer. The maximum value is **2147483647**. |
+| byteLength | number | Yes | Number of bytes occupied by the buffer. The value range is [0, 2147483647]; otherwise, an exception is thrown. 0 indicates that the constructed ArkTS ArrayBuffer has a length of 0, and 2147483647 indicates that the constructed ArkTS ArrayBuffer has a length of 2147483647. |
 
 **Error codes:**
 
@@ -73,8 +73,8 @@ Selects a range of elements in this ArkTS ArrayBuffer to create an ArkTS ArrayBu
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| begin | number | Yes | Start index of the range. If a negative number is passed in, it refers to the index of `begin + arrayBuffer.byteLength`. |
-| end | number | No | End index of the range (exclusive). If a negative number is passed in, it refers to the index of `end + arrayBuffer.byteLength`. The default value is the length of the original ArkTS ArrayBuffer. |
+| begin | number | Yes | Start index of the range. If a negative number is passed in, it refers to the index of `begin + arrayBuffer.byteLength`. If `begin &lt; -arrayBuffer.byteLength`, the range starts from 0. |
+| end | number | No | End index of the range (exclusive). If a negative number is passed in, it refers to the index of `end + arrayBuffer.byteLength`. If `end &gt; arrayBuffer.byteLength`, the range ends at the position of `arrayBuffer.byteLength`. The default value is the length of the original ArkTS ArrayBuffer. |
 
 **Return value:**
 

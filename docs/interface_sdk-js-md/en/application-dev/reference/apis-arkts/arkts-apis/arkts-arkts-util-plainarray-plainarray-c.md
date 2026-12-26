@@ -92,7 +92,7 @@ Adds an element to this PlainArray.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| key | number | Yes | Key of the target element. The value must be less than or equal to int32_max, that is, 2147483647. |
+| key | number | Yes | Key of the target element. Value range: [-2147483648, 2147483647], that is, the int32 range. |
 | value | T | Yes | Value of the target element. |
 
 **Error codes:**
@@ -282,7 +282,7 @@ Obtains the value of the specified key in this PlainArray.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| key | number | Yes | Target key. The value must be less than or equal to int32_max, that is, 2147483647. |
+| key | number | Yes | Target key. Value range: [-2147483648, 2147483647], that is, the int32 range. |
 
 **Return value:**
 
@@ -503,7 +503,7 @@ Checks whether PlainArray has the specified key.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| key | number | Yes | Target key. The value must be less than or equal to int32_max, that is, 2147483647. |
+| key | number | Yes | Target key. Value range: [-2147483648, 2147483647], that is, the int32 range. |
 
 **Return value:**
 
@@ -670,8 +670,8 @@ Removes elements within the specified range.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| index | number | Yes | Start position of the elements to remove. The value must be less than or equal to int32_max, that is, 2147483647. |
-| size | number | Yes | Number of elements to remove. The value must be less than or equal to int32_max, that is, 2147483647. |
+| index | number | Yes | Start position of the elements to remove. Value range: [0, PlainArray.length-1]. The value must be less than or equal to int32_max, that is, 2147483647. |
+| size | number | Yes | Number of elements to remove. The value must be greater than 0 and less than or equal to int32_max, that is, 2147483647. |
 
 **Return value:**
 
@@ -716,7 +716,7 @@ Sets a value for an element at the specified position in this PlainArray.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| index | number | Yes | Position index of the target element. The value must be less than or equal to int32_max, that is, 2147483647. |
+| index | number | Yes | Position index of the target element. Value range: [0, PlainArray.length-1]. The value must be less than or equal to int32_max, that is, 2147483647. |
 | value | T | Yes | Value of the target element. |
 
 **Error codes:**

@@ -316,6 +316,8 @@ enableHapticFeedback(enable: Optional<boolean>)
 
 Sets whether to enable haptic feedback.
 
+To enable haptic feedback, you must declare the following permission under **requestPermissions** in **module** in **src/main/module.json5** of the project."requestPermissions": [{"name": "ohos.permission.VIBRATE"}]
+
 **Since:** 18
 
 **Model restriction:** This API can be used only in the stage model.
@@ -330,7 +332,7 @@ Sets whether to enable haptic feedback.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| enable | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;boolean&gt; | Yes | Whether to enable haptic feedback. <br>- true: Enables haptic feedback. <br>- false: Disables haptic feedback. <br>Default value: true <br>After it is set to true, whether it takes effect depends on whether the system hardware supports it. If the hardware does not support haptic feedback, enabling this feature does not produce a haptic feedback effect, nor does it throw an exception. |
+| enable | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;boolean&gt; | Yes | Whether to enable haptic feedback. <br>- **true**: Enable haptic feedback. <br>- **false**: Disable haptic feedback. <br>Default value: **true** <br>Whether this parameter takes effect after being set to **true** depends on hardware support. If the hardware does not support haptic feedback, enabling this feature will not produce any haptic feedback effect or throw an exception. |
 
 ## gradientHeight
 

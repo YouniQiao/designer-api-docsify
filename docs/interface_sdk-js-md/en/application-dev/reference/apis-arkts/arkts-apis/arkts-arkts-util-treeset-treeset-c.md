@@ -379,7 +379,7 @@ console.info("result:", result); // result: sparrow
 getHigherValue(key: T): T
 ```
 
-Returns the least element greater than or equal to the specified key if the key does not exist, undefined is returned
+Returns the least element greater than the specified key if no such element exists, undefined is returned
 
 **Since:** 8
 
@@ -463,7 +463,7 @@ console.info("result:", result); // result: squirrel
 getLowerValue(key: T): T
 ```
 
-Returns the greatest element smaller than or equal to the specified key if the key does not exist, undefined is returned
+Returns the greatest element smaller than the specified key if no such element exists, undefined is returned
 
 **Since:** 8
 

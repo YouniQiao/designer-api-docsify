@@ -494,7 +494,7 @@ clone assets to Album.
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
-| [23800151](../errorcode-medialibrary.md#23800151-failed-to-verify-scene-parameters) | The scenario parameter verification fails. Possible causes: <br>1. Asset to be cloned has been deleted or hidden. <br>2. The Target Album does not exist. <br>3. Insufficient system space. <br>4. Automatic renaming is not supported. <br>5. The clone task is interrupted. <br>6. This operation is not supported for assets in shared albums. |
+| [23800151](../errorcode-medialibrary.md#23800151-failed-to-verify-scene-parameters) | The scenario parameter verification fails. Possible causes: <br>1. Asset to be cloned has been deleted or hidden. <br>2. The Target Album does not exist. <br>3. Automatic renaming is not supported. <br>4. The clone task is interrupted. <br>5. This operation is not supported for assets in shared albums. |
 | [23800205](../errorcode-medialibrary.md#23800205-insufficient-storage) | Insufficient system space.<br>**Applicable version:** 26.1.0 and later |
 | [23800301](../errorcode-medialibrary.md#23800301-system-internal-error) | Internal system error. It is recommended to retry and check the logs. <br>Possible causes: <br>1. Database corrupted. <br>2. The file system is abnormal. <br>3. The IPC request timed out. |
 

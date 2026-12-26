@@ -31,7 +31,7 @@ typedef struct ArkUI_NativeGestureAPI_3 {...} ArkUI_NativeGestureAPI_3
 
 | 名称 | 描述 |
 | -- | -- |
-| [ArkUI_ErrorCode (\*setGestureParallelTo)(ArkUI_NodeHandle node, void\* userData, ArkUI_GestureRecognizer\* (\*parallelGesture)(ArkUI_ParallelGestureEvent\* event))](#setgestureparallelto) | Sets the callback function for a parallel gesture event. |
+| [ArkUI_ErrorCode (\*setGestureParallelTo)(ArkUI_NodeHandle node, void\* userData, ArkUI_GestureRecognizer\* (\*parallelGesture)(ArkUI_ParallelGestureEvent\* event))](#setgestureparallelto) | 设置并行手势事件的回调函数。触发回调时，开发者可从事件提供的冲突手势识别器中返回一个需要与当前手势并行识别的对象。 此接口适用于开发者自定义手势与响应链上其他组件手势需要并行处理的场景。 |
 
 ## 成员函数说明
 
@@ -43,7 +43,7 @@ ArkUI_ErrorCode (*setGestureParallelTo)(ArkUI_NodeHandle node, void* userData, A
 
 **描述：**
 
-Sets the callback function for a parallel gesture event.
+设置并行手势事件的回调函数。触发回调时，开发者可从事件提供的冲突手势识别器中返回一个需要与当前手势并行识别的对象。 此接口适用于开发者自定义手势与响应链上其他组件手势需要并行处理的场景。
 
 <!--Device-ArkUI_ErrorCode (*setGestureParallelTo)(ArkUI_NodeHandle node, void* userData, ArkUI_GestureRecognizer* (*parallelGesture)(ArkUI_ParallelGestureEvent* event))--><!--Device-ArkUI_ErrorCode (*setGestureParallelTo)(ArkUI_NodeHandle node, void* userData, ArkUI_GestureRecognizer* (*parallelGesture)(ArkUI_ParallelGestureEvent* event))-End-->
 
@@ -53,14 +53,14 @@ Sets the callback function for a parallel gesture event.
 
 | 参数项 | 描述 |
 | -- | -- |
-| ArkUI_NodeHandle node | Pointer to the ArkUI node for which you want to set a parallel gesture event callback. |
-| void\* userData | Pointer to the user-defined data. The caller must ensure the security of the data lifecycle. |
-| ArkUI_GestureRecognizer\* (\*parallelGesture)(ArkUI_ParallelGestureEvent\* event) | Parallel gesture event. event returns the data of the parallel gesture event.  ParallelGesture returns the pointer to the gesture recognizer that needs parallel recognition. |
+| ArkUI_NodeHandle node | 待设置并行手势事件回调函数的ArkUI节点句柄。 |
+| void\* userData | 自定义数据，在并行手势事件回调函数中传递开发者自定义上下文信息。不需要关联上下文时可传入nullptr； 传入非空指针时，开发者需要确保数据的生命周期安全，若数据在回调过程中被释放可能导致回调执行异常。 |
+| ArkUI_GestureRecognizer\* (\*parallelGesture)(ArkUI_ParallelGestureEvent\* event) | 并行手势事件的回调函数。event为并行手势事件对象，包含触发该回调时的手势事件信息； parallelGesture返回需要并行识别的手势识别器指针。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| ArkUI_ErrorCode | [ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode) if the operation is successful. <br>[ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode) if a parameter error occurs. |
+| ArkUI_ErrorCode | 返回[ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode)表示成功。<br>返回[ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode)表示参数错误。 |
 
 

@@ -2,7 +2,7 @@
 
 ## 概述
 
-Provides UI capabilities of ArkUI on the native side, such as UI component creation and destruction, tree node operations, attribute setting, and event listening.
+提供ArkUI在Native侧的UI能力，如UI组件创建、销毁、树节点操作、属性设置、事件监听等。
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -35,7 +35,7 @@ Provides UI capabilities of ArkUI on the native side, such as UI component creat
 | [custom_span.h](capi-custom-span-h.md) | 定义CustomSpan相关的结构体和接口，用于实现自定义绘制Span的精确尺寸测量、布局排版和绘制效果。支持开发者在富文本编辑器、聊天应用、文档应用等场景中实现图文混排、表情内嵌、自定义标记等功能， 提供灵活的自定义绘制Span能力，帮助开发者提升开发效率，实现更丰富的文本排版效果。 |
 | [water_flow.h](capi-water-flow-h.md) | 定义WaterFlow组件相关的枚举和接口。 |
 | [swiper.h](capi-swiper-h.md) | 定义Swiper组件的枚举和接口。 |
-| [common_attributes.h](capi-common-attributes-h.md) | Defines the common property and method types for the native module. |
+| [common_attributes.h](capi-common-attributes-h.md) | 提供NativeModule通用属性和事件的类型定义，用于支持组件通用属性配置和事件处理，便于Native开发者统一管理组件行为。 |
 | [navigation_router.h](capi-navigation-router-h.md) | 定义Navigation或Router组件的枚举和接口。 |
 | [scroll.h](capi-scroll-h.md) | 提供滚动方向、边缘效果、滚动条状态、内容裁剪、嵌套滚动、滚动状态和滚动来源等枚举，用于配置和监听Scroll组件及相关可滚动组件的行为。 |
 | [list_item.h](capi-list-item-h.md) | 为<b>NativeNode</b>API提供共享的列表项相关类型和函数定义。 |

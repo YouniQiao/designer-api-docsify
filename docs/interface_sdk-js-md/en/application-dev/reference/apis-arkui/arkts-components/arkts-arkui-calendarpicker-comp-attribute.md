@@ -88,7 +88,7 @@ Sets the first day of the week for the CalendarPicker.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | [CalendarFirstDayOfWeek](arkts-arkui-calendarpicker-comp-calendarfirstdayofweek-e.md) | Yes | First day of the week.<br> Default value: **CalendarFirstDayOfWeek.LOCAL** (follows the system region). |
+| value | [CalendarFirstDayOfWeek](arkts-arkui-calendarpicker-comp-calendarfirstdayofweek-e.md) | Yes | First day of the week. <br>Default value: **CalendarFirstDayOfWeek.LOCAL** (follows the system region). |
 
 ## markToday
 

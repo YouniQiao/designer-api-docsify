@@ -658,7 +658,7 @@ Inserts an element at the specified position in this LinkedList.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| index | number | Yes | Index of the position where the element is to be inserted. The value must be less than or equal to int32_max, that is, 2147483647. |
+| index | number | Yes | Index of the position where the element is to be inserted. The value can range from 0 to LinkedList.length, and must be less than or equal to int32_max, that is, 2147483647. |
 | element | T | Yes | Target element. |
 
 **Error codes:**
@@ -745,13 +745,13 @@ Searches for an element based on its index and then removes it.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| index | number | Yes | Position index of the target element. The value must be less than or equal to int32_max, that is, 2147483647. |
+| index | number | Yes | Position index of the target element. The value range is [0, LinkedList.length-1], and must be less than or equal to int32_max, that is, 2147483647. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| T | Element removed. If the element does not exist, **undefined** is returned. |
+| T | Returns the removed element. If the element is **undefined**, **undefined** is returned; if the element is **null**, **null** is returned. |
 
 **Error codes:**
 
@@ -973,14 +973,14 @@ Replaces an element at the specified position in this LinkedList with a given el
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| index | number | Yes | Position index of the target element. The value must be less than or equal to int32_max, that is, 2147483647. |
+| index | number | Yes | Position index of the target element. The value range is [0, LinkedList.length-1], and must be less than or equal to int32_max, that is, 2147483647. |
 | element | T | Yes | Element to be used for replacement. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| T | New element. If the element is empty, **undefined** is returned. |
+| T | Returns the replaced element. If the element is **undefined**, **undefined** is returned; if the element is **null**, **null** is returned. |
 
 **Error codes:**
 

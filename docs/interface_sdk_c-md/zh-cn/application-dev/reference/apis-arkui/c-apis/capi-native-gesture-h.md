@@ -1733,7 +1733,7 @@ int32_t OH_ArkUI_GetGestureParam_distanceThreshold(ArkUI_GestureRecognizer* reco
 | 参数项 | 描述 |
 | -- | -- |
 | [ArkUI_GestureRecognizer](capi-arkui-nativemodule-arkui-gesturerecognizer.md)\* recognizer | 手势识别器指针。 |
-| double\* distanceThreshold | Movement threshold. |
+| double\* distanceThreshold | 手势识别器的手势移动阈值。单位：px。 |
 
 **返回值：**
 

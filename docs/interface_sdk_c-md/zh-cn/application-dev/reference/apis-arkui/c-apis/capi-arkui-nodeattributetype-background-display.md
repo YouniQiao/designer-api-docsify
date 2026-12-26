@@ -18,7 +18,7 @@ NODE_BACKGROUND_COLOR
 
 **描述：**
 
-背景色属性，支持属性设置，属性重置和属性获取接口。 <br>作为属性设置方法参数、属性获取方法返回值[ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md)格式如下。 **参数：** <ul> <li><b>.value[0].u32</b>：背景色数值，0xargb格式，形如 `0xFFFF0000` 表示红色。</li> </ul> **返回：** <ul> <li><b>.value[0].u32</b>：背景色数值，0xargb格式，形如 `0xFFFF0000` 表示红色。</li> </ul>
+背景色属性，支持属性设置，属性重置和属性获取接口。 **属性设置方法参数[ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md)格式：** <ul> <li><b>.value[0].u32</b>：背景色数值，0xargb格式，形如 `0xFFFF0000` 表示红色。</li> </ul> **属性获取方法返回值[ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md)格式：** <ul> <li><b>.value[0].u32</b>：背景色数值，0xargb格式，形如 `0xFFFF0000` 表示红色。</li> </ul>
 
 <!--Device-NODE_BACKGROUND_COLOR--><!--Device-NODE_BACKGROUND_COLOR-End-->
 
@@ -32,7 +32,7 @@ NODE_BACKGROUND_IMAGE
 
 **描述：**
 
-背景色图片属性，支持属性设置，属性重置和属性获取接口。 <br>作为属性设置方法参数、属性获取方法返回值[ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md)格式如下。 **参数：** <ul> <li><b>.string</b>：图片地址。API version 22及之前版本，支持网络图片资源地址、本地图片资源地址、Base64和PixelMap资源，不支持svg图片、 gif和webp等类型的动图。从API version 23开始，新增支持webp和gif类型的动图，显示动图第一帧，不支持其他类型的动图。</li> <li><b>.value[0]?.i32</b>：可选值，repeat参数，参数类型[ArkUI_ImageRepeat](capi-image-h.md#arkui_imagerepeat)，默认值为ARKUI_IMAGE_REPEAT_NONE。</li> <li><b>.object</b>：PixelMap图片数据，参数类型为[ArkUI_DrawableDescriptor](capi-arkui-nativemodule-arkui-drawabledescriptor.md)。`.object`参数和`.string`参数二选一，不可同时设置。</li> </ul> **返回：** <ul> <li><b>.string</b>：图片地址。API version 22及之前版本，支持网络图片资源地址、本地图片资源地址、Base64和PixelMap资源，不支持svg图片、gif和webp等类型的动图。从API version 23开始，新增支持webp和gif类型的动图，显示动图第一帧，不支持其他类型的动图。</li> <li><b>.value[0].i32</b>：repeat参数，参数类型[ArkUI_ImageRepeat](capi-image-h.md#arkui_imagerepeat)。</li> <li><b>.object</b>：PixelMap图片数据，参数类型为[ArkUI_DrawableDescriptor](capi-arkui-nativemodule-arkui-drawabledescriptor.md)。</li> </ul>
+背景色图片属性，支持属性设置，属性重置和属性获取接口。 **属性设置方法参数[ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md)格式：** <ul> <li><b>.string</b>：图片地址。API version 22及之前版本，支持网络图片资源地址、本地图片资源地址、Base64和PixelMap资源，不支持svg图片、 gif和webp等类型的动图。从API version 23开始，新增支持webp和gif类型的动图，显示动图第一帧，不支持其他类型的动图。</li> <li><b>.value[0]?.i32</b>：可选值，repeat参数，参数类型[ArkUI_ImageRepeat](capi-image-h.md#arkui_imagerepeat)，默认值为ARKUI_IMAGE_REPEAT_NONE。</li> <li><b>.object</b>：PixelMap图片数据，参数类型为[ArkUI_DrawableDescriptor](capi-arkui-nativemodule-arkui-drawabledescriptor.md)。`.object`参数和`.string`参数二选一，不可同时设置。</li> </ul> **属性获取方法返回值[ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md)格式：** <ul> <li><b>.string</b>：图片地址。API version 22及之前版本，支持网络图片资源地址、本地图片资源地址、Base64和PixelMap资源，不支持svg图片、gif和webp等类型的动图。从API version 23开始，新增支持webp和gif类型的动图，显示动图第一帧，不支持其他类型的动图。</li> <li><b>.value[0].i32</b>：repeat参数，参数类型[ArkUI_ImageRepeat](capi-image-h.md#arkui_imagerepeat)。</li> <li><b>.object</b>：PixelMap图片数据，参数类型为[ArkUI_DrawableDescriptor](capi-arkui-nativemodule-arkui-drawabledescriptor.md)。</li> </ul>
 
 <!--Device-NODE_BACKGROUND_IMAGE--><!--Device-NODE_BACKGROUND_IMAGE-End-->
 
@@ -46,7 +46,7 @@ NODE_BACKGROUND_IMAGE_SIZE
 
 **描述：**
 
-背景图片的宽高属性，支持属性设置，属性重置和属性获取接口。 <br>作为属性设置方法参数、属性获取方法返回值[ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md)格式如下。 **参数：** <ul> <li><b>.value[0].f32</b>：图片的宽度值，取值范围`[0,+∞)`，单位为vp。</li> <li><b>.value[1].f32</b>：图片的高度值，取值范围`[0,+∞)`，单位为vp。</li> </ul> **返回：** <ul> <li><b>.value[0].f32</b>：图片的宽度值，单位为vp。</li> <li><b>.value[1].f32</b>：图片的高度值，单位为vp。</li> </ul>
+背景图片的宽高属性，支持属性设置，属性重置和属性获取接口。 **属性设置方法参数[ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md)格式：** <ul> <li><b>.value[0].f32</b>：图片的宽度值，取值范围`[0,+∞)`，单位为vp。</li> <li><b>.value[1].f32</b>：图片的高度值，取值范围`[0,+∞)`，单位为vp。</li> </ul> **属性获取方法返回值[ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md)格式：** <ul> <li><b>.value[0].f32</b>：图片的宽度值，单位为vp。</li> <li><b>.value[1].f32</b>：图片的高度值，单位为vp。</li> </ul>
 
 <!--Device-NODE_BACKGROUND_IMAGE_SIZE--><!--Device-NODE_BACKGROUND_IMAGE_SIZE-End-->
 
@@ -60,7 +60,7 @@ NODE_BACKGROUND_IMAGE_SIZE_WITH_STYLE
 
 **描述：**
 
-背景图片的宽高样式属性，支持属性设置，属性重置和属性获取接口。 <br>作为属性设置方法参数、属性获取方法返回值[ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md)格式如下。 **参数：** <ul> <li><b>.value[0].i32</b>：背景图片的宽高样式，取[ArkUI_ImageSize](capi-image-h.md#arkui_imagesize)枚举值。</li> </ul> **返回：** <ul> <li><b>.value[0].i32</b>：背景图片的宽高样式，取[ArkUI_ImageSize](capi-image-h.md#arkui_imagesize)枚举值。</li> </ul>
+背景图片的宽高样式属性，支持属性设置，属性重置和属性获取接口。 **属性设置方法参数[ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md)格式：** <ul> <li><b>.value[0].i32</b>：背景图片的宽高样式，取[ArkUI_ImageSize](capi-image-h.md#arkui_imagesize)枚举值。</li> </ul> **属性获取方法返回值[ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md)格式：** <ul> <li><b>.value[0].i32</b>：背景图片的宽高样式，取[ArkUI_ImageSize](capi-image-h.md#arkui_imagesize)枚举值。</li> </ul>
 
 <!--Device-NODE_BACKGROUND_IMAGE_SIZE_WITH_STYLE--><!--Device-NODE_BACKGROUND_IMAGE_SIZE_WITH_STYLE-End-->
 
@@ -88,7 +88,7 @@ NODE_BACKGROUND_IMAGE_POSITION
 
 **描述：**
 
-背景图在组件中显示位置，即相对于组件左上角的坐标，支持属性设置，属性重置和属性获取接口。 <br>作为属性设置方法参数、属性获取方法返回值[ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md)格式如下。 **参数：** <ul> <li>.value[0].f32</b>：x轴位置，单位为px。</li> <li>.value[1].f32</b>：y轴位置，单位为px。</li> <li>.value[2]?.i32</b>：可选值，对齐方式，参数类型[ArkUI_Alignment](capi-layout-h.md#arkui_alignment)，默认值为ARKUI_ALIGNMENT_TOP_START。该参数从API version 21开始支持。</li> <li>.value[3]?.i32</b>：可选值，布局方向，参数类型[ArkUI_Direction](capi-layout-h.md#arkui_direction)，默认值为ARKUI_DIRECTION_AUTO。多数场景下建议设置为AUTO， 由系统自动处理布局方向；若需要固定方向，可设置为LTR或RTL。该参数从API version 21开始支持。</li> </ul> **返回：** <ul> <li>.value[0].f32</b>：x轴位置，单位为px。</li> <li>.value[1].f32</b>：y轴位置，单位为px。</li> <li>.value[2].i32</b>：对齐方式，参数类型[ArkUI_Alignment](capi-layout-h.md#arkui_alignment)。该返回值从API version 21开始支持。</li> <li>.value[3].i32</b>：布局方向，参数类型[ArkUI_Direction](capi-layout-h.md#arkui_direction)。该返回值从API version 21开始支持。</li> </ul>
+背景图在组件中显示位置，即相对于组件左上角的坐标，支持属性设置，属性重置和属性获取接口。 **属性设置方法参数[ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md)格式：** <ul> <li>.value[0].f32</b>：x轴位置，单位为px。</li> <li>.value[1].f32</b>：y轴位置，单位为px。</li> <li>.value[2]?.i32</b>：可选值，对齐方式，参数类型[ArkUI_Alignment](capi-layout-h.md#arkui_alignment)，默认值为ARKUI_ALIGNMENT_TOP_START。该参数从API version 21开始支持。</li> <li>.value[3]?.i32</b>：可选值，布局方向，参数类型[ArkUI_Direction](capi-layout-h.md#arkui_direction)，默认值为ARKUI_DIRECTION_AUTO。多数场景下建议设置为AUTO， 由系统自动处理布局方向；若需要固定方向，可设置为LTR或RTL。该参数从API version 21开始支持。</li> </ul> **属性获取方法返回值[ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md)格式：** <ul> <li>.value[0].f32</b>：x轴位置，单位为px。</li> <li>.value[1].f32</b>：y轴位置，单位为px。</li> <li>.value[2].i32</b>：对齐方式，参数类型[ArkUI_Alignment](capi-layout-h.md#arkui_alignment)。该返回值从API version 21开始支持。</li> <li>.value[3].i32</b>：布局方向，参数类型[ArkUI_Direction](capi-layout-h.md#arkui_direction)。该返回值从API version 21开始支持。</li> </ul>
 
 <!--Device-NODE_BACKGROUND_IMAGE_POSITION--><!--Device-NODE_BACKGROUND_IMAGE_POSITION-End-->
 
@@ -102,7 +102,7 @@ NODE_BACKGROUND_IMAGE_RESIZABLE_WITH_SLICE = 100
 
 **描述：**
 
-设置背景图在拉伸时可调整大小的属性，支持属性设置，属性重置和属性获取。 <br>作为属性设置方法参数、属性获取方法返回值[ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md)格式如下。 **参数：** <ul> <li>.value[0].f32：图片左部拉伸时，图片的像素值保持不变，单位为vp，默认值0。</li> <li>.value[1].f32：图片顶部拉伸时，图片的像素值保持不变，单位为vp，默认值0。</li> <li>.value[2].f32：图片右部拉伸时，图片的像素值保持不变，单位为vp，默认值0。</li> <li>.value[3].f32：图片底部拉伸时，图片的像素值保持不变，单位为vp，默认值0。</li> </ul> **返回：** <ul> <li>.value[0].f32：图片左部拉伸时，图片的像素值保持不变，单位为vp。</li> <li>.value[1].f32：图片顶部拉伸时，图片的像素值保持不变，单位为vp。</li> <li>.value[2].f32：图片右部拉伸时，图片的像素值保持不变，单位为vp。</li> <li>.value[3].f32：图片底部拉伸时，图片的像素值保持不变，单位为vp。</li> </ul>
+设置背景图在拉伸时可调整大小的属性，支持属性设置，属性重置和属性获取。 **属性设置方法参数[ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md)格式：** <ul> <li>.value[0].f32：图片左部拉伸时，图片的像素值保持不变，单位为vp，默认值0。</li> <li>.value[1].f32：图片顶部拉伸时，图片的像素值保持不变，单位为vp，默认值0。</li> <li>.value[2].f32：图片右部拉伸时，图片的像素值保持不变，单位为vp，默认值0。</li> <li>.value[3].f32：图片底部拉伸时，图片的像素值保持不变，单位为vp，默认值0。</li> </ul> **属性获取方法返回值[ArkUI_AttributeItem](capi-arkui-nativemodule-arkui-attributeitem.md)格式：** <ul> <li>.value[0].f32：图片左部拉伸时，图片的像素值保持不变，单位为vp。</li> <li>.value[1].f32：图片顶部拉伸时，图片的像素值保持不变，单位为vp。</li> <li>.value[2].f32：图片右部拉伸时，图片的像素值保持不变，单位为vp。</li> <li>.value[3].f32：图片底部拉伸时，图片的像素值保持不变，单位为vp。</li> </ul>
 
 <!--Device-NODE_BACKGROUND_IMAGE_RESIZABLE_WITH_SLICE = 100--><!--Device-NODE_BACKGROUND_IMAGE_RESIZABLE_WITH_SLICE = 100-End-->
 

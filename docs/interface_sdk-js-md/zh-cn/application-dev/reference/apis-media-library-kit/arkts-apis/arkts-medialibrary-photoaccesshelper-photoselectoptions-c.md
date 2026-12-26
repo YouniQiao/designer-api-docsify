@@ -48,7 +48,7 @@ contextRecoveryInfo?: ContextRecoveryInfo
 
 用于恢复上次退出时PhotoPicker现场的信息。
 
-上次完成选择时photoPicker将返回contextRecoveryInfo给应用，应用可使用返回的contextRecoveryInfo，在下次启动时恢复上次使用picker，最后浏览的宫格界面。
+当用户完成选择时，返回的PhotoSelectResult中将包含退出图片选择器时的上下文信息`contextRecoveryInfo`。若应用希望在下次启动图片选择器时，恢复上次退出时的选择状态，可将`contextRecoveryInfo`设置到PhotoSelectOptions中。
 
 **类型：** [ContextRecoveryInfo](arkts-medialibrary-photoaccesshelper-contextrecoveryinfo-c.md)
 

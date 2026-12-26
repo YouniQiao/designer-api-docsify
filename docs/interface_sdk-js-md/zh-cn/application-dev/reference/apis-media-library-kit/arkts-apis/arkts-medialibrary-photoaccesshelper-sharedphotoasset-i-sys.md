@@ -62,7 +62,7 @@ data: string
 dateAdded: number
 ```
 
-添加了图片资产数据，单位：秒。
+添加了图片资产数据，单位：秒（s）。
 
 **类型：** number
 
@@ -80,7 +80,7 @@ dateAdded: number
 dateAddedMs: number
 ```
 
-图片资产数据添加后经过时间，单位：毫秒。
+图片资产数据添加后经过时间，单位：毫秒（ms）。
 
 **类型：** number
 
@@ -116,7 +116,7 @@ dateDay: string
 dateModified: number
 ```
 
-更改了图片资产数据，单位：秒。
+更改了图片资产数据，单位：秒（s）。
 
 **类型：** number
 
@@ -134,7 +134,7 @@ dateModified: number
 dateModifiedMs: number
 ```
 
-文件修改时的Unix时间戳。单位为毫秒。
+文件修改时的Unix时间戳。单位为毫秒（ms）。
 
 **类型：** number
 
@@ -170,7 +170,7 @@ dateMonth: string
 dateTaken: number
 ```
 
-图片资产拍照后存入本地时间，单位：秒。
+图片资产拍照后存入本地时间，单位：秒（s）。
 
 **类型：** number
 
@@ -206,7 +206,7 @@ dateTrashed: number
 dateTrashedMs: number
 ```
 
-图片资产数据进回收站后经过时间，单位：毫秒。
+图片资产数据进回收站后经过时间，单位：毫秒（ms）。
 
 **类型：** number
 
@@ -260,7 +260,7 @@ displayName: string
 duration: number
 ```
 
-视频类型的图片资产时长，单位：毫秒。
+视频类型的图片资产时长，单位：毫秒（ms）。
 
 **类型：** number
 
@@ -314,7 +314,7 @@ fileId: number
 height: number
 ```
 
-图片资产的像素高度，单位：像素。
+图片资产的像素高度，单位：像素（px）。
 
 **类型：** number
 
@@ -476,7 +476,7 @@ position: PositionType
 size: number
 ```
 
-图片资产文件大小，单位：字节。
+图片资产文件大小，单位：字节（byte）。
 
 **类型：** number
 
@@ -530,7 +530,7 @@ thmSize: string
 thumbnailModifiedMs?: number
 ```
 
-图片资产的缩略图状态改变后经过时间，单位：毫秒。
+图片资产的缩略图状态改变后经过时间，单位：毫秒（ms）。
 
 **类型：** number
 
@@ -638,7 +638,7 @@ userComment: string
 width: number
 ```
 
-图片资产的像素宽度，单位：像素。
+图片资产的像素宽度，单位：像素（px）。
 
 **类型：** number
 

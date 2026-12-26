@@ -641,7 +641,7 @@ Removes the element at the specified position from this LightWeightSet.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| index | number | Yes | Position index of the element. The value must be less than or equal to int32_max, that is, 2147483647. |
+| index | number | Yes | Position index of the element. Value range: [0, length-1], and the value must be less than or equal to INT32_MAX, that is, 2147483647. If the index is out of the valid range, **false** is returned. |
 
 **Return value:**
 

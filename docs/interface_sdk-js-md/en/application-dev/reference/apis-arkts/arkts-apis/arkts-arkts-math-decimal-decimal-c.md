@@ -2507,7 +2507,7 @@ Return a new Decimal whose value is the value of this Decimal rounded to a maxim
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| decimalPlaces | number | Yes | Significant digits. Integer, 1 to MAX_DIGITS inclusive. |
+| decimalPlaces | number | Yes | Number of decimal places retained during the conversion. The value is an integer in the range [0, 1e9]. |
 
 **Return value:**
 
@@ -2541,7 +2541,7 @@ Return a new Decimal whose value is the value of this Decimal rounded to a maxim
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| decimalPlaces | number | Yes | Significant digits. Integer, 1 to MAX_DIGITS inclusive. |
+| decimalPlaces | number | Yes | Number of decimal places retained during the conversion. The value is an integer in the range [0, 1e9]. |
 | rounding | [Rounding](arkts-arkts-rounding-t.md) | Yes | Rounding mode. Integer, 0 to 8 inclusive. |
 
 **Return value:**
@@ -3337,7 +3337,7 @@ Return a string representing the value of this Decimal. Unlike `toString`, negat
 readonly d: number[]
 ```
 
-The numbers of decimal digits.
+digits: Indicates an array of the integer and fractional parts of the Decimal number.
 
 **Type:** number[]
 

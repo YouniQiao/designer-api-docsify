@@ -248,7 +248,7 @@ import { photoAccessHelper } from '@kit.MediaLibraryKit';
 | [AppLinkState](arkts-medialibrary-photoaccesshelper-applinkstate-e-sys.md) | 枚举，用于标识文件记忆链接的状态信息。 |
 | [AssetAttribute](arkts-medialibrary-photoaccesshelper-assetattribute-e-sys.md) | 表示资产属性的枚举。 |
 | [AssetOperationType](arkts-medialibrary-photoaccesshelper-assetoperationtype-e-sys.md) | 资产属性的操作枚举。 |
-| [AssetSourceType](arkts-medialibrary-photoaccesshelper-assetsourcetype-e-sys.md) | 资产的来源 |
+| [AssetSourceType](arkts-medialibrary-photoaccesshelper-assetsourcetype-e-sys.md) | 资产的来源类型。 |
 | [AuthorizationMode](arkts-medialibrary-photoaccesshelper-authorizationmode-e-sys.md) | 枚举，授权模式。 |
 | [CloudAssetDownloadCode](arkts-medialibrary-photoaccesshelper-cloudassetdownloadcode-e-sys.md) | 枚举，批量下载添加返回值类型。 |
 | [CloudAssetDownloadNotifyType](arkts-medialibrary-photoaccesshelper-cloudassetdownloadnotifytype-e-sys.md) | 枚举，下载进度通知事件类型。 |

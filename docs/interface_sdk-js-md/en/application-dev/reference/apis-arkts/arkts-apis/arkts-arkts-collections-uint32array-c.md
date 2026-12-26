@@ -73,7 +73,7 @@ Returns the element at the given index. If no element is found, **undefined** is
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| index | number | Yes | The zero-based index of the desired code unit.<br> A negative index will count back from the last item. |
+| index | number | Yes | Index of the element to return in the ArkTS Uint32Array. The index starts from zero and is an integer.<br>If `index &lt; 0`, the element at `index + Uint32Array.length` is accessed. |
 
 **Return value:**
 

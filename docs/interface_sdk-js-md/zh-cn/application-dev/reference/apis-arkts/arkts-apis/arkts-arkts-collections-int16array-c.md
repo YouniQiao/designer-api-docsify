@@ -73,7 +73,7 @@ at(index: number): number | undefined
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| index | number | 是 | 要返回的元素的索引（从零开始），取值为整数。如果`index &lt; 0`，则会访问`index + Int16Array.length`位置的元素。 |
+| index | number | 是 | 要返回的ArkTS Int16Array元素的索引（从零开始），取值为整数。<br>如果`index &lt; 0`，则会访问`index + Int16Array.length`位置的元素。 |
 
 **返回值：**
 
@@ -724,7 +724,7 @@ keys(): IterableIterator<number>
 lastIndexOf(searchElement: number, fromIndex?: number): number
 ```
 
-返回ArkTS Int16Array中最后一次出现指定值的索引。
+返回ArkTS Int16Array实例中最后一次出现searchElement的索引，如果不存在，则返回-1。
 
 **起始版本：** 18
 
@@ -745,7 +745,7 @@ lastIndexOf(searchElement: number, fromIndex?: number): number
 
 | 类型 | 说明 |
 | --- | --- |
-| number | 元素最后一次出现的索引；如果不存在，则返回**-1**。 |
+| number | 数组中给定元素的最后一个索引；没有找到，则返回-1。 |
 
 **错误码：**
 

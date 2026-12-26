@@ -881,7 +881,7 @@ int32_t OH_NativeXComponent_RegisterFocusEventCallback(OH_NativeXComponent* comp
 | 参数项 | 描述 |
 | -- | -- |
 | [OH_NativeXComponent](capi-oh-nativexcomponent-native-xcomponent-oh-nativexcomponent.md)\* component | 表示指向[OH_NativeXComponent](capi-oh-nativexcomponent-native-xcomponent-oh-nativexcomponent.md)实例的指针。 |
-| void (\*callback)(OH_NativeXComponent\* component, void\* window) | 表示指向获焦事件回调的指针。- window：表示NativeWindow句柄。 |
+| void (\*callback)(OH_NativeXComponent\* component, void\* window) | 表示指向获焦事件回调的指针。 - window: 表示NativeWindow句柄。 |
 
 **返回值：**
 
@@ -910,7 +910,7 @@ int32_t OH_NativeXComponent_RegisterKeyEventCallback(OH_NativeXComponent* compon
 | 参数项 | 描述 |
 | -- | -- |
 | [OH_NativeXComponent](capi-oh-nativexcomponent-native-xcomponent-oh-nativexcomponent.md)\* component | 表示指向[OH_NativeXComponent](capi-oh-nativexcomponent-native-xcomponent-oh-nativexcomponent.md)实例的指针。 |
-| void (\*callback)(OH_NativeXComponent\* component, void\* window) | 表示指向按键事件回调的指针。- window: 表示NativeWindow句柄。 |
+| void (\*callback)(OH_NativeXComponent\* component, void\* window) | 表示指向按键事件回调的指针。 - window: 表示NativeWindow句柄。 |
 
 **返回值：**
 
@@ -939,7 +939,7 @@ int32_t OH_NativeXComponent_RegisterBlurEventCallback(OH_NativeXComponent* compo
 | 参数项 | 描述 |
 | -- | -- |
 | [OH_NativeXComponent](capi-oh-nativexcomponent-native-xcomponent-oh-nativexcomponent.md)\* component | 表示指向[OH_NativeXComponent](capi-oh-nativexcomponent-native-xcomponent-oh-nativexcomponent.md)实例的指针。 |
-| void (\*callback)(OH_NativeXComponent\* component, void\* window) | 表示指向失焦事件回调的指针。- window: 表示NativeWindow句柄。 |
+| void (\*callback)(OH_NativeXComponent\* component, void\* window) | 表示指向失焦事件回调的指针。 - window: 表示NativeWindow句柄。 |
 
 **返回值：**
 
@@ -1287,7 +1287,7 @@ int32_t OH_NativeXComponent_RegisterOnFrameCallback(OH_NativeXComponent* compone
 | 参数项 | 描述 |
 | -- | -- |
 | [OH_NativeXComponent](capi-oh-nativexcomponent-native-xcomponent-oh-nativexcomponent.md)\* component | 表示指向[OH_NativeXComponent](capi-oh-nativexcomponent-native-xcomponent-oh-nativexcomponent.md)实例的指针。 |
-| void (\*callback)(OH_NativeXComponent\* component, uint64_t timestamp, uint64_t targetTimestamp) | 表示指向显示更新回调的指针。- timestamp: 当前帧到达的时间（单位：ns）。- targetTimestamp: 下一帧预期到达的时间（单位：ns）。 |
+| void (\*callback)(OH_NativeXComponent\* component, uint64_t timestamp, uint64_t targetTimestamp) | 表示指向显示更新回调的指针。 - timestamp: 当前帧到达的时间（单位：ns）。 - targetTimestamp: 下一帧预期到达的时间（单位：ns）。 |
 
 **返回值：**
 
@@ -1414,7 +1414,7 @@ int32_t OH_NativeXComponent_RegisterUIInputEventCallback(OH_NativeXComponent *co
 | 参数项 | 描述 |
 | -- | -- |
 | [OH_NativeXComponent](capi-oh-nativexcomponent-native-xcomponent-oh-nativexcomponent.md) \*component | 表示指向[OH_NativeXComponent](capi-oh-nativexcomponent-native-xcomponent-oh-nativexcomponent.md)实例的指针。 |
-| void (\*callback)(OH_NativeXComponent \*component, ArkUI_UIInputEvent \*event, ArkUI_UIInputEvent_Type type) | 表示指向UI输入事件回调的指针。- event: 表示指向UI输入事件的指针。 |
+| void (\*callback)(OH_NativeXComponent \*component, ArkUI_UIInputEvent \*event, ArkUI_UIInputEvent_Type type) | 表示指向UI输入事件回调的指针。 - event: 表示指向UI输入事件的指针。 |
 | void (\*callback)(OH_NativeXComponent \*component, ArkUI_UIInputEvent \*event, ArkUI_UIInputEvent_Type type) | 表示需要注册回调的UI输入事件类型，当前仅支持轴事件类型。 |
 
 **返回值：**
@@ -1444,7 +1444,7 @@ int32_t OH_NativeXComponent_RegisterOnTouchInterceptCallback(OH_NativeXComponent
 | 参数项 | 描述 |
 | -- | -- |
 | [OH_NativeXComponent](capi-oh-nativexcomponent-native-xcomponent-oh-nativexcomponent.md)\* component | 表示指向[OH_NativeXComponent](capi-oh-nativexcomponent-native-xcomponent-oh-nativexcomponent.md)实例的指针。 |
-| HitTestMode (\*callback)(OH_NativeXComponent\* component, ArkUI_UIInputEvent\* event) | 表示指向自定义事件拦截回调的指针。- event: 表示指向UI输入事件的指针。 |
+| HitTestMode (\*callback)(OH_NativeXComponent\* component, ArkUI_UIInputEvent\* event) | 表示指向自定义事件拦截回调的指针。 - event: 表示指向UI输入事件的指针。 |
 
 **返回值：**
 
@@ -1502,7 +1502,7 @@ int32_t OH_NativeXComponent_RegisterSurfaceShowCallback(OH_NativeXComponent* com
 | 参数项 | 描述 |
 | -- | -- |
 | [OH_NativeXComponent](capi-oh-nativexcomponent-native-xcomponent-oh-nativexcomponent.md)\* component | 表示指向[OH_NativeXComponent](capi-oh-nativexcomponent-native-xcomponent-oh-nativexcomponent.md)实例的指针。 |
-| void (\*callback)(OH_NativeXComponent\* component, void\* window) | 表示指向Surface显示回调的指针。- window: 表示NativeWindow句柄。 |
+| void (\*callback)(OH_NativeXComponent\* component, void\* window) | 表示指向Surface显示回调的指针。 - window: 表示NativeWindow句柄。 |
 
 **返回值：**
 
@@ -1531,7 +1531,7 @@ int32_t OH_NativeXComponent_RegisterSurfaceHideCallback(OH_NativeXComponent* com
 | 参数项 | 描述 |
 | -- | -- |
 | [OH_NativeXComponent](capi-oh-nativexcomponent-native-xcomponent-oh-nativexcomponent.md)\* component | 表示指向[OH_NativeXComponent](capi-oh-nativexcomponent-native-xcomponent-oh-nativexcomponent.md)实例的指针。 |
-| void (\*callback)(OH_NativeXComponent\* component, void\* window) | 表示指向Surface隐藏回调的指针。- window: 表示NativeWindow句柄。 |
+| void (\*callback)(OH_NativeXComponent\* component, void\* window) | 表示指向Surface隐藏回调的指针。 - window: 表示NativeWindow句柄。 |
 
 **返回值：**
 
@@ -1647,7 +1647,7 @@ int32_t OH_NativeXComponent_RegisterKeyEventCallbackWithResult(OH_NativeXCompone
 | 参数项 | 描述 |
 | -- | -- |
 | [OH_NativeXComponent](capi-oh-nativexcomponent-native-xcomponent-oh-nativexcomponent.md)\* component | 表示指向[OH_NativeXComponent](capi-oh-nativexcomponent-native-xcomponent-oh-nativexcomponent.md)实例的指针。 |
-| bool (\*callback)(OH_NativeXComponent\* component, void\* window) | 表示指向按键事件回调的指针。- window: 表示NativeWindow句柄。当回调返回值为true时，该事件将不会继续分发；当回调返回值为false时，该事件将按照事件处理流程继续分发。 |
+| bool (\*callback)(OH_NativeXComponent\* component, void\* window) | 表示指向按键事件回调的指针。 - window: 表示NativeWindow句柄。 |
 
 **返回值：**
 
@@ -1681,7 +1681,7 @@ int32_t OH_ArkUI_XComponent_StartImageAnalyzer(ArkUI_NodeHandle node, void* user
 | -- | -- |
 | ArkUI_NodeHandle node | 表示指向XComponent组件实例的指针。 |
 | void\* userData | 表示开发者需要在回调函数执行时获取的数据的指针。 |
-| void (\*callback)(ArkUI_NodeHandle node, ArkUI_XComponent_ImageAnalyzerState statusCode, void\* userData) | 表示图像AI分析状态刷新时触发的回调函数。- statusCode: 回调函数的入参之一，表示当前的图像分析状态。 |
+| void (\*callback)(ArkUI_NodeHandle node, ArkUI_XComponent_ImageAnalyzerState statusCode, void\* userData) | 表示图像AI分析状态刷新时触发的回调函数。 - statusCode: 回调函数的入参之一，表示当前的图像分析状态。 |
 
 **返回值：**
 
@@ -1889,7 +1889,7 @@ void OH_ArkUI_SurfaceCallback_SetSurfaceCreatedEvent(OH_ArkUI_SurfaceCallback* c
 | 参数项 | 描述 |
 | -- | -- |
 | [OH_ArkUI_SurfaceCallback](capi-oh-nativexcomponent-native-xcomponent-oh-arkui-surfacecallback.md)\* callback | 表示指向Surface生命周期回调的指针。 |
-| void (\*onSurfaceCreated)(OH_ArkUI_SurfaceHolder\* surfaceHolder) | 表示声明Surface创建时会触发的回调事件。- surfaceHolder: 表示指向[OH_ArkUI_SurfaceHolder](capi-oh-nativexcomponent-native-xcomponent-oh-arkui-surfaceholder.md)实例的指针。 |
+| void (\*onSurfaceCreated)(OH_ArkUI_SurfaceHolder\* surfaceHolder) | 表示声明Surface创建时会触发的回调事件。 - surfaceHolder: 表示指向[OH_ArkUI_SurfaceHolder](capi-oh-nativexcomponent-native-xcomponent-oh-arkui-surfaceholder.md)实例的指针。 |
 
 ### OH_ArkUI_SurfaceCallback_SetSurfaceChangedEvent()
 
@@ -1912,7 +1912,7 @@ void OH_ArkUI_SurfaceCallback_SetSurfaceChangedEvent(OH_ArkUI_SurfaceCallback* c
 | 参数项 | 描述 |
 | -- | -- |
 | [OH_ArkUI_SurfaceCallback](capi-oh-nativexcomponent-native-xcomponent-oh-arkui-surfacecallback.md)\* callback | 表示指向Surface生命周期回调的指针。 |
-| void (\*onSurfaceChanged)(OH_ArkUI_SurfaceHolder\* surfaceHolder, uint64_t width, uint64_t height) | 表示声明Surface大小改变时会触发的回调事件。- surfaceHolder: 表示指向[OH_ArkUI_SurfaceHolder](capi-oh-nativexcomponent-native-xcomponent-oh-arkui-surfaceholder.md)实例的指针。 - width: 表示Surface大小变化后的宽度。单位：px。- height: 表示Surface大小变化后的高度。单位：px。 |
+| void (\*onSurfaceChanged)(OH_ArkUI_SurfaceHolder\* surfaceHolder, uint64_t width, uint64_t height) | 表示声明Surface大小改变时会触发的回调事件。 - surfaceHolder: 表示指向[OH_ArkUI_SurfaceHolder](capi-oh-nativexcomponent-native-xcomponent-oh-arkui-surfaceholder.md)实例的指针。 - width: 表示Surface大小变化后的宽度。单位：px。 - height: 表示Surface大小变化后的高度。单位：px。 |
 
 ### OH_ArkUI_SurfaceCallback_SetSurfaceDestroyedEvent()
 
@@ -1935,7 +1935,7 @@ void OH_ArkUI_SurfaceCallback_SetSurfaceDestroyedEvent(OH_ArkUI_SurfaceCallback*
 | 参数项 | 描述 |
 | -- | -- |
 | [OH_ArkUI_SurfaceCallback](capi-oh-nativexcomponent-native-xcomponent-oh-arkui-surfacecallback.md)\* callback | 表示指向Surface生命周期回调的指针。 |
-| void (\*onSurfaceDestroyed)(OH_ArkUI_SurfaceHolder\* surfaceHolder) | 表示声明Surface销毁时会触发的回调事件。- surfaceHolder: 表示指向[OH_ArkUI_SurfaceHolder](capi-oh-nativexcomponent-native-xcomponent-oh-arkui-surfaceholder.md)实例的指针。 |
+| void (\*onSurfaceDestroyed)(OH_ArkUI_SurfaceHolder\* surfaceHolder) | 表示声明Surface销毁时会触发的回调事件。 - surfaceHolder: 表示指向[OH_ArkUI_SurfaceHolder](capi-oh-nativexcomponent-native-xcomponent-oh-arkui-surfaceholder.md)实例的指针。 |
 
 ### OH_ArkUI_SurfaceHolder_AddSurfaceCallback()
 
@@ -2197,7 +2197,7 @@ int32_t OH_ArkUI_XComponent_RegisterOnFrameCallback(ArkUI_NodeHandle node, void 
 | 参数项 | 描述 |
 | -- | -- |
 | ArkUI_NodeHandle node | 表示指向XComponent组件实例的指针。 |
-| void (\*callback)(ArkUI_NodeHandle node, uint64_t timestamp, uint64_t targetTimestamp) | 表示执行帧回调函数的指针。- timestamp: 当前帧到达的时间，表示系统启动运行至今的纳秒数（单位：纳秒）。 - targetTimestamp: 下一帧预期到达的时间，表示系统启动运行至下一帧预期时刻的纳秒数（单位：纳秒）。 |
+| void (\*callback)(ArkUI_NodeHandle node, uint64_t timestamp, uint64_t targetTimestamp) | 表示执行帧回调函数的指针。 - timestamp: 当前帧到达的时间，表示系统启动运行至今的纳秒数（单位：纳秒）。 - targetTimestamp: 下一帧预期到达的时间，表示系统启动运行至下一帧预期时刻的纳秒数（单位：纳秒）。 |
 
 **返回值：**
 
@@ -2333,7 +2333,7 @@ void OH_ArkUI_SurfaceCallback_SetSurfaceShowEvent(OH_ArkUI_SurfaceCallback* call
 | 参数项 | 描述 |
 | -- | -- |
 | [OH_ArkUI_SurfaceCallback](capi-oh-nativexcomponent-native-xcomponent-oh-arkui-surfacecallback.md)\* callback | 表示指向[OH_ArkUI_SurfaceCallback](capi-oh-nativexcomponent-native-xcomponent-oh-arkui-surfacecallback.md)实例的指针。 |
-| void (\*onSurfaceShow)(OH_ArkUI_SurfaceHolder\* surfaceHolder) | 表示Surface显示回调函数指针。- surfaceHolder: 表示指向[OH_ArkUI_SurfaceHolder](capi-oh-nativexcomponent-native-xcomponent-oh-arkui-surfaceholder.md)实例的指针。 |
+| void (\*onSurfaceShow)(OH_ArkUI_SurfaceHolder\* surfaceHolder) | 表示Surface显示回调函数指针。 - surfaceHolder: 表示指向[OH_ArkUI_SurfaceHolder](capi-oh-nativexcomponent-native-xcomponent-oh-arkui-surfaceholder.md)实例的指针。 |
 
 ### OH_ArkUI_SurfaceCallback_SetSurfaceHideEvent()
 
@@ -2356,7 +2356,7 @@ void OH_ArkUI_SurfaceCallback_SetSurfaceHideEvent(OH_ArkUI_SurfaceCallback* call
 | 参数项 | 描述 |
 | -- | -- |
 | [OH_ArkUI_SurfaceCallback](capi-oh-nativexcomponent-native-xcomponent-oh-arkui-surfacecallback.md)\* callback | 表示指向[OH_ArkUI_SurfaceCallback](capi-oh-nativexcomponent-native-xcomponent-oh-arkui-surfacecallback.md)实例的指针。 |
-| void (\*onSurfaceHide)(OH_ArkUI_SurfaceHolder\* surfaceHolder) | 表示Surface隐藏回调函数指针。- surfaceHolder: 表示指向[OH_ArkUI_SurfaceHolder](capi-oh-nativexcomponent-native-xcomponent-oh-arkui-surfaceholder.md)实例的指针。 |
+| void (\*onSurfaceHide)(OH_ArkUI_SurfaceHolder\* surfaceHolder) | 表示Surface隐藏回调函数指针。 - surfaceHolder: 表示指向[OH_ArkUI_SurfaceHolder](capi-oh-nativexcomponent-native-xcomponent-oh-arkui-surfaceholder.md)实例的指针。 |
 
 ### OH_ArkUI_XComponentSurfaceConfig_Create()
 

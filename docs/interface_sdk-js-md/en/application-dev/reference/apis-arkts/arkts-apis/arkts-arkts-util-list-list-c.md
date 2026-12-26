@@ -670,7 +670,7 @@ Inserts an element at the specified position in this List.
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | element | T | Yes | Target element. |
-| index | number | Yes | Index of the position where the element is to be inserted. The value must be less than or equal to int32_max, that is, 2147483647. |
+| index | number | Yes | Index of the position where the element is to be inserted. Value range: [0, List.length]. The value must be less than or equal to int32_max, that is, 2147483647. |
 
 **Error codes:**
 
@@ -795,7 +795,7 @@ Searches for an element based on its index and then removes it.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| index | number | Yes | Position index of the target element. The value must be less than or equal to int32_max, that is, 2147483647. |
+| index | number | Yes | Position index of the target element. Value range: [0, List.length-1]. The value must be less than or equal to int32_max, that is, 2147483647. |
 
 **Return value:**
 
@@ -891,7 +891,7 @@ Replaces an element at the specified position in this List with a given element.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| index | number | Yes | Position index of the target element. The value must be less than or equal to int32_max, that is, 2147483647. |
+| index | number | Yes | Position index of the target element. Value range: [0, List.length-1]. The value must be less than or equal to int32_max, that is, 2147483647. |
 | element | T | Yes | Element to be used for replacement. |
 
 **Return value:**

@@ -506,7 +506,7 @@ int32_t OH_ArkUI_DragEvent_GetDataTypes(ArkUI_DragEvent *event, char *eventTypeA
 | 参数项 | 描述 |
 | -- | -- |
 | [ArkUI_DragEvent](capi-arkui-nativemodule-arkui-dragevent.md) \*event | ArkUI_DragEvent事件指针。 |
-| char \*eventTypeArray[] | Indicates the list of the drag data types. You need to create a string array first. |
+| char \*eventTypeArray[] | 返回拖拽数据的类型列表，需要先自行创建字符串数组。 |
 | int32_t length | 数组总长度，不应少于使用[OH_ArkUI_DragEvent_GetDataTypeCount()](capi-drag-and-drop-h.md#oh_arkui_dragevent_getdatatypecount)获取到的数量。 |
 | int32_t maxStrLen | 拖拽数据类型的最大字符串长度。 |
 
@@ -1193,7 +1193,7 @@ int32_t OH_ArkUI_SetNodeAllowedDropDataTypes(ArkUI_NodeHandle node, const char* 
 | 参数项 | 描述 |
 | -- | -- |
 | [ArkUI_NodeHandle](capi-arkui-nativemodule-arkui-node8h.md) node | 组件节点指针。 |
-| const char\* typesArray[] | Indicates the array of types of data that can be dropped. |
+| const char\* typesArray[] | 允许落入的数据类型数组，数组元素为UDMF定义的统一数据类型标识符字符串。 |
 | int32_t count | 数组的长度。 |
 
 **返回值：**
@@ -1691,7 +1691,7 @@ int32_t OH_ArkUI_DragAction_SetPixelMaps(ArkUI_DragAction* dragAction, OH_Pixelm
 | 参数项 | 描述 |
 | -- | -- |
 | [ArkUI_DragAction](capi-arkui-nativemodule-arkui-dragaction.md)\* dragAction | 拖拽行为对象。 |
-| [OH_PixelmapNative](../../apis-image-kit/c-apis/capi-image-nativemodule-oh-pixelmapnative.md)\* pixelmapArray[] | Indicates the array of the drag previews to set, which must be pixel maps. |
+| [OH_PixelmapNative](../../apis-image-kit/c-apis/capi-image-nativemodule-oh-pixelmapnative.md)\* pixelmapArray[] | 拖拽跟手图位图数组。 <br>**说明：** 该参数必须为堆上分配对象，请开发者手动管理其生命周期。 |
 | int32_t size | 拖拽跟手图数量。 |
 
 **返回值：**
@@ -2059,7 +2059,7 @@ int32_t OH_ArkUI_NotifySuggestedDropOperation(int32_t requestIdentity, ArkUI_Dro
 
 | 参数项 | 描述 |
 | -- | -- |
-| int32_t requestIdentity | The identity returned by [OH_ArkUI_DragEvent_RequestDragEndPending()](capi-drag-and-drop-h.md#oh_arkui_dragevent_requestdragendpending) interface. |
+| int32_t requestIdentity | 由[OH_ArkUI_DragEvent_RequestDragEndPending()](capi-drag-and-drop-h.md#oh_arkui_dragevent_requestdragendpending)返回的标识符，用来标识本次拖拽事件。 |
 | [ArkUI_DropOperation](capi-drag-and-drop-h.md#arkui_dropoperation) operation | 落入行为类型[ArkUI_DropOperation](capi-drag-and-drop-h.md#arkui_dropoperation)。 |
 
 **返回值：**
@@ -2088,7 +2088,7 @@ int32_t OH_ArkUI_NotifyDisableDefaultDropAnimation(int32_t requestIdentity, bool
 
 | 参数项 | 描述 |
 | -- | -- |
-| int32_t requestIdentity | The identity returned by [OH_ArkUI_DragEvent_RequestDragEndPending()](capi-drag-and-drop-h.md#oh_arkui_dragevent_requestdragendpending) interface. |
+| int32_t requestIdentity | 由[OH_ArkUI_DragEvent_RequestDragEndPending()](capi-drag-and-drop-h.md#oh_arkui_dragevent_requestdragendpending)返回的标识符，用来标识本次拖拽事件。 |
 | bool disable | 通知是否禁用系统默认落入动画。true表示禁用系统默认落入动画，false表示使用系统默认落入动画。 |
 
 **返回值：**

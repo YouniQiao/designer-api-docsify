@@ -2,7 +2,7 @@
 
 ## 概述
 
-Defines the common property and method types for the native module.
+提供NativeModule通用属性和事件的类型定义，用于支持组件通用属性配置和事件处理，便于Native开发者统一管理组件行为。
 
 **库：** libace_ndk.z.so
 

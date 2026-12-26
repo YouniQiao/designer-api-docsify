@@ -38,7 +38,7 @@ Sets whether to display a leading zero for the hour, minute, and second. '2-digi
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | [DateTimeOptions](arkts-arkui-timepicker-comp-datetimeoptions-t.md) | Yes | Sets whether to display leading zeros for the hour, minute, and second. <br>Default value: <br>hour: The default value is "2-digit" in the 24-hour format, which sets whether the hour is displayed as a 2 -digit number. If the actual value is less than 10, a leading zero is added and displayed, that is, "0X". The default value is "numeric" in the 12-hour format, that is, no leading zero. <br>minute: The default value is "2-digit", which sets whether the minute is displayed as a 2-digit number. If the actual value is less than 10, a leading zero is added and displayed, that is, "0X". <br>second: The default value is "2-digit", which sets whether the second is displayed as a 2-digit number. If the actual value is less than 10, a leading zero is added and displayed, that is, "0X". <br> When the values of hour, minute, and second are set to undefined, the display effect follows the same rules as their default values. |
+| value | [DateTimeOptions](arkts-arkui-timepicker-comp-datetimeoptions-t.md) | Yes | Sets whether to display leading zeros for the hour, minute, and second. <br>Default value: <br>hour: The default value is "2-digit" in the 24-hour format, which sets whether the hour is displayed as a 2 -digit number. If the actual value is less than 10, a leading zero is added and displayed, that is, "0X". The default value is "numeric" in the 12-hour format, that is, no leading zero. <br>minute: The default value is "2-digit", which sets whether the minute is displayed as a 2-digit number. If the actual value is less than 10, a leading zero is added and displayed, that is, "0X". <br>second: The default value is "2-digit", which sets whether the second is displayed as a 2-digit number. If the actual value is less than 10, a leading zero is added and displayed, that is, "0X". <br>When the values of hour, minute, and second are set to undefined, the display effect follows the same rules as their default values. |
 
 ## dateTimeOptions
 
@@ -62,7 +62,7 @@ Sets whether to display a leading zero for the hours, minutes, and seconds. Comp
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| timeFormat | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[DateTimeOptions](arkts-arkui-timepicker-comp-datetimeoptions-t.md)&gt; | Yes | Sets whether the hour, minute, and second are displayed with a leading zero. Currently, only the hour, minute, and second parameters are supported. <br>Default value: <br>hour: The default value is "2-digit" in the 24-hour format. Sets whether the hour is displayed as a 2-digit number. If the actual value is less than 10, a leading zero is added and displayed, that is, "0X". The default value is "numeric" in the 12-hour format, that is, no leading zero. <br>minute: The default value is "2-digit". Sets whether the minute is displayed as a 2-digit number. If the actual value is less than 10, a leading zero is added and displayed, that is, "0X". <br>second: The default value is "2-digit". Sets whether the second is displayed as a 2-digit number. If the actual value is less than 10, a leading zero is added and displayed, that is, "0X". <br> When the values of hour, minute, and second are set to undefined, the display effect follows the same rules as their default values. |
+| timeFormat | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[DateTimeOptions](arkts-arkui-timepicker-comp-datetimeoptions-t.md)&gt; | Yes | Sets whether the hour, minute, and second are displayed with a leading zero. Currently, only the hour, minute, and second parameters are supported. <br>Default value: <br>hour: The default value is "2-digit" in the 24-hour format. Sets whether the hour is displayed as a 2-digit number. If the actual value is less than 10, a leading zero is added and displayed, that is, "0X". The default value is "numeric" in the 12-hour format, that is, no leading zero. <br>minute: The default value is "2-digit". Sets whether the minute is displayed as a 2-digit number. If the actual value is less than 10, a leading zero is added and displayed, that is, "0X". <br>second: The default value is "2-digit". Sets whether the second is displayed as a 2-digit number. If the actual value is less than 10, a leading zero is added and displayed, that is, "0X". <br>When the values of hour, minute, and second are set to undefined, the display effect follows the same rules as their default values. |
 
 ## digitalCrownSensitivity
 
@@ -166,9 +166,9 @@ Sets whether the AM/PM indicator automatically switches based on the hour value.
 enableHapticFeedback(enable: boolean)
 ```
 
-Sets whether to enable haptic feedback.
+Whether to enable haptic feedback.
 
-To enable haptic feedback, you must declare the following permission under **requestPermissions** in **module** in **src/main/module.json5** of the project.
+To enable haptic feedback, you must declare the following permission under **requestPermissions** in **module** in **src/main/module.json5** of the project."requestPermissions": [{"name": "ohos.permission.VIBRATE"}]
 
 > **NOTE:** 
 > 
@@ -188,7 +188,7 @@ To enable haptic feedback, you must declare the following permission under **req
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| enable | boolean | Yes | Whether to enable haptic feedback. <br>- true: Enable haptic feedback. <br>- false: Disable haptic feedback. <br>Default value: true <br>If this parameter is set to true but the system hardware does not support the vibration function, no vibration feedback is generated. |
+| enable | boolean | Yes | Whether to enable haptic feedback. <br>- **true**: Enable haptic feedback. <br>- **false**: Disable haptic feedback. <br>Default value: **true**. <br>If this parameter is set to **true** and the system hardware does not support vibration, no haptic vibration will be generated. |
 
 ## enableHapticFeedback
 
@@ -196,9 +196,9 @@ To enable haptic feedback, you must declare the following permission under **req
 enableHapticFeedback(enable: Optional<boolean>)
 ```
 
-Sets whether to enable haptic feedback. Compared with [enableHapticFeedback<sup>12+</sup>](#enablehapticfeedback), the enable parameter additionally supports the undefined type.
+Whether to enable haptic feedback. Compared with [enableHapticFeedback<sup>12+</sup>](#enablehapticfeedback), this API supports the **undefined** type for the **enable** parameter.
 
-To enable haptic feedback, you must declare the following permission under **requestPermissions** in **module** in **src/main/module.json5** of the project.
+To enable haptic feedback, you must declare the following permission under **requestPermissions** in **module** in **src/main/module.json5** of the project."requestPermissions": [{"name": "ohos.permission.VIBRATE"}]
 
 **Since:** 18
 
@@ -214,7 +214,7 @@ To enable haptic feedback, you must declare the following permission under **req
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| enable | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;boolean&gt; | Yes | Whether to enable haptic feedback. <br>- true: haptic feedback is enabled. <br>- false: haptic feedback is disabled. <br>Default value: true <br>When the value of enable is undefined, the default value is used. <br>If the value is set to true but the system hardware does not support vibration, no vibration feedback is generated. |
+| enable | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;boolean&gt; | Yes | Whether to enable haptic feedback. <br>- **true**: Enable haptic feedback. <br>- **false**: Disable haptic feedback. <br>Default value: **true**. <br>If the value of **enable** is **undefined**, the default value is used. <br>If this parameter is set to **true** and the system hardware does not support vibration, no haptic vibration will be generated. |
 
 ## loop
 

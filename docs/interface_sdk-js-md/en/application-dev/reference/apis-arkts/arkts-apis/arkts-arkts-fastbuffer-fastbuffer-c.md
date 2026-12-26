@@ -404,7 +404,11 @@ Output: 0
 lastIndexOf(value: string | number | FastBuffer | Uint8Array, byteOffset?: number, encoding?: BufferEncoding): number
 ```
 
-The index of the last occurrence of value in buf
+Returns the index of the last occurrence of value in this object, or -1 if the object does not contain value.
+
+If byteOffset is a positive number, the offset is calculated from 0; if it is a negative number, the offset is calculated from the end.
+
+When byteOffset is greater than or equal to this.length, the index of the last occurrence of value in the entire FastBuffer is returned. When byteOffset is less than or equal to -this.length, -1 is returned.
 
 **Since:** 20
 
@@ -419,8 +423,8 @@ The index of the last occurrence of value in buf
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | value | string &#124; number &#124; [FastBuffer](arkts-arkts-fastbuffer-fastbuffer-c.md) &#124; Uint8Array | Yes | The value to find the last index for in the buffer |
-| byteOffset | number | No | byteOffset [byteOffset = 0] Where to begin searching in buf |
-| encoding | BufferEncoding | No | encoding [encoding='utf8'] If value is a string, this is the encoding used to determine the binary representation of the string that will be searched for in buf |
+| byteOffset | number | No | Byte offset. If byteOffset is a positive number, the offset is calculated from 0; if it is a negative number, the offset is calculated from the end. The default value is this.length - 1. |
+| encoding | BufferEncoding | No | Encoding format (valid only when value is a string). The default value is 'utf8'. Passing an unrecognized encoding throws TypeError. |
 
 **Return value:**
 

@@ -26,7 +26,7 @@ import { photoAccessHelper } from '@kit.MediaLibraryKit';
 readonly autoPauseReason: number
 ```
 
-自动通知原因。
+自动暂停原因。
 
 **类型：** number
 

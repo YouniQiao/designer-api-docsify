@@ -4,7 +4,7 @@
 export enum AssetSourceType
 ```
 
-资产的来源
+资产的来源类型。
 
 **起始版本：** 26.0.0
 
@@ -20,7 +20,7 @@ export enum AssetSourceType
 FILE_MANAGER = 1
 ```
 
-来自文管公共目录的图片
+来自文管公共目录的图片。
 
 **起始版本：** 26.0.0
 
@@ -38,7 +38,7 @@ FILE_MANAGER = 1
 MEDIA = 0
 ```
 
-来自媒体库自身的图片
+来自媒体库自身的图片。
 
 **起始版本：** 26.0.0
 

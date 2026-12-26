@@ -888,7 +888,7 @@ Gets/Sets the path portion of the URI.
 port: string
 ```
 
-Gets the port portion of the URI.
+Gets the port portion of the URI. If this part is absent, the string "-1" is returned.
 
 **Type:** string
 

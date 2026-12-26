@@ -631,7 +631,7 @@ close(fd: number): Promise<void>
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | [Sync] Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. <br>3. Parameter verification failed. |
-| 13900020 | Invalid parameter. Possible causes: <br>1. The member parameter is invalid, must be a valid member key. |
+| 13900020 | Invalid parameter. Possible causes: <br>The member parameter is invalid, must be a valid member key. |
 | 14000011 | MediaLibrary inner fail. Possible causes: <br>1. The fd parameter is not a valid number, please check if it is a valid file descriptor returned by getReadOnlyFd(). <br>2. System internal error, possible causes: (1) Database exception. (2) File system exception. (3) IPC timeout. Please retry and check logs. |
 
 **示例**

@@ -53,6 +53,8 @@
   <!--Del-->
   - [AVRecorderProfile（系统接口）](arkts-media-media-avrecorderprofile-i-sys.md)<!--DelEnd-->
   - [AVScreenCaptureRecordConfig](arkts-media-media-avscreencapturerecordconfig-i.md)
+  <!--Del-->
+  - [AVScreenCaptureRecordConfig（系统接口）](arkts-media-media-avscreencapturerecordconfig-i-sys.md)<!--DelEnd-->
   - [AVScreenCaptureRecorder](arkts-media-media-avscreencapturerecorder-i.md)
   - [AVScreenCaptureStrategy](arkts-media-media-avscreencapturestrategy-i.md)
   <!--Del-->

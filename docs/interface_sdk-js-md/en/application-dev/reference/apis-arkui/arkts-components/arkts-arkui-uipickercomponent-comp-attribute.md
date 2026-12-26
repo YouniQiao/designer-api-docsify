@@ -72,7 +72,7 @@ enableHapticFeedback(enable: Optional<boolean>)
 
 Sets whether to enable haptic feedback. Haptic feedback can be enabled in scenarios where the user interaction experience needs to be enhanced.
 
-To enable haptic feedback, configure the requestPermissions field in the "module" section of the src/main/ module.json5 file of the project to request the vibration permission, as follows:
+To enable haptic feedback, configure the requestPermissions field in the "module" section of the src/main/module.json5 file of the project to request the vibration permission, as follows:"requestPermissions": [{"name": "ohos.permission.VIBRATE"}]
 
 **Since:** 22
 

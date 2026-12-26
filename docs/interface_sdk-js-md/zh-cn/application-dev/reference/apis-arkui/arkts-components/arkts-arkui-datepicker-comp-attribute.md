@@ -120,6 +120,8 @@ enableHapticFeedback(enable: Optional<boolean>)
 
 设置是否开启触控反馈。
 
+开启触控反馈时，需要在工程的src/main/module.json5文件的"module"内配置requestPermissions字段开启振动权限，配置如下："requestPermissions": [{"name": "ohos.permission.VIBRATE"}]
+
 **起始版本：** 18
 
 **模型约束：** 此接口仅可在Stage模型下使用。

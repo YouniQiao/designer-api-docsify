@@ -39,14 +39,14 @@ typedef struct ArkUI_NativeGestureAPI_1 {...} ArkUI_NativeGestureAPI_1
 | [ArkUI_GestureRecognizer\* (\*createSwipeGesture)(int32_t fingersNum, ArkUI_GestureDirectionMask directions, double speedNum)](#createswipegesture) | 创建快滑手势。创建成功后返回的手势识别器可通过addGestureToNode()添加到节点；不再使用时，调用dispose()释放资源，释放后不得继续使用该手势识别器。如需先解除节点绑定，可在dispose() 前调用removeGestureFromNode()。 |
 | [ArkUI_GestureRecognizer\* (\*createGroupGesture)(ArkUI_GroupGestureMode gestureMode)](#creategroupgesture) | 创建手势组。创建成功后，可调用addChildGesture()向该手势组添加子手势，再通过addGestureToNode()将手势组绑定到节点；不再使用时可按需调用removeChildGesture() 移除子手势，并调用dispose()释放资源，释放后不得继续使用该手势识别器。如需先解除节点绑定，可在dispose()前调用removeGestureFromNode()。 |
 | [void (\*dispose)(ArkUI_GestureRecognizer\* recognizer)](#dispose) | 销毁通过createTapGesture()、createLongPressGesture()、createPanGesture()、createPinchGesture()、 createRotationGesture()、createSwipeGesture()、createGroupGesture()或createTapGestureWithDistanceThreshold()创建的手势， 释放资源。若手势已通过addGestureToNode()添加到节点，建议先调用removeGestureFromNode()解除节点绑定后再调用dispose()；调用dispose()后不得继续使用该手势指针。 |
-| [int32_t (\*addChildGesture)(ArkUI_GestureRecognizer\* group, ArkUI_GestureRecognizer\* child)](#addchildgesture) | Adds a gesture to a gesture group. |
-| [int32_t (\*removeChildGesture)(ArkUI_GestureRecognizer\* group, ArkUI_GestureRecognizer\* child)](#removechildgesture) | Removes a gesture from a gesture group. |
-| [int32_t (\*setGestureEventTarget)(ArkUI_GestureRecognizer\* recognizer, ArkUI_GestureEventActionTypeMask actionTypeMask, void\* extraParams,void (\*targetReceiver)(ArkUI_GestureEvent\* event, void\* extraParams))](#setgestureeventtarget) | Registers a callback for gestures. |
-| [int32_t (\*addGestureToNode)(ArkUI_NodeHandle node, ArkUI_GestureRecognizer\* recognizer, ArkUI_GesturePriority mode,ArkUI_GestureMask mask)](#addgesturetonode) | Adds a gesture to a UI component. |
-| [int32_t (\*removeGestureFromNode)(ArkUI_NodeHandle node, ArkUI_GestureRecognizer\* recognizer)](#removegesturefromnode) | Removes a gesture from a node. |
-| [int32_t (\*setGestureInterrupterToNode)(ArkUI_NodeHandle node, ArkUI_GestureInterruptResult (\*interrupter)(ArkUI_GestureInterruptInfo\* info))](#setgestureinterruptertonode) | Sets a gesture interruption callback for a node. |
+| [int32_t (\*addChildGesture)(ArkUI_GestureRecognizer\* group, ArkUI_GestureRecognizer\* child)](#addchildgesture) | 向通过createGroupGesture()创建的手势组中增加子手势。需要先创建手势组和子手势，再调用addChildGesture()建立关联； 添加后，子手势将参与该手势组的识别流程。不再需要该子手势参与手势组识别时，可调用removeChildGesture()解除关联。 |
+| [int32_t (\*removeChildGesture)(ArkUI_GestureRecognizer\* group, ArkUI_GestureRecognizer\* child)](#removechildgesture) | 从手势组中删除已通过addChildGesture()添加的子手势。调用后，该子手势不再作为该手势组的子手势参与手势组识别。 |
+| [int32_t (\*setGestureEventTarget)(ArkUI_GestureRecognizer\* recognizer, ArkUI_GestureEventActionTypeMask actionTypeMask, void\* extraParams,void (\*targetReceiver)(ArkUI_GestureEvent\* event, void\* extraParams))](#setgestureeventtarget) | 设置手势关联回调，用于需要监听手势触发、更新或结束等事件并执行业务处理的场景。 需要先通过createTapGesture()、createLongPressGesture()等接口创建手势识别器，再调用setGestureEventTarget()设置事件回调， 然后通过addGestureToNode()将手势绑定到节点。建议在addGestureToNode()之前调用setGestureEventTarget()，以确保手势绑定到节点后即可响应事件。 |
+| [int32_t (\*addGestureToNode)(ArkUI_NodeHandle node, ArkUI_GestureRecognizer\* recognizer, ArkUI_GesturePriority mode,ArkUI_GestureMask mask)](#addgesturetonode) | 将通过createTapGesture()、createLongPressGesture()等接口创建的手势添加到UI组件。 应先创建手势识别器，再调用addGestureToNode()绑定到节点；不再需要节点响应该手势时，调用removeGestureFromNode()解除绑定，释放资源时再调用dispose()。 |
+| [int32_t (\*removeGestureFromNode)(ArkUI_NodeHandle node, ArkUI_GestureRecognizer\* recognizer)](#removegesturefromnode) | 从节点中移除已通过addGestureToNode()添加的手势。调用后，该节点不再响应该手势； 如需释放该手势资源，建议先调用removeGestureFromNode()解除节点绑定，再调用dispose()。 |
+| [int32_t (\*setGestureInterrupterToNode)(ArkUI_NodeHandle node, ArkUI_GestureInterruptResult (\*interrupter)(ArkUI_GestureInterruptInfo\* info))](#setgestureinterruptertonode) | 设置节点手势打断回调，用于需要根据业务条件决定手势是否继续识别的场景，例如处理父子节点手势冲突或动态控制手势响应时使用。 该打断回调作用于通过addGestureToNode()添加到节点的手势及组件内置手势，在手势识别过程中会触发打断回调，开发者可根据业务条件决定手势是否继续识别。 |
 | [ArkUI_GestureRecognizerType (\*getGestureType)(ArkUI_GestureRecognizer\* recognizer)](#getgesturetype) | 获取手势类别。 |
-| [int32_t (\*setInnerGestureParallelTo)(ArkUI_NodeHandle node, void\* userData, ArkUI_GestureRecognizer\* (\*parallelInnerGesture)(ArkUI_ParallelInnerGestureEvent\* event))](#setinnergestureparallelto) | Sets the callback function for the parallel internal gesture event. |
+| [int32_t (\*setInnerGestureParallelTo)(ArkUI_NodeHandle node, void\* userData, ArkUI_GestureRecognizer\* (\*parallelInnerGesture)(ArkUI_ParallelInnerGestureEvent\* event))](#setinnergestureparallelto) | 设置并行内部手势事件回调，用于需要让组件内部手势与外部自定义手势并行识别的场景。 需要先通过createPanGesture()等接口创建自定义手势识别器，再通过addGestureToNode()将手势绑定到节点，然后调用setInnerGestureParallelTo()设置并行内部手势事件回调。 回调函数parallelInnerGesture返回的手势识别器应为通过create系列方法创建的自定义手势识别器，用于与组件内部手势并行识别。 <br>**说明：** 仅当节点绑定的手势中有滑动手势（createPanGesture）时才会触发该回调，若节点未绑定滑动手势，则该回调不会被触发。 |
 | [ArkUI_GestureRecognizer\* (\*createTapGestureWithDistanceThreshold)(int32_t countNum, int32_t fingersNum, double distanceThreshold)](#createtapgesturewithdistancethreshold) | 创建带移动范围限制的敲击手势。创建成功后返回的手势识别器可通过addGestureToNode()添加到节点； 不再使用时，调用dispose()释放资源，释放后不得继续使用该手势识别器。如需先解除节点绑定， 可在dispose()前调用removeGestureFromNode()。 |
 
 ## 成员函数说明
@@ -74,7 +74,7 @@ ArkUI_GestureRecognizer* (*createTapGesture)(int32_t countNum, int32_t fingersNu
 
 | 类型 | 说明 |
 | -- | -- |
-| [ArkUI_GestureRecognizer\*](capi-arkui-nativemodule-arkui-gesturerecognizer.md) | Returns the pointer to the created gesture. |
+| [ArkUI_GestureRecognizer\*](capi-arkui-nativemodule-arkui-gesturerecognizer.md) | 返回创建的敲击手势指针，可用于后续绑定节点、注册回调或管理敲击手势识别。 |
 
 ### createLongPressGesture()
 
@@ -100,7 +100,7 @@ ArkUI_GestureRecognizer* (*createLongPressGesture)(int32_t fingersNum, bool repe
 
 | 类型 | 说明 |
 | -- | -- |
-| [ArkUI_GestureRecognizer\*](capi-arkui-nativemodule-arkui-gesturerecognizer.md) | Returns the pointer to the created gesture. |
+| [ArkUI_GestureRecognizer\*](capi-arkui-nativemodule-arkui-gesturerecognizer.md) | 返回创建的长按手势指针，可用于后续绑定节点、注册回调或管理长按手势识别。 |
 
 ### createPanGesture()
 
@@ -126,7 +126,7 @@ ArkUI_GestureRecognizer* (*createPanGesture)(int32_t fingersNum, ArkUI_GestureDi
 
 | 类型 | 说明 |
 | -- | -- |
-| [ArkUI_GestureRecognizer\*](capi-arkui-nativemodule-arkui-gesturerecognizer.md) | Pointer to the created gesture. |
+| [ArkUI_GestureRecognizer\*](capi-arkui-nativemodule-arkui-gesturerecognizer.md) | 返回创建的滑动手势指针，可用于后续绑定节点、注册回调或管理滑动手势识别。 |
 
 ### createPinchGesture()
 
@@ -151,7 +151,7 @@ ArkUI_GestureRecognizer* (*createPinchGesture)(int32_t fingersNum, double distan
 
 | 类型 | 说明 |
 | -- | -- |
-| [ArkUI_GestureRecognizer\*](capi-arkui-nativemodule-arkui-gesturerecognizer.md) | Returns the pointer to the created gesture. |
+| [ArkUI_GestureRecognizer\*](capi-arkui-nativemodule-arkui-gesturerecognizer.md) | 返回创建的捏合手势指针，可用于后续绑定节点、注册回调或管理捏合手势识别。 |
 
 ### createRotationGesture()
 
@@ -176,7 +176,7 @@ ArkUI_GestureRecognizer* (*createRotationGesture)(int32_t fingersNum, double ang
 
 | 类型 | 说明 |
 | -- | -- |
-| [ArkUI_GestureRecognizer\*](capi-arkui-nativemodule-arkui-gesturerecognizer.md) | Returns the pointer to the created gesture. |
+| [ArkUI_GestureRecognizer\*](capi-arkui-nativemodule-arkui-gesturerecognizer.md) | 返回创建的旋转手势指针，可用于后续绑定节点、注册回调或管理旋转手势识别。 |
 
 ### createSwipeGesture()
 
@@ -202,7 +202,7 @@ ArkUI_GestureRecognizer* (*createSwipeGesture)(int32_t fingersNum, ArkUI_Gesture
 
 | 类型 | 说明 |
 | -- | -- |
-| [ArkUI_GestureRecognizer\*](capi-arkui-nativemodule-arkui-gesturerecognizer.md) | Returns the pointer to the created gesture. |
+| [ArkUI_GestureRecognizer\*](capi-arkui-nativemodule-arkui-gesturerecognizer.md) | 返回创建的快滑手势指针，可用于后续绑定节点、注册回调或管理快滑手势识别。 |
 
 ### createGroupGesture()
 
@@ -226,7 +226,7 @@ ArkUI_GestureRecognizer* (*createGroupGesture)(ArkUI_GroupGestureMode gestureMod
 
 | 类型 | 说明 |
 | -- | -- |
-| [ArkUI_GestureRecognizer\*](capi-arkui-nativemodule-arkui-gesturerecognizer.md) | Returns the pointer to the created gesture group. |
+| [ArkUI_GestureRecognizer\*](capi-arkui-nativemodule-arkui-gesturerecognizer.md) | 返回创建的手势组指针，可用于后续添加、移除或组合管理子手势。 |
 
 ### dispose()
 
@@ -244,7 +244,7 @@ void (*dispose)(ArkUI_GestureRecognizer* recognizer)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [ArkUI_GestureRecognizer](capi-arkui-nativemodule-arkui-gesturerecognizer.md)\* recognizer | Pointer to the gesture to be disposed of. |
+| [ArkUI_GestureRecognizer](capi-arkui-nativemodule-arkui-gesturerecognizer.md)\* recognizer | 需要销毁的手势的指针。 |
 
 ### addChildGesture()
 
@@ -254,7 +254,7 @@ int32_t (*addChildGesture)(ArkUI_GestureRecognizer* group, ArkUI_GestureRecogniz
 
 **描述：**
 
-Adds a gesture to a gesture group.
+向通过createGroupGesture()创建的手势组中增加子手势。需要先创建手势组和子手势，再调用addChildGesture()建立关联； 添加后，子手势将参与该手势组的识别流程。不再需要该子手势参与手势组识别时，可调用removeChildGesture()解除关联。
 
 <!--Device-int32_t (*addChildGesture)(ArkUI_GestureRecognizer* group, ArkUI_GestureRecognizer* child)--><!--Device-int32_t (*addChildGesture)(ArkUI_GestureRecognizer* group, ArkUI_GestureRecognizer* child)-End-->
 
@@ -262,14 +262,14 @@ Adds a gesture to a gesture group.
 
 | 参数项 | 描述 |
 | -- | -- |
-| [ArkUI_GestureRecognizer](capi-arkui-nativemodule-arkui-gesturerecognizer.md)\* group | Pointer to the target gesture group. |
-| [ArkUI_GestureRecognizer](capi-arkui-nativemodule-arkui-gesturerecognizer.md)\* child | Pointer to the target gesture. |
+| [ArkUI_GestureRecognizer](capi-arkui-nativemodule-arkui-gesturerecognizer.md)\* group | 需要被关联子手势的手势组。 |
+| [ArkUI_GestureRecognizer](capi-arkui-nativemodule-arkui-gesturerecognizer.md)\* child | 需要添加到手势组中的子手势识别器指针。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | Error code. <br>Returns [ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode) if the operation is successful. <br>Returns [ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode) if a parameter error occurs, for example, attempting to add a gesture to an object that is not a gesture group. |
+| int32_t | 错误码。<br>[ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode) 成功。<br>[ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode) 参数错误。比如添加手势到非手势组对象内。 |
 
 ### removeChildGesture()
 
@@ -279,7 +279,7 @@ int32_t (*removeChildGesture)(ArkUI_GestureRecognizer* group, ArkUI_GestureRecog
 
 **描述：**
 
-Removes a gesture from a gesture group.
+从手势组中删除已通过addChildGesture()添加的子手势。调用后，该子手势不再作为该手势组的子手势参与手势组识别。
 
 <!--Device-int32_t (*removeChildGesture)(ArkUI_GestureRecognizer* group, ArkUI_GestureRecognizer* child)--><!--Device-int32_t (*removeChildGesture)(ArkUI_GestureRecognizer* group, ArkUI_GestureRecognizer* child)-End-->
 
@@ -287,14 +287,14 @@ Removes a gesture from a gesture group.
 
 | 参数项 | 描述 |
 | -- | -- |
-| [ArkUI_GestureRecognizer](capi-arkui-nativemodule-arkui-gesturerecognizer.md)\* group | Pointer to the target gesture group. |
-| [ArkUI_GestureRecognizer](capi-arkui-nativemodule-arkui-gesturerecognizer.md)\* child | Pointer to the target gesture. |
+| [ArkUI_GestureRecognizer](capi-arkui-nativemodule-arkui-gesturerecognizer.md)\* group | 需要被删除子手势的手势组。 |
+| [ArkUI_GestureRecognizer](capi-arkui-nativemodule-arkui-gesturerecognizer.md)\* child | 需要从手势组中删除的子手势识别器指针。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | Error code. <br>Returns [ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode) if the operation is successful. <br>Returns [ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode) if a parameter error occurs. |
+| int32_t | 错误码。<br>[ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode) 成功。<br>[ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode) 参数错误。 |
 
 ### setGestureEventTarget()
 
@@ -304,7 +304,7 @@ int32_t (*setGestureEventTarget)(ArkUI_GestureRecognizer* recognizer, ArkUI_Gest
 
 **描述：**
 
-Registers a callback for gestures.
+设置手势关联回调，用于需要监听手势触发、更新或结束等事件并执行业务处理的场景。 需要先通过createTapGesture()、createLongPressGesture()等接口创建手势识别器，再调用setGestureEventTarget()设置事件回调， 然后通过addGestureToNode()将手势绑定到节点。建议在addGestureToNode()之前调用setGestureEventTarget()，以确保手势绑定到节点后即可响应事件。
 
 <!--Device-int32_t (*setGestureEventTarget)(ArkUI_GestureRecognizer* recognizer, ArkUI_GestureEventActionTypeMask actionTypeMask, void* extraParams, void (*targetReceiver)(ArkUI_GestureEvent* event, void* extraParams))--><!--Device-int32_t (*setGestureEventTarget)(ArkUI_GestureRecognizer* recognizer, ArkUI_GestureEventActionTypeMask actionTypeMask, void* extraParams, void (*targetReceiver)(ArkUI_GestureEvent* event, void* extraParams))-End-->
 
@@ -312,16 +312,16 @@ Registers a callback for gestures.
 
 | 参数项 | 描述 |
 | -- | -- |
-| [ArkUI_GestureRecognizer](capi-arkui-nativemodule-arkui-gesturerecognizer.md)\* recognizer | Pointer to a gesture recognizer. |
-| ArkUI_GestureEventActionTypeMask actionTypeMask | Gesture event types. Multiple callbacks can be registered at once, with the callback event types distinguished in the callbacks. Example: actionTypeMask = GESTURE_EVENT_ACTION_ACCEPT \| GESTURE_EVENT_ACTION_UPDATE; |
-| void\* extraParams | Context passed in the **targetReceiver** callback. |
-| void (\*targetReceiver)(ArkUI_GestureEvent\* event, void\* extraParams) | Callback to register for processing the gesture event types. **event** indicates the gesture callback data. |
+| [ArkUI_GestureRecognizer](capi-arkui-nativemodule-arkui-gesturerecognizer.md)\* recognizer | 需要被绑定回调事件的各类手势指针。 |
+| ArkUI_GestureEventActionTypeMask actionTypeMask | 需要响应的手势事件类型集合，一次性可以注册多个事件类型，在回调中区分回调事件类型。 例：actionTypeMask = GESTURE_EVENT_ACTION_ACCEPT \| GESTURE_EVENT_ACTION_UPDATE; |
+| void\* extraParams | targetReceiver回调时传入的上下文数据，当需要在回调中访问自定义业务数据时传入对应数据指针。 |
+| void (\*targetReceiver)(ArkUI_GestureEvent\* event, void\* extraParams) | 手势事件回调函数，用于处理已注册手势类型的事件。其中event为手势回调数据，extraParams为注册时传入的上下文数据，无返回值。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | Error code. <br>Returns [ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode) if the operation is successful. <br>Returns [ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode) if a parameter error occurs. |
+| int32_t | 错误码。<br>[ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode) 成功。<br>[ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode) 参数错误。 |
 
 ### addGestureToNode()
 
@@ -331,7 +331,7 @@ int32_t (*addGestureToNode)(ArkUI_NodeHandle node, ArkUI_GestureRecognizer* reco
 
 **描述：**
 
-Adds a gesture to a UI component.
+将通过createTapGesture()、createLongPressGesture()等接口创建的手势添加到UI组件。 应先创建手势识别器，再调用addGestureToNode()绑定到节点；不再需要节点响应该手势时，调用removeGestureFromNode()解除绑定，释放资源时再调用dispose()。
 
 <!--Device-int32_t (*addGestureToNode)(ArkUI_NodeHandle node, ArkUI_GestureRecognizer* recognizer, ArkUI_GesturePriority mode, ArkUI_GestureMask mask)--><!--Device-int32_t (*addGestureToNode)(ArkUI_NodeHandle node, ArkUI_GestureRecognizer* recognizer, ArkUI_GesturePriority mode, ArkUI_GestureMask mask)-End-->
 
@@ -339,16 +339,16 @@ Adds a gesture to a UI component.
 
 | 参数项 | 描述 |
 | -- | -- |
-| ArkUI_NodeHandle node | Pointer to the ArkUI component node to which you want to add the gesture. |
-| [ArkUI_GestureRecognizer](capi-arkui-nativemodule-arkui-gesturerecognizer.md)\* recognizer | Gesture to be added to the UI component. |
-| [ArkUI_GesturePriority](capi-native-gesture-h.md#arkui_gesturepriority) mode | Mode of the gesture. |
-| [ArkUI_GestureMask](capi-native-gesture-h.md#arkui_gesturemask) mask | Gesture masking mode. |
+| ArkUI_NodeHandle node | 需要被绑定手势的ArkUI组件节点指针。 |
+| [ArkUI_GestureRecognizer](capi-arkui-nativemodule-arkui-gesturerecognizer.md)\* recognizer | 绑定此节点的手势识别器。 |
+| [ArkUI_GesturePriority](capi-native-gesture-h.md#arkui_gesturepriority) mode | 手势优先级模式，用于设置该手势添加到节点后的响应优先级和与其他手势的竞争关系。 |
+| [ArkUI_GestureMask](capi-native-gesture-h.md#arkui_gesturemask) mask | 手势屏蔽模式，用于控制该手势添加到节点后与其他手势之间的屏蔽或透传关系。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | Error code. <br>Returns [ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode) if the operation is successful. <br>Returns [ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode) if a parameter error occurs. |
+| int32_t | 错误码。<br>[ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode) 成功。<br>[ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode) 参数错误。 |
 
 ### removeGestureFromNode()
 
@@ -358,7 +358,7 @@ int32_t (*removeGestureFromNode)(ArkUI_NodeHandle node, ArkUI_GestureRecognizer*
 
 **描述：**
 
-Removes a gesture from a node.
+从节点中移除已通过addGestureToNode()添加的手势。调用后，该节点不再响应该手势； 如需释放该手势资源，建议先调用removeGestureFromNode()解除节点绑定，再调用dispose()。
 
 <!--Device-int32_t (*removeGestureFromNode)(ArkUI_NodeHandle node, ArkUI_GestureRecognizer* recognizer)--><!--Device-int32_t (*removeGestureFromNode)(ArkUI_NodeHandle node, ArkUI_GestureRecognizer* recognizer)-End-->
 
@@ -366,14 +366,14 @@ Removes a gesture from a node.
 
 | 参数项 | 描述 |
 | -- | -- |
-| ArkUI_NodeHandle node | Pointer to the node from which you want to remove the gesture. |
-| [ArkUI_GestureRecognizer](capi-arkui-nativemodule-arkui-gesturerecognizer.md)\* recognizer | Gesture to be removed. |
+| ArkUI_NodeHandle node | 需要被移除手势的节点指针。 |
+| [ArkUI_GestureRecognizer](capi-arkui-nativemodule-arkui-gesturerecognizer.md)\* recognizer | 需要被移除的手势识别器。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | Error code. <br>Returns [ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode) if the operation is successful. <br>Returns [ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode) if a parameter error occurs. |
+| int32_t | 错误码。<br>[ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode) 成功。<br>[ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode) 参数错误。 |
 
 ### setGestureInterrupterToNode()
 
@@ -383,7 +383,7 @@ int32_t (*setGestureInterrupterToNode)(ArkUI_NodeHandle node, ArkUI_GestureInter
 
 **描述：**
 
-Sets a gesture interruption callback for a node.
+设置节点手势打断回调，用于需要根据业务条件决定手势是否继续识别的场景，例如处理父子节点手势冲突或动态控制手势响应时使用。 该打断回调作用于通过addGestureToNode()添加到节点的手势及组件内置手势，在手势识别过程中会触发打断回调，开发者可根据业务条件决定手势是否继续识别。
 
 <!--Device-int32_t (*setGestureInterrupterToNode)(ArkUI_NodeHandle node, ArkUI_GestureInterruptResult (*interrupter)(ArkUI_GestureInterruptInfo* info))--><!--Device-int32_t (*setGestureInterrupterToNode)(ArkUI_NodeHandle node, ArkUI_GestureInterruptResult (*interrupter)(ArkUI_GestureInterruptInfo* info))-End-->
 
@@ -391,14 +391,14 @@ Sets a gesture interruption callback for a node.
 
 | 参数项 | 描述 |
 | -- | -- |
-| ArkUI_NodeHandle node | Pointer to the ArkUI node for which you want to set a gesture interruption callback. |
-| ArkUI_GestureInterruptResult (\*interrupter)(ArkUI_GestureInterruptInfo\* info) | Indicates the gesture interruption callback to set. <b>info</b> indicates the gesture interruption data. If <b>interrupter</b> returns <b>GESTURE_INTERRUPT_RESULT_CONTINUE</b>, the gesture recognition process continues. If it returns <b>GESTURE_INTERRUPT_RESULT_REJECT</b>, the gesture recognition process is paused. |
+| ArkUI_NodeHandle node | 需要被设置手势打断回调的ArkUI节点指针。 |
+| ArkUI_GestureInterruptResult (\*interrupter)(ArkUI_GestureInterruptInfo\* info) | 打断回调，info返回手势打断数据。interrupter返回GESTURE_INTERRUPT_RESULT_CONTINUE，手势正常进行； 返回GESTURE_INTERRUPT_RESULT_REJECT，手势打断。设置此参数为nullptr时将取消注册回调函数。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | Error code. <br>Returns [ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode) if the operation is successful. <br>Returns [ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode) if a parameter error occurs. |
+| int32_t | 错误码。<br>[ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode) 成功。<br>[ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode) 参数错误。 |
 
 ### getGestureType()
 
@@ -422,7 +422,7 @@ ArkUI_GestureRecognizerType (*getGestureType)(ArkUI_GestureRecognizer* recognize
 
 | 类型 | 说明 |
 | -- | -- |
-| [ArkUI_GestureRecognizerType](capi-native-gesture-h.md#arkui_gesturerecognizertype) | Returns the gesture type. |
+| [ArkUI_GestureRecognizerType](capi-native-gesture-h.md#arkui_gesturerecognizertype) | 返回手势识别器的手势类型。 |
 
 ### setInnerGestureParallelTo()
 
@@ -432,7 +432,7 @@ int32_t (*setInnerGestureParallelTo)(ArkUI_NodeHandle node, void* userData, ArkU
 
 **描述：**
 
-Sets the callback function for the parallel internal gesture event.
+设置并行内部手势事件回调，用于需要让组件内部手势与外部自定义手势并行识别的场景。 需要先通过createPanGesture()等接口创建自定义手势识别器，再通过addGestureToNode()将手势绑定到节点，然后调用setInnerGestureParallelTo()设置并行内部手势事件回调。 回调函数parallelInnerGesture返回的手势识别器应为通过create系列方法创建的自定义手势识别器，用于与组件内部手势并行识别。 <br>**说明：** 仅当节点绑定的手势中有滑动手势（createPanGesture）时才会触发该回调，若节点未绑定滑动手势，则该回调不会被触发。
 
 <!--Device-int32_t (*setInnerGestureParallelTo)(ArkUI_NodeHandle node, void* userData, ArkUI_GestureRecognizer* (*parallelInnerGesture)(ArkUI_ParallelInnerGestureEvent* event))--><!--Device-int32_t (*setInnerGestureParallelTo)(ArkUI_NodeHandle node, void* userData, ArkUI_GestureRecognizer* (*parallelInnerGesture)(ArkUI_ParallelInnerGestureEvent* event))-End-->
 
@@ -440,15 +440,15 @@ Sets the callback function for the parallel internal gesture event.
 
 | 参数项 | 描述 |
 | -- | -- |
-| ArkUI_NodeHandle node | Pointer to the ArkUI node for which you want to set the callback of the parallel internal gesture event. |
-| void\* userData | Custom data. |
-| ArkUI_GestureRecognizer\* (\*parallelInnerGesture)(ArkUI_ParallelInnerGestureEvent\* event) | Parallel internal gesture event. **event** returns the data of the parallel internal gesture event. **parallelInnerGesture** returns the pointer to the gesture recognizer that requires parallel recognition. |
+| ArkUI_NodeHandle node | 需要被设置并行内部手势事件回调的ArkUI节点指针。 |
+| void\* userData | 用户自定义数据，设置后会作为并行内部手势事件回调的上下文数据透传，供开发者在处理回调时使用。当不需要传递额外上下文时可传入nullptr。 |
+| ArkUI_GestureRecognizer\* (\*parallelInnerGesture)(ArkUI_ParallelInnerGestureEvent\* event) | 并行内部手势事件回调函数，用于根据并行内部手势事件数据返回需要与内部手势并行识别的手势识别器指针。 其中event为并行内部手势事件数据，返回值为需要并行的手势识别器指针。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | Returns [ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode) if the operation is successful. <br>Returns [ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode) if a parameter error occurs. |
+| int32_t | 错误码。<br>[ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode) 成功。<br>[ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode) 参数错误。 |
 
 ### createTapGestureWithDistanceThreshold()
 
@@ -474,6 +474,6 @@ ArkUI_GestureRecognizer* (*createTapGestureWithDistanceThreshold)(int32_t countN
 
 | 类型 | 说明 |
 | -- | -- |
-| [ArkUI_GestureRecognizer\*](capi-arkui-nativemodule-arkui-gesturerecognizer.md) | Returns the pointer to the created gesture. |
+| [ArkUI_GestureRecognizer\*](capi-arkui-nativemodule-arkui-gesturerecognizer.md) | 返回创建的带移动范围限制的敲击手势指针，可用于后续绑定节点、注册回调或管理敲击手势识别。 |
 
 

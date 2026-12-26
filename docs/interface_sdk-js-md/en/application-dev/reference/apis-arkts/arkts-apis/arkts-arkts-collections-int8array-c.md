@@ -73,7 +73,7 @@ Returns the element at the given index. If no element is found, **undefined** is
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| index | number | Yes | Index of the element. The index in an array always starts from 0 and is an integer. If a negative number is passed in, it refers to the index of index + Int8Array.length. |
+| index | number | Yes | Index of the element to return in the ArkTS Int8Array. The index starts from zero and is an integer.<br>If `index &lt; 0`, the element at `index + Int8Array.length` is accessed. |
 
 **Return value:**
 

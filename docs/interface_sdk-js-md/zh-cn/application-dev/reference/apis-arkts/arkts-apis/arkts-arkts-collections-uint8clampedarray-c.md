@@ -74,7 +74,7 @@ at(index: number): number | undefined
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| index | number | 是 | 要返回的Array元素的索引（从零开始），取值为整数。<br>如果为负数，则从最后一个元素开始倒数。 |
+| index | number | 是 | 要返回的ArkTS Uint8ClampedArray元素的索引（从零开始），取值为整数。<br>如果`index &lt; 0`，则会访问`index + Uint8ClampedArray.length`位置的元素。 |
 
 **返回值：**
 

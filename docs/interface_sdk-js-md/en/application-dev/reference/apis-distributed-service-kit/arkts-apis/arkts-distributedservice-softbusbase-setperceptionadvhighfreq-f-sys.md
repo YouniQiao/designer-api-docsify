@@ -3,7 +3,7 @@
 ## Modules to Import
 
 ```TypeScript
-import { softbusBase } from '@ohos.distributed.softbusBase';
+import { softbusBase } from '@kit.DistributedServiceKit';
 ```
 
 ## setPerceptionAdvHighFreq

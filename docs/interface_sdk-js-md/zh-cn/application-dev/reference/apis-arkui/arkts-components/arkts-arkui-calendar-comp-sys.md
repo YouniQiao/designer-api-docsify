@@ -6,11 +6,11 @@
 
 ```TypeScript
 Calendar(value: {
-    date: { year: number; month: number; day: number };
-    currentData: MonthData;
-    preData: MonthData;
-    nextData: MonthData;
     controller?: CalendarController;
+    currentData: MonthData;
+    nextData: MonthData;
+    preData: MonthData;
+    date: { year: number; month: number; day: number };
   })
 ```
 
@@ -24,7 +24,7 @@ Calendar(value: {
 
 **卡片能力：** 从API版本10开始，该接口支持在ArkTS卡片中使用。
 
-<!--Device-CalendarInterface-(value: {    date: { year: number; month: number; day: number };    currentData: MonthData;    preData: MonthData;    nextData: MonthData;    controller?: CalendarController;  }): CalendarAttribute--><!--Device-CalendarInterface-(value: {    date: { year: number; month: number; day: number };    currentData: MonthData;    preData: MonthData;    nextData: MonthData;    controller?: CalendarController;  }): CalendarAttribute-End-->
+<!--Device-CalendarInterface-(value: {    controller?: CalendarController;    currentData: MonthData;    nextData: MonthData;    preData: MonthData;    date: { year: number; month: number; day: number };  }): CalendarAttribute--><!--Device-CalendarInterface-(value: {    controller?: CalendarController;    currentData: MonthData;    nextData: MonthData;    preData: MonthData;    date: { year: number; month: number; day: number };  }): CalendarAttribute-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -34,7 +34,7 @@ Calendar(value: {
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | {     date: { year: number; month: number; day: number };     currentData: MonthData;     preData: MonthData;     nextData: MonthData;     controller?: CalendarController;   } | 是 | 日历配置信息。<br>date: 设置为当前日期的日期，包含year、month和day。<br>currentData:当月数据。<br>preData: 上月数据。<br>nextData: 下月数据。<br>controller: 日历控制器。 |
+| value | {     controller?: CalendarController;     currentData: MonthData;     nextData: MonthData;     preData: MonthData;     date: { year: number; month: number; day: number };   } | 是 | 日历配置信息。<br>date: 设置为当前日期的日期，包含year、month和day。<br>currentData:当月数据。<br>preData: 上月数据。<br>nextData: 下月数据。<br>controller: 日历控制器。 |
 
 ## 汇总
 

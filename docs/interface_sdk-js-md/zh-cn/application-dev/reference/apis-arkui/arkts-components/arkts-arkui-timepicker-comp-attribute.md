@@ -38,7 +38,7 @@ dateTimeOptions(value: DateTimeOptions)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [DateTimeOptions](arkts-arkui-timepicker-comp-datetimeoptions-t.md) | 是 | 设置时分秒是否显示前导0。<br>默认值：<br>hour: 24小时制默认为"2-digit"，设置hour是否按照2位数字显示，如果实际数值小于10，则会补充前导0并显示，即为"0X"；12小时制默认为"numeric"，即没有前导0。<br>minute: 默认为"2-digit"，设置minute是否按照2位数字显示，如果实际数值小于10，则会补充前导0并显示，即为"0X"。<br>second: 默认为"2-digit"，设置second是否按照2位数字显示，如果实际数值小于10，则会补充前导0并显示，即为"0X"。<br> 当hour、minute、second的值设置为undefined时，显示效果与其默认值规则一致。 |
+| value | [DateTimeOptions](arkts-arkui-timepicker-comp-datetimeoptions-t.md) | 是 | 设置时分秒是否显示前导0。<br>默认值：<br>hour: 24小时制默认为"2-digit"，设置hour是否按照2位数字显示，如果实际数值小于10，则会补充前导0并显示，即为"0X"；12小时制默认为"numeric"，即没有前导0。<br>minute: 默认为"2-digit"，设置minute是否按照2位数字显示，如果实际数值小于10，则会补充前导0并显示，即为"0X"。<br>second: 默认为"2-digit"，设置second是否按照2位数字显示，如果实际数值小于10，则会补充前导0并显示，即为"0X"。<br>当hour、minute、second的值设置为undefined时，显示效果与其默认值规则一致。 |
 
 ## dateTimeOptions
 
@@ -62,7 +62,7 @@ dateTimeOptions(timeFormat: Optional<DateTimeOptions>)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| timeFormat | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[DateTimeOptions](arkts-arkui-timepicker-comp-datetimeoptions-t.md)&gt; | 是 | 设置时分秒是否显示前导0，目前只支持设置hour、minute和second参数。<br>默认值：<br>hour: 24小时制默认为"2-digit"，设置hour是否按照2位数字显示，如果实际数值小于10，则会补充前导0并显示，即为"0X"；12小时制默认为"numeric"，即没有前导0。<br>minute: 默认为"2-digit"，设置minute是否按照2位数字显示，如果实际数值小于10，则会补充前导0并显示，即为"0X"。<br>second: 默认为"2-digit"，设置second是否按照2位数字显示，如果实际数值小于10，则会补充前导0并显示，即为"0X"。<br> 当hour、minute、second的值设置为undefined时，显示效果与其默认值规则一致。 |
+| timeFormat | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[DateTimeOptions](arkts-arkui-timepicker-comp-datetimeoptions-t.md)&gt; | 是 | 设置时分秒是否显示前导0，目前只支持设置hour、minute和second参数。<br>默认值：<br>hour: 24小时制默认为"2-digit"，设置hour是否按照2位数字显示，如果实际数值小于10，则会补充前导0并显示，即为"0X"；12小时制默认为"numeric"，即没有前导0。<br>minute: 默认为"2-digit"，设置minute是否按照2位数字显示，如果实际数值小于10，则会补充前导0并显示，即为"0X"。<br>second: 默认为"2-digit"，设置second是否按照2位数字显示，如果实际数值小于10，则会补充前导0并显示，即为"0X"。<br>当hour、minute、second的值设置为undefined时，显示效果与其默认值规则一致。 |
 
 ## digitalCrownSensitivity
 
@@ -168,7 +168,7 @@ enableHapticFeedback(enable: boolean)
 
 设置是否开启触控反馈。
 
-开启触控反馈时，需要在工程的src/main/module.json5文件的"module"内配置requestPermissions字段开启振动权限，配置如下：
+开启触控反馈时，需要在工程的src/main/module.json5文件的"module"内配置requestPermissions字段开启振动权限，配置如下："requestPermissions": [{"name": "ohos.permission.VIBRATE"}]
 
 > **说明：** 
 > 
@@ -198,7 +198,7 @@ enableHapticFeedback(enable: Optional<boolean>)
 
 设置是否开启触控反馈。与[enableHapticFeedback<sup>12+</sup>](#enablehapticfeedback)相比，enable参数新增了对undefined类型的支持。
 
-开启触控反馈时，需要在工程的src/main/module.json5文件的"module"内配置requestPermissions字段开启振动权限，配置如下：
+开启触控反馈时，需要在工程的src/main/module.json5文件的"module"内配置requestPermissions字段开启振动权限，配置如下："requestPermissions": [{"name": "ohos.permission.VIBRATE"}]
 
 **起始版本：** 18
 

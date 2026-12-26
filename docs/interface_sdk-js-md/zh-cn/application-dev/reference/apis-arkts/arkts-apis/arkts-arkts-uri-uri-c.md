@@ -902,7 +902,7 @@ path: string
 port: string
 ```
 
-获取URI的端口部分，若无此部分则返回-1。
+获取URI的端口部分，若无此部分则返回字符串"-1"。
 
 **类型：** string
 

@@ -120,6 +120,8 @@ enableHapticFeedback(enable: Optional<boolean>)
 
 Sets whether to enable haptic feedback.
 
+To enable haptic feedback, you must declare the following permission under **requestPermissions** in **module** in **src/main/module.json5** of the project."requestPermissions": [{"name": "ohos.permission.VIBRATE"}]
+
 **Since:** 18
 
 **Model restriction:** This API can be used only in the stage model.
