@@ -4,7 +4,8 @@
 declare class SegmentButtonItemOptions
 ```
 
-分段按钮中的按钮选项。
+分段按钮中的按钮选项。 &gt;**说明：** 
+> &gt;未选中态的图标`icon`和选中态的图标`selectedIcon`都需设置，单独设置无效。
 
 **起始版本：** 11
 

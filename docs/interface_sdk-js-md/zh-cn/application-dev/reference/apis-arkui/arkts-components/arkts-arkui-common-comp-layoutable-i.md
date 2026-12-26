@@ -114,7 +114,7 @@ layout(position: Position): void
 measureResult: MeasureResult
 ```
 
-子组件测量后的尺寸信息。单位：vp
+子组件测量后的尺寸信息。<br>单位：vp
 
 **类型：** [MeasureResult](arkts-arkui-common-comp-measureresult-i.md)
 

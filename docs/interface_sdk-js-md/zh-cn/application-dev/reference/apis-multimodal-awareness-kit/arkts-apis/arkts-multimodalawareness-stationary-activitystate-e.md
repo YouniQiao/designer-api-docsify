@@ -8,6 +8,8 @@ enum ActivityState
 
 **起始版本：** 9
 
+**废弃版本：** 26.1.0
+
 <!--Device-stationary-enum ActivityState--><!--Device-stationary-enum ActivityState-End-->
 
 **系统能力：** SystemCapability.Msdp.DeviceStatus.Stationary
@@ -22,6 +24,8 @@ ENTER = 1
 
 **起始版本：** 9
 
+**废弃版本：** 26.1.0
+
 <!--Device-ActivityState-ENTER = 1--><!--Device-ActivityState-ENTER = 1-End-->
 
 **系统能力：** SystemCapability.Msdp.DeviceStatus.Stationary
@@ -35,6 +39,8 @@ EXIT = 2
 退出状态，表示设备当前未处于静止状态。
 
 **起始版本：** 9
+
+**废弃版本：** 26.1.0
 
 <!--Device-ActivityState-EXIT = 2--><!--Device-ActivityState-EXIT = 2-End-->
 

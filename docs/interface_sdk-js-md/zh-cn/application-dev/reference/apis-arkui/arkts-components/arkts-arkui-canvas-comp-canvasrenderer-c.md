@@ -266,17 +266,16 @@ createLinearGradient(x0: number, y0: number, x1: number, y1: number): CanvasGrad
 createPattern(image: ImageBitmap, repetition: string | null): CanvasPattern | null
 ```
 
-通过指定图像和重复方式创建图片填充的模板。 
+通过指定图像和重复方式创建图片填充的模板。
+
 > **说明：** 
 > 
 > 此示例的资源不在src
 > main
-> resource目录下，从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，默认创建的模块不会
-> 对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOption
+> resource目录下，从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOption
 > resOptions
 > copyCodeResource
-> enable
-> 设置为true，详见resOptions中[copyCodeResource]{https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-build-profile#section754823013348}相关介绍。
+> enable设置为true，详见resOptions中[copyCodeResource]{https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-build-profile#section754823013348}相关介绍。
 
 **起始版本：** 8
 
@@ -352,9 +351,7 @@ drawImage(image: ImageBitmap | PixelMap, dx: number, dy: number): void
 > 
 > 此示例的资源不在src
 > main
-> resource目录下，从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，
-> 默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOption
-> 
+> resource目录下，从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOption
 > resOptions
 > copyCodeResource
 > enable设置为true，详见resOptions中[copyCodeResource]{https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-build-profile#section754823013348}相关介绍。
@@ -391,9 +388,7 @@ drawImage(image: ImageBitmap | PixelMap, dx: number, dy: number, dw: number, dh:
 > 
 > 此示例的资源不在src
 > main
-> resource目录下，从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，
-> 默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOption
-> 
+> resource目录下，从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOption
 > resOptions
 > copyCodeResource
 > enable设置为true，详见resOptions中[copyCodeResource]{https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-build-profile#section754823013348}相关介绍。
@@ -442,9 +437,7 @@ drawImage(
 > 
 > 此示例的资源不在src
 > main
-> resource目录下，从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，
-> 默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOption
-> 
+> resource目录下，从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOption
 > resOptions
 > copyCodeResource
 > enable设置为true，详见resOptions中[copyCodeResource]{https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-build-profile#section754823013348}相关介绍。
@@ -598,12 +591,10 @@ getImageData(sx: number, sy: number, sw: number, sh: number): ImageData
 > 
 > 此示例的资源不在src
 > main
-> resource目录下，从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，
-> 默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOption
-> 
+> resource目录下，从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOption
 > resOptions
 > copyCodeResource
-> enable设置为true，详见resOptions中copyCodeResource相关介绍。
+> enable设置为true，详见resOptions中[copyCodeResource]{https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-build-profile#section754823013348}相关介绍。
 
 **起始版本：** 8
 
@@ -670,11 +661,7 @@ getPixelMap(sx: number, sy: number, sw: number, sh: number): PixelMap
 > 
 > - DevEco Studio的预览器不支持显示使用setPixelMap绘制的内容。
 > 
-> - 此示例的资源不在src main resource目录下，从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOption
-> 
-> resOptions
-> copyCodeResource
-> enable设置为true，详见resOptions中[copyCodeResource]{https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-build-profile#section754823013348}相关介绍。
+> - 此示例的资源不在src main resource目录下，从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOption resOptions copyCodeResource enable设置为true，详见resOptions中[copyCodeResource]{https://developer.huawei.com/consumer/cn/doc/harmonyos-guides/ide-hvigor-build-profile#section754823013348}相关介绍。
 
 **起始版本：** 8
 
@@ -1346,7 +1333,7 @@ antialias: boolean | undefined
 direction: CanvasDirection
 ```
 
-用于设置绘制文字时使用的文字方向，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
+用于设置绘制文本时使用的文本方向，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
 
 默认值：**"inherit"**
 
@@ -1408,7 +1395,7 @@ fillStyle: string | number | CanvasGradient | CanvasPattern
 filter: string
 ```
 
-设置图像的滤镜，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
+用于设置图像的滤镜，可以组合任意数量的滤镜，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。此示例的资源不在src &gt; main &gt; resource目录下，从DevEco Studio 6.0.0 Beta2版本开始，新建工程或模块时，默认创建的模块不会对非resources目录下的资源进行打包，需使能相关开关：模块的build-profile.json5中buildOption &gt; resOptions &gt; copyCodeResource &gt; enable设置为true，详见resOptions中copyCodeResource相关介绍。
 
 支持的滤镜效果如下：
 
@@ -1447,9 +1434,9 @@ font: string
 
 设置文本绘制中的字体样式，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
 
-语法：ctx.font&nbsp;=&nbsp;'font-style&nbsp;font-weight&nbsp;font-size&nbsp;font-family'<br>-&nbsp;font-style(可选)，用于指定字体样式，支持如下几种样式：'normal','italic'。<br>-&nbsp;font-weight(可选)，用于指定字体的粗细，支持如下几种类型：'normal',&nbsp;'bold', &nbsp;'bolder',&nbsp;'lighter',&nbsp;100,&nbsp;200,&nbsp;300,&nbsp;400,&nbsp;500,&nbsp;600, &nbsp;700,&nbsp;800,&nbsp;900。<br>-&nbsp;font-size(可选)，指定字号和行高，单位支持px、vp。使用时需要添加单位。<br>-&nbsp;font-family(可选)，指定字体系列，支持如下几种类型：'sans-serif',&nbsp;'serif', &nbsp;'monospace'。
+语法：ctx.font&nbsp;=&nbsp;'font-style&nbsp;font-weight&nbsp;font-size&nbsp;font-family'<br>-&nbsp;font-style(可选)，用于指定字体样式，支持如下几种样式：'normal','italic'。<br>-&nbsp;font-weight(可选)，用于指定字体的粗细，支持如下几种类型：'normal',&nbsp;'bold',&nbsp;'bolder',&nbsp;'lighter',&nbsp;100,&nbsp;200,&nbsp;300,&nbsp;400,&nbsp;500,&nbsp;600,&nbsp;700,&nbsp;800,&nbsp;900。<br>-&nbsp;font-size(可选)，指定字号和行高，单位支持px、vp。使用时需要添加单位。<br>-&nbsp;font-family(可选)，指定字体系列，支持如下几种类型：'sans-serif',&nbsp;'serif',&nbsp;'monospace'。
 
-从API version 20开始，支持通过该接口设置注册过的自定义字体（DevEco Studio的预览器不支持显示自定义字体）。自定义字体注册有以下两种方式。一种是通过ArkUI的异步接口this.uiContext.getFont().[registerFont](../arkts-apis/arkts-arkui-arkui-uicontext-font-c.md#registerfont)注册，调用后立即绘制可能会导致自定义字体不生效。另一种是直接调用字体引擎的fontCollection.[loadFontSync](../../../reference/apis-arkgraphics2d/js-apis-graphics-text.md#loadfontsync)接口来注册自定义字体到字体引擎。在直接调用字体引擎接口注册自定义字体时，fontCollection的实例需要是text.FontCollection.getGlobalInstance()，因为组件默认会从该实例加载字体。如果使用其他实例，可能会导致自定义字体不生效。
+从API版本20开始，支持通过该接口设置注册过的自定义字体（只能在主线程使用，不支持在worker线程中使用；DevEco Studio的预览器不支持显示自定义字体）。自定义字体注册有以下两种方式。一种是通过ArkUI的异步接口this.uiContext.getFont().[registerFont()](../arkts-apis-uicontext-font.md#registerfont)注册，调用后立即绘制可能会导致自定义字体不生效。另一种是直接调用字体引擎的fontCollection.[loadFontSync()](../../apis-arkgraphics2d/arkts-apis/arkts-arkgraphics2d-text-fontcollection-c.md#loadfontsync)接口来注册自定义字体到字体引擎。在直接调用字体引擎接口注册自定义字体时，fontCollection的实例需要是text.FontCollection.getGlobalInstance()，因为组件默认会从该实例加载字体。如果使用其他实例，可能会导致自定义字体不生效。
 
 **类型：** string
 
@@ -1503,7 +1490,7 @@ API version 18之前，设置NaN或Infinity时，在该方法后执行的绘制�
 globalCompositeOperation: string
 ```
 
-设置合成操作的类型，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
+设置合成操作的方式，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
 
 类型字段可选值有'source-over'，'source-atop'，'source-in'，'source-out'，'destination-over'，'destination-atop'，'destination-in'，'destination-out'，'lighter'，'copy'，'xor'。
 
@@ -1645,7 +1632,7 @@ letterSpacing: LengthMetrics | string
 lineCap: CanvasLineCap
 ```
 
-指定线端点的样式，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
+指定线段端点的样式，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
 
 **类型：** [CanvasLineCap](arkts-arkui-canvas-comp-canvaslinecap-t.md)
 
@@ -1969,7 +1956,7 @@ ltr布局模式下'start'和'left'一致，rtl布局模式下'start'和'right'�
 textBaseline: CanvasTextBaseline
 ```
 
-设置文本绘制中的水平对齐方式，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
+设置文本绘制中的基线对齐方式，此属性为只写属性，可通过赋值语句设置其值，但无法通过读取操作获取其当前值，若尝试读取将返回undefined。
 
 默认值：**'alphabetic'**
 

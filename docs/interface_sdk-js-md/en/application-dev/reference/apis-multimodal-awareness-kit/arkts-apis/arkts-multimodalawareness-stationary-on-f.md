@@ -16,6 +16,8 @@ Subscribes to the device status.
 
 **Since:** 9
 
+**Deprecated since:** 26.1.0
+
 <!--Device-stationary-function on(activity: ActivityType, event: ActivityEvent, reportLatencyNs: number, callback: Callback<ActivityResponse>): void--><!--Device-stationary-function on(activity: ActivityType, event: ActivityEvent, reportLatencyNs: number, callback: Callback<ActivityResponse>): void-End-->
 
 **System capability:** SystemCapability.Msdp.DeviceStatus.Stationary

@@ -4,7 +4,10 @@
 export declare class ChipGroupV2Item
 ```
 
-ChipGroupV2Item定义了ChipGroupV2组件中的单个操作块项。
+ChipGroupV2Item定义了ChipGroupV2组件中的单个操作块项。 
+> **说明：** 
+> 
+> 1. 如果需要在显示后缀图标（suffixIcon或suffixSymbolIcon）的同时支持关闭功能，建议在suffixIcon或suffixSymbolIcon的点击事件中实现删除逻辑，或使用其他交互方式替代。
 
 **起始版本：** 26.0.0
 

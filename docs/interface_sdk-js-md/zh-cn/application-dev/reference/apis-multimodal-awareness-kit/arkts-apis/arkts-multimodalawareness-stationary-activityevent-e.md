@@ -8,6 +8,8 @@ enum ActivityEvent
 
 **起始版本：** 9
 
+**废弃版本：** 26.1.0
+
 <!--Device-stationary-enum ActivityEvent--><!--Device-stationary-enum ActivityEvent-End-->
 
 **系统能力：** SystemCapability.Msdp.DeviceStatus.Stationary
@@ -21,6 +23,8 @@ ENTER = 1
 进入事件，表示设备进入静止状态时触发。
 
 **起始版本：** 9
+
+**废弃版本：** 26.1.0
 
 <!--Device-ActivityEvent-ENTER = 1--><!--Device-ActivityEvent-ENTER = 1-End-->
 
@@ -36,6 +40,8 @@ ENTER_EXIT = 3
 
 **起始版本：** 9
 
+**废弃版本：** 26.1.0
+
 <!--Device-ActivityEvent-ENTER_EXIT = 3--><!--Device-ActivityEvent-ENTER_EXIT = 3-End-->
 
 **系统能力：** SystemCapability.Msdp.DeviceStatus.Stationary
@@ -49,6 +55,8 @@ EXIT = 2
 退出事件，表示设备退出静止状态时触发。
 
 **起始版本：** 9
+
+**废弃版本：** 26.1.0
 
 <!--Device-ActivityEvent-EXIT = 2--><!--Device-ActivityEvent-EXIT = 2-End-->
 

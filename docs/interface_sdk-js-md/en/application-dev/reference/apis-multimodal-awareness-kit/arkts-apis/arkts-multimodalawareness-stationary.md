@@ -11,6 +11,8 @@ The **stationary** module provides APIs to report the device status, including a
 
 **Since:** 9
 
+**Deprecated since:** 26.1.0
+
 <!--Device-unnamed-declare namespace stationary--><!--Device-unnamed-declare namespace stationary-End-->
 
 **System capability:** SystemCapability.Msdp.DeviceStatus.Stationary

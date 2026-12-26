@@ -16,9 +16,9 @@ function matchMediaSync(condition: string): MediaQueryListener
 
 > **说明：** 
 > 
-> - matchMediaSync需先通过[UIContext](arkts-arkui-arkui-uicontext-uicontext-c.md)中的[getMediaQuery](arkts-arkui-arkui-uicontext-uicontext-c.md#getmediaquery)方法获取[MediaQuery](arkts-arkui-arkui-uicontext-uicontext-c.md)对象，然后通过该对象进行调用。
+> - matchMediaSync需先通过[UIContext](arkts-arkui-arkui-uicontext-uicontext-c.md)中的[getMediaQuery](arkts-arkui-arkui-uicontext-uicontext-c.md#getmediaquery)()方法获取[MediaQuery](arkts-arkui-arkui-uicontext-uicontext-c.md)对象，然后通过该对象进行调用。
 > 
-> - 从API version 10开始，可以通过使用[UIContext](arkts-arkui-arkui-uicontext-uicontext-c.md)中的[getMediaQuery](arkts-arkui-arkui-uicontext-uicontext-c.md#getmediaquery)方法获取当前UI上下文关联的[MediaQuery](arkts-arkui-arkui-uicontext-uicontext-c.md)对象。
+> - 从API version 10开始，可以通过使用[UIContext](arkts-arkui-arkui-uicontext-uicontext-c.md)中的[getMediaQuery](arkts-arkui-arkui-uicontext-uicontext-c.md#getmediaquery)()方法获取当前UI上下文关联的[MediaQuery](arkts-arkui-arkui-uicontext-uicontext-c.md)对象。
 
 **起始版本：** 7
 
@@ -38,7 +38,7 @@ function matchMediaSync(condition: string): MediaQueryListener
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| condition | string | 是 | 媒体查询的匹配条件，具体可参考[媒体查询语法规则](../../../ui/arkts-layout-development-media-query.md#语法规则)。 |
+| condition | string | 是 | 媒体查询的匹配条件，具体可参考媒体查询语法规则。 |
 
 **返回值：**
 

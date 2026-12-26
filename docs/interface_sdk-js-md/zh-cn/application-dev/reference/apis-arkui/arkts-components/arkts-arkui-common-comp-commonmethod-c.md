@@ -816,7 +816,8 @@ alignRules(alignRule: LocalizedAlignRuleOptions): T
 alignSelf(value: ItemAlign): T
 ```
 
-子组件在父容器交叉轴（与主轴垂直的方向）的对齐格式，设置后会覆盖父容器的alignItems设置。仅Flex、Column、Row、DynamicLayout和GridRow容器支持此属性。 
+子组件在父容器交叉轴（与主轴垂直的方向）的对齐格式，设置后会覆盖父容器的alignItems设置。仅[Flex](arkts-arkui-flex-comp.md)、Column、Row、DynamicLayout和GridRow容器支持此属性。
+
 > **说明：** 
 > 
 > 当父容器为[Flex](arkts-arkui-flex-comp.md)时，alignSelf仅在父容器设置FlexWrap.NoWrap时生效；设置FlexWrap.Wrap或FlexWrap.WrapReverse时不生效。
@@ -835,7 +836,7 @@ alignSelf(value: ItemAlign): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [ItemAlign](../arkts-apis/arkts-arkui-itemalign-e.md) | 是 | 子组件在父容器交叉轴的对齐格式，会覆盖[Flex](arkts-arkui-flex-comp.md)、Column、Row、[DynamicLayout](arkts-arkui-dynamiclayout-comp-attribute.md)、[GridRow](arkts-arkui-gridrow-comp.md)布局容器中的alignItems设置。当子组件需要与父容器中其他子组件不同的对齐方式时使用（典型场景：父容器中大部分子组件居中对齐，但某个子组件需要顶部或底部对齐；或需要为单个子组件指定特殊的对齐方式）。<br> [GridCol]{@linkGridCol}可以绑定alignSelf属性来改变它自身在交叉轴方向上的布局。<br>默认值：ItemAlign.Auto（表示继承父容器的对齐设置） |
+| value | [ItemAlign](../arkts-apis/arkts-arkui-itemalign-e.md) | 是 | 子组件在父容器交叉轴的对齐格式，会覆盖[Flex](arkts-arkui-flex-comp.md)、Column、Row、[DynamicLayout](arkts-arkui-dynamiclayout-comp-attribute.md)、[GridRow](arkts-arkui-gridrow-comp.md)布局容器中的alignItems设置。当子组件需要与父容器中其他子组件不同的对齐方式时使用（典型场景：父容器中大部分子组件居中对齐，但某个子组件需要顶部或底部对齐；或需要为单个子组件指定特殊的对齐方式）。<br> GridCol可以绑定alignSelf属性来改变它自身在交叉轴方向上的布局。<br>默认值：ItemAlign.Auto（表示继承父容器的对齐设置） |
 
 **返回值：**
 
@@ -3572,15 +3573,16 @@ expandSafeArea(types?: Array<SafeAreaType>, edges?: Array<SafeAreaEdge>): T
 > 
 > - 组件设置expandSafeArea生效的条件为：
 > 1. type为SafeAreaType.KEYBOARD时默认生效，表现为组件不避让键盘。<br>
-> 2. 设置其他type时，仅当组件边界与安全区域重合，组件才能延伸到安全区域下。例如：设备顶部状态栏高度100，组件在屏幕中的绝对位置需要为0 &lt;= y &lt;= 100。
+
+> 2. 设置其他type时，仅当组件边界与安全区域重合，组件才能延伸到安全区域下。例如：设备顶部状态栏高度为100，组件在屏幕中的绝对位置需要为0 &lt;= y &lt;= 100。
 > 
 > - 组件延伸到避让区时，在避让区的事件如点击事件等可能会被系统拦截，优先给状态栏等系统组件响应。
 > 
-> - 滚动类容器内的组件不建议设置expandSafeArea属性。如果设置，需要按照组件嵌套关系，将当前节点到滚动类祖先容器间的所有直接节点设置expandSafeArea属性， 否则expandSafeArea属性在滚动后可能会失效。写法参考[示例7](#示例7滚动类容器扩展安全区)。
+> - 滚动类容器内的组件不建议设置expandSafeArea属性。如果设置，需要按照组件嵌套关系，将当前节点到滚动类祖先容器间的所有直接节点设置expandSafeArea属性，否则expandSafeArea属性在滚动后可能会失效。写法参考示例7。
 > 
 > - expandSafeArea属性仅作用于当前组件，不会向父组件或子组件传递，因此开发者需为所有相关组件单独配置该属性。
 > 
-> - 同时设置expandSafeArea和position属性时，position属性会优先生效，expandSafeArea属性会后生效。 对于未设置position、offset等绘制属性的组件，如果其边界未与避让区重叠，设置expandSafeArea属性将不生效，如弹窗和半模态组件。
+> - 同时设置expandSafeArea和position属性时，position属性会优先生效，expandSafeArea属性会后生效。对于未设置position、offset等绘制属性的组件，如果其边界未与避让区重叠，设置expandSafeArea属性将不生效，如弹窗和半模态组件。
 > 
 > - 对于expandSafeArea属性无法生效的场景，若要将组件部署在避让区，需要手动调整组件的坐标。
 
@@ -3673,8 +3675,7 @@ flexShrink(value: number): T
 
 > **说明：** 
 > 
-> 使用[getInspectorByKey()](../arkts-apis/arkts-arkui-global-getinspectorbykey-f.md)获取flexShrink属性时，如果该节点未设置flexShrink属性，
-> 默认返回1（与Flex容器的默认值一致，与Column、Row容器的默认值0不同）。
+> 使用[getInspectorByKey()](../arkts-apis/arkts-arkui-global-getinspectorbykey-f.md)获取flexShrink属性时，如果该节点未设置flexShrink属性，默认返回1（与Flex容器的默认值一致，与Column、Row容器的默认值0不同）。
 
 **起始版本：** 7
 

@@ -8,8 +8,7 @@ export class ColumnLayoutAlgorithm implements LayoutAlgorithm
 
 > **说明：** 
 > 
-> ColumnLayoutAlgorithm类对象可以作为[DynamicLayout](../arkts-components/arkts-arkui-dynamiclayout-comp-attribute.md)组件的入参指定布局
-> 算法。
+> ColumnLayoutAlgorithm类对象可以作为[DynamicLayout](../arkts-components/arkts-arkui-dynamiclayout-comp-attribute.md)组件的入参指定布局算法。
 
 **继承/实现关系：** ColumnLayoutAlgorithm implements [LayoutAlgorithm](arkts-arkui-layoutalgorithm-i.md)
 
@@ -83,11 +82,7 @@ public alignItems?: HorizontalAlign
 public isReverse?: boolean
 ```
 
-子组件在垂直方向上的排列是否反转。取值为true表示子组件在垂直方向上反转排列。垂直方向不受通用属性direction影响。取值为false表示子组件在垂直方向上正序排列。
-
-默认值：false
-
-非法值：按默认值处理。
+子组件在垂直方向上的排列是否反转。取值为true表示子组件在垂直方向上反转排列。垂直方向不受通用属性direction影响。取值为false表示子组件在垂直方向上正序排列。<br>默认值：false <br>非法值：按默认值处理。
 
 **类型：** boolean
 

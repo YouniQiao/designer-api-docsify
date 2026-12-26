@@ -4,7 +4,7 @@
 declare type ImageSmoothingQuality = "high" | "low" | "medium"
 ```
 
-定义图片平滑度类型。取值类型为下表类型中的并集。
+定义图像平滑度类型。取值类型为下表类型中的并集。
 
 **起始版本：** 8
 
@@ -20,6 +20,6 @@ declare type ImageSmoothingQuality = "high" | "low" | "medium"
 
 | 类型 | 说明 |
 | --- | --- |
-| "high" | 高画质 |
-| "low" | 低画质 |
-| "medium" | 中画质 |
+| "high" | 高画质。 |
+| "low" | 低画质。 |
+| "medium" | 中画质。 |

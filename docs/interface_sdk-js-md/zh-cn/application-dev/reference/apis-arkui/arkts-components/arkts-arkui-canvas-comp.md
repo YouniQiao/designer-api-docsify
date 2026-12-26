@@ -134,7 +134,7 @@ Canvas(params: CanvasParams)
 | [CanvasTextBaseline](arkts-arkui-canvas-comp-canvastextbaseline-t.md) | 定义文本基线类型。取值类型为下表类型中的并集。 |
 | [DrawingCanvas](arkts-arkui-canvas-comp-drawingcanvas-t.md) | 可用于向DrawingRenderingContext上绘制内容的画布对象。 |
 | [FrameNode](arkts-arkui-canvas-comp-framenode-t.md) | 为Canvas导入的FrameNode类型对象。 |
-| [ImageSmoothingQuality](arkts-arkui-canvas-comp-imagesmoothingquality-t.md) | 定义图片平滑度类型。取值类型为下表类型中的并集。 |
+| [ImageSmoothingQuality](arkts-arkui-canvas-comp-imagesmoothingquality-t.md) | 定义图像平滑度类型。取值类型为下表类型中的并集。 |
 
 ## 示例
 

@@ -8,6 +8,8 @@ Defines the response interface to receive the device status.
 
 **Since:** 9
 
+**Deprecated since:** 26.1.0
+
 <!--Device-stationary-interface ActivityResponse--><!--Device-stationary-interface ActivityResponse-End-->
 
 **System capability:** SystemCapability.Msdp.DeviceStatus.Stationary
@@ -29,6 +31,8 @@ New device status.
 **Type:** [ActivityState](arkts-multimodalawareness-stationary-activitystate-e.md)
 
 **Since:** 9
+
+**Deprecated since:** 26.1.0
 
 <!--Device-ActivityResponse-state: ActivityState--><!--Device-ActivityResponse-state: ActivityState-End-->
 
