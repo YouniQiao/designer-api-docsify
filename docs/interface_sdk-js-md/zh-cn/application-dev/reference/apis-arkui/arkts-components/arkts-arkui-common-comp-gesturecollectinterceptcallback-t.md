@@ -22,10 +22,10 @@ declare type GestureCollectInterceptCallback = (recognizers: Array<GestureRecogn
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | recognizers | Array&lt;[GestureRecognizer](arkts-arkui-tapgesture-comp-gesturerecognizer-c.md)&gt; | 是 | 响应链上组件的手势识别器对象。 |
-| touchRecognizers | Array&lt;[TouchRecognizer](arkts-arkui-tapgesture-comp-touchrecognizer-c.md)&gt; | 否 | 响应链上组件的触摸识别器对象。<br>默认值为null。 |
+| touchRecognizers | Array&lt;[TouchRecognizer](arkts-arkui-tapgesture-comp-touchrecognizer-c.md)&gt; | 否 | 响应链上组件的触摸识别器对象。<br>默认值为null，表示响应链上没有触摸识别器对象。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| [GestureCollectIntervention](../arkts-apis/arkts-arkui-gesturecollectintervention-e.md) | 手势收集干预结果。 |
+| [GestureCollectIntervention](../arkts-apis/arkts-arkui-gesturecollectintervention-e.md) | 手势收集干预结果。<br>返回值不是GestureCollectIntervention枚举值时，按照GestureCollectIntervention.[CONTINUE](../arkts-apis/arkts-arkui-gesturecollectintervention-e.md#continue)处理。 |

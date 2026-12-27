@@ -4,7 +4,7 @@
 declare class SwipeGestureHandler extends GestureHandler<SwipeGestureHandler>
 ```
 
-快滑手势处理器对象类型。
+快滑手势处理器对象类型，用于识别组件上的快速滑动交互，适用于需要根据滑动方向或速度触发操作的场景，并支持配置触发手指数、滑动方向和最小速度。
 
 **继承/实现关系：** SwipeGestureHandler extends GestureHandler&lt;SwipeGestureHandler&gt;
 

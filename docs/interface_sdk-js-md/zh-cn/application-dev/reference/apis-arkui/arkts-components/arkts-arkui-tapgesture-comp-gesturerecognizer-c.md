@@ -4,7 +4,7 @@
 declare class GestureRecognizer
 ```
 
-手势识别器对象。
+手势识别器对象，支持查询手势标志、类型、状态、目标组件信息，控制识别器使能状态、阻止当前识别过程并判断绑定节点是否属于指定组件子树，适用于手势识别状态管理和手势竞争处理场景。
 
 **起始版本：** 12
 
@@ -186,7 +186,7 @@ isEnabled(): boolean
 isFingerCountLimit(): boolean
 ```
 
-返回预设手势是否会检测触摸屏幕上手指识别数量。
+返回预设手势是否会检测触摸屏幕上的手指数量。
 
 **起始版本：** 18
 
@@ -202,7 +202,7 @@ isFingerCountLimit(): boolean
 
 | 类型 | 说明 |
 | --- | --- |
-| boolean | 预设手势是否会检测触摸屏幕上手指识别数量。当绑定手势事件且会检测触摸屏幕上手指的数量时，返回true。当绑定手势事件且不会检测触摸屏幕上手指的数量时，返回false。 |
+| boolean | 预设手势是否会检测触摸屏幕上的手指数量。当绑定手势事件且会检测触摸屏幕上的手指数量时，返回true。当绑定手势事件且不会检测触摸屏幕上的手指数量时，返回false。 |
 
 ## isHostBelongsTo
 
@@ -262,7 +262,7 @@ isValid(): boolean
 preventBegin(): void
 ```
 
-在手指全部抬起前阻止手势识别器参与当前手势识别。如果系统已确定该手势识别器的结果（无论成功与否），调用此接口将无效。此方法与GestureRecognizer.[setEnabled](#setenabled)(isEnabled: boolean)不同，[setEnabled](#setenabled)并不会阻止手势识别器对象参与手势识别过程，而只会影响手势对应的回调函数是否执行。
+在手指全部抬起前阻止手势识别器参与当前手势识别，适用于自定义手势竞争、根据业务条件临时放弃当前手势识别的场景。如果系统已确定该手势识别器的结果（无论成功与否），调用此接口将无效。此方法与GestureRecognizer.[setEnabled](#setenabled)(isEnabled: boolean)不同，[setEnabled](#setenabled)并不会阻止手势识别器对象参与手势识别过程，而只会影响手势对应的回调函数是否执行。
 
 **起始版本：** 20
 
@@ -296,4 +296,4 @@ setEnabled(isEnabled: boolean): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| isEnabled | boolean | 是 | 手势识别器的使能状态。true表示当前手势识别器能够回调应用事件，false表示当前手势识别器不回调应用事件。 |
+| isEnabled | boolean | 是 | 手势识别器的使能状态。true表示当前手势识别器能够回调应用事件，false表示当前手势识别器不回调应用事件。<br>当前仅支持[PanRecognizer](arkts-arkui-tapgesture-comp-panrecognizer-c.md)设置生效。 |

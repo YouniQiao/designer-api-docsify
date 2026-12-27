@@ -72,7 +72,7 @@ Handedness adaptation mode. Default value: HandednessAdaptationMode.NONE.
 dockOffset?: ToolBarDockOffsetOptions
 ```
 
-Docking offsets, in vp. Default value: 16 vp for each edge.
+Dock offset between the toolbar and each edge of the container. When edge docking is used, the offset of the corresponding edge is used; when corner docking is used, the offsets of the two adjacent edges are used respectively.<br>Unit: vp.<br>Default value: **undefined**, which means default offsets are used for each edge.
 
 **Type:** [ToolBarDockOffsetOptions](arkts-arkui-arkui-advanced-toolbarcontainer-toolbardockoffsetoptions-i.md)
 

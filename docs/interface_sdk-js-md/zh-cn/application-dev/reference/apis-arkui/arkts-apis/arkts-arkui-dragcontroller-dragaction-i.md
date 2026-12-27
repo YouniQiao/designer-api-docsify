@@ -74,7 +74,7 @@ on(type: 'statusChange', callback: Callback<DragAndDropInfo>): void
 startDrag(): Promise<void>
 ```
 
-启动拖拽服务。使用Promise异步回调。
+启动拖拽服务。适用于通过createDragAction创建DragAction对象后，主动发起多对象拖拽或自定义拖拽背板的场景。使用Promise异步回调。
 
 **起始版本：** 11
 

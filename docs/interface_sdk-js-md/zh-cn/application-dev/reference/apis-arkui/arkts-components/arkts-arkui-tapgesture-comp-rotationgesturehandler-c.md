@@ -4,7 +4,7 @@
 declare class RotationGestureHandler extends GestureHandler<RotationGestureHandler>
 ```
 
-旋转手势处理器对象类型。
+旋转手势处理器对象类型，用于识别组件上的多指旋转交互，适用于需要旋转对象或调整角度的场景，并支持配置触发手指数、最小改变角度及手指数限制等识别条件。
 
 **继承/实现关系：** RotationGestureHandler extends GestureHandler&lt;RotationGestureHandler&gt;
 

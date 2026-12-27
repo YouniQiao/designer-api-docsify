@@ -72,7 +72,7 @@ Custom builder. Default value: undefined, indicating that there is no custom con
 buoySize?: LengthMetrics
 ```
 
-Diameter of the minimized floating ball. Default value: toolbar cross-axis length (clamped to a minimum of 36vp).
+Diameter of the minimized floating ball.<br>Unit: vp.<br>Default value: **undefined**, which means the cross-axis length of the toolbar is used.<br>If an invalid value is set, the default value is used.
 
 **Type:** [LengthMetrics](arkts-arkui-graphics-lengthmetrics-c.md)
 
@@ -94,7 +94,7 @@ Diameter of the minimized floating ball. Default value: toolbar cross-axis lengt
 icon?: ResourceStr | SymbolGlyphModifier
 ```
 
-Icon. Default value: undefined, indicating that there is no icon content.
+Floating ball icon. It takes effect when builder is not configured; when not configured, the icon of the first active child item is preferred, and when there is no active child, the icon of the first inactive child item is used.<br>Default value: **undefined**.
 
 **Type:** [ResourceStr](arkts-arkui-resourcestr-t.md) &#124; [SymbolGlyphModifier](../../apis-default/arkts-apis/arkts-default-arkui-modifier.md)
 

@@ -18,7 +18,7 @@ declare class PanGestureOptions
 constructor(value?: { fingers?: number; direction?: PanDirection; distance?: number })
 ```
 
-创建滑动手势配置参数对象。通过PanGestureOptions对象接口可以动态修改滑动手势的属性，从而避免通过状态变量修改属性（状态变量修改会导致UI刷新）。
+创建滑动手势配置参数对象。通过PanGestureOptions对象可以动态修改滑动手势的属性，从而避免通过状态变量修改属性导致UI刷新。
 
 **起始版本：** 7
 
@@ -32,7 +32,7 @@ constructor(value?: { fingers?: number; direction?: PanDirection; distance?: num
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | { fingers?: number; direction?: PanDirection; distance?: number } | 否 | 滑动手势配置参数对象。<br>fingers用于指定触发滑动的最少手指数，最小为1指， 最大取值为10指。<br>默认值：1 <br>direction用于指定触发滑动的手势方向，此枚举值支持逻辑与(&)和逻辑或（&#124;）运算。<br>默认值：PanDirection.All<br>distance用于指定触发滑动手势事件的最小滑动距离，单位为vp。<br>手写笔默认值：8，其余输入源默认值：5<br>**说明：** <br>[Tabs](arkts-arkui-tabs-comp.md)组件滑动与该滑动手势事件同时存在时，可将distance值设为1，使滑动更灵敏，避免造成事件错乱。<br>当设定的值小于0时，按默认值处理。<br>建议设置合理的滑动距离，滑动距离设置过大时会导致滑动不跟手（响应时延慢）的问题。<br>当组件应用了[scale](arkts-arkui-common-comp-commonmethod-c.md#scale-1)缩放变换时，distance的实际识别距离会按照scale比例进行缩放。 |
+| value | { fingers?: number; direction?: PanDirection; distance?: number } | 否 | 滑动手势配置参数对象。<br>fingers用于指定触发滑动的最少手指数，最小为1指，&nbsp;最大取值为10指。<br>默认值：1<br>direction用于指定触发滑动的手势方向，此枚举值支持逻辑与(&amp;)和逻辑或（\&#124;）运算。<br>默认值：PanDirection.All<br>distance用于指定触发滑动手势事件的最小滑动距离，单位为vp。<br>取值范围：[0, +∞)<br>手写笔默认值：8，其余输入源默认值：5<br>**说明：** <br>[Tabs](arkts-arkui-tabs-comp.md)组件滑动与该滑动手势事件同时存在时，可将distance值设为1，使滑动更灵敏，避免造成事件错乱。<br>当设定的值小于0时，按默认值处理。<br>建议设置合理的滑动距离，滑动距离设置过大时会导致滑动不跟手（响应时延增加）的问题。<br>当组件应用了[scale](arkts-arkui-common-comp-commonmethod-c.md#scale-1)缩放变换时，distance的实际识别距离会按照scale比例进行缩放。 @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform<br>**适用版本：** 10 |
 
 ## getDirection
 
@@ -56,7 +56,7 @@ getDirection(): PanDirection
 
 | 类型 | 说明 |
 | --- | --- |
-| [PanDirection](arkts-arkui-tapgesture-comp-pandirection-e.md) | 滑动方向。 |
+| [PanDirection](arkts-arkui-tapgesture-comp-pandirection-e.md) | 当前PanGestureOptions对象中配置的滑动触发方向。 |
 
 ## getDistance
 
@@ -64,7 +64,7 @@ getDirection(): PanDirection
 getDistance(): number
 ```
 
-获取触发滑动手势事件的最小滑动距离，单位为vp。
+获取触发滑动手势事件的最小滑动距离。
 
 **起始版本：** 18
 
@@ -80,7 +80,7 @@ getDistance(): number
 
 | 类型 | 说明 |
 | --- | --- |
-| number | 滑动手势事件的最小滑动距离。 |
+| number | 当前PanGestureOptions对象中配置的触发滑动手势事件的最小滑动距离，单位为vp。 |
 
 ## setDirection
 
@@ -110,7 +110,7 @@ setDirection(value: PanDirection)
 setDistance(value: number)
 ```
 
-设置触发滑动手势事件的最小滑动距离，单位为vp。距离值不宜设置过大，避免因滑动脱手、响应时延过大等问题导致性能劣化，最佳实践请参考：[减小拖动识别距离](https://developer.huawei.com/consumer/cn/doc/best-practices/bpta-application-latency-optimization-cases#section1116134115286)。
+设置触发滑动手势事件的最小滑动距离，单位为vp。建议以手写笔8vp、其余输入源5vp为初始值，根据实际交互场景调整滑动距离；滑动距离增大时，可能出现手势跟随效果变差、响应时延增加等问题，导致性能劣化，最佳实践请参考：[减小拖动识别距离](../../../performance/improve-application-response.md#减小拖动识别距离)。
 
 **起始版本：** 7
 
@@ -124,7 +124,7 @@ setDistance(value: number)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | number | 是 | 触发滑动手势事件的最小滑动距离，单位为vp。<br>手写笔默认值：8，其余输入源默认值：5<br>**说明：** <br>[Tabs组件](arkts-arkui-tabs-comp.md)滑动与该滑动手势事件同时存在时，可将distance值设为1，使滑动更灵敏，避免造成事件错乱。<br>当设定的值小于0时，按默认值处理。<br>建议设置合理的滑动距离，滑动距离设置过大时会导致滑动不跟手（响应时延慢）的问题。<br>当组件应用了[scale](arkts-arkui-common-comp-commonmethod-c.md#scale-1)缩放变换时，distance的实际识别距离会按照scale比例进行缩放。 |
+| value | number | 是 | 触发滑动手势事件的最小滑动距离，单位为vp。<br>取值范围：[0, +∞)<br>手写笔默认值：8，其余输入源默认值：5<br>**说明：** <br>[Tabs组件](arkts-arkui-tabs-comp.md)滑动与该滑动手势事件同时存在时，可将distance值设为1，使滑动更灵敏，避免滑动手势与Tabs组件滑动事件的响应结果不符合预期。<br>当设定的值小于0时，按默认值处理。<br>建议设置合理的滑动距离，滑动距离设置过大时会导致滑动不跟手（响应时延增加）的问题。<br>当组件应用了[scale](arkts-arkui-common-comp-commonmethod-c.md#scale-1)缩放变换时，distance的实际识别距离会按照scale比例进行缩放。 @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform<br>**适用版本：** 10 |
 
 ## setFingers
 

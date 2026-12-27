@@ -4,7 +4,7 @@
 declare type PanListenerCallback = (event: GestureEvent, current: GestureRecognizer, node?: FrameNode) => void
 ```
 
-Pan手势事件监听函数类型。
+Pan手势事件监听函数类型，可用于需要监听组件拖拽、平移等Pan手势交互的场景。
 
 **起始版本：** 19
 
@@ -22,4 +22,4 @@ Pan手势事件监听函数类型。
 | --- | --- | --- | --- |
 | event | [GestureEvent](../arkts-components/arkts-arkui-tapgesture-comp-gestureevent-i.md) | 是 | 触发事件监听的手势事件的相关信息。 |
 | current | [GestureRecognizer](../arkts-components/arkts-arkui-tapgesture-comp-gesturerecognizer-c.md) | 是 | 触发事件监听的手势识别器的相关信息。 |
-| node | [FrameNode](arkts-arkui-framenode-c.md) | 否 | 触发事件监听的手势事件所绑定的组件。 |
+| node | [FrameNode](arkts-arkui-framenode-c.md) | 否 | 触发事件监听的手势事件所绑定的组件。不传入该参数时，默认值为undefined。 |

@@ -261,6 +261,10 @@ setXComponentSurfaceConfig(config: SurfaceConfig):void
 
 设置XComponent创建的Surface的选项，用于设置XComponent持有的Surface在渲染时是否需要被视为不透明。当Surface绘制内容完全不透明时，可设置为不透明以提升渲染性能；当绘制内容包含透明区域时，需保持非不透明以保证透明效果正确显示。
 
+> **说明：** 
+> 
+> 仅当XComponent组件类型为TEXTURE或SURFACE时，本接口生效。
+
 **起始版本：** 22
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -331,7 +335,12 @@ setXComponentSurfaceRotation(rotationOptions: SurfaceRotationOptions): void
 startImageAnalyzer(config: ImageAnalyzerConfig): Promise<void>
 ```
 
-配置AI分析并启动AI分析功能，使用前需先启用图像AI分析能力enableAnalyzer，仅XComponent类型为SURFACE或TEXTURE时有效。使用Promise异步回调。<br>该方法调用时，将截取调用时刻的画面帧进行分析，使用时需注意启动分析的时机，避免出现画面和分析内容不一致的情况。<br>若该方法尚未执行完毕，此时重复调用，则会触发错误回调。以下错误码的详细介绍请参见图像AI分析错误码。
+配置AI分析并启动AI分析功能，使用前需先启用图像AI分析能力[enableAnalyzer](#enableanalyzer12)，仅XComponent类型为SURFACE或TEXTURE时有效。使用Promise异步回调。<br>该方法调用时，将截取调用时刻的画面帧进行分析，使用时需注意启动分析的时机，避免出现画面和分析内容不一致的情况。<br>若该方法尚未执行完毕，此时重复调用，则会触发错误回调。
+
+> **说明：** 
+> 
+> 分析类型不支持动态修改。
+> AI分析功能依赖设备能力，不支持该能力的情况下，将返回错误码。
 
 **起始版本：** 12
 
@@ -369,7 +378,12 @@ startImageAnalyzer(config: ImageAnalyzerConfig): Promise<void>
 stopImageAnalyzer(): void
 ```
 
-停止AI分析功能，仅XComponent类型为SURFACE或TEXTURE时有效，须先调用enableAnalyzer和startImageAnalyzer启用AI分析能力。调用后AI分析展示的内容将被销毁。
+停止AI分析功能，仅XComponent类型为SURFACE或TEXTURE时有效，须先调用[enableAnalyzer](#enableanalyzer12)和[startImageAnalyzer](#startimageanalyzer)启用AI分析能力。调用后AI分析展示的内容将被销毁。
+
+> **说明：** 
+> 
+> 在startImageAnalyzer方法未返回结果时调用本方法，会触发其错误回调。
+> 该特性依赖设备能力。
 
 **起始版本：** 12
 

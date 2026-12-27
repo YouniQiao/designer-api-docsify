@@ -4,7 +4,7 @@
 declare class TapGestureHandler extends GestureHandler<TapGestureHandler>
 ```
 
-点击手势处理器对象类型。
+点击手势处理器对象类型，用于识别组件上的点击交互，适用于单击、多击或多指点击等触控场景，并支持配置点击次数、触发手指数等识别条件。
 
 **继承/实现关系：** TapGestureHandler extends GestureHandler&lt;TapGestureHandler&gt;
 
@@ -36,7 +36,7 @@ constructor(options?: TapGestureHandlerOptions)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| options | [TapGestureHandlerOptions](arkts-arkui-tapgesture-comp-tapgesturehandleroptions-i.md) | 否 | 点击手势处理器配置参数。 |
+| options | [TapGestureHandlerOptions](arkts-arkui-tapgesture-comp-tapgesturehandleroptions-i.md) | 否 | 点击手势处理器配置参数。当需要自定义连续点击次数、触发点击的手指数、手指数量校验或点击手势移动阈值时传入；不传入时使用点击手势处理器默认配置，如连续点击次数为1、触发手指数为1、默认不检查触摸屏幕的手指数量。 |
 
 ## onAction
 

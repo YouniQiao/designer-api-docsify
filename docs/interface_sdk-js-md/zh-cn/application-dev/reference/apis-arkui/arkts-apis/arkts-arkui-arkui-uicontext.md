@@ -23,7 +23,7 @@ import { BackPressActionProposal, BaseGestureHandlingProposal, ClickActionPropos
 | [ContextMenuController](arkts-arkui-arkui-uicontext-contextmenucontroller-c.md) | 提供控制菜单关闭的能力。开发者可以通过此接口在特定场景下（如定时关闭、点击外部区域关闭等）主动关闭菜单。 |
 | [CursorController](arkts-arkui-arkui-uicontext-cursorcontroller-c.md) | 提供鼠标光标样式设置的能力，支持恢复默认鼠标光标样式、设置系统鼠标光标样式以及设置自定义鼠标光标样式，适用于需要根据界面交互状态动态调整鼠标光标显示效果的场景，有助于提升界面交互提示的清晰度。 |
 | [DialogPresenter](arkts-arkui-arkui-uicontext-dialogpresenter-c.md) | 提供统一的Dialog API，可创建并显示固定样式弹出框、自定义样式弹出框，并支持更新与关闭弹出框。适用于应用中需要弹出提示、确认、选择等弹出框交互的场景。 |
-| [DragController](arkts-arkui-arkui-uicontext-dragcontroller-c.md) | 提供发起主动拖拽的能力，当应用接收到触摸或长按等事件时可以主动发起拖拽的动作，并在其中携带拖拽信息。 |
+| [DragController](arkts-arkui-arkui-uicontext-dragcontroller-c.md) | 提供发起主动拖拽的能力，当应用接收到触摸或长按等事件时可以主动发起拖拽的动作，并在其中携带拖拽信息。本文仅介绍DragController的系统接口，其他公开接口参见[DragController](arkts-arkui-arkui-uicontext-dragcontroller-c.md)。 |
 | [DynamicSyncScene](arkts-arkui-arkui-uicontext-dynamicsyncscene-c.md) | 提供组件自定义场景下相关帧率的配置。 |
 | [FocusController](arkts-arkui-arkui-uicontext-focuscontroller-c.md) | 提供控制焦点的能力，如清除、移动和激活焦点等功能，适用于需要管理页面或组件焦点状态、控制焦点流转的场景，可帮助开发者优化键盘等输入方式下的焦点交互体验。 |
 | [Font](arkts-arkui-arkui-uicontext-font-c.md) | Font用于管理自定义字体和系统字体信息，支持注册自定义字体、获取系统字体列表、查询字体详细信息等功能，适用于需要在应用中使用自定义字体或查询系统字体资源的场景。 |
@@ -55,7 +55,7 @@ import { BackPressActionProposal, BaseGestureHandlingProposal, ClickActionPropos
 | 名称 | 说明 |
 | --- | --- |
 | [ComponentSnapshot](arkts-arkui-arkui-uicontext-componentsnapshot-c-sys.md) | 提供获取组件截图的能力，包括已加载的组件的截图和没有加载的组件的截图。 |
-| [DragController](arkts-arkui-arkui-uicontext-dragcontroller-c-sys.md) | 提供发起主动拖拽的能力，当应用接收到触摸或长按等事件时可以主动发起拖拽的动作，并在其中携带拖拽信息。 |
+| [DragController](arkts-arkui-arkui-uicontext-dragcontroller-c-sys.md) | 提供发起主动拖拽的能力，当应用接收到触摸或长按等事件时可以主动发起拖拽的动作，并在其中携带拖拽信息。本文仅介绍DragController的系统接口，其他公开接口参见[DragController](arkts-arkui-arkui-uicontext-dragcontroller-c.md)。 |
 | [LuminanceSampler](arkts-arkui-arkui-uicontext-luminancesampler-c-sys.md) | 设置背景亮度取色参数、注册亮度变化监听回调、取消注册监听回调。 |
 | [UIContext](arkts-arkui-arkui-uicontext-uicontext-c-sys.md) | UIContext实例对象。 |
 | [UIObserver](arkts-arkui-arkui-uicontext-uiobserver-c-sys.md) | UIObserver提供了UI组件行为变化的无感监听能力，支持监听Navigation页面状态变化（NavDestination）、滚动事件、路由页面状态、屏幕像素密度变化、绘制指令下发、布局完成、页面切换等多种UI组件行为。开发者可以通过该模块实现对UI组件状态的实时感知和追踪，适用于需要监控页面生命周期、处理滚动事件、优化渲染性能等场景，帮助开发者更好地理解和管理UI组件的行为变化。无感监听是指在组件状态变化时，系统自动触发回调函数通知开发者，无需开发者手动轮询或主动查询组件状态。监听器通过注册回调函数实现，当目标组件状态改变时，系统内部的事件分发机制会调用已注册的回调函数，携带状态变化信息。 |
@@ -69,7 +69,7 @@ import { BackPressActionProposal, BaseGestureHandlingProposal, ClickActionPropos
 | [AtomicServiceBar](arkts-arkui-arkui-uicontext-atomicservicebar-i.md) | AtomicServiceBar提供对原子化服务menuBar的属性设置能力，支持设置menuBar的可见性、背景颜色、标题内容、标题字体样式、图标颜色，以及获取menuBar的布局信息和监听布局变化。适用于需要在原子化服务中自定义menuBar外观和行为的场景。 |
 | [GestureObserverConfigs](arkts-arkui-arkui-uicontext-gestureobserverconfigs-i.md) | 该参数用于指定需要监听的手势回调阶段（传入空数组时不监听任何手势回调阶段），仅当手势触发指定阶段时才会发送通知。 |
 | [GestureTriggerInfo](arkts-arkui-arkui-uicontext-gesturetriggerinfo-i.md) | 特定手势回调函数触发时的信息。 |
-| [NodeSensitiveInputInfo](arkts-arkui-arkui-uicontext-nodesensitiveinputinfo-i.md) | 定义输入事件分发到**nodeIdentity**指定节点时上报的信息。 |
+| [NodeSensitiveInputInfo](arkts-arkui-arkui-uicontext-nodesensitiveinputinfo-i.md) | 定义输入事件分发到[onNodeSensitiveInput](arkts-arkui-arkui-uicontext-uiobserver-c-sys.md#onnodesensitiveinput)接口中nodeIdentity指定节点时上报的信息。 |
 | [OrderOverlayOptions](arkts-arkui-arkui-uicontext-orderoverlayoptions-i.md) | 使用顺序打开浮层的选项。 |
 | [OverlayManagerOptions](arkts-arkui-arkui-uicontext-overlaymanageroptions-i.md) | 初始化OverlayManager时所用参数。 |
 | [PageInfo](arkts-arkui-arkui-uicontext-pageinfo-i.md) | Router和NavDestination等页面信息，若无对应的Router或NavDestination页面信息，则对应属性为undefined。 |
@@ -90,15 +90,15 @@ import { BackPressActionProposal, BaseGestureHandlingProposal, ClickActionPropos
 | 名称 | 说明 |
 | --- | --- |
 | [ClickEventListenerCallback](arkts-arkui-clickeventlistenercallback-t.md) | 定义了用于在UIObserver中监听点击事件的回调类型。 |
-| [Context](arkts-arkui-context-t.md) | 当前组件所在Ability的上下文。 |
+| [Context](arkts-arkui-context-t.md) | 当前组件所在Ability（应用组件）的上下文。 |
 | [CustomBuilderWithId](arkts-arkui-custombuilderwithid-t.md) | 组件属性、方法参数可使用CustomBuilderWithId类型来自定义UI描述，并且可以指定组件ID生成用户自定义组件。 |
 | [GestureEventListenerCallback](arkts-arkui-gestureeventlistenercallback-t.md) | 定义了用于在UIObserver中监听手势的回调类型。 |
 | [GestureListenerCallback](arkts-arkui-gesturelistenercallback-t.md) | 定义了用于在UIObserver中监控特定手势触发信息的回调类型。 |
-| [NodeIdentity](arkts-arkui-nodeidentity-t.md) | 定义节点标识类型。对于string类型，代表指定组件id，该id通过通用属性[id](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#id)设置。对于number类型，代表系统分配的唯一标识的节点UniqueID，可通过[getUniqueId](arkts-arkui-framenode-c.md#getuniqueid)获取。 |
+| [NodeIdentity](arkts-arkui-nodeidentity-t.md) | 组件标识。 |
 | [NodeRenderStateChangeCallback](arkts-arkui-noderenderstatechangecallback-t.md) | 定义了用于在UIObserver中监控某个特定节点渲染状态的回调类型。 |
-| [NodeSensitiveInputCallback](arkts-arkui-nodesensitiveinputcallback-t.md) | 定义监听指定节点输入事件的回调类型。 |
+| [NodeSensitiveInputCallback](arkts-arkui-nodesensitiveinputcallback-t.md) | 定义监听指定节点输入事件的回调类型，用于[onNodeSensitiveInput](arkts-arkui-arkui-uicontext-uiobserver-c-sys.md#onnodesensitiveinput)和[offNodeSensitiveInput](arkts-arkui-arkui-uicontext-uiobserver-c-sys.md#offnodesensitiveinput)接口。 |
 | [OnOverlayBackPressCallback](arkts-arkui-onoverlaybackpresscallback-t.md) | 定义拦截Overlay侧滑返回事件的回调类型。 |
-| [PanListenerCallback](arkts-arkui-panlistenercallback-t.md) | Pan手势事件监听函数类型。 |
+| [PanListenerCallback](arkts-arkui-panlistenercallback-t.md) | Pan手势事件监听函数类型，可用于需要监听组件拖拽、平移等Pan手势交互的场景。 |
 | [PointerStyle](arkts-arkui-pointerstyle-t.md) | 光标样式。 |
 
 ### 枚举
@@ -111,7 +111,7 @@ import { BackPressActionProposal, BaseGestureHandlingProposal, ClickActionPropos
 | [KeyboardAvoidMode](arkts-arkui-arkui-uicontext-keyboardavoidmode-e.md) | 配置键盘弹出时页面的避让模式。 |
 | [MarqueeDynamicSyncSceneType](arkts-arkui-arkui-uicontext-marqueedynamicsyncscenetype-e.md) | Marquee的动态帧率场景的类型枚举 |
 | [NodeRenderState](arkts-arkui-arkui-uicontext-noderenderstate-e.md) | 节点的渲染状态。 |
-| [NodeSensitiveInputEventType](arkts-arkui-arkui-uicontext-nodesensitiveinputeventtype-e.md) | 定义可通过节点敏感输入监听器上报的输入事件类型。事件对象由[NodeSensitiveInputInfo](arkts-arkui-arkui-uicontext-nodesensitiveinputinfo-i.md)中与该类型匹配的成员字段承载；例如，取值为**TOUCH**时，事件对象由**touchEvent**承载。 |
+| [NodeSensitiveInputEventType](arkts-arkui-arkui-uicontext-nodesensitiveinputeventtype-e.md) | 定义可通过节点敏感输入监听器上报的输入事件类型。事件对象由[NodeSensitiveInputInfo](arkts-arkui-arkui-uicontext-nodesensitiveinputinfo-i.md)中与该类型匹配的成员字段承载。 |
 | [ResolveStrategy](arkts-arkui-arkui-uicontext-resolvestrategy-e.md) | UIContext对象的解析策略。 |
 | [SwiperDynamicSyncSceneType](arkts-arkui-arkui-uicontext-swiperdynamicsyncscenetype-e.md) | 枚举值，表示动态帧率场景的类型。 |
 | [TextSelectionClearPolicy](arkts-arkui-arkui-uicontext-textselectionclearpolicy-e.md) | 文本选择清除策略枚举。 |

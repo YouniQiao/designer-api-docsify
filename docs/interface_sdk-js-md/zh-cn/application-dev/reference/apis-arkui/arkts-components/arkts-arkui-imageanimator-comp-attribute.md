@@ -120,6 +120,30 @@ images(value: Array<ImageFrameInfo>)
 | --- | --- | --- | --- |
 | value | Array&lt;[ImageFrameInfo](arkts-arkui-imageanimator-comp-imageframeinfo-i.md)&gt; | 是 | 设置图片帧信息集合。每一帧的帧信息(ImageFrameInfo)包含图片路径、图片大小、图片位置和图片播放时长信息，详见[ImageFrameInfo](arkts-arkui-imageanimator-comp-imageframeinfo-i.md) 。<br>默认值：[] <br> **说明：** 传入数组的内容过大时，内存占用会随之升高。此内存由开发者自行控制。因此，开发者在传入数据前，请充分评估内存消耗情况，以避免内存不足等问题。 |
 
+## interpolation
+
+```TypeScript
+interpolation(value: ImageInterpolation)
+```
+
+设置帧图片的插值效果。该属性可以缓解图片缩放时的锯齿问题。该属性不适用于SVG图片。
+
+**起始版本：** 26.0.1
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.0.1开始，该接口支持在原子化服务中使用。
+
+<!--Device-ImageAnimatorAttribute-interpolation(value: ImageInterpolation): ImageAnimatorAttribute--><!--Device-ImageAnimatorAttribute-interpolation(value: ImageInterpolation): ImageAnimatorAttribute-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| value | [ImageInterpolation](arkts-arkui-image-comp-imageinterpolation-e.md) | 是 | 帧图片的插值效果。<br>默认值：**ImageInterpolation.Low**<br>设置为**undefined**时，按**ImageInterpolation.Low**处理。 |
+
 ## iterations
 
 ```TypeScript

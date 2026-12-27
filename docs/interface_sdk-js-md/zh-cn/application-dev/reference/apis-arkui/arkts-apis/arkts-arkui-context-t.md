@@ -4,7 +4,7 @@
 export type Context = common.Context
 ```
 
-当前组件所在Ability的上下文。
+当前组件所在Ability（应用组件）的上下文。
 
 **类型：** [common.Context](../../apis-ability-kit/arkts-apis/arkts-ability-common-context-t.md)
 

@@ -4,11 +4,7 @@
 export class DragController
 ```
 
-提供发起主动拖拽的能力，当应用接收到触摸或长按等事件时可以主动发起拖拽的动作，并在其中携带拖拽信息。
-
-> **说明：** 
-> 
-> 以下API需先使用UIContext中的[getDragController()](arkts-arkui-arkui-uicontext-uicontext-c.md#getdragcontroller)方法获取DragController实例，再通过此实例调用对应方法。
+提供发起主动拖拽的能力，当应用接收到触摸或长按等事件时可以主动发起拖拽的动作，并在其中携带拖拽信息。本文仅介绍DragController的系统接口，其他公开接口参见[DragController](arkts-arkui-arkui-uicontext-dragcontroller-c.md)。
 
 **起始版本：** 11
 
@@ -62,11 +58,11 @@ cancelDataLoading(key: string): void
 createDragAction(customArray: Array<CustomBuilder | DragItemInfo>, dragInfo: dragController.DragInfo): dragController.DragAction
 ```
 
-创建拖拽的Action对象，需要显式指定拖拽背板图（可多个），以及拖拽的数据，跟手点等信息；当通过一个已创建的Action对象发起的拖拽未结束时，无法再次创建新的Action对象，接口会抛出异常；当Action对象的生命周期结束后，注册在该对象上的回调函数会失效，因此需要在一个尽量长的作用域下持有该对象，并在每次发起拖拽前通过createDragAction返回新的对象覆盖旧值。
+创建拖拽的Action对象时，需要显式指定拖拽背板图（可多个）、拖拽的数据、跟手点等信息。当通过一个已创建的Action对象发起的拖拽未结束时，无法再次创建新的Action对象，接口会抛出异常。当Action对象的生命周期结束后，注册在该对象上的回调函数会失效。因此，需要在需要接收该对象回调期间持有该对象，并在每次发起拖拽前通过createDragAction返回新的对象覆盖旧值。
 
 > **说明：** 
 > 
-> 建议控制传递的拖拽背板数量，传递过多容易导致拖起的效率问题。
+> 建议控制传递的拖拽背板数量，避免因拖拽背板数量增加导致拖起耗时增加。
 
 **起始版本：** 11
 
@@ -83,13 +79,13 @@ createDragAction(customArray: Array<CustomBuilder | DragItemInfo>, dragInfo: dra
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | customArray | Array&lt;[CustomBuilder](../arkts-components/arkts-arkui-common-comp-custombuilder-t.md) &#124; [DragItemInfo](../arkts-components/arkts-arkui-common-comp-dragiteminfo-i.md)&gt; | 是 | 拖拽发起后跟手效果所拖拽的对象。 |
-| dragInfo | [dragController.DragInfo](arkts-arkui-dragcontroller-draginfo-i.md) | 是 | 拖拽信息。 |
+| dragInfo | [dragController.DragInfo](arkts-arkui-dragcontroller-draginfo-i.md) | 是 | 拖拽信息对象。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| [dragController.DragAction](arkts-arkui-dragcontroller-dragaction-i.md) | **DragAction** object, which is used to subscribe to drag state changes and start the drag service. |
+| [dragController.DragAction](arkts-arkui-dragcontroller-dragaction-i.md) | 创建拖拽Action对象，主要用于后面实现注册监听拖拽状态改变事件和启动拖拽服务。 |
 
 **错误码：**
 
@@ -251,7 +247,7 @@ struct DragControllerPage {
 enableDropDisallowedBadge(enabled: boolean): void
 ```
 
-当组件的类型与配置的[allowDrop](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#allowdrop)无交集时可显示禁用角标。通常，当组件可以接收或处理拖拽数据，或当它返回DragBehavior.COPY向系统声明数据以复制方式处理时，拖拽对象会显示加号及数据编号的角标。如果返回DragBehavior.MOVE以向系统声明数据以剪切方式处理，拖拽对象将只显示数据编号的角标。当目标进行拖拽时，若系统决定或组件显式声明无法处理拖拽数据，可通过该方法检查是否应显示拖拽禁止角标。该接口暂不支持[UIExtension](arkts-arkui-arkui-uiextension.md)。
+当拖拽数据类型与组件配置的[allowDrop](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#allowdrop)允许接收的数据类型无交集时，可显示禁用角标。通常，当组件可以接收或处理拖拽数据，或当它返回DragBehavior.COPY向系统声明数据以复制方式处理时，拖拽对象会显示加号及数据编号的角标。如果返回DragBehavior.MOVE以向系统声明数据以剪切方式处理，拖拽对象将只显示数据编号的角标。当拖拽对象经过目标区域时，若系统决定或组件显式声明无法处理拖拽数据，可通过该方法设置是否显示拖拽禁止角标。该接口暂不支持[UIExtension](arkts-arkui-arkui-uiextension.md)。
 
 **起始版本：** 20
 
@@ -267,7 +263,7 @@ enableDropDisallowedBadge(enabled: boolean): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| enabled | boolean | 是 | 当组件的类型与配置的[allowDrop](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#allowdrop)无交集时可显示禁用角标，当目标进行拖拽时，通过enableDropDisallowedBadge方法检查是否显示拖拽禁止角标。true表示显示拖拽禁止角标，false表示不显示拖拽禁止角标。默认值为false。 |
+| enabled | boolean | 是 | 当拖拽数据类型与组件配置的[allowDrop](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#allowdrop)允许接收的数据类型无交集时，可显示禁用角标；当拖拽对象经过目标组件时，通过enableDropDisallowedBadge方法设置是否显示拖拽禁止角标。true表示显示拖拽禁止角标，false表示不显示拖拽禁止角标。未调用该接口时不显示拖拽禁止角标。 |
 
 **示例**
 
@@ -345,7 +341,7 @@ executeDrag(custom: CustomBuilder | DragItemInfo, dragInfo: dragController.DragI
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| custom | [CustomBuilder](../arkts-components/arkts-arkui-common-comp-custombuilder-t.md) &#124; [DragItemInfo](../arkts-components/arkts-arkui-common-comp-dragiteminfo-i.md) | 是 | 拖拽发起后跟手效果所拖拽的对象。当仅需通过builder生成当次拖拽中显示的图片时，使用CustomBuilder；当需要同时提供pixelMap、builder或extraInfo等拖拽项信息时，使用DragItemInfo。<br> **说明：** <br>CustomBuilder不支持全局builder。如果builder中使用了Image组件，建议开启同步加载，即配置Image的[syncLoad](../arkts-components/arkts-arkui-image-comp-attribute.md#syncload)为true。该builder只用于生成当次拖拽中显示的图片。builder的根组件宽高为0时，无法生成拖拽显示的图片导致拖拽失败。builder的修改不会同步到当前正在拖拽的图片，对builder的修改需要在下一次拖拽时生效。 |
+| custom | [CustomBuilder](../arkts-components/arkts-arkui-common-comp-custombuilder-t.md) &#124; [DragItemInfo](../arkts-components/arkts-arkui-common-comp-dragiteminfo-i.md) | 是 | 拖拽发起后跟手效果所拖拽的对象。当仅需通过builder生成当次拖拽中显示的图片时，使用CustomBuilder；当需要同时提供pixelMap、builder或extraInfo等拖拽项信息时，使用DragItemInfo。 <br> **说明：** <br>CustomBuilder不支持全局builder。如果builder中使用了Image组件，建议开启同步加载，即配置Image的[syncLoad](../arkts-components/arkts-arkui-image-comp-attribute.md#syncload)为true。该builder只用于生成当次拖拽中显示的图片。builder的根组件宽高为0时，无法生成拖拽显示的图片导致拖拽失败。builder的修改不会同步到当前正在拖拽的图片，对builder的修改需要在下一次拖拽时生效。 |
 | dragInfo | [dragController.DragInfo](arkts-arkui-dragcontroller-draginfo-i.md) | 是 | 拖拽信息对象，用于指定发起拖拽的触摸点、拖拽过程中携带的数据、额外信息等拖拽配置信息。 |
 | callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;{ event: DragEvent, extraParams: string }&gt; | 是 | Callback used to return the result.<br>   - **event**: drag event information that includes only the drag result.<br>- **extraParams**: extra  information about the drag event.<br>**适用版本：** 11 |
 | callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;[dragController.DragEventParam](arkts-arkui-dragcontroller-drageventparam-i.md)&gt; | 是 | 拖拽结束返回结果的回调，回调参数包括err和data：err表示错误信息，data表示拖拽事件结果；data.event为拖拽事件信息，仅包括拖拽结果，data.extraParams为拖拽事件额外信息。<br>**适用版本：** 12 |
@@ -441,7 +437,7 @@ executeDrag(custom: CustomBuilder | DragItemInfo, dragInfo: dragController.DragI
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;{ event: DragEvent, extraParams: string }&gt; | Callback used to return the result. <br>- **event**: drag event information that includes only the drag result. <br>- **extraParams**: extra information about the drag event.<br>**适用版本：** 11 |
+| Promise&lt;[dragController.DragEventParam](arkts-arkui-dragcontroller-drageventparam-i.md)&gt; | Promise对象。resolve返回拖拽结束结果：<br>- event：拖拽事件信息，仅包括拖拽结果。<br>- extraParams：拖拽事件额外信息。reject返回错误信息。<br>**适用版本：** 11 |
 | Promise&lt;[dragController.DragEventParam](arkts-arkui-dragcontroller-drageventparam-i.md)&gt; | Promise对象。resolve返回拖拽结束结果：<br>- event：拖拽事件信息，仅包括拖拽结果。<br>- extraParams：拖拽事件额外信息。reject返回错误信息。<br>**适用版本：** 12 |
 
 **错误码：**
@@ -555,7 +551,7 @@ getDragPreview(): dragController.DragPreview
 
 | 类型 | 说明 |
 | --- | --- |
-| [dragController.DragPreview](arkts-arkui-dragcontroller-dragpreview-c.md) | **DragPreview** object. It provides the API for setting the preview style. It does not work in the **OnDrop** and **OnDragEnd** callbacks. |
+| [dragController.DragPreview](arkts-arkui-dragcontroller-dragpreview-c.md) | 返回一个代表拖拽背板的对象，提供背板样式设置的接口；在onDrop和onDragEnd回调中使用该对象设置背板样式不生效。 |
 
 **示例**
 
@@ -567,7 +563,7 @@ getDragPreview(): dragController.DragPreview
 notifyDragStartRequest(requestStatus: dragController.DragStartRequestStatus): void
 ```
 
-控制应用是否可以发起拖拽。
+控制应用是否可以发起拖拽。该接口通常与组件的onPreDrag和onDragStart回调配合使用：在拖拽开始但数据尚未准备完成时，可在onDragStart回调中调用notifyDragStartRequest(DragStartRequestStatus.WAITING)，阻止立即发起拖拽；待拖拽数据和预览资源准备完成后，再调用notifyDragStartRequest(DragStartRequestStatus.READY)，允许继续发起拖拽。若未按拖拽准备流程正确上报状态，可能导致拖拽无法按预期启动，或启动时拖拽数据尚未准备完成。
 
 **起始版本：** 18
 
@@ -583,7 +579,7 @@ notifyDragStartRequest(requestStatus: dragController.DragStartRequestStatus): vo
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| requestStatus | [dragController.DragStartRequestStatus](arkts-arkui-dragcontroller-dragstartrequeststatus-e.md) | 是 | 定义应用是否可以发起拖拽。 |
+| requestStatus | [dragController.DragStartRequestStatus](arkts-arkui-dragcontroller-dragstartrequeststatus-e.md) | 是 | 定义应用是否可以发起拖拽。取值为WAITING时，表示应用数据仍在准备阶段，暂不允许发起拖拽；取值为READY时，表示应用数据已准备完成，允许继续发起拖拽。 |
 
 **示例**
 
@@ -666,7 +662,7 @@ struct NormalEts {
 setDragEventStrictReportingEnabled(enable: boolean): void
 ```
 
-当目标从父组件拖拽到子组件时，通过该方法设置是否会触发父组件的onDragLeave的回调。
+当拖拽对象从父组件拖拽到子组件时，是否会触发父组件的onDragLeave回调。
 
 **起始版本：** 12
 
@@ -682,7 +678,7 @@ setDragEventStrictReportingEnabled(enable: boolean): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| enable | boolean | 是 | 将目标从父组件拖拽到子组件时，是否会触发父组件的onDragLeave的回调。true表示触发父组件的onDragLeave的回调，false表示不触发。 |
+| enable | boolean | 是 | 当拖拽对象从父组件拖拽到子组件时，是否会触发父组件的onDragLeave回调。true表示触发父组件的onDragLeave回调，false表示不触发。 |
 
 **示例**
 

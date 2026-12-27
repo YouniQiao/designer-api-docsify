@@ -53,4 +53,4 @@ import { componentSnapshot } from '@kit.ArkUI';
 
 | 名称 | 说明 |
 | --- | --- |
-| [SnapshotRegionType](arkts-arkui-componentsnapshot-snapshotregiontype-t.md) | 表示组件截图区域。 |
+| [SnapshotRegionType](arkts-arkui-componentsnapshot-snapshotregiontype-t.md) | 表示组件截图区域，取值类型为下表中的任一类型。 |

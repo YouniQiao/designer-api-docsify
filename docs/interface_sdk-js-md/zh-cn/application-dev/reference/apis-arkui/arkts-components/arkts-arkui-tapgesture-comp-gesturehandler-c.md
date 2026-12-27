@@ -4,7 +4,7 @@
 declare class GestureHandler<T> implements GestureInterface<T>
 ```
 
-手势处理器的基础类型。
+手势处理器的基础类型，用于承载具体手势处理器的通用配置能力，例如设置手势标志和限定支持的事件输入源。
 
 **继承/实现关系：** GestureHandler implements GestureInterface&lt;T&gt;
 

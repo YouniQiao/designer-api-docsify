@@ -4,7 +4,7 @@
 declare class LongPressRecognizer extends GestureRecognizer
 ```
 
-长按手势识别器对象，继承于[GestureRecognizer](arkts-arkui-tapgesture-comp-gesturerecognizer-c.md)。
+长按手势识别器对象，继承于[GestureRecognizer](arkts-arkui-tapgesture-comp-gesturerecognizer-c.md)，支持查询长按是否重复触发、触发时长阈值和可识别最大移动距离，适用于长按手势识别配置查询场景。
 
 **继承/实现关系：** LongPressRecognizer extends [GestureRecognizer](arkts-arkui-tapgesture-comp-gesturerecognizer-c.md)
 
@@ -20,7 +20,7 @@ declare class LongPressRecognizer extends GestureRecognizer
 getAllowableMovement(): number
 ```
 
-获取长按手势识别器识别的手势的最大移动距离。
+获取长按手势识别器可识别的最大移动距离。
 
 **起始版本：** 22
 

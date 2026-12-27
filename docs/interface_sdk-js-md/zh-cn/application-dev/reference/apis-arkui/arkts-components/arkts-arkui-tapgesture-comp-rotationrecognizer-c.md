@@ -4,7 +4,7 @@
 declare class RotationRecognizer extends GestureRecognizer
 ```
 
-旋转手势识别器对象，继承于[GestureRecognizer](arkts-arkui-tapgesture-comp-gesturerecognizer-c.md)。
+旋转手势识别器对象，继承于[GestureRecognizer](arkts-arkui-tapgesture-comp-gesturerecognizer-c.md)，支持查询触发旋转手势的最小角度阈值，适用于旋转交互的手势识别配置查询场景。
 
 **继承/实现关系：** RotationRecognizer extends [GestureRecognizer](arkts-arkui-tapgesture-comp-gesturerecognizer-c.md)
 
@@ -36,4 +36,4 @@ getAngle(): number
 
 | 类型 | 说明 |
 | --- | --- |
-| number | 预设旋转手势识别器触发旋转手势最小改变度数阈值，单位为deg。<br>取值范围：[0, +∞)<br>**说明：** <br>当输入的改变度数的值小于等于0或大于360时，会被转化为默认值，默认值为1。 @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 18 dynamic |
+| number | 预设旋转手势识别器触发旋转手势最小改变度数阈值，单位为deg。<br>取值范围：(0, 360]<br>**说明：** <br>当输入的改变度数的值小于等于0或大于360时，会被转化为默认值，默认值为1。 |

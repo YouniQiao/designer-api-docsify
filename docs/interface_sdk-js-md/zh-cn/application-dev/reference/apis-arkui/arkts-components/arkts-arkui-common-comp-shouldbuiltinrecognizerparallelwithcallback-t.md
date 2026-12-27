@@ -27,4 +27,4 @@ declare type ShouldBuiltInRecognizerParallelWithCallback = (current: GestureReco
 
 | 类型 | 说明 |
 | --- | --- |
-| [GestureRecognizer](arkts-arkui-tapgesture-comp-gesturerecognizer-c.md) | 与current识别器绑定并行关系的某个手势识别器。 |
+| [GestureRecognizer](arkts-arkui-tapgesture-comp-gesturerecognizer-c.md) | 与current识别器绑定并行关系的某个手势识别器；返回undefined表示不建立并行关系。 |

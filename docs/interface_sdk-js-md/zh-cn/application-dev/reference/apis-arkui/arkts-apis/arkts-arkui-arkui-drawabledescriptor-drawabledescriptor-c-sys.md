@@ -42,7 +42,7 @@ constructor()
 setSVGResourceLimitLevel(limit: image.SVGResourceLimitLevel): void
 ```
 
-设置svg资源限制级别。
+设置SVG解码的资源限制等级。未通过该接口设置时，默认值为image.SVGResourceLimitLevel.NONE。
 
 **起始版本：** 26.0.1
 
@@ -58,4 +58,4 @@ setSVGResourceLimitLevel(limit: image.SVGResourceLimitLevel): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| limit | [image.SVGResourceLimitLevel](../../apis-image-kit/arkts-apis/arkts-image-image-svgresourcelimitlevel-e-sys.md) | 是 | svg resource limit level. |
+| limit | [image.SVGResourceLimitLevel](../../apis-image-kit/arkts-apis/arkts-image-image-svgresourcelimitlevel-e-sys.md) | 是 | SVG解码的资源限制等级。 |

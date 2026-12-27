@@ -18,4 +18,4 @@ import { Configuration, LocaleResponse } from '@kit.ArkUI';
 
 | 名称 | 说明 |
 | --- | --- |
-| [LocaleResponse](arkts-arkui-system-configuration-localeresponse-i.md) |  |
+| [LocaleResponse](arkts-arkui-system-configuration-localeresponse-i.md) | 表示应用当前Locale的属性。 |

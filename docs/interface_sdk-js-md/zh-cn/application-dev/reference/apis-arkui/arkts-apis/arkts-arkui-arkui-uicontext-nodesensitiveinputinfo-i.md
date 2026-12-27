@@ -4,7 +4,7 @@
 export interface NodeSensitiveInputInfo
 ```
 
-定义输入事件分发到**nodeIdentity**指定节点时上报的信息。
+定义输入事件分发到[onNodeSensitiveInput](arkts-arkui-arkui-uicontext-uiobserver-c-sys.md#onnodesensitiveinput)接口中nodeIdentity指定节点时上报的信息。
 
 **起始版本：** 26.1.0
 

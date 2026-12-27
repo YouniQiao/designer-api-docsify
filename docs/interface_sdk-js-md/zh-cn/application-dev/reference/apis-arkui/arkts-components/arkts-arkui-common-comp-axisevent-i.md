@@ -4,9 +4,15 @@
 declare interface AxisEvent extends BaseEvent
 ```
 
+轴事件的对象说明，继承于BaseEvent。
+
 **继承/实现关系：** AxisEvent extends [BaseEvent](arkts-arkui-common-comp-baseevent-i.md)
 
+**起始版本：** 17
+
 <!--Device-unnamed-declare interface AxisEvent extends BaseEvent--><!--Device-unnamed-declare interface AxisEvent extends BaseEvent-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
 ## getCurrentLocalPosition
 
@@ -126,7 +132,7 @@ hasAxis(axisType: AxisType): boolean
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| axisType | [AxisType](../arkts-apis/arkts-arkui-axistype-e.md) | 是 | 轴事件的轴类型。 |
+| axisType | [AxisType](../arkts-apis/arkts-arkui-axistype-e.md) | 是 | 要检测的轴类型，用于判断当前轴事件是否包含该指定轴类型。 |
 
 **返回值：**
 

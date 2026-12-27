@@ -4,7 +4,7 @@
 interface GestureInterface<T>
 ```
 
-定义Gesture接口。
+Gesture接口用于配置手势的公共属性，支持设置手势标志和手势响应的输入类型。
 
 **起始版本：** 11
 
@@ -34,7 +34,7 @@ allowedTypes(types: Array<SourceTool>): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| types | Array&lt;[SourceTool](arkts-arkui-common-comp-sourcetool-e.md)&gt; | 是 | 手势响应的输入类型。 |
+| types | Array&lt;[SourceTool](arkts-arkui-common-comp-sourcetool-e.md)&gt; | 是 | 手势响应的输入类型数组。 |
 
 **返回值：**
 

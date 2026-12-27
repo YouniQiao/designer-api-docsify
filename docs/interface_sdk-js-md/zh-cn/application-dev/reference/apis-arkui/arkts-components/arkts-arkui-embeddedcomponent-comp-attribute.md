@@ -24,7 +24,11 @@ declare class EmbeddedComponentAttribute extends CommonMethod<EmbeddedComponentA
 onDrawReady(callback: Callback<void>)
 ```
 
-被拉起的EmbeddedUIExtensionAbility绘制第一帧时触发该回调。
+被拉起的[EmbeddedUIExtensionAbility](../../apis-ability-kit/arkts-apis/arkts-ability-app-ability-embeddeduiextensionability-embeddeduiextensionability-c.md)绘制第一帧时触发该回调。
+
+> **说明：** 
+> 
+> 该接口不支持在[attributeModifier](arkts-arkui-common-comp-commonmethod-c.md#attributemodifier)中调用。
 
 **起始版本：** 26.0.0
 
@@ -72,7 +76,11 @@ onError(callback: import('../api/@ohos.base').ErrorCallback)
 onTerminated(callback: import('../api/@ohos.base').Callback<TerminationInfo>)
 ```
 
-被拉起的EmbeddedUIExtensionAbility通过调用terminateSelfWithResult或者terminateSelf正常退出时，触发本回调函数。
+被拉起的EmbeddedUIExtensionAbility通过调用[terminateSelfWithResult](../../apis-ability-kit/arkts-apis/arkts-ability-app-ability-uiextensioncontentsession-uiextensioncontentsession-c.md#terminateselfwithresult)或者[terminateSelf](../../apis-ability-kit/arkts-apis/arkts-ability-app-ability-uiextensioncontentsession-uiextensioncontentsession-c.md#terminateself)正常退出时，触发本回调函数。
+
+> **说明：** 
+> 
+> 该接口不支持在[attributeModifier](arkts-arkui-common-comp-commonmethod-c.md#attributemodifier)中调用。
 
 **起始版本：** 12
 

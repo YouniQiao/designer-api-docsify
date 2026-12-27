@@ -6,6 +6,10 @@ declare enum NavRouteMode
 
 路由模式。
 
+> **说明：** 
+> 
+> 从API version 10开始支持，从API version 13开始废弃，建议使用[NavPathStack](arkts-arkui-navigation-comp-navpathstack-c.md)和[navDestination](arkts-arkui-navigation-comp-attribute.md#navdestination)替代。
+
 **起始版本：** 10
 
 **废弃版本：** 13

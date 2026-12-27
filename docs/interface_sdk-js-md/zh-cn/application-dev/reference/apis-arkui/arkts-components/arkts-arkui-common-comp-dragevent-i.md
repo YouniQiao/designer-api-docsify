@@ -4,7 +4,7 @@
 declare interface DragEvent
 ```
 
-拖拽事件信息。
+DragEvent用于表示拖拽事件信息，提供拖拽流程中的事件数据和拖拽动画配置能力，适用于在拖拽各阶段获取或设置拖拽行为。
 
 **起始版本：** 7
 
@@ -73,7 +73,7 @@ getData(): UnifiedData
 getDisplayId(): number
 ```
 
-获取当前拖拽事件发生时所在的屏幕ID，不支持在[onDragEnd](arkts-arkui-common-comp-commonmethod-c.md#ondragend)阶段使用。
+获取当前拖拽事件发生时所在的屏幕ID，可用于多屏设备拖拽场景中识别拖拽发生的屏幕并适配目标屏幕处理逻辑，不支持在[onDragEnd](#ondragend10)阶段使用。
 
 **起始版本：** 20
 
@@ -145,7 +145,7 @@ getDisplayY(): number
 getDragSource(): string
 ```
 
-获取拖起方包名。
+获取拖起方包名，可用于跨应用拖拽场景中识别数据来源应用，并根据来源应用进行数据接收校验或业务处理。
 
 **起始版本：** 20
 
@@ -185,7 +185,7 @@ getGlobalDisplayX(): number
 
 | 类型 | 说明 |
 | --- | --- |
-| number | 返回当前拖拽点相对于全局屏幕的左上角的X坐标。<br>单位：vp，取值范围：[0, +∞) @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @atomicservice @since 20 dynamic |
+| number | 返回当前拖拽点相对于全局屏幕的左上角的X坐标。<br>单位：vp，取值范围：(-∞, +∞) |
 
 ## getGlobalDisplayY
 
@@ -209,7 +209,7 @@ getGlobalDisplayY(): number
 
 | 类型 | 说明 |
 | --- | --- |
-| number | 返回当前拖拽点相对于全局屏幕的左上角的Y坐标。<br>单位：vp，取值范围：[0, +∞) @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @atomicservice @since 20 dynamic |
+| number | 返回当前拖拽点相对于全局屏幕的左上角的Y坐标。<br>单位：vp，取值范围：(-∞, +∞) |
 
 ## getModifierKeyState
 
@@ -445,7 +445,7 @@ getWindowY(): number
 isRemote(): boolean
 ```
 
-获取是否是跨设备拖拽，跨设备拖拽时为true。
+获取是否是跨设备拖拽，跨设备拖拽时为true，可用于跨设备拖拽场景中区分本机拖拽和跨设备拖拽，并据此调整数据传输、权限校验或提示逻辑。
 
 **起始版本：** 20
 
@@ -469,7 +469,7 @@ isRemote(): boolean
 setData(unifiedData: UnifiedData): void
 ```
 
-向DragEvent中设置用于拖拽的数据。
+向DragEvent中设置用于拖拽的数据。与[setDataLoadParams](#setdataloadparams)方法同时使用时，以最后调用的方法为准。
 
 **起始版本：** 10
 
@@ -493,7 +493,7 @@ setData(unifiedData: UnifiedData): void
 setDataLoadParams(dataLoadParams: DataLoadParams): void
 ```
 
-设置起拖方延迟提供数据。使用此方法向系统提供数据加载参数，而不是直接提供完整的数据对象。当用户在目标应用程序上落入时，系统将使用此参数从起拖方请求实际数据。与[setData](#setdata)方法同时使用，以最后调用的方法为准。该接口仅在[onDragStart](arkts-arkui-common-comp-commonmethod-c.md#ondragstart)回调中生效。
+设置起拖方延迟提供数据。使用此方法向系统提供数据加载参数，而不是直接提供完整的数据对象。当用户在目标应用上落入时，系统将使用此参数从起拖方请求实际数据。与[setData](#setdata)方法同时使用，以最后调用的方法为准。该接口仅在[onDragStart](#ondragstart)回调中生效。
 
 **起始版本：** 20
 
@@ -509,7 +509,7 @@ setDataLoadParams(dataLoadParams: DataLoadParams): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| dataLoadParams | [DataLoadParams](arkts-arkui-common-comp-dataloadparams-t.md) | 是 | 落入操作时使用的数据加载参数。 |
+| dataLoadParams | [DataLoadParams](arkts-arkui-common-comp-dataloadparams-t.md) | 是 | 起拖方延迟提供数据时使用的数据加载参数，用于在目标应用落入时向系统提供实际拖拽数据的加载方式。 |
 
 ## setDragWindowVisible
 
@@ -565,7 +565,7 @@ setResult(dragResult: DragResult): void
 startDataLoading(options: DataSyncOptions): string
 ```
 
-异步获取拖拽数据，并通知开发者当前数据同步进度，仅支持在onDrop阶段使用。
+异步获取拖拽数据，并通知开发者当前数据同步进度，仅支持在onDrop阶段使用。使用该接口获取数据时，需将[DropOptions](arkts-arkui-common-comp-dropoptions-i.md)中的disableDataPrefetch设置为true，防止拖拽提前获取数据。
 
 **起始版本：** 15
 
@@ -604,7 +604,9 @@ getX(): number
 
 当前拖拽点相对于窗口左上角的x轴坐标，单位为vp。
 
-> **说明：**
+> **说明：** 
+> 
+> 从API version 7开始支持，从API version 10开始废弃，建议使用[getWindowX](#getwindowx)替代。
 
 **起始版本：** 7
 
@@ -630,7 +632,9 @@ getY(): number
 
 当前拖拽点相对于窗口左上角的y轴坐标，单位为vp。
 
-> **说明：**
+> **说明：** 
+> 
+> 从API version 7开始支持，从API version 10开始废弃，建议使用[getWindowY](#getwindowy)替代。
 
 **起始版本：** 7
 

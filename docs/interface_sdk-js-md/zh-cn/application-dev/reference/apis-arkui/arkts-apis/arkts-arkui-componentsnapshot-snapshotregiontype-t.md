@@ -4,7 +4,7 @@
 type SnapshotRegionType = SnapshotRegion | LocalizedSnapshotRegion
 ```
 
-表示组件截图区域。
+表示组件截图区域，取值类型为下表中的任一类型。
 
 **起始版本：** 15
 

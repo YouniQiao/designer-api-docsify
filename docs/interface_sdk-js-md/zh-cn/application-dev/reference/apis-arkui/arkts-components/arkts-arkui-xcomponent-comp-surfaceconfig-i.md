@@ -4,7 +4,7 @@
 declare interface SurfaceConfig
 ```
 
-Surface配置。
+用于描述XComponent持有的Surface在渲染时是否需要被视为不透明。
 
 **起始版本：** 22
 

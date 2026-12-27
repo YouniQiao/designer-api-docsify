@@ -4,7 +4,7 @@
 declare class PanRecognizer extends GestureRecognizer
 ```
 
-手势识别器对象。
+滑动手势识别器对象，继承于[GestureRecognizer](arkts-arkui-tapgesture-comp-gesturerecognizer-c.md)，支持查询滑动手势属性、识别方向、最小滑动距离以及不同输入源的滑动阈值，适用于滑动手势识别配置查询场景。
 
 **继承/实现关系：** PanRecognizer extends [GestureRecognizer](arkts-arkui-tapgesture-comp-gesturerecognizer-c.md)
 
@@ -68,7 +68,7 @@ getDistance(): number
 getDistanceMap(): Map<SourceTool, number>
 ```
 
-返回滑动手势识别器在不同输入源的情况下触发的最小滑动距离。
+返回滑动手势识别器在不同输入源的情况下触发的最小滑动距离，默认滑动阈值为5vp。
 
 > **说明：** 
 > 

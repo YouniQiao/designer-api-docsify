@@ -4,7 +4,7 @@
 declare class PanGestureHandler extends GestureHandler<PanGestureHandler>
 ```
 
-滑动手势处理器对象类型。
+滑动手势处理器对象类型，用于识别组件上的拖动或滑动交互，适用于需要跟随手指移动更新状态的场景，并支持配置触发手指数、滑动方向、最小拖动距离及不同输入源的触发距离。
 
 **继承/实现关系：** PanGestureHandler extends GestureHandler&lt;PanGestureHandler&gt;
 

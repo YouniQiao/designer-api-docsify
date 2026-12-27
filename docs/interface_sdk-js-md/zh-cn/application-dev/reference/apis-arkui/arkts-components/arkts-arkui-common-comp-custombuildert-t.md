@@ -4,7 +4,7 @@
 declare type CustomBuilderT<T> = (t: T) => void
 ```
 
-定义带参数的CustomBuilder类型
+自定义UI描述，相比于CustomBuilder，本接口支持传入一个参数。
 
 **起始版本：** 23
 
@@ -22,4 +22,4 @@ declare type CustomBuilderT<T> = (t: T) => void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| t | T | 是 | 函数参数 |
+| t | T | 是 | 生成用户自定义组件，在使用时结合[@Builder](../../../ui/state-management/arkts-builder.md)使用，并允许传入一个参数。 |

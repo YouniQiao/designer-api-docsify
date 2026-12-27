@@ -51,8 +51,8 @@ addGlobalGestureListener(type: GestureListenerType,
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | type | [GestureListenerType](arkts-arkui-arkui-uicontext-gesturelistenertype-e.md) | 是 | 要监听的手势类型。 |
-| option | [GestureObserverConfigs](arkts-arkui-arkui-uicontext-gestureobserverconfigs-i.md) | 是 | 绑定全局监听器时的配置选项。 |
-| callback | [GestureListenerCallback](arkts-arkui-gesturelistenercallback-t.md) | 是 | 手势状态更新时的回调函数。 |
+| option | [GestureObserverConfigs](arkts-arkui-arkui-uicontext-gestureobserverconfigs-i.md) | 是 | 绑定全局手势监听器时的配置选项，用于指定需要监听的手势触发阶段等信息，例如通过actionPhases配置GestureActionPhase枚举值。 |
+| callback | [GestureListenerCallback](arkts-arkui-gesturelistenercallback-t.md) | 是 | 手势状态更新时的回调函数，用于接收手势触发信息；回调参数包含[GestureTriggerInfo](arkts-arkui-arkui-uicontext-gesturetriggerinfo-i.md)，可获取手势事件、触发阶段等信息。 |
 
 **示例**
 

@@ -10,15 +10,7 @@ declare abstract class RawInputEventWrapper
 
 此类封装了原始的MouseEvent、TouchEvent或KeyEvent对象，并通过类型安全的方法访问。
 
-此类为抽象类，开发者无法自行创建实例。系统会在触发输入事件监听器时自动创建实例并传递回调函数。
-
-> **说明：** 
-> 
-> 由于监听器在事件派发给具体组件之前执行，事件中的一些字段将无法提供有效值：如触发对象[target](arkts-arkui-common-comp-eventtarget-i.md)、相对于组件的坐标
-> [x](arkts-arkui-common-comp-mouseevent-i.md#x)和[y](arkts-arkui-common-comp-mouseevent-i.md#y)、[getCurrentLocalPosition](arkts-arkui-common-comp-touchobject-i.md#getcurrentlocalposition)和
-> [stopPropagation](arkts-arkui-common-comp-touchevent-i.md#stoppropagation)方法、TouchEvent的[preventDefault](arkts-arkui-common-comp-touchevent-i.md#preventdefault)和
-> [getHistoricalPoints](arkts-arkui-common-comp-touchevent-i.md#gethistoricalpoints)方法以及KeyEvent的[metaKey](arkts-arkui-common-comp-keyevent-i.md#metakey)属性和
-> [getModifierKeyState](arkts-arkui-common-comp-keyevent-i.md#getmodifierkeystate)方法。
+此类为抽象类，开发者无法自行创建实例。系统会在触发输入事件监听器时自动创建实例，并将实例传递给回调函数。
 
 **起始版本：** 26.0.0
 
@@ -48,7 +40,7 @@ asKeyEvent(): KeyEvent | null
 
 | 类型 | 说明 |
 | --- | --- |
-| [KeyEvent](arkts-arkui-common-comp-keyevent-i.md) &#124; null | 获取按键事件，如果是触摸事件则返回事件对象，否则返回null。 |
+| [KeyEvent](arkts-arkui-common-comp-keyevent-i.md) &#124; null | 获取按键事件，如果是按键事件则返回事件对象，否则返回null。由于监听器在事件分发给具体组件之前执行，返回的KeyEvent中metaKey属性和getModifierKeyState方法无法提供有效值。 |
 
 ## asMouseEvent
 
@@ -72,7 +64,7 @@ asMouseEvent(): MouseEvent | null
 
 | 类型 | 说明 |
 | --- | --- |
-| [MouseEvent](arkts-arkui-common-comp-mouseevent-i.md) &#124; null | 获取鼠标事件，如果是鼠标事件则返回事件对象，否则返回null。 |
+| [MouseEvent](arkts-arkui-common-comp-mouseevent-i.md) &#124; null | 获取鼠标事件，如果是鼠标事件则返回事件对象，否则返回null。由于监听器在事件分发给具体组件之前执行，返回的MouseEvent中触发对象target、相对于组件的坐标x和y等字段无法提供有效值。 |
 
 ## asTouchEvent
 
@@ -96,7 +88,7 @@ asTouchEvent(): TouchEvent | null
 
 | 类型 | 说明 |
 | --- | --- |
-| [TouchEvent](arkts-arkui-common-comp-touchevent-i.md) &#124; null | 获取触摸事件，如果是触摸事件则返回事件对象，否则返回null。 |
+| [TouchEvent](arkts-arkui-common-comp-touchevent-i.md) &#124; null | 获取触摸事件，如果是触摸事件则返回事件对象，否则返回null。由于监听器在事件分发给具体组件之前执行，返回的TouchEvent中getCurrentLocalPosition、stopPropagation、preventDefault和getHistoricalPoints等方法无法提供有效值。 |
 
 ## isKeyEvent
 

@@ -48,6 +48,8 @@ digitalCrownSensitivity(sensitivity: Optional<CrownSensitivity>)
 
 Sets the sensitivity to the digital crown rotation.
 
+This attribute is intended for round screens on wearable devices. The component must obtain focus before responding to digital crown events.
+
 **Since:** 18
 
 **Model restriction:** This API can be used only in the stage model.
@@ -72,6 +74,8 @@ disappearTextStyle(value: PickerTextStyle)
 
 Sets the text style for edge items (the second item above or below the selected item).
 
+If fewer than two items are visible above or below the selected item, there is no edge item in that direction.
+
 **Since:** 10
 
 **Model restriction:** This API can be used only in the stage model.
@@ -95,6 +99,8 @@ disappearTextStyle(style: Optional<PickerTextStyle>)
 ```
 
 Sets the text style for edge items (the second item above or below the selected item). Compared to [disappearTextStyle<sup>10+</sup>](#disappeartextstyle), this API supports the **undefined** type for the **style** parameter.
+
+If fewer than two items are visible above or below the selected item, there is no edge item in that direction.
 
 **Since:** 18
 

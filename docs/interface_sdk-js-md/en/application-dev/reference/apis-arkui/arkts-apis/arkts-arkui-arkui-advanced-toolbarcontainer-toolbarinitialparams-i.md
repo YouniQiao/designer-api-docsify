@@ -24,7 +24,7 @@ import { ToolBarState, DockArea, DockCornerMode, ToolBarSafeAreaMode, Handedness
 direction?: Axis
 ```
 
-Initial docking direction of the toolbar. By default, the direction is aligned with the edge to which the toolbar is snapped.
+Initial layout direction. It is **Axis.Horizontal** when docked to **TOP** or **BOTTOM**, and **Axis.Vertical** when docked to **LEFT** or **RIGHT**.<br>Default value: **Axis.Horizontal**.
 
 **Type:** [Axis](arkts-arkui-axis-e.md)
 

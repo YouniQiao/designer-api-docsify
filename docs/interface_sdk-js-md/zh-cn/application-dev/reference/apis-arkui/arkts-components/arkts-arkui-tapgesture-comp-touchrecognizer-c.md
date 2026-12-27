@@ -4,7 +4,7 @@
 declare class TouchRecognizer
 ```
 
-触摸识别器对象。
+触摸识别器对象，支持获取触摸目标信息、取消当前触摸交互以及判断绑定节点是否属于指定组件子树，适用于触摸处理和事件分发控制场景。
 
 **起始版本：** 20
 
@@ -18,7 +18,7 @@ declare class TouchRecognizer
 cancelTouch(): void
 ```
 
-向当前触摸识别器发送触摸取消事件的信息。
+向当前触摸识别器发送触摸取消事件，适用于页面状态变化、弹窗打断或业务逻辑需要主动终止当前触摸交互的场景。
 
 **起始版本：** 20
 
@@ -60,7 +60,7 @@ getEventTargetInfo(): EventTargetInfo
 isHostBelongsTo(uniqueId: number): boolean
 ```
 
-返回当前触摸识别器绑定节点是否为传入组件的后代节点。
+返回当前触摸识别器绑定节点是否为传入组件的后代节点，适用于触摸处理或手势分发过程中判断事件是否来自目标组件子树的场景。
 
 **起始版本：** 26.0.0
 
@@ -76,7 +76,7 @@ isHostBelongsTo(uniqueId: number): boolean
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| uniqueId | number | 是 | 组件的唯一ID。可以通过[getUniqueId](arkts-arkui-tapgesture-comp-eventtargetinfo-c.md#getuniqueid)接口获取该ID。 |
+| uniqueId | number | 是 | 组件的唯一ID。可以通过[getUniqueId](#getuniqueid)接口获取该ID。<br>取值无法匹配到组件唯一ID时返回false。 |
 
 **返回值：**
 

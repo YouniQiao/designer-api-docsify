@@ -4,7 +4,7 @@
 declare class GestureGroupHandler extends GestureHandler<GestureGroupHandler>
 ```
 
-手势组处理器对象类型。
+手势组处理器对象类型，用于将多个手势组合后统一绑定到组件，适用于需要协调单击、双击、长按等多种手势识别顺序或并发关系的场景。
 
 **继承/实现关系：** GestureGroupHandler extends GestureHandler&lt;GestureGroupHandler&gt;
 
@@ -60,7 +60,7 @@ onCancel(event: Callback<void>): GestureGroupHandler
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| event | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;void&gt; | 是 | 手势组处理器取消回调。 |
+| event | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;void&gt; | 是 | 手势组处理器取消回调，该回调无入参，用于在顺序组合手势取消后接收通知。 |
 
 **返回值：**
 

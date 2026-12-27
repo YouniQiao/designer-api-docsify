@@ -26,6 +26,10 @@ changeRenderType(type: NodeRenderType): boolean
 
 动态修改XComponentNode的渲染类型。可在运行时动态切换渲染策略，适用于根据内容渲染需求选择不同渲染类型的场景。例如，当需要在组件上进行EGL/OpenGL ES直接绘制时可使用RENDER_TYPE_DISPLAY类型；当需要将渲染内容作为纹理参与合成（如实现半透明叠加效果或离屏渲染）时可切换为RENDER_TYPE_TEXTURE类型。
 
+> **说明：** 
+> 
+> 从API version 11开始支持，从API version 12开始废弃，建议使用[appendChild](arkts-arkui-framenode-c.md#appendchild)替代。
+
 **起始版本：** 11
 
 **废弃版本：** 12
@@ -59,6 +63,10 @@ constructor(uiContext: UIContext, options: RenderOptions,
 
 XComponentNode的构造函数。
 
+> **说明：** 
+> 
+> 从API version 11开始支持，从API version 12开始废弃，建议使用createNode替代。
+
 **起始版本：** 11
 
 **废弃版本：** 12
@@ -89,6 +97,10 @@ onCreate(event?: Object): void
 
 XComponentNode加载完成时触发该回调。
 
+> **说明：** 
+> 
+> 从API version 11开始支持，从API version 12开始废弃，建议使用[onLoad()](../arkts-components/arkts-arkui-xcomponent-comp-attribute.md#onload)替代。
+
 **起始版本：** 11
 
 **废弃版本：** 12
@@ -114,6 +126,10 @@ onDestroy(): void
 ```
 
 XComponentNode销毁时触发该回调。
+
+> **说明：** 
+> 
+> 从API version 11开始支持，从API version 12开始废弃，建议使用[onDestroy()](../arkts-components/arkts-arkui-xcomponent-comp-attribute.md#ondestroy)替代。
 
 **起始版本：** 11
 

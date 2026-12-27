@@ -144,6 +144,8 @@ enableCascade(enabled: boolean)
 
 设置上午和下午的标识是否根据小时数自动切换，仅在[useMilitaryTime](#usemilitarytime)设置为false时生效。自动切换适用于闹钟、日程等注重操作效率和流畅体验的日常消费场景，手动切换适用于医疗、法律等对时间精确性要求严苛、不容歧义的场景。
 
+仅在循环模式下生效，loop默认为true，无需显式调用loop(true)。设置了非默认start或end时，自动切换不生效。
+
 **起始版本：** 18
 
 **模型约束：** 此接口仅可在Stage模型下使用。

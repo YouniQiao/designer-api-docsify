@@ -4,7 +4,7 @@
 declare interface InputEventInterceptResult
 ```
 
-输入事件拦截结果接口，用于监听器回调[InputEventListener](arkts-arkui-common-comp-inputeventlistener-t.md)返回是否拦截的决策。
+输入事件拦截结果接口，用于监听器回调[InputEventListener](arkts-arkui-common-comp-inputeventlistener-t.md)返回是否阻止事件传递的决策。
 
 **起始版本：** 26.0.0
 

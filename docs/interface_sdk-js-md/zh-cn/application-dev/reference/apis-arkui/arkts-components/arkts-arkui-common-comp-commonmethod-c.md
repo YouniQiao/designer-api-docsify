@@ -850,7 +850,7 @@ alignSelf(value: ItemAlign): T
 allowDrop(value: Array<UniformDataType>  | null | Array<string>): T
 ```
 
-设置该组件上允许落入的数据类型。如果未设置allowDrop，组件将默认接受所有数据类型。
+设置该组件上允许落入的数据类型。如果未设置allowDrop，组件将默认接受所有数据类型；如果已设置allowDrop，仅允许符合指定数据类型的拖入数据落入该组件，不符合指定数据类型的数据将被拒绝落入，不会触发[onDrop](#ondrop-1)事件。
 
 **起始版本：** 10
 
@@ -866,15 +866,15 @@ allowDrop(value: Array<UniformDataType>  | null | Array<string>): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | Array&lt;[UniformDataType](arkts-arkui-common-comp-uniformdatatype-t.md)&gt; | 是 | Types of data that can be dropped to the component. Since API version 12, this parameter can be set to **null** to make the component reject all data types. Starting from API version 23, this parameter can be set to an application-defined data type string array Array<string> is supported. While there is no strict format requirement for the string, it should not duplicate the format of standard types in **UniformDataType**. You are advised to define them based on the principle of being easy to remember and distinguish.<br>**适用版本：** 10 - 11 |
-| value | Array&lt;[UniformDataType](arkts-arkui-common-comp-uniformdatatype-t.md)&gt; &#124; null | 是 | Types of data that can be dropped to the component. Since API version 12, this parameter can be set to **null** to make the component reject all data types. Starting from API version 23, this parameter can be set to an application-defined data type string array Array<string> is supported. While there is no strict format requirement for the string, it should not duplicate the format of standard types in **UniformDataType**. You are advised to define them based on the principle of being easy to remember and distinguish.<br>**适用版本：** 12 - 22 |
-| value | Array&lt;[UniformDataType](arkts-arkui-common-comp-uniformdatatype-t.md)&gt; &#124; null &#124; Array&lt;string&gt; | 是 | 设置该组件上允许落入的数据类型。从API version 12开始，允许设置成null使该组件不接受所有的数据类型。从API version 23开始，支持设置自定义数据类型Array<string>，自定义数据类型为应用自行定义的数据类型字符串，字符串无明确格式要求，但不应与UniformDataType标准类型格式重复，建议以易记易区分为原则来定义。<br>**适用版本：** 23 |
+| value | Array&lt;[UniformDataType](arkts-arkui-common-comp-uniformdatatype-t.md)&gt; | 是 | 设置该组件上允许落入的数据类型。从API version 12开始，允许设置成null使该组件不接受所有的数据类型。从API version 23开始，支持设置自定义数据类型Array\<string>，自定义数据类型为应用自行定义的数据类型字符串，字符串无明确格式要求，但不应与UniformDataType标准类型格式重复，以防与标准类型产生混淆，建议以易记易区分为原则来定义。<br>**适用版本：** 10 - 11 |
+| value | Array&lt;[UniformDataType](arkts-arkui-common-comp-uniformdatatype-t.md)&gt; &#124; null | 是 | 设置该组件上允许落入的数据类型。从API version 12开始，允许设置成null使该组件不接受所有的数据类型。从API version 23开始，支持设置自定义数据类型Array\<string>，自定义数据类型为应用自行定义的数据类型字符串，字符串无明确格式要求，但不应与UniformDataType标准类型格式重复，以防与标准类型产生混淆，建议以易记易区分为原则来定义。<br>**适用版本：** 12 - 22 |
+| value | Array&lt;[UniformDataType](arkts-arkui-common-comp-uniformdatatype-t.md)&gt; &#124; null &#124; Array&lt;string&gt; | 是 | 设置该组件上允许落入的数据类型。从API version 12开始，允许设置成null使该组件不接受所有的数据类型。从API version 23开始，支持设置自定义数据类型Array\<string>，自定义数据类型为应用自行定义的数据类型字符串，字符串无明确格式要求，但不应与UniformDataType标准类型格式重复，以防与标准类型产生混淆，建议以易记易区分为原则来定义。<br>**适用版本：** 23 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，可用于链式调用。 |
 
 ## allowForceDark
 
@@ -2422,7 +2422,7 @@ borderImage(value: BorderImageOption): T
 
 | 类型 | 说明 |
 | --- | --- |
-| T |  |
+| T | 返回当前组件。 |
 
 ## borderRadius
 
@@ -3209,11 +3209,11 @@ API版本26.0.0之前，[自定义组件](../../../ui/state-management/arkts-cre
 defaultFocus(value: boolean): T
 ```
 
-设置当前组件是否为当前[层级页面](../../../ui/arkts-common-events-focus-event.md#基础概念)上的默认焦点。当未设置defaultFocus时，组件默认不为当前层级页面的默认焦点。
+设置当前组件是否为当前[层级页面](../../../ui/arkts-common-events-focus-event.md#基础概念)上的默认焦点。当未设置defaultFocus时，组件默认不为当前层级页面的默认焦点。与[groupDefaultFocus](#groupdefaultfocus)的区别：defaultFocus作用于层级页面范围，groupDefaultFocus作用于容器获焦范围；两者可同时使用但生效范围不同。
 
 > **说明：** 
 > 
-> 可以设置默认焦点的页面指的是支持页面路由或是弹窗类的容器组件，例如Page、NaviDestination、NavBar、PopUp、Dialog等。
+> 可以设置默认焦点的页面指的是支持页面路由或是弹窗类的容器组件，例如Page、NavDestination、NavBar、PopUp、Dialog等。
 
 **起始版本：** 9
 
@@ -3355,7 +3355,7 @@ draggable(value: boolean): T
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，可用于链式调用。 |
 
 ## dragPreview
 
@@ -3364,6 +3364,10 @@ dragPreview(value: CustomBuilder | DragItemInfo | string): T
 ```
 
 设置组件浮起和拖拽过程中的预览图。
+
+> **说明：** 
+> 
+> 在[attributeModifier](#attributemodifier)中调用该接口时，不支持为preview参数传入[CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md)类型的值，也不支持设置[DragItemInfo](arkts-arkui-common-comp-dragiteminfo-i.md)中的builder字段。
 
 **起始版本：** 11
 
@@ -3386,7 +3390,7 @@ dragPreview(value: CustomBuilder | DragItemInfo | string): T
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，可用于链式调用。 |
 
 ## dragPreview
 
@@ -3394,11 +3398,11 @@ dragPreview(value: CustomBuilder | DragItemInfo | string): T
 dragPreview(preview: CustomBuilder | DragItemInfo | string, config?: PreviewConfiguration): T
 ```
 
-自定义组件拖拽过程中的预览图，仅用于设置浮起效果或者禁用浮起效果。
+设置组件浮起和拖拽过程中的预览图，支持通过config参数配置预览图是否仅用于浮起效果、是否延迟创建等。
 
 > **说明：** 
 > 
-> 该接口不支持在[attributeModifier](#attributemodifier)中调用。
+> 在[attributeModifier](#attributemodifier)中调用该接口时，不支持为preview参数传入[CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md)类型的值，也不支持设置[DragItemInfo](arkts-arkui-common-comp-dragiteminfo-i.md)中的builder字段。
 
 **起始版本：** 15
 
@@ -3414,14 +3418,14 @@ dragPreview(preview: CustomBuilder | DragItemInfo | string, config?: PreviewConf
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| preview | [CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md) &#124; [DragItemInfo](arkts-arkui-common-comp-dragiteminfo-i.md) &#124; string | 是 | 设置组件浮起和拖拽过程中的预览图，仅在[onDragStart](#ondragstart)拖拽方式中有效。<br>当组件支持拖拽并同时设置[bindContextMenu](#bindcontextmenu-1)的预览图时，则长按浮起的预览图以[bindContextMenu](#bindcontextmenu-1)设置的预览图为准。开发者在[onDragStart](#ondragstart)中返回的背板图优先级低于[dragPreview](#dragpreview)设置的预览图，当设置了[dragPreview](#dragpreview)预览图时，拖拽过程中的背板图使用[dragPreview](#dragpreview)预览图。由于[CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md)需要离线渲染之后才能使用，因此存在一定的性能开销和时延，推荐优先使用 [DragItemInfo](arkts-arkui-common-comp-dragiteminfo-i.md)中的[PixelMap](../../apis-image-kit/arkts-apis/arkts-image-image-pixelmap-i.md)方式。<br> 当传入类型为string的id时，则将id对应组件的截图作为预览图。如果id对应的组件无法查找到，或者id对应的组件Visibility属性设置成None/Hidden，则对组件自身进行截图作为拖拽预览图。目前截图不含有亮度、阴影、模糊和旋转等视觉效果。 |
-| config | [PreviewConfiguration](arkts-arkui-common-comp-previewconfiguration-i.md) | 否 | 对自定义拖拽过程中的预览图进行配置。<br>只对[dragPreview](#dragpreview)中的预览生效。 |
+| preview | [CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md) &#124; [DragItemInfo](arkts-arkui-common-comp-dragiteminfo-i.md) &#124; string | 是 | 设置组件浮起和拖拽过程中的预览图，仅在[onDragStart](#ondragstart)拖拽方式中有效。<br>当组件支持拖拽并同时设置[bindContextMenu](#bindcontextmenu-1)的预览图时，则长按浮起的预览图以[bindContextMenu](#bindcontextmenu-1)设置的预览图为准。开发者在[onDragStart](#ondragstart)中返回的背板图优先级低于[dragPreview](#dragpreview)设置的预览图，当设置了[dragPreview](#dragpreview)预览图时，拖拽过程中的背板图使用[dragPreview](#dragpreview)预览图。由于[CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md)需要离线渲染之后才能使用，因此会增加预览图生成的性能开销和时延，推荐优先使用 [DragItemInfo](arkts-arkui-common-comp-dragiteminfo-i.md)中的[PixelMap](../../apis-image-kit/arkts-apis/arkts-image-image-pixelmap-i.md)方式。<br> 当传入类型为string的id时，则将id对应组件的截图作为预览图。如果id对应的组件无法查找到，或者id对应的组件Visibility属性设置成None/Hidden，则对组件自身进行截图作为拖拽预览图。目前截图不含有亮度、阴影、模糊和旋转等视觉效果。 |
+| config | [PreviewConfiguration](arkts-arkui-common-comp-previewconfiguration-i.md) | 否 | 对自定义拖拽过程中的预览图进行配置，仅对[dragPreview](#dragpreview)中的预览生效。当需要配置预览图是否仅用于浮起效果、是否延迟创建等自定义预览行为时传入该参数；不传入时，使用系统默认的拖拽预览行为，即预览图不限制仅用于浮起效果且不延迟创建预览图。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，可用于链式调用。 |
 
 ## dragPreviewOptions
 
@@ -3429,7 +3433,7 @@ dragPreview(preview: CustomBuilder | DragItemInfo | string, config?: PreviewConf
 dragPreviewOptions(value: DragPreviewOptions, options?: DragInteractionOptions): T
 ```
 
-设置拖拽过程中预览图处理模式，数量角标的显示以及预览图浮起的交互模式。不支持onItemDragStart拖拽方式。
+设置拖拽过程中预览图处理模式，数量角标的显示以及预览图浮起的交互模式。不支持通过Grid的[onItemDragStart](arkts-arkui-grid-comp-attribute.md#onitemdragstart)拖拽GridItem，也不支持通过List的[onItemDragStart](arkts-arkui-list-comp-attribute.md#onitemdragstart)拖拽ListItem。
 
 > **说明：** 
 > 
@@ -3449,14 +3453,14 @@ dragPreviewOptions(value: DragPreviewOptions, options?: DragInteractionOptions):
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [DragPreviewOptions](arkts-arkui-common-comp-dragpreviewoptions-i.md) | 是 | 设置拖拽过程中预览图处理模式及数量角标的显示。 |
-| options | [DragInteractionOptions](arkts-arkui-common-comp-draginteractionoptions-i.md) | 否 | 设置拖拽过程中预览图浮起的交互模式。<br>默认值：空<br>**适用版本：** 12 |
+| value | [DragPreviewOptions](arkts-arkui-common-comp-dragpreviewoptions-i.md) | 是 | 设置拖拽过程中预览图处理模式、数量角标的显示、背板图样式及浮起与拖拽预览图过渡效果。 |
+| options | [DragInteractionOptions](arkts-arkui-common-comp-draginteractionoptions-i.md) | 否 | 设置拖拽过程中预览图浮起的交互模式。当需要启用多选聚拢、默认点按效果、禁用浮起、边缘自动滚屏或震动反馈等交互能力时传入该参数；不传入该参数时，拖拽交互按[DragInteractionOptions](arkts-arkui-common-comp-draginteractionoptions-i.md)中各字段的默认值处理。<br>**适用版本：** 12 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，可用于链式调用。 |
 
 ## drawModifier
 
@@ -3497,7 +3501,7 @@ drawModifier(modifier: DrawModifier | undefined): T
 enableClickSoundEffect(enabled: boolean | undefined): T
 ```
 
-设置组件是否启用默认点击音效。是否能够发音依赖设备声音相关的设置，如静音模式下不会播放音效。
+设置组件是否启用默认点击音效，适用于需要控制组件点击反馈音效或自定义播放点击音效的场景。是否能够播放音效还依赖设备声音相关的设置，如静音模式下不会播放音效。禁用默认点击音效后，开发者可以在onClick回调中调用音频相关接口自定义播放音效。
 
 **起始版本：** 24
 
@@ -3519,7 +3523,7 @@ enableClickSoundEffect(enabled: boolean | undefined): T
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，用于链式调用。 |
 
 ## enabled
 
@@ -3545,13 +3549,13 @@ enabled(value: boolean): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | boolean | 是 | 值为true表示组件可交互，响应点击等操作。<br>值为false表示组件不可交互，不响应点击等操作。 |
+| value | boolean | 是 | 值为true表示组件可交互，响应交互操作。<br>值为false表示组件不可交互，不响应交互操作。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，支持链式调用。 |
 
 ## expandSafeArea
 
@@ -3818,7 +3822,7 @@ focusScopeId(id: string, isGroup?: boolean): T
 focusScopeId(id: string, isGroup?: boolean, arrowStepOut?: boolean): T
 ```
 
-设置当前容器组件的id标识，以及是否为焦点组。新增参数arrowStepOut，用于设置能否使用方向键走焦出当前焦点组。
+设置当前容器组件的id标识，以及是否为焦点组。通过新增参数arrowStepOut设置能否使用方向键走焦出当前焦点组。
 
 **起始版本：** 14
 
@@ -4255,13 +4259,13 @@ gesture(gesture: GestureType, mask?: GestureMask): T
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | gesture | [GestureType](arkts-arkui-tapgesture-comp-gesturetype-e.md) | 是 | 绑定的手势类型。 |
-| mask | [GestureMask](arkts-arkui-tapgesture-comp-gesturemask-e.md) | 否 | 事件响应设置。<br>默认值：GestureMask.Normal |
+| mask | [GestureMask](arkts-arkui-tapgesture-comp-gesturemask-e.md) | 否 | 事件响应设置。当需要控制是否屏蔽子组件手势时传入该参数：GestureMask.Normal表示不屏蔽子组件手势，适用于父组件手势响应后仍允许子组件手势按默认规则参与识别的场景；GestureMask.IgnoreInternal表示屏蔽子组件手势，适用于希望父组件绑定的手势响应并忽略子组件手势的场景。不传入时默认值为GestureMask.Normal。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，可用于链式调用。 |
 
 ## gestureModifier
 
@@ -4271,7 +4275,11 @@ gestureModifier(modifier: GestureModifier): T
 
 动态设置组件绑定的手势，适用于需要根据组件状态或用户操作动态切换手势绑定的场景。若在当次手势操作过程中触发了组件上的手势动态切换，该切换效果在当次手势结束（所有手指抬起）后的下一次手势操作中生效。
 
-说明：gestureModifier不支持自定义组件。该接口不支持在[attributeModifier](#attributemodifier)中调用。
+> **说明：** 
+> 
+> gestureModifier不支持自定义组件。
+> 
+> 该接口不支持在[attributeModifier](#attributemodifier)中调用。
 
 **起始版本：** 12
 
@@ -4287,13 +4295,13 @@ gestureModifier(modifier: GestureModifier): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| modifier | [GestureModifier](arkts-arkui-common-comp-gesturemodifier-i.md) | 是 | 动态设置当前组件的手势绑定，支持if/else语法。modifier: 手势修改器，开发者需自定义class实现GestureModifier接口。 |
+| modifier | [GestureModifier](arkts-arkui-common-comp-gesturemodifier-i.md) | 是 | 动态设置当前组件的手势绑定，支持if/else语法。<br>本参数为手势修改器，开发者需自定义class实现GestureModifier接口。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| T |  |
+| T | 返回当前组件。 |
 
 ## grayscale
 
@@ -4480,13 +4488,13 @@ hitTestBehavior(value: HitTestMode): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [HitTestMode](../arkts-apis/arkts-arkui-hittestmode-e.md) | 是 | 设置当前组件的触摸测试类型。 |
+| value | [HitTestMode](../arkts-apis/arkts-arkui-hittestmode-e.md) | 是 | 设置当前组件的触摸测试模式。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，用于链式调用。 |
 
 ## hoverEffect
 
@@ -4494,7 +4502,7 @@ hitTestBehavior(value: HitTestMode): T
 hoverEffect(value: HoverEffect): T
 ```
 
-设置组件的鼠标悬浮态显示效果。当未设置hoverEffect时，组件默认鼠标悬浮态效果为HoverEffect.Auto。对于应用了悬浮态效果的组件，当鼠标悬浮于组件上并按下时，悬浮态效果会消失；当鼠标松开时，悬浮态效果会恢复。
+设置组件的鼠标悬浮态显示效果。当未设置hoverEffect时，组件默认鼠标悬浮态效果为HoverEffect.Auto。对于设置了悬浮态效果的组件，当鼠标悬浮于组件上并按下时，悬浮态效果会消失；松开鼠标且鼠标指针仍悬浮于组件上方时，悬浮态效果会恢复。
 
 **起始版本：** 8
 
@@ -4514,7 +4522,7 @@ hoverEffect(value: HoverEffect): T
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，支持链式调用。 |
 
 ## hueRotate
 
@@ -4785,7 +4793,7 @@ key(value: string): T
 keyboardShortcut(value: string | FunctionKey, keys: Array<ModifierKey>, action?: () => void): T
 ```
 
-设置组件的自定义组合键。
+设置组件的自定义组合键。快捷键的响应、绑定和不生效场景需满足下文[快捷键使用注意事项](#快捷键使用注意事项)和[禁止绑定的系统快捷键](#禁止绑定的系统快捷键)中的约束。
 
 **起始版本：** 10
 
@@ -4801,15 +4809,15 @@ keyboardShortcut(value: string | FunctionKey, keys: Array<ModifierKey>, action?:
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | string &#124; [FunctionKey](../arkts-apis/arkts-arkui-functionkey-e.md) | 是 | 热键的单个字符（可以通过键盘输入的字符）或[FunctionKey](../arkts-apis/arkts-arkui-functionkey-e.md)。<br>空字符串意为取消快捷键绑定。<br> |
-| keys | Array&lt;[ModifierKey](../arkts-apis/arkts-arkui-modifierkey-e.md)&gt; | 是 | 热键组合。<br>仅当value为[FunctionKey](../arkts-apis/arkts-arkui-functionkey-e.md)的情况下keys的值可以为空。<br> |
-| action | () =&gt; void | 否 | 组合快捷键触发成功后的自定义事件回调。 |
+| value | string &#124; [FunctionKey](../arkts-apis/arkts-arkui-functionkey-e.md) | 是 | 热键的单个字符（可以通过键盘输入的字符）或[FunctionKey](../arkts-apis/arkts-arkui-functionkey-e.md)。<br>空字符串意为取消快捷键绑定；绑定了多个快捷键的组件不能解除绑定快捷键。<br>当value有多个字符时，不绑定组合键，先前绑定的组合键仍然有效。<br> |
+| keys | Array&lt;[ModifierKey](../arkts-apis/arkts-arkui-modifierkey-e.md)&gt; | 是 | 热键组合。<br>仅当value为[FunctionKey](../arkts-apis/arkts-arkui-functionkey-e.md)的情况下keys的值可以为空。<br>当keys有重复的控制键时，不绑定组合键，先前绑定的组合键仍然有效。<br> |
+| action | () =&gt; void | 否 | 组合快捷键触发成功后的自定义事件回调。若未设置该参数，则组合快捷键行为与click行为一致。<br> |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，用于支持后续链式调用。 |
 
 ## layoutGravity
 
@@ -5348,13 +5356,13 @@ monopolizeEvents(monopolize: boolean): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| monopolize | boolean | 是 | 组件是否独占事件。true表示组件独占事件，false表示组件不独占事件。默认值：false说明：1、如果第一根手指触发了组件事件独占，在抬起前又按下了一根手指，则第二根手指的交互继续处于组件独占状态，依次类推。2、如果开发者通过[parallelGesture](#parallelgesture)绑定了与子组件同时触发的手势，如PanGesture，子组件设置了独占控制且首个响应事件，则父组件的手势不会响应。 |
+| monopolize | boolean | 是 | 组件是否独占事件。true表示组件独占事件，false表示组件不独占事件。<br>默认值：false<br>**说明：** <br>1. 如果第一根手指触发了组件事件独占，在抬起前又按下了一根手指，则第二根手指的交互继续处于组件独占状态，依次类推。<br>2. 如果开发者通过[parallelGesture](#parallelgesture)绑定了与子组件同时触发的手势，如[PanGesture](arkts-arkui-tapgesture-comp-con.md#pangesture)，子组件设置了独占控制且首个响应事件，则父组件的手势不会响应。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，可用于链式调用。 |
 
 ## motionBlur
 
@@ -5478,7 +5486,7 @@ motionPath(value: MotionPathOptions): T
 mouseResponseRegion(value: Array<Rectangle> | Rectangle): T
 ```
 
-设置一个或多个鼠标触摸热区。
+设置一个或多个鼠标触摸热区。调用[responseRegionList](#responseregionlist)接口时，该接口不再生效。
 
 **起始版本：** 10
 
@@ -5500,7 +5508,7 @@ mouseResponseRegion(value: Array<Rectangle> | Rectangle): T
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，用于支持链式调用。 |
 
 ## nextFocus
 
@@ -5508,7 +5516,7 @@ mouseResponseRegion(value: Array<Rectangle> | Rectangle): T
 nextFocus(nextStep: Optional<FocusMovement>): T
 ```
 
-设置组件的自定义焦点走焦逻辑。
+设置组件的自定义焦点走焦逻辑，适用于需要精确控制焦点流向的场景。
 
 **起始版本：** 18
 
@@ -5524,7 +5532,7 @@ nextFocus(nextStep: Optional<FocusMovement>): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| nextStep | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[FocusMovement](arkts-arkui-common-comp-focusmovement-i.md)&gt; | 是 | 设置当前容器组件的自定义走焦规则。<br>**说明：** <br>默认值为重置nextStep为空。<br>没设置自定义走焦或者设置自定义组件容器不存在，仍进行默认走焦规则。 |
+| nextStep | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[FocusMovement](arkts-arkui-common-comp-focusmovement-i.md)&gt; | 是 | 设置当前组件的自定义走焦规则。<br>**说明：** <br>默认值为重置nextStep为空。<br>未设置自定义走焦规则，或自定义走焦规则中设置的目标组件不存在时，仍按照默认走焦规则进行走焦。 |
 
 **返回值：**
 
@@ -5748,7 +5756,7 @@ onAppear(event: () => void): T
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，用于链式调用。 |
 
 ## onAreaChange
 
@@ -5778,13 +5786,13 @@ onAreaChange(event: (oldValue: Area, newValue: Area) => void): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| event | (oldValue: Area, newValue: Area) =&gt; void | 是 | 返回目标元素位置信息变化情况，oldValue为目标元素变化之前的宽高以及目标元素相对父元素和页面左上角的坐标位置。newValue为目标元素变化之后的宽高以及目标元素相对父元素和页面左上角的坐标位置。 |
+| event | (oldValue: Area, newValue: Area) =&gt; void | 是 | 组件区域变化时触发的回调，oldValue为目标元素变化之前的宽高、相对于父元素的坐标，以及目标元素左上角在当前窗口坐标系中的位置坐标。newValue为目标元素变化之后的宽高、相对于父元素的坐标，以及目标元素左上角在当前窗口坐标系中的位置坐标。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，可用于链式调用。 |
 
 ## onAreaChange
 
@@ -5792,7 +5800,11 @@ onAreaChange(event: (oldValue: Area, newValue: Area) => void): T
 onAreaChange(event: AreaChangeCallback, options?: AreaChangeOptions): T
 ```
 
-组件区域变化时触发该回调，可通过[AreaChangeOptions](arkts-arkui-common-comp-areachangeoptions-i.md)中的expectedUpdateInterval设置触发回调的间隔。仅会响应由布局变化所导致的组件大小、位置发生变化时的回调。
+组件区域变化时触发该回调，可通过[AreaChangeOptions](arkts-arkui-common-comp-areachangeoptions-i.md)中的expectedUpdateInterval设置触发回调的间隔。仅会响应由布局变化所导致的组件大小、位置发生变化时的回调。由绘制变化所导致的渲染属性变化不会响应回调，如[translate](#translate-1)、[offset](#offset)、[markAnchor](#markanchor)、[scale](#scale-1)、[transform](#transform-1)。若组件自身位置由绘制变化决定也不会响应回调，如[bindSheet](#bindsheet)。
+
+> **说明：** 
+> 
+> 当组件同时绑定onAreaChange事件和[position](#position)属性时，onAreaChange事件响应设置Position类型的position属性变化，不响应设置Edges和[LocalizedEdges](../arkts-apis/arkts-arkui-localizededges-i.md)类型的position属性变化。
 
 **起始版本：** 26.0.0
 
@@ -5809,13 +5821,13 @@ onAreaChange(event: AreaChangeCallback, options?: AreaChangeOptions): T
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | event | [AreaChangeCallback](arkts-arkui-common-comp-areachangecallback-t.md) | 是 | onAreaChange事件的回调函数。组件显示的尺寸、位置发生变化时触发该回调。 |
-| options | [AreaChangeOptions](arkts-arkui-common-comp-areachangeoptions-i.md) | 否 | 区域变化相关的参数。缺省时，expectedUpdateInterval时间间隔按照0处理。 |
+| options | [AreaChangeOptions](arkts-arkui-common-comp-areachangeoptions-i.md) | 否 | 区域变化相关的配置参数，用于设置区域变化回调的计算时间间隔。可通过expectedUpdateInterval设置回调触发间隔，单位为ms；未传入options时，expectedUpdateInterval按照默认值1000处理。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，可用于链式调用。 |
 
 ## onAttach
 
@@ -5859,7 +5871,7 @@ onAttach(callback: Callback<void>): T
 onAxisEvent(event: Callback<AxisEvent>): T
 ```
 
-鼠标滚轮滚动或触控板双指轻触滑动、双指捏合时触发该回调。
+当鼠标或触控板等带指针输入设备的指针位于组件区域内时，鼠标滚轮滚动或触控板双指轻触滑动、双指捏合会触发该回调。
 
 **起始版本：** 17
 
@@ -5875,7 +5887,7 @@ onAxisEvent(event: Callback<AxisEvent>): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| event | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;[AxisEvent](arkts-arkui-common-comp-axisevent-i.md)&gt; | 是 | 获得[AxisEvent](arkts-arkui-common-comp-axisevent-i.md)对象。 |
+| event | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;[AxisEvent](arkts-arkui-common-comp-axisevent-i.md)&gt; | 是 | 轴事件触发时执行的回调函数，用于接收[AxisEvent](arkts-arkui-common-comp-axisevent-i.md)对象，该对象包含轴事件的动作类型、坐标、滚动步长等信息。 |
 
 **返回值：**
 
@@ -5909,7 +5921,7 @@ onBlur(event: () => void): T
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，可用于链式调用。 |
 
 ## onChildTouchTest
 
@@ -5995,21 +6007,11 @@ onClick(event: Callback<ClickEvent>, distanceThreshold: number): T
 
 点击动作触发该回调。
 
-当触发点击事件的设备类型为键盘或手柄时，事件的[SourceTool](arkts-arkui-common-comp-sourcetool-e.md)值为Unknown，事件的[SourceType](arkts-arkui-common-comp-sourcetype-e.md)值为KEY或JOYSTICK。
+当触发点击事件的设备类型为键盘或手柄时，事件的[SourceTool](arkts-arkui-common-comp-sourcetool-e.md)值为Unknown；事件的[SourceType](arkts-arkui-common-comp-sourcetype-e.md)值在键盘触发时为KEY，在手柄触发时为JOYSTICK。
 
 新增distanceThreshold参数，设置点击手势移动阈值。手指移动超出阈值时，点击手势识别失败。
 
-对于无手指移动距离限制的点击场景，建议使用原有接口。若需限制点击时手指移动范围，建议使用该接口。
-
-> **说明：** 
-> 
-> - 从API version 12开始，在使用卡片能力时，存在以下限制：
-> 
-> 1. 如果手指按下的持续时间超过800ms，不能触发点击事件。
-> 
-> 2. 如果手指按下后移动位移超过20px，不能触发点击事件。
-> 
-> - 该接口不支持在[attributeModifier](#attributemodifier)中调用。
+对于无手指移动距离限制的点击场景，建议使用[onClick](#onclick)接口。若需限制点击时手指移动范围，建议使用该接口。
 
 **起始版本：** 12
 
@@ -6027,14 +6029,14 @@ onClick(event: Callback<ClickEvent>, distanceThreshold: number): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| event | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;[ClickEvent](arkts-arkui-common-comp-clickevent-i.md)&gt; | 是 | 点击事件的回调函数。 |
+| event | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;[ClickEvent](arkts-arkui-common-comp-clickevent-i.md)&gt; | 是 | 点击事件的回调函数，用于在点击动作触发时接收ClickEvent事件对象，可通过该对象获取点击位置、触发源等点击事件信息。 |
 | distanceThreshold | number | 是 | 点击事件移动阈值。当设置的值小于等于0时，会被转化为默认值。<br>默认值：2^31-1<br>单位：vp<br>**说明：** <br>当手指的移动距离超出开发者预设的移动阈值时，点击识别失败。如果初始化为默认阈值时，手指移动超过组件热区范围，点击识别失败。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，用于支持链式调用。 |
 
 ## onDetach
 
@@ -6092,13 +6094,13 @@ onDigitalCrown(handler: Optional<Callback<CrownEvent>>): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| handler | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[Callback](arkts-arkui-common-comp-callback-i.md)&lt;[CrownEvent](arkts-arkui-common-comp-crownevent-i.md)&gt;&gt; | 是 |  |
+| handler | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[Callback](arkts-arkui-common-comp-callback-i.md)&lt;[CrownEvent](arkts-arkui-common-comp-crownevent-i.md)&gt;&gt; | 是 | 获得[CrownEvent](arkts-arkui-common-comp-crownevent-i.md)对象。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，可用于链式调用。 |
 
 ## onDisAppear
 
@@ -6106,7 +6108,7 @@ onDigitalCrown(handler: Optional<Callback<CrownEvent>>): T
 onDisAppear(event: () => void): T
 ```
 
-组件从组件树卸载时触发此回调。
+组件消失时触发此回调。
 
 **起始版本：** 7
 
@@ -6122,13 +6124,13 @@ onDisAppear(event: () => void): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| event | () =&gt; void | 是 | onDisAppear事件的回调函数，表示组件已卸载消失。 |
+| event | () =&gt; void | 是 | onDisAppear事件的回调函数，表示组件已消失。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，用于链式调用。 |
 
 ## onDragEnd
 
@@ -6269,7 +6271,7 @@ onDragSpringLoading(callback: Callback<SpringLoadingContext> | null, configurati
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | callback | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;[SpringLoadingContext](arkts-arkui-common-comp-springloadingcontext-t.md)&gt; &#124; null | 是 | 悬停检测回调函数，当值为null时禁用悬停检测。 |
-| configuration | [DragSpringLoadingConfiguration](arkts-arkui-common-comp-dragspringloadingconfiguration-t.md) | 否 | 悬停检测配置信息，为undefined时取[DragSpringLoadingConfiguration](../arkts-apis/arkts-arkui-dragcontroller-dragspringloadingconfiguration-i.md)默认值。 |
+| configuration | [DragSpringLoadingConfiguration](arkts-arkui-common-comp-dragspringloadingconfiguration-t.md) | 否 | 悬停检测配置信息。当需要自定义悬停检测的触发时长、更新间隔或通知次数等行为时传入；不传入或为undefined时取[DragSpringLoadingConfiguration](../arkts-apis/arkts-arkui-dragcontroller-dragspringloadingconfiguration-i.md)默认值。 |
 
 **返回值：**
 
@@ -6350,7 +6352,7 @@ onDrop(event: (event: DragEvent, extraParams?: string) => void): T
 onDrop(eventCallback: OnDragEventCallback, dropOptions?: DropOptions): T
 ```
 
-绑定此事件的组件可作为拖拽释放目标，当在本组件范围内停止拖拽行为时，触发回调。如果开发者没有在onDrop中主动调用event.[setResult](arkts-arkui-common-comp-dragevent-i.md#setresult)()设置拖拽接收的结果，若拖拽组件为系统支持默认拖入的组件，以系统实际处理数据结果为准，其它组件则系统按照数据接收成功处理。
+绑定此事件的组件可作为拖拽释放目标，当在本组件范围内停止拖拽行为时，触发回调。如果开发者没有在onDrop中主动调用event.[setResult](arkts-arkui-common-comp-dragevent-i.md#setresult)()设置拖拽接收的结果，对于系统支持的默认可拖入组件，处理结果以系统实际处理的数据为准；对于其他组件，系统默认按数据接收成功处理。
 
 **起始版本：** 15
 
@@ -6366,8 +6368,8 @@ onDrop(eventCallback: OnDragEventCallback, dropOptions?: DropOptions): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| eventCallback | [OnDragEventCallback](arkts-arkui-common-comp-ondrageventcallback-t.md) | 是 | 回调函数。 |
-| dropOptions | [DropOptions](arkts-arkui-common-comp-dropoptions-i.md) | 否 | 落入过程的参数。 |
+| eventCallback | [OnDragEventCallback](arkts-arkui-common-comp-ondrageventcallback-t.md) | 是 | 拖拽释放事件的回调函数，用于在组件作为拖拽释放目标并触发onDrop时接收拖拽事件信息。 |
+| dropOptions | [DropOptions](arkts-arkui-common-comp-dropoptions-i.md) | 否 | 落入过程的参数。当需要配置拖拽落入过程行为（如禁用数据预获取）时传入；不传入时使用默认落入配置，默认提前获取拖拽数据。 |
 
 **返回值：**
 
@@ -6401,7 +6403,7 @@ onFocus(event: () => void): T
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，可用于链式调用。 |
 
 ## onFocusAxisEvent
 
@@ -6409,7 +6411,7 @@ onFocus(event: () => void): T
 onFocusAxisEvent(event: Callback<FocusAxisEvent>): T
 ```
 
-给组件绑定焦点轴事件回调。绑定该方法的组件获焦后，游戏手柄上的摇杆、十字键等的操作会触发该回调。
+给组件绑定焦点轴事件回调。绑定该方法的组件获焦后，游戏手柄上的操纵杆、十字按键等的操作会触发该回调。若组件默认不可获焦，需要先将[focusable](#focusable)属性设置为true来启用焦点轴事件。
 
 **起始版本：** 15
 
@@ -6425,13 +6427,13 @@ onFocusAxisEvent(event: Callback<FocusAxisEvent>): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| event | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;[FocusAxisEvent](arkts-arkui-common-comp-focusaxisevent-i.md)&gt; | 是 | 焦点轴事件回调。 |
+| event | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;[FocusAxisEvent](arkts-arkui-common-comp-focusaxisevent-i.md)&gt; | 是 | 焦点轴事件回调。绑定该方法的组件获焦后触发。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，可用于链式调用。 |
 
 ## onGestureCollectIntercept
 
@@ -6439,7 +6441,7 @@ onFocusAxisEvent(event: Callback<FocusAxisEvent>): T
 onGestureCollectIntercept(callback: GestureCollectInterceptCallback): T
 ```
 
-在当前节点及更高优先级节点上的事件和手势被收集完成后触发该回调。该回调可用于干预事件和手势的收集结果。使用callback异步回调。
+在当前节点及更高优先级节点上的事件和手势被收集完成后触发该回调。该回调可用于干预事件和手势的收集结果。
 
 **起始版本：** 26.0.0
 
@@ -6489,7 +6491,7 @@ onGestureJudgeBegin(callback: (gestureInfo: GestureInfo, event: BaseGestureEvent
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | (gestureInfo: GestureInfo, event: BaseGestureEvent) =&gt; GestureJudgeResult | 是 | A callback instance used when a gesture bound to this component will be accepted. |
+| callback | (gestureInfo: GestureInfo, event: BaseGestureEvent) =&gt; GestureJudgeResult | 是 | 自定义手势判定回调。当手势即将成功时触发，用于根据手势信息和基础手势事件决定是否继续响应手势。其中gestureInfo表示当前手势的类型、标识等信息，event表示当前手势事件信息；返回GestureJudgeResult用于指定手势判定结果。 |
 
 **返回值：**
 
@@ -6535,10 +6537,6 @@ onGestureRecognizerJudgeBegin(callback: GestureRecognizerJudgeBeginCallback, exp
 
 给组件绑定自定义手势识别器判定回调。
 
-新增exposeInnerGesture参数作为是否将ArkUI系统组合组件的内置组件的手势暴露给开发者的标识。当该标识置为true时，将ArkUI系统组合组件的内置组件的手势暴露给开发者。
-
-对于不需要将ArkUI系统组合组件的内置组件的手势暴露给开发者的场景，建议采用原有[onGestureRecognizerJudgeBegin](#ongesturerecognizerjudgebegin-1)接口。若要求将ArkUI系统组合组件的内置组件的手势暴露给开发者，建议使用该接口并将exposeInnerGesture设置为true。
-
 **起始版本：** 13
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -6553,8 +6551,8 @@ onGestureRecognizerJudgeBegin(callback: GestureRecognizerJudgeBeginCallback, exp
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [GestureRecognizerJudgeBeginCallback](arkts-arkui-common-comp-gesturerecognizerjudgebegincallback-t.md) | 是 | 自定义手势识别器判定回调，当绑定到该组件的手势即将成功时，会触发用户定义的回调来获取结果。 |
-| exposeInnerGesture | boolean | 是 | 暴露内部手势标识。<br>默认值：false<br>**说明：** <br>如果是组合组件，此参数设置true，回调中的current参数则会包含组合组件内部的手势识别器。<br>当前仅支持[Tabs](../../apis-avsession-kit/arkts-apis/arkts-avsession-avmusictemplate-customelement-i.md#tabs)，其他组件请不要设置此参数。<br>设置为false时，功能与原接口[onGestureRecognizerJudgeBegin](#ongesturerecognizerjudgebegin-1)相同。 |
+| callback | [GestureRecognizerJudgeBeginCallback](arkts-arkui-common-comp-gesturerecognizerjudgebegincallback-t.md) | 是 | 给组件绑定自定义手势识别器判定回调，当绑定到该组件的手势即将成功时，会触发用户定义的回调来获取结果。 |
+| exposeInnerGesture | boolean | 是 | 暴露内部手势标识。<br>**说明：** <br>如果目标组件是组合组件，将此参数设置为true时，回调中的current参数会包含组合组件内部的手势识别器。<br>当前仅支持[Tabs](arkts-arkui-tabs-comp.md)，其他组件请不要设置此参数为true。<br>设置为false时，功能与原接口[onGestureRecognizerJudgeBegin](#ongesturerecognizerjudgebegin)相同。 |
 
 **返回值：**
 
@@ -6568,7 +6566,7 @@ onGestureRecognizerJudgeBegin(callback: GestureRecognizerJudgeBeginCallback, exp
 onHover(event: (isHover: boolean, event: HoverEvent) => void): T
 ```
 
-鼠标或手写笔进入或退出组件时，触发hover事件。
+鼠标或手写笔进入或退出组件时，触发悬浮事件。
 
 **起始版本：** 8
 
@@ -6582,13 +6580,13 @@ onHover(event: (isHover: boolean, event: HoverEvent) => void): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| event | (isHover: boolean, event: HoverEvent) =&gt; void | 是 | 鼠标的状态信息。<br>event表示设置阻塞事件冒泡属性，并获取鼠标或手写笔悬浮的位置坐标，从API version 11开始支持。<br>isHover表示鼠标或手写笔是否悬浮在组件上，进入时为true， 离开时为false。 |
+| event | (isHover: boolean, event: HoverEvent) =&gt; void | 是 | 鼠标或手写笔进入或退出组件时触发的回调函数。isHover表示鼠标或手写笔是否悬浮在组件上，进入时为true，离开时为false。event为HoverEvent对象，用于获取鼠标或手写笔悬浮的位置坐标，并可设置阻塞事件冒泡属性，从API version 11开始支持。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，可用于链式调用。 |
 
 ## onHoverMove
 
@@ -6612,13 +6610,13 @@ onHoverMove(event: Callback<HoverEvent>): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| event | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;[HoverEvent](arkts-arkui-common-comp-hoverevent-i.md)&gt; | 是 | 设置阻塞事件冒泡属性，并获取手写笔悬浮的位置坐标。 |
+| event | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;[HoverEvent](arkts-arkui-common-comp-hoverevent-i.md)&gt; | 是 | 悬浮移动事件触发时调用的回调函数，回调参数为HoverEvent对象，用于获取手写笔悬浮的位置坐标，并可设置阻塞事件冒泡属性。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，可用于链式调用。 |
 
 ## onKeyEvent
 
@@ -6626,7 +6624,7 @@ onHoverMove(event: Callback<HoverEvent>): T
 onKeyEvent(event: (event: KeyEvent) => void): T
 ```
 
-绑定该方法的组件获焦后，按键动作触发该回调。
+绑定该方法的组件获焦后，按键动作触发该回调。onKeyEvent事件默认冒泡，可通过[stopPropagation](#commonmethod)方法阻止事件冒泡。
 
 **起始版本：** 7
 
@@ -6640,13 +6638,13 @@ onKeyEvent(event: (event: KeyEvent) => void): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| event | (event: KeyEvent) =&gt; void | 是 | 获得KeyEvent对象。 |
+| event | (event: KeyEvent) =&gt; void | 是 | 按键事件回调函数，用于在组件获焦后接收KeyEvent对象并处理按键事件。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，可用于链式调用。 |
 
 ## onKeyEvent
 
@@ -6654,7 +6652,7 @@ onKeyEvent(event: (event: KeyEvent) => void): T
 onKeyEvent(event: Callback<KeyEvent, boolean>): T
 ```
 
-当绑定该方法的组件获焦后，按键操作将触发此回调。若此回调的返回值为`true`，则视为按键事件已被处理。
+当绑定该方法的组件获焦后，按键操作将触发此回调。若此回调的返回值为`true`，则视为按键事件已被消费，并阻止事件冒泡，效果等同于调用`stopPropagation`；返回`false`时，视为按键事件未被消费，事件可继续冒泡。
 
 **起始版本：** 15
 
@@ -6670,13 +6668,13 @@ onKeyEvent(event: Callback<KeyEvent, boolean>): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| event | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;[KeyEvent](arkts-arkui-common-comp-keyevent-i.md), boolean&gt; | 是 | 按键事件的回调。 |
+| event | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;[KeyEvent](arkts-arkui-common-comp-keyevent-i.md), boolean&gt; | 是 | 按键事件回调函数，用于接收KeyEvent对象并处理按键事件。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，可用于链式调用。 |
 
 ## onKeyEventDispatch
 
@@ -6684,9 +6682,9 @@ onKeyEvent(event: Callback<KeyEvent, boolean>): T
 onKeyEventDispatch(event: Callback<KeyEvent, boolean>): T
 ```
 
-对应组件收到按键事件时，会触发该回调，该按键事件不会分发给其子组件。不支持构造KeyEvent进行分发，只支持分发已有的按键事件。
+对应组件收到按键事件时，会触发该回调，该按键事件不会分发给其子组件，适用于需要由父组件统一处理按键事件、避免子组件重复响应按键操作的场景。从API version 23开始，支持构造KeyEvent进行分发。API version 22及之前版本，不支持构造KeyEvent进行分发，只支持分发已有的按键事件。
 
-该回调的返回值为`true`时，视作该按键事件已被消费，不会[冒泡](../../../ui/arkts-interaction-basic-principles.md#事件冒泡)给父组件处理。
+该回调的返回值为`true`时，视作该按键事件已被消费，不会[冒泡](../../../ui/arkts-interaction-basic-principles.md#事件冒泡)给父组件处理；返回`false`时，视作该按键事件未被消费，可继续冒泡给父组件处理。
 
 **起始版本：** 15
 
@@ -6702,13 +6700,13 @@ onKeyEventDispatch(event: Callback<KeyEvent, boolean>): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| event | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;[KeyEvent](arkts-arkui-common-comp-keyevent-i.md), boolean&gt; | 是 | 处理按键事件分发的回调。 |
+| event | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;[KeyEvent](arkts-arkui-common-comp-keyevent-i.md), boolean&gt; | 是 | 按键事件分发回调函数，用于接收KeyEvent对象并处理当前组件收到的按键事件。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，可用于链式调用。 |
 
 ## onKeyPreIme
 
@@ -6718,7 +6716,7 @@ onKeyPreIme(event: Callback<KeyEvent, boolean>): T
 
 绑定该方法的组件获焦后，按键动作优先触发该回调。
 
-该回调的返回值为`true`时，视作该按键事件已被消费，后续的事件回调（`keyboardShortcut`、输入法事件、`onKeyEventDispatch`、`onKeyEvent`）会被拦截，不再触发。
+该回调的返回值为`true`时，视作该按键事件已被消费，后续的事件回调（`keyboardShortcut`、输入法事件、`onKeyEventDispatch`、`onKeyEvent`）会被拦截，不再触发；返回`false`时，视作该按键事件未被消费，后续事件回调可继续触发。
 
 **起始版本：** 12
 
@@ -6734,13 +6732,13 @@ onKeyPreIme(event: Callback<KeyEvent, boolean>): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| event | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;[KeyEvent](arkts-arkui-common-comp-keyevent-i.md), boolean&gt; | 是 | 处理按键事件的回调。 |
+| event | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;[KeyEvent](arkts-arkui-common-comp-keyevent-i.md), boolean&gt; | 是 | 按键事件预处理回调函数，用于接收KeyEvent对象并在输入法事件前处理按键事件。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，可用于链式调用。 |
 
 ## onMouse
 
@@ -6748,7 +6746,7 @@ onKeyPreIme(event: Callback<KeyEvent, boolean>): T
 onMouse(event: (event: MouseEvent) => void): T
 ```
 
-当前组件被鼠标按键点击时或者鼠标在组件上悬浮移动时，触发该回调。
+当前组件被鼠标按键点击时或者鼠标在组件上悬浮移动时，或通过触控板触发相同的鼠标操作时，触发该回调。
 
 **起始版本：** 8
 
@@ -6835,7 +6833,7 @@ onPreDrag(callback: Callback<PreDragStatus>): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;[PreDragStatus](arkts-arkui-common-comp-predragstatus-e.md)&gt; | 是 | 回调函数。 |
+| callback | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;[PreDragStatus](arkts-arkui-common-comp-predragstatus-e.md)&gt; | 是 | 拖拽发起前状态变化的回调函数，用于接收当前拖拽手势触发前所处阶段。回调参数为PreDragStatus，表示拖拽发起前的各阶段状态。 |
 
 **返回值：**
 
@@ -6849,13 +6847,13 @@ onPreDrag(callback: Callback<PreDragStatus>): T
 onSizeChange(event: SizeChangeCallback): T
 ```
 
-组件区域变化时触发该回调。仅会响应由布局变化所导致的组件尺寸发生变化时的回调。
+组件尺寸变化时触发该回调。该回调仅在布局变化导致组件尺寸发生变化时触发。
 
 > **说明：** 
 > 
-> 1. 该接口在布局发生变化时触发，由于计算精度的关系，其返回值可能与真实物理尺寸存在细微的差异。
+> 1. 该接口在布局变化导致组件尺寸发生变化时触发，由于计算精度的关系，回调参数中的尺寸值可能与真实物理尺寸存在差异。
 > 
-> 2. onSizeChange是布局过程中触发的同步回调，直接在其中更改状态变量存在被纳入动画闭包的风险。具体而言，动画会对比动画前的布局与动画闭包后的布局，若onSizeChange的回调在动画前的布局中同步触发，那么onSizeChange回调中所做的变更将与动画闭包中的变更一同纳入动画过程。为了避免此类问题，可在onSizeChange中使用延迟时间为0的[setTimeout](../arkts-apis/arkts-arkui-global-settimeout-f.md)或[postFrameCallback](../arkts-apis/arkts-arkui-arkui-uicontext-uicontext-c.md#postframecallback)，将UI处理逻辑延后至异步执行。
+> 2. onSizeChange是布局过程中触发的同步回调，直接在其中更改状态变量存在被纳入动画闭包的风险。具体而言，动画会对比动画前的布局与动画闭包后的布局，若onSizeChange的回调在动画前的布局中同步触发，那么onSizeChange回调中所做的变更将与动画闭包中的变更一同纳入动画过程。为了避免此类问题，可在onSizeChange中使用延迟时间为0ms的[setTimeout](../arkts-apis/arkts-arkui-global-settimeout-f.md)或[postFrameCallback](../arkts-apis/arkts-arkui-arkui-uicontext-uicontext-c.md#postframecallback)，将UI处理逻辑延后至异步执行。
 
 **起始版本：** 12
 
@@ -6873,7 +6871,7 @@ onSizeChange(event: SizeChangeCallback): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| event | [SizeChangeCallback](arkts-arkui-common-comp-sizechangecallback-t.md) | 是 | 目标元素变化前后的尺寸。 |
+| event | [SizeChangeCallback](arkts-arkui-common-comp-sizechangecallback-t.md) | 是 | 组件尺寸变化时触发的回调函数，用于获取目标元素变化前后的尺寸。 |
 
 **返回值：**
 
@@ -6887,7 +6885,7 @@ onSizeChange(event: SizeChangeCallback): T
 onTouch(event: (event: TouchEvent) => void): T
 ```
 
-手指触摸动作触发该回调。触摸事件默认[冒泡](../../../ui/arkts-interaction-basic-principles.md#事件冒泡)，会被多个组件消费，如果需阻止冒泡，可参考[TouchEvent](arkts-arkui-common-comp-touchevent-i.md)的stopPropagation方法。鼠标左键按下时，对应的事件也会转换成触摸事件并触发该回调。
+手指或手写笔触摸动作触发该回调。触摸事件默认[冒泡](../../../ui/arkts-interaction-basic-principles.md#事件冒泡)，会被多个组件消费，如果需阻止冒泡，可参考[TouchEvent](#touchevent对象说明)的stopPropagation方法。鼠标左键按下时，对应的事件也会转换成触摸事件并触发该回调。
 
 **起始版本：** 7
 
@@ -6901,7 +6899,7 @@ onTouch(event: (event: TouchEvent) => void): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| event | (event: TouchEvent) =&gt; void | 是 | 获得TouchEvent对象。 |
+| event | (event: TouchEvent) =&gt; void | 是 | 触摸事件触发时调用的回调函数，用于接收并处理TouchEvent对象。回调参数event表示本次触摸事件的详细信息。 |
 
 **返回值：**
 
@@ -6919,7 +6917,7 @@ onTouchIntercept(callback: Callback<TouchEvent, HitTestMode>): T
 
 > **说明：** 
 > 
-> - 从API version 20开始，该接口支持在[attributeModifier](#attributemodifier)中调用。
+> 从API version 20开始，该接口支持在[attributeModifier](#attributemodifier)中调用。
 
 **起始版本：** 12
 
@@ -7039,7 +7037,7 @@ onTouchTestDone(callback: TouchTestDoneCallback): T
 onVisibleAreaApproximateChange(options: VisibleAreaEventOptions, event: VisibleAreaChangeCallback | undefined): T
 ```
 
-设置onVisibleAreaApproximateChange事件的回调参数，限制它的执行间隔。
+设置onVisibleAreaApproximateChange事件的回调参数，限制回调的执行间隔。
 
 > **说明：** 
 > 
@@ -7059,14 +7057,14 @@ onVisibleAreaApproximateChange(options: VisibleAreaEventOptions, event: VisibleA
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| options | [VisibleAreaEventOptions](arkts-arkui-common-comp-visibleareaeventoptions-i.md) | 是 | 可见区域变化相关的参数。 |
-| event | [VisibleAreaChangeCallback](arkts-arkui-common-comp-visibleareachangecallback-t.md) &#124; undefined | 是 | onVisibleAreaChange事件的回调函数。当组件可见面积与自身面积的比值接近options中设置的阈值时触发该回调。 |
+| options | [VisibleAreaEventOptions](arkts-arkui-common-comp-visibleareaeventoptions-i.md) | 是 | 可见区域变化相关的配置参数，用于设置可见区域回调阈值、期望计算间隔以及可见区域计算模式。 |
+| event | [VisibleAreaChangeCallback](arkts-arkui-common-comp-visibleareachangecallback-t.md) &#124; undefined | 是 | onVisibleAreaApproximateChange事件的回调函数。当组件可见面积与自身面积的比值达到options中设置的阈值时触发该回调，可见区域比例计算间隔由options中的expectedUpdateInterval参数决定。传入undefined表示不设置该回调。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，可用于链式调用。 |
 
 ## onVisibleAreaChange
 
@@ -7077,16 +7075,11 @@ onVisibleAreaChange(ratios: Array<number>, event: VisibleAreaChangeCallback): T
 组件可见区域变化时触发该回调。开发指导及常见问题请参考[感知组件可见性](../../../ui/arkts-manage-components-visibility.md)指南。
 
 > **说明：** 
-> 
-> - 从API version 20开始，该接口支持在[attributeModifier](#attributemodifier)中调用。
-> 
-> - 仅提供自身节点相对于所有祖先节点（直到window边界）的相对裁切面积与自身面积的比值及其变化趋势。
-> 
-> - 不支持兄弟组件对自身节点的遮挡计算，不支持所有祖先的兄弟节点对自身节点的遮挡计算，不支持窗口遮挡计算，不支持组件旋转计算，如Stack、[Z序控制](#zindex)、[rotate](#rotate-1)等。
-> 
-> - 不支持非挂树节点的可见面积变化计算。例如，预加载的节点、通过[overlay](#overlay)能力挂载的自定义节点。
-> 
-> - 不支持[scale](#scale-1)属性，如果想要支持[scale](#scale-1)，则需使用[onVisibleAreaChange<sup>22+</sup>](#onvisibleareachange-2)，将measureFromViewport设置为true。
+> &gt;- 从API version 20开始，该接口支持在[attributeModifier](#attributemodifier)中调用。
+> &gt;- 仅提供自身节点相对于所有祖先节点（直到window边界）的相对裁切面积与自身面积的比值及其变化趋势。
+> &gt;- 不支持兄弟组件对自身节点的遮挡计算，不支持所有祖先的兄弟节点对自身节点的遮挡计算，不支持窗口遮挡计算，不支持组件旋转计算，如Stack、[Z序控制](#zindex)、[rotate](#rotate-1)等。
+> &gt;- 不支持非挂树节点的可见面积变化计算。例如，预加载的节点、通过[overlay](#overlay)能力挂载的自定义节点。
+> &gt;- 不支持[scale](#scale-1)属性，如需支持[scale](#scale-1)，则需使用[onVisibleAreaChange<sup>22+</sup>](#onvisibleareachange)，将measureFromViewport设置为true。
 
 **起始版本：** 9
 
@@ -7100,7 +7093,7 @@ onVisibleAreaChange(ratios: Array<number>, event: VisibleAreaChangeCallback): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| ratios | Array&lt;number&gt; | 是 | 阈值数组。其中，每个阈值代表组件可见面积（即组件在屏幕显示区的面积，只计算父组件内的面积，超出父组件部分不会计算）与组件自身面积的比值。当组件可见面积与自身面积的比值接近阈值时，均会触发该回调。每个阈值的取值范围为[0.0, 1.0]，如果开发者设置的阈值小于0.0，则实际取值为0.0；如果设置的阈值大于1.0，则实际取值为1.0。<br>**说明：** <br>当数值接近边界0和1时，将会按照误差不超过0.001的规则进行舍入。例如，0.9997会被近似为1。 |
+| ratios | Array&lt;number&gt; | 是 | 阈值数组。其中，每个阈值代表组件可见面积（即组件在屏幕显示区的面积，只计算父组件内的面积，超出父组件部分不会计算）与组件自身面积的比值。当组件可见面积与自身面积的比值在变化中，达到所设阈值时，均会触发该回调。每个阈值的取值范围为[0.0, 1.0]，如果开发者设置的阈值小于0.0，则实际取值为0.0；如果设置的阈值大于1.0，则实际取值为1.0。<br>**说明：** <br>当数值接近边界0和1时，将会按照误差不超过0.001的规则进行舍入。例如，0.9997会被近似为1。 |
 | event | [function](../../apis-arkts/arkts-apis/arkts-arkts-taskpool-task-c.md) | 是 | 组件可见区域变化事件的回调。<br>**适用版本：** 9 - 12 |
 | event | [VisibleAreaChangeCallback](arkts-arkui-common-comp-visibleareachangecallback-t.md) | 是 | 组件可见区域变化事件的回调。<br>**适用版本：** 13 |
 
@@ -7108,7 +7101,7 @@ onVisibleAreaChange(ratios: Array<number>, event: VisibleAreaChangeCallback): T
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，可用于链式调用。 |
 
 ## onVisibleAreaChange
 
@@ -7132,7 +7125,7 @@ onVisibleAreaChange(ratios: Array<number>, event: VisibleAreaChangeCallback, mea
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| ratios | Array&lt;number&gt; | 是 | 阈值数组。其中，每个阈值代表组件可见面积与组件自身面积的比值。当组件可见面积与自身面积的比值接近阈值时，均会触发该回调。每个阈值的取值范围为[0.0, 1.0]，如果开发者设置的阈值小于0.0，则实际取值为0.0；如果设置的阈值大于1.0，则实际取值为1.0。<br>**说明：** <br>当数值接近边界0和1时，将会按照误差不超过0.001的规则进行舍入。例如，0.9997会被近似为1。 |
+| ratios | Array&lt;number&gt; | 是 | 阈值数组。其中，每个阈值代表组件可见面积与组件自身面积的比值。当组件可见面积与自身面积的比值在变化中，达到所设阈值时，均会触发该回调。每个阈值的取值范围为[0.0, 1.0]，如果开发者设置的阈值小于0.0，则实际取值为0.0；如果设置的阈值大于1.0，则实际取值为1.0。<br>**说明：** <br>当数值接近边界0和1时，将会按照误差不超过0.001的规则进行舍入。例如，0.9997会被近似为1。 |
 | event | [VisibleAreaChangeCallback](arkts-arkui-common-comp-visibleareachangecallback-t.md) | 是 | 组件可见区域变化事件的回调。 |
 | measureFromViewport | boolean | 是 | 设置可见区域计算模式。<br>当measureFromViewport设置为true时，系统在计算该组件的可见区域时，会考虑父组件的[clip](#clip-1) 属性设置。如果父组件的[clip](#clip-1)为false，则认为其内的子组件可以超出其区域进行显示，因此超出父组件的区域也将被视为可见区域纳入计算；如果父组件的[clip](#clip-1)设置为true，则组件超出父组件的区域会被裁剪，无法显示，因此会被视为不可见区域进行计算。而当measureFromViewport设置为false时，则不考虑[clip](#clip-1)的影响，直接将组件超出父组件的部分视为不可见区域。<br>measureFromViewport设置为true时，祖先节点设置[scale](#scale-1)属性，组件可见比例会被正确计算。 |
 
@@ -7140,7 +7133,7 @@ onVisibleAreaChange(ratios: Array<number>, event: VisibleAreaChangeCallback, mea
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，可用于链式调用。 |
 
 ## opacity
 
@@ -7531,12 +7524,13 @@ outlineWidth(width: Optional<Dimension | EdgeOutlineWidths>): T
 overlay(value: string | CustomBuilder | ComponentContent, options?: OverlayOptions): T
 ```
 
-在当前组件上，增加遮罩文本或者叠加自定义组件以及[ComponentContent](arkts-arkui-common-comp-componentcontent-t.md)作为该组件的浮层。浮层的定位同样基于当前组件进行计算。浮层不通过组件树进行渲染，部分接口（例如getRectangleById）不支持获取浮层中的组件。
+在当前组件上，增加遮罩文本、叠加自定义组件或将[ComponentContent](#componentcontent12)作为该组件的浮层。浮层的定位同样基于当前组件进行计算。浮层不通过组件树进行渲染，[getRectangleById](../arkts-apis/arkts-arkui-arkui-uicontext-componentutils-c.md#getrectanglebyid)等获取组件信息的接口不支持获取浮层中的组件。
 
 > **说明：** 
 > 
-> - overlay会将浮层组件覆盖在所绑定的组件上方，阻塞用户对浮层下方组件的所有交互操作。若需用户可操作下方组件，应在浮层builder的最外层组件上配置`.hitTestBehavior(HitTestMode.Transparent)`。 此配置在通过浮层实现水印时尤其重要，因为水印显示不应妨碍用户对下层组件的操作。
-> - 多次调用overlay接口时，如果同时传入string类型和[CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md)类型，或者同时传入string类型和[ComponentContent](arkts-arkui-common-comp-componentcontent-t.md)类型，浮层内容会叠加显示。
+> - overlay会将浮层组件覆盖在所绑定的组件上方，阻塞用户对浮层下方组件的所有交互操作。若需用户可操作下方组件，应参照[示例2（通过builder设置浮层）](#示例2通过builder设置浮层)中的实现，在浮层builder的最外层组件上配置`.hitTestBehavior(HitTestMode.Transparent)`。此配置在通过浮层实现水印时尤其重要，因为水印显示不应妨碍用户对下层组件的操作。
+> 
+> - 多次调用overlay接口时，如果同时传入string类型和[CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md)类型，或者同时传入string类型和[ComponentContent](#componentcontent12)类型，浮层内容会叠加显示。
 
 **起始版本：** 7
 
@@ -7552,11 +7546,11 @@ overlay(value: string | CustomBuilder | ComponentContent, options?: OverlayOptio
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | string | 是 | Content of the overlay, which can be text or a custom component.<br>**NOTE:** <br>When the overlay is a custom component, it cannot obtain focus through sequential keyboard navigation. Using **CustomBuilder** will cause the overlay content to be destroyed and recreated on page refresh, which may incur performance overhead. For scenarios with frequent page updates, using **ComponentContent** is recommended.<br>**适用版本：** 7 - 9 |
-| value | string &#124; [CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md) | 是 | Content of the overlay, which can be text or a custom component.<br> **NOTE:** <br>When the overlay is a custom component, it cannot obtain focus through sequential keyboard navigation. Using **CustomBuilder** will cause the overlay content to be destroyed and recreated on page refresh, which may incur performance overhead. For scenarios with frequent page updates, using **ComponentContent** is recommended.<br>**适用版本：** 10 - 11 |
-| value | string &#124; [CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md) &#124; [ComponentContent](arkts-arkui-common-comp-componentcontent-t.md) | 是 | 遮罩文本内容或自定义组件构造函数。<br>**说明：** <br>自定义组件作为浮层时，不支持键盘走焦到自定义组件中。通过CustomBuilder设置浮层时，浮层中的内容会在页面刷新时销毁并重新创建，存在一定的性能损耗，页面频繁刷新的场景推荐使用ComponentContent方式设置浮层。<br>**适用版本：** 12 |
-| options | object | 否 | Options for positioning the overlay.<br>**NOTE:** <br>In versions earlier than API version 12, **options** is defined as follows:<br>{<br>align?: [Alignment](../arkts-apis/arkts-arkui-alignment-e.md), <br>offset?: {x?: number, y?: number}<br>}<br>**适用版本：** 7 - 11 |
-| options | [OverlayOptions](arkts-arkui-common-comp-overlayoptions-i.md) | 否 | 浮层的定位。当需要自定义浮层相对于组件的方位或偏移量时传入该参数；不传入时，浮层默认按照`align`的默认值`TopStart`定位，并使用默认偏移量`offset: { x: 0, y: 0 }`，显示在组件左上角。<br>**说明：** <br>API version 12之前，options: <br>{<br>align?: [Alignment](../arkts-apis/arkts-arkui-alignment-e.md), <br>offset?: {x?: number, y?: number}<br>}<br>**适用版本：** 12 |
+| value | string | 是 | 遮罩文本内容、自定义组件构造函数或组件内容的实体封装。<br>**说明：** <br>自定义组件作为浮层时，不支持键盘走焦到自定义组件中。通过CustomBuilder设置浮层时，浮层中的内容会在页面刷新时销毁并重新创建，存在性能损耗，页面频繁刷新的场景推荐使用ComponentContent方式设置浮层。<br>**适用版本：** 7 - 9 |
+| value | string &#124; [CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md) | 是 | 遮罩文本内容、自定义组件构造函数或组件内容的实体封装。<br>**说明：** <br>自定义组件作为浮层时，不支持键盘走焦到自定义组件中。通过CustomBuilder设置浮层时，浮层中的内容会在页面刷新时销毁并重新创建，存在性能损耗，页面频繁刷新的场景推荐使用ComponentContent方式设置浮层。<br>**适用版本：** 10 - 11 |
+| value | string &#124; [CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md) &#124; [ComponentContent](arkts-arkui-common-comp-componentcontent-t.md) | 是 | 遮罩文本内容、自定义组件构造函数或组件内容的实体封装。<br>**说明：** <br>自定义组件作为浮层时，不支持键盘走焦到自定义组件中。通过CustomBuilder设置浮层时，浮层中的内容会在页面刷新时销毁并重新创建，存在性能损耗，页面频繁刷新的场景推荐使用ComponentContent方式设置浮层。<br>**适用版本：** 12 |
+| options | object | 否 | Options for positioning the overlay.<br>**NOTE:** <br>In versions earlier than API version 12, **options** is defined as follows:<br>{<br>align?: [Alignment](../arkts-apis/arkts-arkui-alignment-e.md), <br>offset?: {x?: number, y?: number}<br>}<br>**适用版本：** 7 - 11 |
+| options | [OverlayOptions](arkts-arkui-common-comp-overlayoptions-i.md) | 否 | 浮层的定位。当需要自定义浮层相对于组件的方位或偏移量时传入该参数；不传入时，浮层默认按照`align`的默认值`TopStart`定位，并使用默认偏移量`offset: { x: 0, y: 0 }`，显示在组件左上角。<br>**说明：** <br>API version 12之前，options: <br>{<br>align?: [Alignment](../arkts-apis/arkts-arkui-alignment-e.md), <br>offset?: {x?: number, y?: number}<br>}<br>**适用版本：** 12 |
 
 **返回值：**
 
@@ -7622,13 +7616,13 @@ parallelGesture(gesture: GestureType, mask?: GestureMask): T
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | gesture | [GestureType](arkts-arkui-tapgesture-comp-gesturetype-e.md) | 是 | 绑定的手势对象。 |
-| mask | [GestureMask](arkts-arkui-tapgesture-comp-gesturemask-e.md) | 否 | 事件响应设置。<br>默认值：GestureMask.Normal |
+| mask | [GestureMask](arkts-arkui-tapgesture-comp-gesturemask-e.md) | 否 | 事件响应设置。当需要配置父子组件手势同时触发时，可传入该参数控制是否屏蔽子组件手势：GestureMask.Normal表示不屏蔽子组件手势，适用于父子组件手势都需要响应的场景；GestureMask.IgnoreInternal表示屏蔽子组件手势，适用于只希望父组件parallelGesture绑定的手势响应的场景。不传入时默认值为GestureMask.Normal。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，可用于链式调用。 |
 
 ## pixelRound
 
@@ -7781,7 +7775,8 @@ priorityGesture(gesture: GestureType, mask?: GestureMask): T
 绑定优先识别手势。
 
 1. 默认情况下，子组件优先识别通过gesture绑定的手势，当父组件配置priorityGesture时，父组件优先识别priorityGesture绑定的手势。
-2. 绑定长按手势时，设置触发长按的最短时间小的组件会优先响应，会忽略priorityGesture设置。
+
+2. 绑定长按手势时，触发长按的最短时间较短的手势会优先响应，并忽略priorityGesture设置。
 
 > **说明：** 
 > 
@@ -7799,14 +7794,14 @@ priorityGesture(gesture: GestureType, mask?: GestureMask): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| gesture | [GestureType](arkts-arkui-tapgesture-comp-gesturetype-e.md) | 是 | 绑定的手势对象。 |
+| gesture | [GestureType](arkts-arkui-tapgesture-comp-gesturetype-e.md) | 是 | 绑定的手势对象。绑定长按手势时，触发长按的最短时间较短的手势会优先响应，并忽略priorityGesture设置。 |
 | mask | [GestureMask](arkts-arkui-tapgesture-comp-gesturemask-e.md) | 否 | 事件响应设置。<br>默认值：GestureMask.Normal |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，可用于链式调用。 |
 
 ## radialGradient
 
@@ -8015,7 +8010,7 @@ renderGroup(isGroup: Optional<boolean>): T
 responseRegion(value: Array<Rectangle> | Rectangle): T
 ```
 
-设置一个或多个触摸热区。从API版本26.0.0开始，未主动设置时Button、Button模式的Toggle、[Select](arkts-arkui-select-comp.md)、[Chip](../arkts-apis/arkts-arkui-arkui-advanced-chip.md)和[ChipGroup](../arkts-apis/arkts-arkui-arkui-advanced-chipgroup-chipgroup-s.md)组件的触摸热区默认最小高度从28vp变更为32vp。该变更仅影响触摸命中范围，不影响组件实际显示高度。
+设置一个或多个触摸热区。调用[responseRegionList](#responseregionlist)接口时，该接口不再生效。从API版本26.0.0开始，未主动设置时Button、Button模式的Toggle、[Select](arkts-arkui-select-comp.md)、[Chip](../arkts-apis/arkts-arkui-arkui-advanced-chip.md)和[ChipGroup](../arkts-apis/arkts-arkui-arkui-advanced-chipgroup-chipgroup-s.md)组件的触摸热区默认最小高度从28vp变更为32vp。该变更仅影响触摸命中范围，不影响组件实际显示高度。
 
 **起始版本：** 8
 
@@ -8031,13 +8026,13 @@ responseRegion(value: Array<Rectangle> | Rectangle): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | Array&lt;[Rectangle](arkts-arkui-common-comp-rectangle-i.md)&gt; &#124; [Rectangle](arkts-arkui-common-comp-rectangle-i.md) | 是 | 触摸热区，包括位置和大小。<br>默认触摸热区为整个组件，默认值：<br>{<br>x：0,<br>y：0,<br> width：'100%',<br>height：'100%'<br>}<br> |
+| value | Array&lt;[Rectangle](arkts-arkui-common-comp-rectangle-i.md)&gt; &#124; [Rectangle](arkts-arkui-common-comp-rectangle-i.md) | 是 | 触摸热区，包括位置和大小。<br>默认触摸热区为整个组件，默认值：<br>{<br>x：0,<br>y：0,<br>width：'100%',<br>height：'100%'<br>}<br>异常值：参数为undefined或null时，按默认值处理。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，用于支持链式调用。 |
 
 ## responseRegionList
 
@@ -8061,13 +8056,13 @@ responseRegionList(regions: Array<ResponseRegion>): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| regions | Array&lt;[ResponseRegion](arkts-arkui-common-comp-responseregion-i.md)&gt; | 是 | 组件的触摸热区数组。<br>每个触摸热区均包括输入工具类型、位置和大小。<br>默认值：<br> [{<br>tool：ResponseRegionSupportedTool.ALL,<br>x：LengthMetrics.vp(0),<br>y：LengthMetrics.vp(0),<br>width：LengthMetrics.percent(1),<br>height：LengthMetrics.percent(1)<br>}] |
+| regions | Array&lt;[ResponseRegion](arkts-arkui-common-comp-responseregion-i.md)&gt; | 是 | 组件的触摸热区数组。<br>每个触摸热区均包括输入工具类型、位置和大小。<br>默认值：<br>[{<br>tool：ResponseRegionSupportedTool.ALL,<br>x：LengthMetrics.vp(0),<br>y：LengthMetrics.vp(0),<br>width：LengthMetrics.percent(1),<br>height：LengthMetrics.percent(1)<br>}]<br>异常值：参数为undefined或null时，按默认值处理。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，用于支持链式调用。 |
 
 ## restoreId
 
@@ -8655,6 +8650,8 @@ shouldBuiltInRecognizerParallelWith(callback: ShouldBuiltInRecognizerParallelWit
 
 提供系统内置手势与响应链上其他组件的手势设置并行关系的回调事件。此接口对应的C API接口为[setInnerGestureParallelTo](../../../reference/apis-arkui/capi-arkui-nativemodule-arkui-nativegestureapi-1.md#setinnergestureparallelto)。
 
+当前该接口不支持将系统组合组件中的内置手势（如[Tabs](arkts-arkui-tabs-comp.md)组件等）与其他手势设置并行关系。
+
 **起始版本：** 12
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -8669,7 +8666,7 @@ shouldBuiltInRecognizerParallelWith(callback: ShouldBuiltInRecognizerParallelWit
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [ShouldBuiltInRecognizerParallelWithCallback](arkts-arkui-common-comp-shouldbuiltinrecognizerparallelwithcallback-t.md) | 是 | 系统内置手势与响应链上其他组件的手势设置并行关系的回调事件，当该组件进行触摸碰撞测试时，会触发用户定义的回调来形成手势并行关系。 |
+| callback | [ShouldBuiltInRecognizerParallelWithCallback](arkts-arkui-common-comp-shouldbuiltinrecognizerparallelwithcallback-t.md) | 是 | 系统内置手势与响应链上其他组件的手势设置并行关系的回调事件，当该组件进行[触摸测试](../../../ui/arkts-interaction-basic-principles.md#触摸测试)时，会触发用户定义的回调来形成手势并行关系。 |
 
 **返回值：**
 
@@ -8683,7 +8680,7 @@ shouldBuiltInRecognizerParallelWith(callback: ShouldBuiltInRecognizerParallelWit
 shouldRecognizerParallelWith(callback: ShouldRecognizerParallelWithCallback): T
 ```
 
-提供手势与响应链上其他组件的手势设置并行关系的回调事件。使用callback异步回调。此接口对应的C API接口为[setGestureParallelTo](../../../reference/apis-arkui/capi-arkui-nativemodule-arkui-nativegestureapi-3.md#setgestureparallelto)。
+提供非内置手势与响应链上其他组件的手势设置并行关系的回调事件，使用callback异步回调。此接口对应的C API接口为[setGestureParallelTo](../../../reference/apis-arkui/capi-arkui-nativemodule-arkui-nativegestureapi-3.md#setgestureparallelto)。
 
 **起始版本：** 26.0.0
 
@@ -8699,7 +8696,7 @@ shouldRecognizerParallelWith(callback: ShouldRecognizerParallelWithCallback): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [ShouldRecognizerParallelWithCallback](arkts-arkui-common-comp-shouldrecognizerparallelwithcallback-t.md) | 是 | A callback instance used when a component is doing touch test. |
+| callback | [ShouldRecognizerParallelWithCallback](arkts-arkui-common-comp-shouldrecognizerparallelwithcallback-t.md) | 是 | 手势与响应链上其他组件的手势设置并行关系的回调事件，当该组件进行[触摸测试](../../../ui/arkts-interaction-basic-principles.md#触摸测试)时，会触发用户定义的回调来形成手势并行关系。 |
 
 **返回值：**
 
@@ -8745,7 +8742,7 @@ size(value: SizeOptions): T
 smartGestureShortcut(options?: SmartGestureShortcutOptions): T
 ```
 
-设置组件智慧手势响应行为配置。
+设置组件智慧手势响应行为。该属性仅用于声明组件是否响应智慧手势，不会直接触发点击、滚动、翻页或返回等动作。
 
 **起始版本：** 26.0.0
 
@@ -8761,13 +8758,13 @@ smartGestureShortcut(options?: SmartGestureShortcutOptions): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| options | [SmartGestureShortcutOptions](arkts-arkui-common-comp-smartgestureshortcutoptions-i.md) | 否 | 组件智慧手势响应配置。SmartGestureShortcutOptions中enabled用于配置组件是否响应智慧手势。selectable用于设置组件被智慧手势操作选中后是否展示并保留选中态。action用于设置智慧手势响应优先级，当前仅支持GestureShortcut.PRIMARY，会使组件在智慧手势的滑动，点击等操作中作为首选响应目标。建议显式传入，避免因缺省配置导致预期不一致，缺省配置处理参考[SmartGestureShortcutOptions](arkts-arkui-common-comp-smartgestureshortcutoptions-i.md)。 |
+| options | [SmartGestureShortcutOptions](arkts-arkui-common-comp-smartgestureshortcutoptions-i.md) | 否 | 组件智慧手势响应配置。<br>SmartGestureShortcutOptions中enabled用于配置组件是否响应智慧手势。<br>selectable用于设置组件被智慧手势操作选中后是否展示并保留选中态。<br>action用于设置智慧手势响应优先级，当前仅支持GestureShortcut.PRIMARY，会使组件在智慧手势支持的操作中作为首选响应目标，例如滑动、点击。<br>建议显式传入，避免因缺省配置导致预期不一致，缺省配置处理参考[SmartGestureShortcutOptions](arkts-arkui-common-comp-smartgestureshortcutoptions-i.md)。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，用于链式调用属性方法。 |
 
 ## sphericalEffect
 
@@ -8835,7 +8832,7 @@ sphericalEffect(effect: Optional<number>): T
 stateStyles(value: StateStyles): T
 ```
 
-设置组件不同状态下的样式。
+设置组件不同状态的样式。
 
 > **说明：** 
 > 
@@ -8855,7 +8852,7 @@ stateStyles(value: StateStyles): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [StateStyles](arkts-arkui-common-comp-statestyles-i.md) | 是 |  |
+| value | [StateStyles](arkts-arkui-common-comp-statestyles-i.md) | 是 | 设置组件不同状态的样式。 |
 
 **返回值：**
 
@@ -9000,7 +8997,7 @@ systemMaterial(material: SystemUiMaterial | undefined): T
 tabIndex(index: number): T
 ```
 
-自定义组件tab键走焦能力。当组件未设置tabIndex时，默认按照预设的焦点移动规则进行焦点移动。
+设置组件的Tab键走焦能力。当组件未设置tabIndex时，默认按照预设的焦点移动规则进行焦点移动。
 
 > **说明：** 
 > 
@@ -9018,7 +9015,7 @@ tabIndex(index: number): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| index | number | 是 | 自定义组件tab键走焦能力。若有配置了tabIndex大于0的组件，则tab键走焦只会在tabIndex大于0的组件内按照tabIndex的值从小到大并循环依次走焦。若没有配置tabIndex大于0的组件，则tabIndex等于0的组件按照组件预设的走焦规则走焦。<br>[UiExtension](../arkts-apis/arkts-arkui-arkui-uiextension.md)组件未适配tabIndex，在含有[UiExtension](../arkts-apis/arkts-arkui-arkui-uiextension.md)组件的[层级页面](../../../ui/arkts-common-events-focus-event.md#基础概念)使用tabIndex会导致走焦错乱。<br>- tabIndex &gt;= 0：表示元素是可聚焦的，并且可以通过tab键走焦来访问到该元素。<br>- tabIndex &lt; 0（通常是tabIndex = -1）：表示元素是可聚焦的，但是不能通过tab键走焦来访问到该元素。<br> **说明：** <br> tabIndex与focusScopeId不能混用。 |
+| index | number | 是 | 设置组件的Tab键走焦顺序索引值。若有配置了tabIndex大于0的组件，则Tab键走焦只会在tabIndex大于0的组件内按照tabIndex的值从小到大并循环依次走焦。若没有配置tabIndex大于0的组件，则tabIndex等于0的组件按照组件预设的走焦规则走焦。<br>[UiExtension](../arkts-apis/arkts-arkui-arkui-uiextension.md)组件未适配tabIndex，在含有[UiExtension](../arkts-apis/arkts-arkui-arkui-uiextension.md)组件的[层级页面](../../../ui/arkts-common-events-focus-event.md#基础概念)使用tabIndex会导致走焦错乱。<br>- tabIndex大于0：表示元素是可聚焦的，并且可以通过Tab键走焦来访问到该元素。<br>- tabIndex等于0：表示元素是可聚焦的，当层级页面不存在tabIndex大于0的节点时，可以通过Tab键走焦来访问到该元素。<br>- tabIndex小于0（通常是tabIndex等于-1）：表示元素是可聚焦的，但是不能通过Tab键走焦来访问到该元素。<br> **说明：** <br>tabIndex与focusScopeId不能混用，否则会导致走焦结果不符合预期。 |
 
 **返回值：**
 
@@ -9032,7 +9029,7 @@ tabIndex(index: number): T
 tabStop(isTabStop: boolean): T
 ```
 
-设置当前容器组件的tabStop，可决定焦点在走焦时是否会停留在当前容器。
+设置当前容器组件的tabStop，可决定焦点在走焦时是否会停留在当前容器。未设置时，tabStop默认为false，走焦时焦点不会因tabStop停留在当前容器。
 
 **起始版本：** 14
 
@@ -9048,7 +9045,7 @@ tabStop(isTabStop: boolean): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| isTabStop | boolean | 是 | 设置当前容器组件是否为走焦可停留容器，true表示当前容器组件为走焦可停留容器，false表示当前容器组件不是走焦可停留容器。<br>**说明：** <br>1.配置tabStop需要确保是容器组件且有可获焦的孩子组件，默认容器组件不能直接获焦。<br>2.通过[requestFocus](../arkts-apis/arkts-arkui-arkui-uicontext-focuscontroller-c.md#requestfocus)请求焦点，如果是容器组件且配置tabStop，焦点能够停留在容器组件，如果未配置tabStop，即使整条焦点链上有配置了tabStop的组件，该组件依然能获取到焦点。<br>3.配置tabStop的容器不允许嵌套超过2层。<br>tabStop走焦规则：<br>1.通过tab键和方向键走焦，焦点会停留在配置了tabStop的组件上，如果焦点停留在配置了tabStop的容器内部时，可以走焦到容器内部的下一个可获焦组件，如果焦点停留在配置了tabStop的容器外部是，可以走焦到容器外的下一个可获焦组件。<br>2.当焦点停留在tabStop上时，按Enter键可以走焦到内部第一个可获焦组件，按Esc能够将焦点退回到不超过当前[层级页面](../../../ui/arkts-common-events-focus-event.md#基础概念)根容器的上一个配置了tabStop的组件，按空格键可以响应该容器的onClick事件。<br>3.不建议根容器配置tabStop。如果根容器配置了tabStop，通过[clearFocus](../arkts-apis/arkts-arkui-arkui-uicontext-focuscontroller-c.md#clearfocus)将焦点清理到根容器，再按Enter键会重新走回内部上一次获焦组件，通过Esc键将焦点清理到根容器，再按Enter键会走焦到内部第一个可获焦组件。 |
+| isTabStop | boolean | 是 | 设置当前容器组件是否为走焦可停留容器。true表示当前容器组件为走焦可停留容器，false表示当前容器组件不是走焦可停留容器。<br>**说明：** <br>1.配置tabStop需要确保是容器组件且有可获焦的子组件，默认容器组件不能直接获焦。<br> 2.通过[requestFocus](../arkts-apis/arkts-arkui-arkui-uicontext-focuscontroller-c.md#requestfocus)请求焦点，如果是容器组件且配置tabStop，焦点能够停留在容器组件，如果目标容器组件未配置tabStop，即使整条焦点链上有配置了tabStop的组件，目标组件依然能获取到焦点。<br>3.配置tabStop的容器不允许嵌套超过2层。<br>tabStop走焦规则：<br>1.通过tab键和方向键走焦，焦点会停留在配置了tabStop的组件上，如果焦点停留在配置了tabStop的容器内部时，可以走焦到容器内部的下一个可获焦组件，如果焦点停留在配置了tabStop的容器外部时，可以走焦到容器外的下一个可获焦组件。<br>2.当焦点停留在tabStop上时，按Enter键可以走焦到内部第一个可获焦组件，按ESC能够将焦点退回到不超过当前[层级页面](../../../ui/arkts-common-events-focus-event.md#基础概念)根容器的上一个配置了tabStop的组件，按空格键可以响应该容器的onClick事件。<br>3.不建议根容器配置tabStop。如果根容器配置了tabStop，通过[clearFocus](../arkts-apis/arkts-arkui-arkui-uicontext-focuscontroller-c.md#clearfocus)将焦点清理到根容器，再按Enter键会重新走回内部上一次获焦组件，通过ESC键将焦点清理到根容器，再按Enter键会走焦到内部第一个可获焦组件。 |
 
 **返回值：**
 
@@ -9062,7 +9059,11 @@ tabStop(isTabStop: boolean): T
 toolbar(value: CustomBuilder): T
 ```
 
-为绑定该属性的组件，在窗口顶部标题栏相应分栏创建由ToolBarItem构成的工具栏，分栏位置由绑定该属性的组件所在分栏决定。CustomBuilder必须由ToolBarItem构成，该工具栏才能生效。适用于在分栏导航场景下，需要在标题栏区域集成快捷操作入口（如收藏、分享、编辑等操作按钮）的应用。
+为绑定该属性的组件，在窗口顶部标题栏相应分栏创建由[ToolBarItem](arkts-arkui-toolbaritem-comp.md)构成的工具栏，分栏位置由绑定该属性的组件所在分栏决定。[CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md)必须由[ToolBarItem](arkts-arkui-toolbaritem-comp.md)构成，该工具栏才能生效。适用于在分栏导航场景下，需要在标题栏区域集成快捷操作入口（如收藏、分享、编辑等操作按钮）的应用。
+
+> **说明：** 
+> 
+> 该接口不支持在[attributeModifier](#attributemodifier)中调用。
 
 **起始版本：** 20
 
@@ -9619,13 +9620,13 @@ zIndex(value: number): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | number | 是 | 同一容器中兄弟组件显示层级关系。zIndex值越大，显示层级越高，即zIndex值大的组件会覆盖在zIndex值小的组件上方。当不涉及新增或减少兄弟节点，动态改变zIndex时会在zIndex改变前层级顺序的基础上进行稳定排序。 |
+| value | number | 是 | 同一容器中兄弟组件显示层级关系。zIndex值越大，显示层级越高，即zIndex值大的组件会覆盖在zIndex值小的组件上方；不同容器内的组件无法根据zIndex值改变跨容器显示层级。当不涉及新增或减少兄弟节点，动态改变zIndex时会在zIndex改变前层级顺序的基础上进行稳定排序；涉及新增或减少兄弟节点时，zIndex值越大，显示层级越高，zIndex值相等时将按声明顺序显示，即后声明的组件会覆盖在先声明的组件上方。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，用于链式调用。 |
 
 ## gridOffset
 
@@ -9697,9 +9698,11 @@ gridSpan(value: number): T
 touchable(value: boolean): T
 ```
 
-设置当前组件是否可以响应点击事件、触摸事件等手指交互事件。
+设置当前组件的交互响应能力。
 
-> **说明：**
+> **说明：** 
+> 
+> 从API version 7开始支持，从API version 9开始废弃，建议使用[hitTestBehavior](#hittestbehavior)替代。
 
 **起始版本：** 7
 

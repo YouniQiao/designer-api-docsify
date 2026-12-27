@@ -4,7 +4,7 @@
 declare type CustomBuilder = (() => any) | void
 ```
 
-定义CustomBuilder类型。
+组件属性方法参数可使用CustomBuilder类型来自定义UI描述。
 
 **起始版本：** 8
 

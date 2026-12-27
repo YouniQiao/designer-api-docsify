@@ -51,9 +51,7 @@ advancedBlendMode(effect: BlendMode | Blender, type?: BlendApplyType): T
 agentControlMode(value: AgentControlMode | undefined): T
 ```
 
-设置组件对Agent生成事件的输入管控级别。
-
-Agent生成的事件包括系统Agent生成的事件，以及具有ohos.permission.CONTROL_COMPONENT权限的应用注入的事件。该设置适用于支持的Agent生成输入事件，例如触摸和鼠标事件，不影响用户生成的输入事件或其他注入事件。
+设置组件对Agent生成事件的输入管控级别。Agent生成的事件包括系统Agent生成的事件，以及具有ohos.permission.CONTROL_COMPONENT权限的应用注入的事件。该设置不影响用户生成的输入事件或其他注入事件。
 
 **起始版本：** 26.1.0
 
@@ -71,13 +69,13 @@ Agent生成的事件包括系统Agent生成的事件，以及具有ohos.permissi
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [AgentControlMode](../arkts-apis/arkts-arkui-agentcontrolmode-e-sys.md) &#124; undefined | 是 | 系统Agent生成事件的输入管控级别。 |
+| value | [AgentControlMode](../arkts-apis/arkts-arkui-agentcontrolmode-e-sys.md) &#124; undefined | 是 | Agent生成事件的输入管控级别。value为undefined时，表示不设置管控级别，组件对Agent生成事件的处理与未设置该属性时保持一致（默认允许Agent生成事件注入）。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| T | 返回当前组件。 |
+| T | 返回当前组件，可用于链式调用。 |
 
 ## constructor
 

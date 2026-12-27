@@ -4,11 +4,7 @@
 declare type SizeChangeCallback = (oldValue: SizeOptions, newValue: SizeOptions) => void
 ```
 
-组件区域变化时的回调类型。
-
-oldValue表示目标元素变化之前的宽高。
-
-newValue表示目标元素变化之后的宽高。
+组件尺寸变化时的回调类型。
 
 **起始版本：** 12
 
@@ -26,5 +22,5 @@ newValue表示目标元素变化之后的宽高。
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| oldValue | [SizeOptions](../arkts-apis/arkts-arkui-sizeoptions-i.md) | 是 |  |
-| newValue | [SizeOptions](../arkts-apis/arkts-arkui-sizeoptions-i.md) | 是 |  |
+| oldValue | [SizeOptions](../arkts-apis/arkts-arkui-sizeoptions-i.md) | 是 | 目标元素变化之前的宽高。 |
+| newValue | [SizeOptions](../arkts-apis/arkts-arkui-sizeoptions-i.md) | 是 | 目标元素变化之后的宽高。 |

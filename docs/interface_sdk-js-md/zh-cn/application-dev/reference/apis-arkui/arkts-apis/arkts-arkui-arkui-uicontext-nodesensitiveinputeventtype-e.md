@@ -4,7 +4,7 @@
 export const enum NodeSensitiveInputEventType
 ```
 
-定义可通过节点敏感输入监听器上报的输入事件类型。事件对象由[NodeSensitiveInputInfo](arkts-arkui-arkui-uicontext-nodesensitiveinputinfo-i.md)中与该类型匹配的成员字段承载；例如，取值为**TOUCH**时，事件对象由**touchEvent**承载。
+定义可通过节点敏感输入监听器上报的输入事件类型。事件对象由[NodeSensitiveInputInfo](arkts-arkui-arkui-uicontext-nodesensitiveinputinfo-i.md)中与该类型匹配的成员字段承载。
 
 **起始版本：** 26.1.0
 

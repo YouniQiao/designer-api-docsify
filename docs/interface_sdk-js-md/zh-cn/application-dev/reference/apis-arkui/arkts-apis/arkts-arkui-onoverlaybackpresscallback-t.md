@@ -20,4 +20,4 @@ export declare type OnOverlayBackPressCallback = () => boolean
 
 | 类型 | 说明 |
 | --- | --- |
-| boolean | Whether to intercept the back-press event. If **true** is returned, the event is intercepted and is prevented from reaching the lower-layer component. If **false** is returned, the event is transparently transmitted to the lower-layer component. |
+| boolean | 是否拦截返回事件。<br>返回true表示拦截返回事件，事件不会向下层组件传递；返回false表示不拦截，事件将向下层组件透传。 |

@@ -213,6 +213,6 @@ Image(src: PixelMap | ResourceStr | DrawableDescriptor,
 | --- | --- |
 | [DynamicRangeMode](arkts-arkui-image-comp-dynamicrangemode-e.md) | 期望展示的图像动态范围。 |
 | [ImageContent](arkts-arkui-image-comp-imagecontent-e.md) | 指定图像内容。 |
-| [ImageInterpolation](arkts-arkui-image-comp-imageinterpolation-e.md) | 图片的渲染模式。 |
+| [ImageInterpolation](arkts-arkui-image-comp-imageinterpolation-e.md) | 图片的插值效果。 |
 | [ImageRenderMode](arkts-arkui-image-comp-imagerendermode-e.md) | 图片的渲染模式。 |
 | [ImageRotateOrientation](arkts-arkui-image-comp-imagerotateorientation-e.md) | 期望的图像内容显示方向。 |

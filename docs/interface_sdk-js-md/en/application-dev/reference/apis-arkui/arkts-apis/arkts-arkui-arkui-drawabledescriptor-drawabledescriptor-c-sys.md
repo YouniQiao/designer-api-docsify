@@ -42,7 +42,7 @@ Creates a new DrawableDescriptor.
 setSVGResourceLimitLevel(limit: image.SVGResourceLimitLevel): void
 ```
 
-set svg resource limit level.
+Sets the resource limit level for SVG decoding. If this API is not called, the default level is **image.SVGResourceLimitLevel.NONE**.
 
 **Since:** 26.0.1
 
@@ -58,4 +58,4 @@ set svg resource limit level.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| limit | [image.SVGResourceLimitLevel](../../apis-image-kit/arkts-apis/arkts-image-image-svgresourcelimitlevel-e-sys.md) | Yes | svg resource limit level. |
+| limit | [image.SVGResourceLimitLevel](../../apis-image-kit/arkts-apis/arkts-image-image-svgresourcelimitlevel-e-sys.md) | Yes | Resource limit level for SVG decoding. |

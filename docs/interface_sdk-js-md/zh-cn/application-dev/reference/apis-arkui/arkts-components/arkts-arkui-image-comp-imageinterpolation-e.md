@@ -4,7 +4,7 @@
 declare enum ImageInterpolation
 ```
 
-图片的渲染模式。
+图片的插值效果。
 
 **起始版本：** 7
 

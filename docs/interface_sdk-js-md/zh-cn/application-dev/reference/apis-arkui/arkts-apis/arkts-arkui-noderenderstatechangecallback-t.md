@@ -20,5 +20,5 @@ export declare type NodeRenderStateChangeCallback = (state: NodeRenderState, nod
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| state | [NodeRenderState](arkts-arkui-arkui-uicontext-noderenderstate-e.md) | 是 | 触发事件监听的手势事件的相关信息。 |
-| node | [FrameNode](arkts-arkui-framenode-c.md) | 否 | 触发事件监听的手势事件所绑定的组件，如果组件被释放将返回null。 |
+| state | [NodeRenderState](arkts-arkui-arkui-uicontext-noderenderstate-e.md) | 是 | 节点当前的渲染状态，用于表示被监控节点是否处于可渲染状态。 |
+| node | [FrameNode](arkts-arkui-framenode-c.md) | 否 | 触发渲染状态变化监听的组件。当需要获取发生渲染状态变化的组件节点信息时，可通过该参数获取；如果组件被释放将返回null。不传入该参数时，默认值为undefined。 |

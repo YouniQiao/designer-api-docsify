@@ -4,7 +4,7 @@
 declare class PinchGestureHandler extends GestureHandler<PinchGestureHandler>
 ```
 
-捏合手势处理器对象类型。
+捏合手势处理器对象类型，用于识别组件上的多指捏合交互，适用于缩放类操作场景，并支持配置触发手指数、最小识别距离及手指数限制等识别条件。
 
 **继承/实现关系：** PinchGestureHandler extends GestureHandler&lt;PinchGestureHandler&gt;
 

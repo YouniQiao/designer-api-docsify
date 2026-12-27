@@ -4,7 +4,7 @@
 declare class SwipeRecognizer extends GestureRecognizer
 ```
 
-快滑手势识别器对象，继承于[GestureRecognizer](arkts-arkui-tapgesture-comp-gesturerecognizer-c.md)。
+快滑手势识别器对象，继承于[GestureRecognizer](arkts-arkui-tapgesture-comp-gesturerecognizer-c.md)，支持查询快滑手势的速度阈值和滑动方向，适用于快滑手势识别配置查询场景。
 
 **继承/实现关系：** SwipeRecognizer extends [GestureRecognizer](arkts-arkui-tapgesture-comp-gesturerecognizer-c.md)
 
@@ -44,7 +44,7 @@ getDirection(): SwipeDirection
 getVelocityThreshold(): number
 ```
 
-返回预设快滑手势识别器识别滑动最小速度阈值。
+返回预设快滑手势识别器识别滑动最小速度阈值，默认最小速度为100vp/s。
 
 **起始版本：** 18
 
@@ -60,4 +60,4 @@ getVelocityThreshold(): number
 
 | 类型 | 说明 |
 | --- | --- |
-| number | 预设快滑手势识别器识别滑动最小速度阈值，单位为vp/s。<br>取值范围：[0, +∞) @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 18 dynamic |
+| number | 预设快滑手势识别器识别滑动最小速度阈值，单位为vp/s。未配置速度阈值时，返回默认值100vp/s。<br>取值范围：[0, +∞) @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 18 dynamic |

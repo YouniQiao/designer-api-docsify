@@ -11,14 +11,10 @@ declare type InputEventListener = (
 > **说明：** 
 > 
 > - RawInputEventWrapper是抽象类，开发者无法使用`new`运算符创建实例。
-> 
 > - 系统会在事件触发时自动创建实例并通过此参数传递给回调函数。
-> 
-> - 当前回调参数event仅会封装以下原始输入事件类型：[MouseEvent](arkts-arkui-common-comp-mouseevent-i.md)、[TouchEvent](arkts-arkui-common-comp-touchevent-i.md)、[KeyEvent](arkts-arkui-common-comp-keyevent-i.md)。开发者可通过[asMouseEvent](arkts-arkui-common-comp-rawinputeventwrapper-c.md#asmouseevent)、[asTouchEvent](arkts-arkui-common-comp-rawinputeventwrapper-c.md#astouchevent)、[asKeyEvent](arkts-arkui-common-comp-rawinputeventwrapper-c.md#askeyevent)获取对应事件对象。
-> 
+> - 当前回调参数event仅会封装以下原始输入事件类型：[MouseEvent](arkts-arkui-common-comp-mouseevent-i.md)、[TouchEvent](arkts-arkui-common-comp-touchevent-i.md)、[KeyEvent](arkts-arkui-common-comp-keyevent-i.md)。开发者可通过[asMouseEvent()](arkts-arkui-common-comp-rawinputeventwrapper-c.md#asmouseevent)、[asTouchEvent()](arkts-arkui-common-comp-rawinputeventwrapper-c.md#astouchevent)、[asKeyEvent()](arkts-arkui-common-comp-rawinputeventwrapper-c.md#askeyevent)获取对应事件对象。
 > - 请勿在回调中执行耗时操作（如复杂计算或网络请求），否则可能导致应用卡顿。
-> 
-> - 监听器在UI线程中同步执行会直接阻塞事件处理流程。建议只进行简单的判断和计算。
+> - 监听器在UI线程中同步执行会直接阻塞事件处理流程。建议仅执行不会阻塞UI线程的本地条件判断和简单计算。
 
 **起始版本：** 26.0.0
 

@@ -4,7 +4,7 @@
 declare type HoverCallback = (isHover: boolean, event: HoverEvent) => void
 ```
 
-hover事件的回调类型。
+悬浮事件的回调类型。
 
 **起始版本：** 12
 
@@ -20,5 +20,5 @@ hover事件的回调类型。
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| isHover | boolean | 是 | 是否处于hover状态，true表示处于hover状态，false表示不在hover状态。 |
-| event | [HoverEvent](arkts-arkui-common-comp-hoverevent-i.md) | 是 | 获取鼠标或手写笔悬浮的位置坐标。 |
+| isHover | boolean | 是 | 是否处于悬浮状态，true 表示处于悬浮状态，false 表示不处于悬浮状态。 |
+| event | [HoverEvent](arkts-arkui-common-comp-hoverevent-i.md) | 是 | 鼠标或手写笔悬浮事件对象，用于提供悬浮位置坐标等事件信息。 |

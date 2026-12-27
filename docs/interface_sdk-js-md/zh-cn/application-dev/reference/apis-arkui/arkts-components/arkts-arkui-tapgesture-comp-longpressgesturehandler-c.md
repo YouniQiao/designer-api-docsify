@@ -4,7 +4,7 @@
 declare class LongPressGestureHandler extends GestureHandler<LongPressGestureHandler>
 ```
 
-长按手势处理器对象类型。
+长按手势处理器对象类型，用于识别组件上的长按交互，适用于需要按住后触发操作的场景，并支持配置触发手指数、长按时长、是否连续触发及移动阈值等识别条件。
 
 **继承/实现关系：** LongPressGestureHandler extends GestureHandler&lt;LongPressGestureHandler&gt;
 

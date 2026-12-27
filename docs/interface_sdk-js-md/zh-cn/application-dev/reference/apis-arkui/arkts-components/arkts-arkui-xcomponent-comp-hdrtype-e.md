@@ -4,7 +4,7 @@
 declare enum HdrType
 ```
 
-设置XComponent的HDR类型。
+HDR内容的高动态范围渲染类型。
 
 **起始版本：** 24
 

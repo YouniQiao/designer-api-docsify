@@ -48,6 +48,8 @@ digitalCrownSensitivity(sensitivity: Optional<CrownSensitivity>)
 
 设置表冠灵敏度。
 
+用于穿戴设备圆形屏幕。组件响应表冠事件前需要先获取焦点。
+
 **起始版本：** 18
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -72,6 +74,8 @@ disappearTextStyle(value: PickerTextStyle)
 
 设置边缘项（以选中项为基准向上或向下的第二项）的文本样式。
 
+若选中项向上或向下的可视项数低于两项，则该方向无对应边缘项。
+
 **起始版本：** 10
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -95,6 +99,8 @@ disappearTextStyle(style: Optional<PickerTextStyle>)
 ```
 
 设置边缘项（以选中项为基准向上或向下的第二项）的文本样式。与[disappearTextStyle<sup>10+</sup>](#disappeartextstyle)相比，style参数新增了对undefined类型的支持。
+
+若选中项向上或向下的可视项数低于两项，则该方向无对应边缘项。
 
 **起始版本：** 18
 

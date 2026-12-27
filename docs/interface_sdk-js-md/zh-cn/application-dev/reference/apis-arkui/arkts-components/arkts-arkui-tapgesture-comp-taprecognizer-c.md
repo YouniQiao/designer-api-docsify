@@ -4,7 +4,7 @@
 declare class TapRecognizer extends GestureRecognizer
 ```
 
-点击手势识别器对象，继承自[GestureRecognizer](arkts-arkui-tapgesture-comp-gesturerecognizer-c.md)。
+点击手势识别器对象，继承自[GestureRecognizer](arkts-arkui-tapgesture-comp-gesturerecognizer-c.md)，支持获取点击次数阈值，适用于查询单击或多次点击手势的识别配置。
 
 **继承/实现关系：** TapRecognizer extends [GestureRecognizer](arkts-arkui-tapgesture-comp-gesturerecognizer-c.md)
 
@@ -36,4 +36,4 @@ getTapCount(): number
 
 | 类型 | 说明 |
 | --- | --- |
-| number | 预设点击手势识别器连续点击次数阈值。<br>取值范围：[0, +∞) @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 18 dynamic |
+| number | 预设点击手势识别器连续点击次数阈值。<br>取值范围：[1, +∞) @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 18 dynamic |

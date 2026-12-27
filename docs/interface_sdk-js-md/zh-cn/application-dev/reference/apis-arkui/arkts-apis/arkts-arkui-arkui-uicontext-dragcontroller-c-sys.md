@@ -4,11 +4,7 @@
 export class DragController
 ```
 
-提供发起主动拖拽的能力，当应用接收到触摸或长按等事件时可以主动发起拖拽的动作，并在其中携带拖拽信息。
-
-> **说明：** 
-> 
-> 以下API需先使用UIContext中的[getDragController()](arkts-arkui-arkui-uicontext-uicontext-c.md#getdragcontroller)方法获取DragController实例，再通过此实例调用对应方法。
+提供发起主动拖拽的能力，当应用接收到触摸或长按等事件时可以主动发起拖拽的动作，并在其中携带拖拽信息。本文仅介绍DragController的系统接口，其他公开接口参见[DragController](arkts-arkui-arkui-uicontext-dragcontroller-c.md)。
 
 **起始版本：** 11
 
@@ -31,7 +27,7 @@ import { BackPressActionProposal, BaseGestureHandlingProposal, ClickActionPropos
 interruptFollowHandMorphDropAnimation(): boolean
 ```
 
-中断待执行的跟手变形落位动效，并立即触发其收尾流程。
+中断由[executeFollowHandMorphDropAnimation](../arkts-components/arkts-arkui-common-comp-dragevent-i-sys.md#executefollowhandmorphdropanimation)触发的待执行跟手变形落位动效，并立即触发其注册的回调函数[onAnimationFinished](../arkts-components/arkts-arkui-common-comp-dragevent-i-sys.md#executefollowhandmorphdropanimation)，适用于用户取消拖拽、页面切换或需要终止未完成跟手变形落位动效的场景。
 
 **起始版本：** 26.0.0
 

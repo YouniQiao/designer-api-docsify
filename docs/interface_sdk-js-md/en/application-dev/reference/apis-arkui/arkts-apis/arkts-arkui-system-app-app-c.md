@@ -167,6 +167,8 @@ static setImageCacheCount(value: number): void
 
 Set image cache capacity of decoded image count. if not set, the application will not cache any decoded image.
 
+The cache uses an LRU policy and evicts the least recently used entries when the limit is exceeded. An excessive limit may cause high memory usage. Call this API with an established UI context, for example, in onPageShow or aboutToAppear of an @Entry page.
+
 **Since:** 7
 
 **Model restriction:** This API can be used in both the stage model and FA model.
@@ -181,7 +183,7 @@ Set image cache capacity of decoded image count. if not set, the application wil
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | number | Yes | capacity of decoded image count. |
+| value | number | Yes | Number of decoded images to cache. The value is a non-negative integer; 0 disables caching of decoded images. Negative values are ignored. |
 
 **Examples**
 
@@ -220,6 +222,8 @@ static setImageFileCacheSize(value: number): void
 
 Set image file cache size in bytes on disk before decode. if not set, the application will cache 100MB image files on disk.
 
+When the file cache limit is exceeded, older entries are evicted based on access time. An excessive limit may consume too much disk space.
+
 **Since:** 7
 
 **Model restriction:** This API can be used in both the stage model and FA model.
@@ -234,7 +238,7 @@ Set image file cache size in bytes on disk before decode. if not set, the applic
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | number | Yes | capacity of raw image data size in bytes. |
+| value | number | Yes | Image file cache capacity, in bytes. The value is a non-negative integer; 0 prevents new image files from being cached. Negative values are ignored. |
 
 **Examples**
 
@@ -262,6 +266,8 @@ static setImageRawDataCacheSize(value: number): void
 
 Set image cache capacity of raw image data size in bytes before decode. if not set, the application will not cache any raw image data.
 
+The cache uses an LRU policy and evicts the least recently used entries when the limit is exceeded. An excessive limit may cause high memory usage. Call this API with an established UI context, for example, in onPageShow or aboutToAppear of an @Entry page.
+
 **Since:** 7
 
 **Model restriction:** This API can be used in both the stage model and FA model.
@@ -276,7 +282,7 @@ Set image cache capacity of raw image data size in bytes before decode. if not s
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | number | Yes | capacity of raw image data size in bytes. |
+| value | number | Yes | Cache size for image data before decoding, in bytes. The value is a non-negative integer; 0 disables this cache. Negative values are ignored. |
 
 **Examples**
 

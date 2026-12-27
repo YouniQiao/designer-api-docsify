@@ -12,5 +12,5 @@
 
 | 名称 | 说明 |
 | --- | --- |
-| [FocusPriority](arkts-arkui-focuspriority-e.md) | 设置组件焦点的优先级。 |
-| [KeyProcessingMode](arkts-arkui-keyprocessingmode-e.md) | 设置按键事件处理的优先级。 |
+| [FocusPriority](arkts-arkui-focuspriority-e.md) | 设置组件获焦优先级。 |
+| [KeyProcessingMode](arkts-arkui-keyprocessingmode-e.md) | 设置按键事件处理的模式。 |

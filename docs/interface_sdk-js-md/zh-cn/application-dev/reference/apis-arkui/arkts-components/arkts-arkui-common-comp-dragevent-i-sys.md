@@ -4,7 +4,7 @@
 declare interface DragEvent
 ```
 
-拖拽事件信息。
+DragEvent用于表示拖拽事件信息，提供拖拽流程中的事件数据和拖拽动画配置能力，适用于在拖拽各阶段获取或设置拖拽行为。
 
 **起始版本：** 7
 
@@ -18,7 +18,9 @@ declare interface DragEvent
 enableInternalDropAnimation(configuration: string): void
 ```
 
-使用系统的内置动效，且该动效只有系统应用可使用。仅支持在onDrop阶段使用。
+使用系统的内置动效，且该动效只有系统应用可使用。仅支持在onDrop阶段使用，适用于系统应用在拖拽释放后需要使用统一内置落位动效的场景。
+
+**系统接口：** 此接口为系统接口。
 
 **起始版本：** 20
 
@@ -34,7 +36,7 @@ enableInternalDropAnimation(configuration: string): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| configuration | string | 是 | 动效配置参数，字符串内容为json格式。 |
+| configuration | string | 是 | 系统内置拖拽动效的配置参数，字符串内容为JSON格式，用于配置系统内置拖拽动效的执行效果。 |
 
 **错误码：**
 
@@ -50,12 +52,11 @@ enableInternalDropAnimation(configuration: string): void
 executeFollowHandMorphDropAnimation(onAnimationFinished: Callback<void>, animationOption?: string): void
 ```
 
-设置一个跟手变形落位动效执行完成后的回调，该回调由系统在拖拽框架动效结束后触发。使用callback异步回调。
+执行跟手变形落位动效，动效执行完成后触发回调，该回调由系统在拖拽框架动效结束后触发。使用callback异步回调。
 
 > **说明：** 
 > 
-> 1. 该接口仅在[dragAnimationType](#draganimationtype)设置为DragAnimationType.FOLLOW_HAND_MORPH时生效。
-> 
+> 1. 该接口仅在[dragAnimationType](#dragevent系统接口)设置为DragAnimationType.FOLLOW_HAND_MORPH时生效。
 > 2. 不要在回调中实现与动效无关的逻辑，避免影响执行效率。
 
 **起始版本：** 26.0.0
@@ -72,8 +73,8 @@ executeFollowHandMorphDropAnimation(onAnimationFinished: Callback<void>, animati
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| onAnimationFinished | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;void&gt; | 是 | 拖拽框架动效结束后触发的回调。 |
-| animationOption | string | 否 | 落位动效参数。<br> 参数为JSON字符串格式，包含以下字段：<br> **CubicCurveEnable**: boolean，表示是否启用三次曲线动画。设置为true时启用三次曲线动画，设置为false时不启用。<br> **SpringEnable**: boolean，表示是否启用弹簧动画。设置为true时启用弹簧动画效果，设置为false时不启用。 <br> **dropAnimationCurve**: number[]，表示落位动画曲线参数，其含义由SpringEnable和CubicCurveEnable决定（SpringEnable优先级更高）。当SpringEnable为true时，数组长度为3，格式为[response, dampingRatio, blendDuration]，对应[curves.springMotion](../arkts-apis/arkts-arkui-curves-springmotion-f.md)的弹簧曲线参数；当SpringEnable为false且CubicCurveEnable为true时，数组长度为4，格式为[x1, y1, x2, y2]，对应[curves.cubicBezierCurve](../arkts-apis/arkts-arkui-curves-cubicbeziercurve-f.md)的三次贝塞尔曲线控制点参数。<br> **说明：** SpringEnable优先级高于CubicCurveEnable，当两者同时为true时，以弹簧动画为准。当SpringEnable和CubicCurveEnable均未正确设置时，使用默认弹簧动效。<br> **dropPosition**: number[]，落位位置坐标。数组长度为2，格式为[x, y]，单位为px，表示拖拽元素落位时的目标位置坐标，取值范围为(-∞, +∞)。<br> **dropSize**: number[]，落位尺寸。数组长度为2，格式为[width, height]，单位为px，表示拖拽元素落位时的目标尺寸，取值范围为(0, +∞)。 |
+| onAnimationFinished | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;void&gt; | 是 | 拖拽框架动效结束后触发的回调。仅在[dragAnimationType](#dragevent系统接口)设置为DragAnimationType.FOLLOW_HAND_MORPH时生效。 |
+| animationOption | string | 否 | 落位动效参数。用于在需要自定义跟手变形落位动效的曲线、落位位置或落位尺寸时传入；不传入时，使用系统默认的跟手变形落位动效配置。<br> 参数为JSON字符串格式，包含以下字段：<br> **CubicCurveEnable**: boolean，表示是否启用三次曲线动画。设置为true时启用三次曲线动画，适用于需要自定义贝塞尔曲线控制落位节奏的场景；设置为false时不启用。<br> **SpringEnable**: boolean，表示是否启用弹簧动画。设置为true时启用弹簧动画效果，适用于需要弹性回落效果的场景；设置为false时不启用。 <br> **dropAnimationCurve**: number[]，表示落位动画曲线参数，其含义由SpringEnable和CubicCurveEnable决定（SpringEnable优先级更高）。当SpringEnable为true时，数组长度为3，格式为[response, dampingRatio, blendDuration]，对应[curves.springMotion](../arkts-apis/arkts-arkui-curves-springmotion-f.md)的弹簧曲线参数；当SpringEnable为false且CubicCurveEnable为true时，数组长度为4，格式为[x1, y1, x2, y2]，对应[curves.cubicBezierCurve](../arkts-apis/arkts-arkui-curves-cubicbeziercurve-f.md)的三次贝塞尔曲线控制点参数。<br> **说明：** SpringEnable优先级高于CubicCurveEnable，当两者同时为true时，以弹簧动画为准。当SpringEnable和CubicCurveEnable均未设置为true时，使用默认弹簧动效。<br> **dropPosition**: number[]，落位位置坐标。数组长度为2，格式为[x, y]，单位为px，表示拖拽元素落位时的目标位置坐标，取值范围为(-∞, +∞)。<br> **dropSize**: number[]，落位尺寸。数组长度为2，格式为[width, height]，单位为px，表示拖拽元素落位时的目标尺寸，取值范围为(0, +∞)。 |
 
 ## dragAnimationType
 

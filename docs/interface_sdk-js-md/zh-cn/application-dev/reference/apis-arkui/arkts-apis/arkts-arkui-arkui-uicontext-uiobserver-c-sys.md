@@ -33,7 +33,7 @@ import { BackPressActionProposal, BaseGestureHandlingProposal, ClickActionPropos
 offNodeSensitiveInput(nodeIdentity: NodeIdentity, callback?: NodeSensitiveInputCallback): void
 ```
 
-注销监听**nodeIdentity**指定节点输入事件的回调。
+注销指定节点的敏感输入事件监听。
 
 **起始版本：** 26.1.0
 
@@ -51,8 +51,8 @@ offNodeSensitiveInput(nodeIdentity: NodeIdentity, callback?: NodeSensitiveInputC
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| nodeIdentity | [NodeIdentity](arkts-arkui-nodeidentity-t.md) | 是 | 节点ID。 |
-| callback | [NodeSensitiveInputCallback](arkts-arkui-nodesensitiveinputcallback-t.md) | 否 | 待注销的目标监听器。未传入此参数时，注销指定节点的全部敏感输入事件监听器。 |
+| nodeIdentity | [NodeIdentity](arkts-arkui-nodeidentity-t.md) | 是 | 节点标识。 |
+| callback | [NodeSensitiveInputCallback](arkts-arkui-nodesensitiveinputcallback-t.md) | 否 | 待注销的目标回调。不传时，注销该节点的全部敏感输入事件监听器。 |
 
 ## onNodeSensitiveInput
 
@@ -60,13 +60,7 @@ offNodeSensitiveInput(nodeIdentity: NodeIdentity, callback?: NodeSensitiveInputC
 onNodeSensitiveInput(nodeIdentity: NodeIdentity, callback: NodeSensitiveInputCallback): void
 ```
 
-注册回调，监听**nodeIdentity**指定节点的输入事件。注册后，在输入事件（触摸、鼠标或按键事件）分发到节点前触发回调，无论该事件由用户还是Agent生成。可以通过[NodeSensitiveInputInfo](arkts-arkui-arkui-uicontext-nodesensitiveinputinfo-i.md)中的**isAgent**判断事件是否由系统Agent生成，或由具有ohos.permission.CONTROL_COMPONENT权限的应用注入。
-
-即使事件最终未分发到节点，也会触发回调。例如，被[agentControlMode](../arkts-components/arkts-arkui-common-comp-commonmethod-c-sys.md#agentcontrolmode)阻止的Agent生成事件仍会上报，以便感知对敏感控件的操控尝试。
-
-仅上报命中测试目标为节点自身的事件；命中测试目标为子节点的事件不上报。
-
-同一**nodeIdentity**可以注册多个回调，所有回调都会在输入事件分发前执行。如果节点不存在，注册不生效，且不上报事件。
+监听指定节点自身的触摸、鼠标或按键输入，在事件分发前触发回调。用户输入、Agent输入及被[agentControlMode](../arkts-components/arkts-arkui-common-comp-commonmethod-c-sys.md#agentcontrolmode)阻止的Agent输入均可触发监听；命中测试目标为子节点的事件不上报。
 
 **起始版本：** 26.1.0
 
@@ -84,5 +78,5 @@ onNodeSensitiveInput(nodeIdentity: NodeIdentity, callback: NodeSensitiveInputCal
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| nodeIdentity | [NodeIdentity](arkts-arkui-nodeidentity-t.md) | 是 | 节点ID。string类型表示通过[id](../arkts-components/arkts-arkui-common-comp-commonmethod-c.md#id)属性设置的inspector ID；number类型表示通过FrameNode的[getUniqueId](arkts-arkui-framenode-c.md#getuniqueid)获取的唯一ID。 |
-| callback | [NodeSensitiveInputCallback](arkts-arkui-nodesensitiveinputcallback-t.md) | 是 | 用于返回结果的回调，通过**NodeSensitiveInputInfo**提供输入事件信息，通过[FrameNode](arkts-arkui-framenode-c.md)提供组件信息。 |
+| nodeIdentity | [NodeIdentity](arkts-arkui-nodeidentity-t.md) | 是 | 需要监听的节点标识。节点不存在时，注册不生效。 |
+| callback | [NodeSensitiveInputCallback](arkts-arkui-nodesensitiveinputcallback-t.md) | 是 | 事件分发前执行的回调。同一节点可注册多个回调。 |

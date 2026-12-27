@@ -4,7 +4,7 @@
 declare interface Coordinate2D
 ```
 
-描述一个二维坐标。
+描述一个二维坐标系。
 
 **起始版本：** 26.0.0
 

@@ -4,6 +4,8 @@
 export interface LocaleResponse
 ```
 
+表示应用当前Locale的属性。
+
 **起始版本：** 12
 
 <!--Device-unnamed-export interface LocaleResponse--><!--Device-unnamed-export interface LocaleResponse-End-->

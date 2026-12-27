@@ -144,6 +144,8 @@ enableCascade(enabled: boolean)
 
 Sets whether the AM/PM indicator automatically switches based on the hour value. This takes effect only when [useMilitaryTime](#usemilitarytime) is set to false. Automatic switching applies to daily consumer scenarios such as alarms and schedules that emphasize operation efficiency and a smooth experience, while manual switching applies to scenarios such as healthcare and legal affairs that demand strict time precision and tolerate no ambiguity.
 
+This feature requires loop mode. The default value of loop is true, so an explicit loop(true) call is not required. Automatic switching does not take effect when start or end is set to a non-default value.
+
 **Since:** 18
 
 **Model restriction:** This API can be used only in the stage model.

@@ -4,7 +4,7 @@
 declare type ImageModifier = import('../api/arkui/ImageModifier').ImageModifier
 ```
 
-ImageModifier
+图片组件modifier对象。
 
 **类型：** import('../api/arkui/ImageModifier').ImageModifier
 

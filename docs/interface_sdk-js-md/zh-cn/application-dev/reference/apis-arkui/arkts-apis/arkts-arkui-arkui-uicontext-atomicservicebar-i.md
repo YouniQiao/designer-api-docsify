@@ -29,6 +29,10 @@ getBarRect(): Frame
 
 获取原子化服务menuBar相对窗口的布局信息。
 
+> **说明：** 
+> 
+> 布局信息反映的menuBar位置已考虑其左右margin的影响。
+
 **起始版本：** 15
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -129,6 +133,10 @@ setBackgroundColor(color: Nullable< Color | number | string>): void
 
 通过该方法设置原子化服务menuBar的背景颜色。
 
+> **说明：** 
+> 
+> 从API version 12开始，原子化服务menuBar背景默认隐藏。**在原子化服务中调用setBackgroundColor()时，color参数将被忽略，无法设置menuBar的背景颜色。**
+
 **起始版本：** 11
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -181,6 +189,10 @@ setIconColor(color: Nullable< Color | number | string>): void
 ```
 
 通过该方法设置原子化服务menuBar图标的颜色。
+
+> **说明：** 
+> 
+> 从API version 12开始，原子化服务menuBar默认隐藏并以悬浮按钮替代。**在原子化服务中调用setIconColor()时，color参数将被忽略，无法设置menuBar图标颜色。**
 
 **起始版本：** 11
 
@@ -235,6 +247,10 @@ setTitleContent(content: string): void
 
 通过该方法设置原子化服务menuBar的标题内容。
 
+> **说明：** 
+> 
+> 从API version 12开始，原子化服务menuBar标题默认隐藏。**在原子化服务中调用setTitleContent()时，content参数将被忽略，无法设置menuBar的标题内容。**
+
 **起始版本：** 11
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -288,6 +304,10 @@ setTitleFontStyle(font: FontStyle): void
 
 通过该方法设置原子化服务menuBar标题的字体样式。
 
+> **说明：** 
+> 
+> 从API version 12开始，原子化服务menuBar标题默认隐藏。**在原子化服务中调用setTitleFontStyle()时，font参数将被忽略，无法设置menuBar标题的字体样式，例如斜体显示。**
+
 **起始版本：** 11
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -340,6 +360,10 @@ setVisible(visible: boolean): void
 ```
 
 通过该方法设置原子化服务menuBar是否可见。
+
+> **说明：** 
+> 
+> 从API version 12开始，原子化服务menuBar默认隐藏并以悬浮按钮替代。**在原子化服务中调用setVisible()时，visible参数将被忽略，无法实现menuBar的显示或隐藏。**
 
 **起始版本：** 11
 

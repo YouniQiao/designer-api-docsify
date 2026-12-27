@@ -120,9 +120,9 @@ XComponent(value: { id: string; type: string; libraryname?: string; controller?:
 | 名称 | 说明 |
 | --- | --- |
 | [NativeXComponentParameters](arkts-arkui-xcomponent-comp-nativexcomponentparameters-i.md) | 定义XComponent在Native侧使用的具体配置参数。通过这种构造参数创建的XComponent，可以将其对应的FrameNode对象传递至Native侧，使用NDK接口进行Surface生命周期的相关设置和添加事件监听。 |
-| [SurfaceConfig](arkts-arkui-xcomponent-comp-surfaceconfig-i.md) | Surface配置。 |
-| [SurfaceRect](arkts-arkui-xcomponent-comp-surfacerect-i.md) | 描述XComponent所持有的surface的矩形。 |
-| [SurfaceRotationOptions](arkts-arkui-xcomponent-comp-surfacerotationoptions-i.md) | 定义屏幕旋转时是否锁定当前XComponent所持有的surface的方向。 |
+| [SurfaceConfig](arkts-arkui-xcomponent-comp-surfaceconfig-i.md) | 用于描述XComponent持有的Surface在渲染时是否需要被视为不透明。 |
+| [SurfaceRect](arkts-arkui-xcomponent-comp-surfacerect-i.md) | 用于描述XComponent持有Surface的显示区域。 |
+| [SurfaceRotationOptions](arkts-arkui-xcomponent-comp-surfacerotationoptions-i.md) | 用于描述XComponent持有Surface在屏幕旋转时是否锁定方向的设置。 |
 | [XComponentOptions](arkts-arkui-xcomponent-comp-xcomponentoptions-i.md) | 定义XComponent的具体配置参数。 |
 
 ### 类型
@@ -135,4 +135,4 @@ XComponent(value: { id: string; type: string; libraryname?: string; controller?:
 
 | 名称 | 说明 |
 | --- | --- |
-| [HdrType](arkts-arkui-xcomponent-comp-hdrtype-e.md) | 设置XComponent的HDR类型。 |
+| [HdrType](arkts-arkui-xcomponent-comp-hdrtype-e.md) | HDR内容的高动态范围渲染类型。 |

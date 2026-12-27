@@ -21,4 +21,4 @@ declare type ClickEventListenerCallback = (event: ClickEvent, node?: FrameNode) 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | event | [ClickEvent](../arkts-components/arkts-arkui-common-comp-clickevent-i.md) | 是 | 触发事件监听的点击事件的相关信息。 |
-| node | [FrameNode](arkts-arkui-framenode-c.md) | 否 | 触发事件监听的点击事件所绑定的组件。 |
+| node | [FrameNode](arkts-arkui-framenode-c.md) | 否 | 触发事件监听的点击事件所绑定的组件。不传入该参数时，默认值为undefined。 |

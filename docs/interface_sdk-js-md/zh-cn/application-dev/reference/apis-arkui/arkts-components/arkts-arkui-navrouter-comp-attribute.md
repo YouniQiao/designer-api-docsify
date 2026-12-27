@@ -26,6 +26,10 @@ mode(mode: NavRouteMode)
 
 设置指定点击NavRouter跳转到NavDestination页面时，使用的路由模式。
 
+> **说明：** 
+> 
+> 从API version 10开始支持，从API version 13开始废弃，建议使用LaunchMode替代。
+
 **起始版本：** 10
 
 **废弃版本：** 13
@@ -53,6 +57,10 @@ onStateChange(callback: (isActivated: boolean) => void)
 ```
 
 组件激活状态切换时触发该回调。开发者点击激活NavRouter，加载对应的NavDestination子组件时，回调onStateChange(true)。NavRouter对应的NavDestination子组件不再显示时，回调onStateChange(false)。
+
+> **说明：** 
+> 
+> 从API version 9开始支持，从API version 13开始废弃，建议使用[onShown](arkts-arkui-navdestination-comp-attribute.md#onshown)和[onHidden](arkts-arkui-navdestination-comp-attribute.md#onhidden)替代。
 
 **起始版本：** 9
 

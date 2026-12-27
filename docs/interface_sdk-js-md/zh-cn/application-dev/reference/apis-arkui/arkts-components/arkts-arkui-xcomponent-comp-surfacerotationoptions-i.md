@@ -4,7 +4,7 @@
 declare interface SurfaceRotationOptions
 ```
 
-定义屏幕旋转时是否锁定当前XComponent所持有的surface的方向。
+用于描述XComponent持有Surface在屏幕旋转时是否锁定方向的设置。
 
 **起始版本：** 12
 

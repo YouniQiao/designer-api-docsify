@@ -2425,7 +2425,7 @@ Sets the border image of the component.
 
 | Type | Description |
 | --- | --- |
-| T |  |
+| T | Returns the current component. |
 
 ## borderRadius
 

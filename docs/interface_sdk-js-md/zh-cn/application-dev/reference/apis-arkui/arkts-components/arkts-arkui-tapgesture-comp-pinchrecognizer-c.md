@@ -4,7 +4,7 @@
 declare class PinchRecognizer extends GestureRecognizer
 ```
 
-捏合手势识别器对象，继承于[GestureRecognizer](arkts-arkui-tapgesture-comp-gesturerecognizer-c.md)。
+捏合手势识别器对象，继承于[GestureRecognizer](arkts-arkui-tapgesture-comp-gesturerecognizer-c.md)，支持查询捏合手势的最小识别距离阈值，适用于缩放类手势识别配置查询场景。
 
 **继承/实现关系：** PinchRecognizer extends [GestureRecognizer](arkts-arkui-tapgesture-comp-gesturerecognizer-c.md)
 

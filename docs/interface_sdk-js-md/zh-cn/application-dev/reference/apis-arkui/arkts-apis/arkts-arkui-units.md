@@ -22,12 +22,12 @@
 | [CacheCountInfo](arkts-arkui-cachecountinfo-i.md) | 缓存数量信息。 |
 | [ChainWeightOptions](arkts-arkui-chainweightoptions-i.md) | 链中组件的布局权重。 |
 | [ConstraintSizeOptions](arkts-arkui-constraintsizeoptions-i.md) | 约束尺寸类型，用于描述组件布局时对尺寸大小的范围限制。 |
-| [Coordinate2D](arkts-arkui-coordinate2d-i.md) | 描述一个二维坐标。 |
+| [Coordinate2D](arkts-arkui-coordinate2d-i.md) | 描述一个二维坐标系。 |
 | [DirectionalEdgesT](arkts-arkui-directionaledgest-i.md) | 边缘宽度类型，用于描述组件边缘不同方向的宽度。支持全球化。 |
 | [DividerStyleOptions](arkts-arkui-dividerstyleoptions-i.md) | 分割线样式属性集合，用于描述分割线相关信息。 |
 | [Edges](arkts-arkui-edges-i.md) | 位置类型，表示相对四边的偏移量。同时设置top和bottom，仅top生效；同时设置left和right，仅left生效。 |
 | [Font](arkts-arkui-font-i.md) | 设置文本样式。 |
-| [ItemFillPolicy](arkts-arkui-itemfillpolicy-i.md) | 定义一个适用于WaterFlow、Grid、List、Swiper和LazyVWaterFlowLayout组件的响应式布局策略。LazyVWaterFlowLayout组件从API版本26.0.0开始支持。 |
+| [ItemFillPolicy](arkts-arkui-itemfillpolicy-i.md) | 定义一个适用于WaterFlow、Grid、List、Swiper、LazyVWaterFlowLayout和LazyVGridLayout组件的响应式布局策略。LazyVWaterFlowLayout组件从API版本26.0.0开始支持，LazyVGridLayout组件从API版本26.1.0开始支持。 |
 | [LocalizedBorderRadiuses](arkts-arkui-localizedborderradiuses-i.md) | 圆角类型，用于描述组件边框圆角半径。 |
 | [LocalizedEdgeColors](arkts-arkui-localizededgecolors-i.md) | 边框颜色，用于描述组件边框四条边的颜色。 |
 | [LocalizedEdges](arkts-arkui-localizededges-i.md) | 位置类型，表示相对四边的偏移量。同时设置top和bottom，仅top生效；同时设置start和end，仅start生效。 |
