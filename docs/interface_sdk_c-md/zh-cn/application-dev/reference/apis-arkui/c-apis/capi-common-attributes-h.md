@@ -18,8 +18,8 @@
 
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
-| [ArkUI_SnapshotOptions](capi-arkui-nativemodule-arkui-snapshotoptions.md) | ArkUI_SnapshotOptions | 定义截图的可选项。 |
-| [ArkUI_VisibleAreaEventOptions](capi-arkui-nativemodule-arkui-visibleareaeventoptions.md) | ArkUI_VisibleAreaEventOptions | 可见区域变化监听的参数。 |
+| [ArkUI_SnapshotOptions](capi-arkui-nativemodule-arkui-snapshotoptions.md) | ArkUI_SnapshotOptions | 定义截图的配置选项结构体，用于在执行组件截图时配置截图行为，适用于需要按业务需求控制截图输出效果的场景。<br> 使用本结构体时，应先调用[OH_ArkUI_CreateSnapshotOptions()](capi-common-attributes-h.md#oh_arkui_createsnapshotoptions)创建截图选项对象，并通过[OH_ArkUI_SnapshotOptions_SetScale()](capi-common-attributes-h.md#oh_arkui_snapshotoptions_setscale)、[OH_ArkUI_SnapshotOptions_SetColorMode()](capi-common-attributes-h.md#oh_arkui_snapshotoptions_setcolormode)和[OH_ArkUI_SnapshotOptions_SetDynamicRangeMode()](capi-common-attributes-h.md#oh_arkui_snapshotoptions_setdynamicrangemode)配置截图参数；再将该对象作为snapshotOptions参数传入[OH_ArkUI_GetNodeSnapshot()](capi-native-node-h.md#oh_arkui_getnodesnapshot)；不再使用时，必须调用[OH_ArkUI_DestroySnapshotOptions()](capi-common-attributes-h.md#oh_arkui_destroysnapshotoptions)释放资源。 |
+| [ArkUI_VisibleAreaEventOptions](capi-arkui-nativemodule-arkui-visibleareaeventoptions.md) | ArkUI_VisibleAreaEventOptions | ArkUI_VisibleAreaEventOptions用于配置可见区域变化监听的参数，包括阈值数组、预期更新间隔和可见区域计算模式。该类型可用于根据组件可见比例加载或释放资源，适用于需要监听组件可见区域变化并按指定阈值触发更新的场景。<br> 开发者在使用该类型时，首先需要调用[OH_ArkUI_VisibleAreaEventOptions_Create()](capi-common-attributes-h.md#oh_arkui_visibleareaeventoptions_create)创建一个ArkUI_VisibleAreaEventOptions参数对象。创建成功后可通过如下接口配置监听行为：<br> 使用[OH_ArkUI_VisibleAreaEventOptions_SetRatios()](capi-common-attributes-h.md#oh_arkui_visibleareaeventoptions_setratios)设置阈值数组，定义触发可见区域变化的阈值条件。<br> 使用[OH_ArkUI_VisibleAreaEventOptions_SetExpectedUpdateInterval()](capi-common-attributes-h.md#oh_arkui_visibleareaeventoptions_setexpectedupdateinterval)设置预期更新间隔，定义两次可见区域变化通知之间的最小时间间隔。<br> 使用[OH_ArkUI_VisibleAreaEventOptions_SetMeasureFromViewport()](capi-common-attributes-h.md#oh_arkui_visibleareaeventoptions_setmeasurefromviewport)设置可见区域计算模式，定义是否从视口区域计算可见比例。<br> 如需获取已设置的参数值，可使用：<br> [OH_ArkUI_VisibleAreaEventOptions_GetRatios()](capi-common-attributes-h.md#oh_arkui_visibleareaeventoptions_getratios)获取阈值数组。<br> [OH_ArkUI_VisibleAreaEventOptions_GetExpectedUpdateInterval()](capi-common-attributes-h.md#oh_arkui_visibleareaeventoptions_getexpectedupdateinterval)获取预期更新间隔。<br> [OH_ArkUI_VisibleAreaEventOptions_GetMeasureFromViewport()](capi-common-attributes-h.md#oh_arkui_visibleareaeventoptions_getmeasurefromviewport)获取可见区域计算模式。<br> 当不再需要该ArkUI_VisibleAreaEventOptions对象时，应调用[OH_ArkUI_VisibleAreaEventOptions_Dispose()](capi-common-attributes-h.md#oh_arkui_visibleareaeventoptions_dispose)释放资源。 |
 
 ### 枚举
 
@@ -263,7 +263,7 @@ ArkUI_SnapshotOptions* OH_ArkUI_CreateSnapshotOptions()
 
 | 类型 | 说明 |
 | -- | -- |
-| [ArkUI_SnapshotOptions\*](capi-arkui-nativemodule-arkui-snapshotoptions.md) | 返回指向创建的截图选项对象的指针。如果对象返回空指针，则表示创建失败，失败的原因可能是地址空间已满。 |
+| [ArkUI_SnapshotOptions\*](capi-arkui-nativemodule-arkui-snapshotoptions.md) | 返回指向创建的截图选项对象的指针。如果函数返回空指针，则表示创建失败，失败的原因可能是地址空间已满。 |
 
 ### OH_ArkUI_DestroySnapshotOptions()
 

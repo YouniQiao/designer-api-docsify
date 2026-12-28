@@ -181,7 +181,7 @@ Window orientation refers to the direction of the screen where the window reside
 > The following figure and table show the relationship between the window orientation, screen orientation, and
 > screen angle of a bar-type device.
 > 
->  &gt;
+> ![orientationAndRotation](../../../reference/apis-arkui/figures/orientationAndRotation.PNG) &gt;
 
 | Screen Angle| Screen Orientation| Window Orientation| 
 | ------- | ------- | ------- | 
@@ -8248,11 +8248,7 @@ try {
 setPreferredOrientation(orientation: Orientation): Promise<void>
 ```
 
-Sets the preferred orientation for the main window. This API uses a promise to return the result. This API does not take effect when it is called by a child window.
-
-Before <!--RP1-->OpenHarmony 6.1<!--RP1End-->, this API can be called only by and takes effect for the main window. If it is called for other window types, it does not take effect.
-
-Starting from <!--RP1-->OpenHarmony 6.1<!--RP1End-->, this API can be called by the main window and the system window with **WindowType** set to **TYPE_WALLET_SWIPE_CARD**. If it is called for other window types, it does not take effect. When the system window calls the **setPreferredOrientation** API, if there is a higher-level window for which the display orientation has been set, the call will not take effect immediately. In this case, the set display orientation will be recorded. When there is a no higher-level window with the display orientation set, the last orientation request will be restored. When the display orientation is set for the system window whose **WindowType** is **TYPE_WALLET_SWIPE_CARD** and takes effect, the foreground application will transition to the background.
+Sets the preferred orientation for the main window. This API uses a promise to return the result. Calling this API on a non-main window neither takes effect nor returns an error.
 
 **Since:** 9
 
@@ -8323,11 +8319,7 @@ export default class EntryAbility extends UIAbility {
 setPreferredOrientation(orientation: Orientation, callback: AsyncCallback<void>): void
 ```
 
-Sets the preferred orientation for this window. This API uses an asynchronous callback to return the result. For details about the development practices of orientation, see [Display Orientation Switching](https://developer.huawei.com/consumer/en/doc/best-practices/bpta-landscape-and-portrait-development).
-
-Before <!--RP1-->OpenHarmony 6.1<!--RP1End-->, this API can be called only by and takes effect for the main window. If it is called for other window types, it does not take effect.
-
-Starting from <!--RP1-->OpenHarmony 6.1<!--RP1End-->, this API can be called by the main window and the system window with **WindowType** set to **TYPE_WALLET_SWIPE_CARD**. If it is called for other window types, it does not take effect. When the system window calls the **setPreferredOrientation** API, if there is a higher-level window for which the display orientation has been set, the call will not take effect immediately. In this case, the set display orientation will be recorded. When there is a no higher-level window with the display orientation set, the last orientation request will be restored. When the display orientation is set for the system window whose **WindowType** is **TYPE_WALLET_SWIPE_CARD** and takes effect, the foreground application will transition to the background.
+Sets the preferred orientation for the main window. This API uses an asynchronous callback to return the result. For details about the development practices of orientation, see [Display Orientation Switching](https://developer.huawei.com/consumer/en/doc/best-practices/bpta-landscape-and-portrait-development). Calling this API on a non-main window neither takes effect nor returns an error.
 
 **Since:** 9
 

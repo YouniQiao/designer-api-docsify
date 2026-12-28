@@ -13,18 +13,18 @@
 | 名称 | 描述 |
 | -- | -- |
 | [native_material.h](capi-native-material-h.md) | 提供ArkUI（方舟UI框架）在Native侧的沉浸式材质类型和API声明，用于实现半透明模糊背景、光感交互反馈等沉浸式UI效果。 |
-| [native_gesture.h](capi-native-gesture-h.md) | 提供NativeGesture接口的类型定义，支持手势识别器、手势事件、手势打断、触摸识别器、手势收集干预以及手势参数查询与设置等能力，适用于应用通过Native接口处理手势识别、手势冲突和手势收集干预等场景。 手势识别管线按优先级和竞争规则进行识别，可通过打断回调拦截手势；手势收集干预机制允许在手势收集阶段动态干预手势的收集流程。 |
+| [native_gesture.h](capi-native-gesture-h.md) | 提供NativeGesture接口的类型定义，支持手势识别器、手势事件、手势打断、触摸识别器、手势收集干预以及手势参数查询与设置等能力，适用于应用通过Native接口处理手势识别、手势冲突和手势收集干预等场景。手势识别管线按优先级和竞争规则进行识别，可通过打断回调拦截手势；手势收集干预机制允许在手势收集阶段动态干预手势的收集流程。 |
 | [native_animate.h](capi-native-animate-h.md) | 提供ArkUI（方舟UI框架）在Native侧的动画接口定义集合。native_animate.h中的接口需要在主线程上调用。 |
 | [native_type_visual.h](capi-native-type-visual-h.md) | 提供NativeModule视觉相关的类型定义。 |
-| [native_node.h](capi-native-node-h.md) | Provides type definitions for <b>NativeNode</b> APIs. |
+| [native_node.h](capi-native-node-h.md) | 提供NativeNode接口的类型定义。 |
 | [native_node_ani.h](capi-native-node-ani-h.md) | 提供ArkTS1.2的FrameNode转换NodeHandle的方式。 |
-| [native_key_event.h](capi-native-key-event-h.md) | 提供NativeKeyEvent相关接口定义。 |
-| [drag_and_drop.h](capi-drag-and-drop-h.md) | 提供NativeDrag相关接口定义。 |
+| [native_key_event.h](capi-native-key-event-h.md) | 提供NativeKeyEvent相关接口定义，用于获取按键事件的类型、键码、键值、输入设备类型、按键对应的意图和Unicode码值。支持控制按键事件冒泡或消费、分发按键事件，以及查询NumLock、CapsLock、ScrollLock状态，适用于原生侧需要精细化处理按键输入事件的场景，使开发者能够获取按键事件详细信息并灵活控制事件传播与消费行为。 |
+| [drag_and_drop.h](capi-drag-and-drop-h.md) | 提供NativeDrag相关接口定义，支持获取拖拽事件、设置和获取拖拽数据、配置拖拽预览、发起拖拽操作及监听拖拽状态，适用于应用实现原生拖拽交互、数据拖入拖出和自定义拖拽效果等场景。该模块支持跨设备拖拽交互、提供异步数据加载机制以提升大量数据的拖拽传输效率，并支持细粒度的拖拽行为控制与状态监听。 |
 | [native_interface.h](capi-native-interface-h.md) | 提供NativeModule接口的统一入口函数。 |
-| [native_interface_focus.h](capi-native-interface-focus-h.md) | 定义焦点管理接口，主要用于主动转移焦点、清除焦点、管理焦点转移默认行为、控制焦点激活态，以及设置按键事件的处理模式。适用于页面切换、键盘导航等需要统一管理焦点状态和焦点转移行为的场景， 有助于提升焦点控制的可预测性和交互体验。 |
+| [native_interface_focus.h](capi-native-interface-focus-h.md) | 定义焦点管理接口，主要用于主动转移焦点、清除焦点、管理焦点转移默认行为、控制焦点激活态，以及设置按键事件的处理模式。适用于页面切换、键盘导航等需要统一管理焦点状态和焦点转移行为的场景，有助于提升焦点控制的可预测性和交互体验。 |
 | [ui_event_injection.h](capi-ui-event-injection-h.md) | 声明供应用内智能体和UI自动化使用的接口，用于向指定UI节点注入控制命令。 |
 | [native_type.h](capi-native-type-h.md) | 提供NativeModule公共的类型定义。 |
-| [native_dialog.h](capi-native-dialog-h.md) | 提供ArkUI在Native侧的自定义弹窗接口定义集合。 |
+| [native_dialog.h](capi-native-dialog-h.md) | 提供ArkUI在Native侧的自定义弹窗接口定义集合，支持创建、显示、更新、关闭自定义弹窗， 以及设置弹窗样式、背景、边框、阴影等属性，支持注册弹窗生命周期事件监听，适用于需要在Native侧 实现灵活弹窗交互的场景。 |
 | [error_code.h](capi-error-code-h.md) | 定义ArkUI Native API的错误码枚举值，用于表示接口调用结果或失败原因。 |
 | [common_type.h](capi-common-type-h.md) | 定义ArkUI Native API的公共类型。 |
 | [drawable_descriptor.h](capi-drawable-descriptor-h.md) | 提供DrawableDescriptor接口的类型定义。 |
@@ -54,7 +54,7 @@
 | [list.h](capi-list-h.md) | 定义List组件相关的枚举和接口。 |
 | [text.h](capi-text-h.md) | 定义Text相关的枚举和接口，用于配置文本样式、控制跑马灯效果、实现文本实体识别以及管理文本控制器等功能。适用于需要自定义文本显示效果、实现动态文本交互、识别文本中特殊实体（如地址、电话号码） 以及精确控制文本字体粗细等场景。通过这些配置接口，开发者可以灵活控制文本组件的显示效果和交互行为，提升用户体验。 |
 | [image.h](capi-image-h.md) | 为NativeNode API提供Image节点类型定义，用于在Native应用中创建和配置Image组件， 支持图片重复铺设、宽高样式、填充效果、插值优化、动态范围、旋转方向和渲染模式等多种属性配置。 |
-| [embedded_component.h](capi-embedded-component-h.md) | 声明EmbeddedComponent组件选项（ArkUI_EmbeddedComponentOption）相关的结构体和方法。 开发者可通过这些方法创建、销毁组件选项对象，并为EmbeddedComponent组件设置运行异常回调（onError）和正常退出回调（onTerminated）。 适用于需要在应用中嵌入EmbeddedUIExtensionAbility组件并管理其生命周期、监听运行异常与正常退出事件的应用场景，帮助开发者灵活处理组件运行过程中的状态变化。 |
+| [embedded_component.h](capi-embedded-component-h.md) | 声明EmbeddedComponent组件选项（ArkUI_EmbeddedComponentOption）相关的结构体和方法。开发者可通过这些方法创建、销毁组件选项对象，并为EmbeddedComponent组件设置运行异常回调（onError）和正常退出回调（onTerminated）。适用于需要在应用中嵌入EmbeddedUIExtensionAbility组件并管理其生命周期、监听运行异常与正常退出事件的应用场景，帮助开发者灵活处理组件运行过程中的状态变化。 |
 | [picker.h](capi-picker-h.md) | 为NativeNode API提供Picker节点类型定义，支持日期选择器、文本选择器等多种类型的选择器组件， 适用于需要在原生层实现滚动选择功能的场景， 提供了丰富的样式配置和数据联动能力，帮助开发者灵活构建各类选择交互。 |
 | [button.h](capi-button-h.md) | 为NativeNode API提供Button节点类型定义。 |
 | [text_area.h](capi-text-area-h.md) | 定义TextArea相关的枚举类型。TextArea组件用于接收多行文本输入，枚举值用于指定不同的输入类型，会影响输入内容的验证规则，例如支持基本输入、纯数字、电话号码、邮箱地址、验证码等模式。 开发者可根据表单类型选择合适的枚举值，系统将自动提供对应的内容验证，从而优化用户输入体验并确保数据格式的正确性。 |

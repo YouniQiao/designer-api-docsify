@@ -1,4 +1,4 @@
-# @ohos.app.ability.ShowParams(Parameter for showAbility)
+# @ohos.app.ability.ShowParams(Display parameters for specifying the target UIAbility)
 
 ## Modules to Import
 

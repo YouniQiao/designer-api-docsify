@@ -6,7 +6,7 @@ typedef struct ArkUI_ParallelGestureEvent ArkUI_ParallelGestureEvent
 
 ## 概述
 
-定义手势模块接口集合，包含[ArkUI_NativeGestureAPI_1](capi-arkui-nativemodule-arkui-nativegestureapi-1.md)、[ArkUI_NativeGestureAPI_2](capi-arkui-nativemodule-arkui-nativegestureapi-2.md)结构体中的手势接口及新增手势接口。<br> 该接口集合支持为ArkUI节点设置并行手势事件回调。回调可从响应链中的冲突手势识别器中选择需要与当前手势并行识别的对象。相关事件数据请参见[ArkUI_ParallelGestureEvent](capi-arkui-nativemodule-arkui-parallelgestureevent.md)。
+定义并行手势事件。该结构体作为[setGestureParallelTo()](capi-arkui-nativemodule-arkui-nativegestureapi-3.md#setgestureparallelto)回调函数的参数传递，包含当前手势识别器、响应链中的冲突手势识别器和用户自定义数据，供回调选择需要与当前手势并行识别的对象。
 
 <!--Device-typedef struct ArkUI_ParallelGestureEvent ArkUI_ParallelGestureEvent--><!--Device-typedef struct ArkUI_ParallelGestureEvent ArkUI_ParallelGestureEvent-End-->
 

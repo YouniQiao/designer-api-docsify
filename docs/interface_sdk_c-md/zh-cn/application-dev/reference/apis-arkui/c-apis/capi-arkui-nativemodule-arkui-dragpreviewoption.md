@@ -6,7 +6,7 @@ typedef struct ArkUI_DragPreviewOption ArkUI_DragPreviewOption
 
 ## 概述
 
-定义拖拽跟手图的相关自定义参数。
+设置拖拽跟手图的自定义参数（如投影、圆角效果等），用于在拖拽场景中自定义预览图显示效果，帮助应用提供更符合业务需求的拖拽交互体验。
 
 <!--Device-typedef struct ArkUI_DragPreviewOption ArkUI_DragPreviewOption--><!--Device-typedef struct ArkUI_DragPreviewOption ArkUI_DragPreviewOption-End-->
 

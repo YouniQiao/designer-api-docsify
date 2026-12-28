@@ -54,8 +54,8 @@ public addChain(chain: HttpInterceptor[]): boolean
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 2300801 | Parameter type not supported by the interceptor. |
-| 2300802 | Duplicated interceptor type in the chain. |
+| [2300801](../errorcode-net-http.md#2300801-拦截器不支持的参数类型) | Parameter type not supported by the interceptor. |
+| [2300802](../errorcode-net-http.md#2300802-拦截器链中存在重复类型的拦截器) | Duplicated interceptor type in the chain. |
 | [2300999](../errorcode-net-http.md#2300999-内部错误) | Internal error. |
 
 ## apply
@@ -102,7 +102,7 @@ public apply(httpRequest: HttpRequest): boolean
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| 2300801 | Parameter type not supported by the interceptor. |
+| [2300801](../errorcode-net-http.md#2300801-拦截器不支持的参数类型) | Parameter type not supported by the interceptor. |
 | [2300999](../errorcode-net-http.md#2300999-内部错误) | Internal error. |
 
 ## getChain

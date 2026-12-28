@@ -6,7 +6,7 @@ typedef struct OH_NativeXComponent_Callback {...} OH_NativeXComponent_Callback
 
 ## 概述
 
-OH_NativeXComponent_Callback用于注册XComponent的Surface生命周期（创建、改变、销毁）和触摸事件回调。 适用于需要在Native侧感知Surface状态变化并处理用户触摸交互的场景。
+OH_NativeXComponent_Callback用于注册XComponent的Surface生命周期（创建、改变、销毁）和触摸事件回调。适用于需要在Native侧感知Surface状态变化并处理用户触摸交互的场景。
 
 <!--Device-struct OH_NativeXComponent_Callback {...}--><!--Device-struct OH_NativeXComponent_Callback {...}-End-->
 

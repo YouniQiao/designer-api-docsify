@@ -2,7 +2,7 @@
 
 ## 概述
 
-提供ArkUI在Native侧的输入事件定义，支持触摸、鼠标、轴和按键事件，以及事件属性获取、 事件冒泡控制和事件克隆处理，用于Native组件识别和处理用户输入。
+提供ArkUI在Native侧的输入事件定义，支持触摸、鼠标、轴、按键、表冠和触控板事件，以及事件属性获取、事件冒泡控制和事件克隆处理，用于Native组件识别和处理用户输入。
 
 **库：** libace_ndk.z.so
 
@@ -20,8 +20,8 @@
 | -- | -- | -- |
 | [ArkUI_UIInputEvent](capi-arkui-eventmodule-arkui-uiinputevent.md) | ArkUI_UIInputEvent | ArkUI_UIInputEvent用于表示ArkUI中的UI输入事件。ArkUI_EventModule中的事件接口通过该对象向回调传递输入事件数据，开发者可使用查询接口获取事件信息， 适用于识别或响应用户输入事件的场景。 |
 | [ArkUI_CoastingAxisEvent](capi-arkui-eventmodule-arkui-coastingaxisevent.md) | ArkUI_CoastingAxisEvent | 定义惯性滚动轴事件，支持监听触控板双指抛滑产生的衰减滑动过程，适用于在常规轴事件之后处理惯性滚动效果的场景。<br>当用户在触控板上双指抛滑时，系统根据手指抬起时的速度，按照系统预设的衰减曲线构造惯性滚动轴事件。 开发者可以监听此类事件，以便在常规轴事件之后立即处理惯性滚动效果。<br>仅当满足以下条件时，开发者才能接收到此事件：用户在触控板上双指抛滑，且指针位置下存在通过[registerNodeEvent()](capi-arkui-nativemodule-arkui-nativenodeapi-1.md#registernodeevent)注册了 [NODE_ON_COASTING_AXIS_EVENT](capi-arkui-nodeeventtype.md#arkui_nodeeventtype)事件的组件。不再需要监听此事件时，应通过[unregisterNodeEvent()](capi-arkui-nativemodule-arkui-nativenodeapi-1.md#unregisternodeevent)注销事件监听，避免回调持续触发。 |
-| [ArkUI_TouchTestInfo](capi-arkui-eventmodule-arkui-touchtestinfo.md) | ArkUI_TouchTestInfo | 定义触摸测试信息，用于设置命中测试策略和结果作用的子组件，并获取各子组件的触摸测试结果。<br>当用户通过[registerNodeEvent()](capi-arkui-nativemodule-arkui-nativenodeapi-1.md#registernodeevent)注册了 [NODE_ON_CHILD_TOUCH_TEST](capi-arkui-nodeeventtype.md#arkui_nodeeventtype)事件时，开发者才能在事件回调中获取此触摸测试信息结构体。<br>该结构体支持设置触摸测试策略（取值原则参见[ArkUI_TouchTestStrategy](capi-ui-input-event-h.md#arkui_touchteststrategy)） 和命中测试过程中需要作用的子组件ID，并可获取包含各子组件详细测试结果的触摸测试信息项数组。 |
-| [ArkUI_TouchTestInfoItem](capi-arkui-eventmodule-arkui-touchtestinfoitem.md) | ArkUI_TouchTestInfoItem | 定义触摸测试信息项。触摸测试是根据触摸事件坐标判定目标组件的命中测试过程。当用户通过[registerNodeEvent()](capi-arkui-nativemodule-arkui-nativenodeapi-1.md#registernodeevent)注册了[NODE_ON_CHILD_TOUCH_TEST](capi-arkui-nodeeventtype.md#arkui_nodeeventtype)事件时， 才能在事件回调中获取触摸测试信息项。该信息项包含触摸测试中子组件的信息，适用于获取和识别子组件信息的场景；开发者可通过OH_ArkUI_TouchTestInfoItem_GetXXX系列接口 获取信息并处理触摸测试结果。 |
+| [ArkUI_TouchTestInfo](capi-arkui-eventmodule-arkui-touchtestinfo.md) | ArkUI_TouchTestInfo | 定义触摸测试信息，用于设置命中测试策略和命中测试过程中需要作用的子组件，并获取各子组件的触摸测试结果。<br> 当用户通过[registerNodeEvent()](capi-arkui-nativemodule-arkui-nativenodeapi-1.md#registernodeevent)注册了[NODE_ON_CHILD_TOUCH_TEST](capi-arkui-nodeeventtype.md#arkui_nodeeventtype)事件时，开发者才能在事件回调中获取此触摸测试信息结构体。<br> 该结构体支持设置触摸测试策略（取值原则参见[ArkUI_TouchTestStrategy](capi-ui-input-event-h.md#arkui_touchteststrategy)）和命中测试过程中需要作用的子组件ID，并可获取包含各子组件详细测试结果的触摸测试信息项数组。 |
+| [ArkUI_TouchTestInfoItem](capi-arkui-eventmodule-arkui-touchtestinfoitem.md) | ArkUI_TouchTestInfoItem | 定义触摸测试信息项句柄，用于表示触摸测试过程中子组件的坐标、区域和组件ID等信息；触摸测试接口请参见[ui_input_event.h](capi-ui-input-event-h.md)。 |
 | [ArkUI_TouchTestInfoItem\*](capi-arkui-eventmodule-arkui-touchtestinfoitem8h.md) | ArkUI_TouchTestInfoItemHandle | 定义触摸测试信息项句柄。 |
 
 ### 枚举
@@ -668,10 +668,6 @@ int32_t OH_ArkUI_UIInputEvent_GetAction(const ArkUI_UIInputEvent* event)
 **描述：**
 
 获取输入事件的action类型。action类型为基础事件在不同阶段的类型定义，通常代表了事件的特点，并表征事件的开始与结束，如touch down, touch up。触控事件的action类型为 UI_TOUCH_EVENT_ACTION_XXX，鼠标事件的action类型为UI_MOUSE_EVENT_ACTION_XXX。
-
-> **说明：**
->
-> 1. 对于轴事件，请使用[OH_ArkUI_AxisEvent_GetAxisAction()](capi-ui-input-event-h.md#oh_arkui_axisevent_getaxisaction)获取action类型， 返回值为UI_AXIS_EVENT_ACTION_XXX。 2. 对于按键事件，请使用[OH_ArkUI_KeyEvent_GetType()](capi-native-key-event-h.md#oh_arkui_keyevent_gettype)获取。
 
 <!--Device-int32_t OH_ArkUI_UIInputEvent_GetAction(const ArkUI_UIInputEvent* event)--><!--Device-int32_t OH_ArkUI_UIInputEvent_GetAction(const ArkUI_UIInputEvent* event)-End-->
 

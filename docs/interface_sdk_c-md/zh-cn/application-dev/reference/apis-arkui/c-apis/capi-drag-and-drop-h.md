@@ -2,7 +2,7 @@
 
 ## 概述
 
-提供NativeDrag相关接口定义。
+提供NativeDrag相关接口定义，支持获取拖拽事件、设置和获取拖拽数据、配置拖拽预览、发起拖拽操作及监听拖拽状态，适用于应用实现原生拖拽交互、数据拖入拖出和自定义拖拽效果等场景。该模块支持跨设备拖拽交互、提供异步数据加载机制以提升大量数据的拖拽传输效率，并支持细粒度的拖拽行为控制与状态监听。
 
 **库：** libace_ndk.z.so
 
@@ -19,9 +19,9 @@
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
 | [ArkUI_DragEvent](capi-arkui-nativemodule-arkui-dragevent.md) | ArkUI_DragEvent | 拖拽事件，用于表示ArkUI组件拖拽过程中的事件信息。开发者可通过以下头文件中的拖拽事件接口获取拖拽状态和事件数据；拖拽事件绑定流程请参见绑定拖拽事件。 |
-| [ArkUI_DragPreviewOption](capi-arkui-nativemodule-arkui-dragpreviewoption.md) | ArkUI_DragPreviewOption | 定义拖拽跟手图的相关自定义参数。 |
-| [ArkUI_DragAction](capi-arkui-nativemodule-arkui-dragaction.md) | ArkUI_DragAction | 拖拽行为，用于主动发起拖拽。 |
-| [ArkUI_DragAndDropInfo](capi-arkui-nativemodule-arkui-draganddropinfo.md) | ArkUI_DragAndDropInfo | 主动发起拖拽后，通过拖拽状态监听返回的系统拖拽相关数据。 |
+| [ArkUI_DragPreviewOption](capi-arkui-nativemodule-arkui-dragpreviewoption.md) | ArkUI_DragPreviewOption | 设置拖拽跟手图的自定义参数（如投影、圆角效果等），用于在拖拽场景中自定义预览图显示效果，帮助应用提供更符合业务需求的拖拽交互体验。 |
+| [ArkUI_DragAction](capi-arkui-nativemodule-arkui-dragaction.md) | ArkUI_DragAction | 拖拽行为句柄，用于主动发起拖拽操作，即由开发者主动调用接口启动拖拽，区别于被动响应拖拽事件。该句柄支持创建、配置、执行和销毁拖拽行为，可设置拖拽数据并主动启动拖拽。<br> ArkUI_DragAction的使用流程如下：<br> 1. 通过[OH_ArkUI_CreateDragActionWithNode()](capi-drag-and-drop-h.md#oh_arkui_createdragactionwithnode)或[OH_ArkUI_CreateDragActionWithContext()](capi-drag-and-drop-h.md#oh_arkui_createdragactionwithcontext)创建对象。<br> 2. 调用OH_ArkUI_DragAction_SetData等接口配置拖拽参数。<br> 3. 调用[OH_ArkUI_StartDrag()](capi-drag-and-drop-h.md#oh_arkui_startdrag)发起拖拽。<br> 4. 不再使用时，调用[OH_ArkUI_DragAction_Dispose()](capi-drag-and-drop-h.md#oh_arkui_dragaction_dispose)销毁对象并释放资源。<br> 关于创建、配置和执行机制的详细说明，请参见[绑定拖拽事件](../../../../ui/ndk-drag-event.md)。 |
+| [ArkUI_DragAndDropInfo](capi-arkui-nativemodule-arkui-draganddropinfo.md) | ArkUI_DragAndDropInfo | 主动发起拖拽后，系统通过拖拽状态监听回调返回ArkUI_DragAndDropInfo。开发者可从该结构体获取拖拽开始或结束状态，以及拖拽结束时的拖拽事件数据，并根据状态进行后续处理。拖拽回调的注册方式请参见[drag_and_drop.h](capi-drag-and-drop-h.md)。 |
 
 ### 枚举
 

@@ -6,7 +6,7 @@ typedef struct AbilityBase_Want AbilityBase_Want
 
 ## 概述
 
-声明元能力want结构。
+声明元能力Want结构。
 
 <!--Device-typedef struct AbilityBase_Want AbilityBase_Want--><!--Device-typedef struct AbilityBase_Want AbilityBase_Want-End-->
 

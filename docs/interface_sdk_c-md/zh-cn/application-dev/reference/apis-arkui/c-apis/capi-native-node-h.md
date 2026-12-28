@@ -2,7 +2,7 @@
 
 ## 概述
 
-Provides type definitions for <b>NativeNode</b> APIs.
+提供NativeNode接口的类型定义。
 
 **引用文件：** <arkui/native_node.h>
 
@@ -413,7 +413,7 @@ Obtains the type of a component event.
 
 | 类型 | 说明 |
 | -- | -- |
-| [ArkUI_NodeEventType](capi-arkui-nodeeventtype.md) | Returns the type of the component event. |
+| [ArkUI_NodeEventType](capi-arkui-nodeeventtype.md) | ArkUI_NodeEventType 组件事件类型。 |
 
 ### OH_ArkUI_NodeEvent_GetTargetId()
 

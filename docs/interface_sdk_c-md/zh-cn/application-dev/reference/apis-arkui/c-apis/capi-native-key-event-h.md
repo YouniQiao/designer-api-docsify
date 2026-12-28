@@ -2,7 +2,7 @@
 
 ## 概述
 
-提供NativeKeyEvent相关接口定义。
+提供NativeKeyEvent相关接口定义，用于获取按键事件的类型、键码、键值、输入设备类型、按键对应的意图和Unicode码值。支持控制按键事件冒泡或消费、分发按键事件，以及查询NumLock、CapsLock、ScrollLock状态，适用于原生侧需要精细化处理按键输入事件的场景，使开发者能够获取按键事件详细信息并灵活控制事件传播与消费行为。
 
 **库：** libace_ndk.z.so
 
@@ -872,7 +872,7 @@ ArkUI_KeyEventType OH_ArkUI_KeyEvent_GetType(const ArkUI_UIInputEvent* event)
 
 | 类型 | 说明 |
 | -- | -- |
-| [ArkUI_KeyEventType](capi-native-key-event-h.md#arkui_keyeventtype) | ArkUI_KeyEventType 按键的类型。 |
+| [ArkUI_KeyEventType](capi-native-key-event-h.md#arkui_keyeventtype) | 按键的类型。 |
 
 ### OH_ArkUI_KeyEvent_GetKeyCode()
 
