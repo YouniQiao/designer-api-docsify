@@ -153,7 +153,7 @@ Backs up a database with a specified name and path. This API uses a promise to r
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [15100000](../errorcode-distributedKVStore.md#15100000-invalid-parameter) | Input parameters do not meet the API requirements, such as invalid value ranges, length limits, or incorrect formats. |
+| [15100000](../errorcode-distributedKVStore.md#15100000-invalid-parameter) | Parameter error.Possible causes:1.Mandatory parameters are left unspecified; <br>2.Incorrect parameter types; <br>3.Parameter verification failed. |
 | [15100005](../errorcode-distributedKVStore.md#15100005-kv-store-or-result-set-closed) | Database or result set already closed. |
 
 **Examples**
@@ -647,7 +647,7 @@ Deletes a backup file based on the specified name and path. This API uses a prom
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [15100000](../errorcode-distributedKVStore.md#15100000-invalid-parameter) | Input parameters do not meet the API requirements, such as invalid value ranges, length limits, or incorrect formats. |
+| [15100000](../errorcode-distributedKVStore.md#15100000-invalid-parameter) | Parameter error.Possible causes:1.Mandatory parameters are left unspecified; <br>2.Incorrect parameter types; <br>3.Parameter verification failed. |
 
 **Examples**
 
@@ -2621,7 +2621,7 @@ Restores a database from a backup file with the specified path and name. This AP
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [15100000](../errorcode-distributedKVStore.md#15100000-invalid-parameter) | Input parameters do not meet the API requirements, such as invalid value ranges, length limits, or incorrect formats. |
+| [15100000](../errorcode-distributedKVStore.md#15100000-invalid-parameter) | Parameter error.Possible causes:1.Mandatory parameters are left unspecified; <br>2.Incorrect parameter types; <br>3.Parameter verification failed. |
 | [15100005](../errorcode-distributedKVStore.md#15100005-kv-store-or-result-set-closed) | Database or result set already closed. |
 
 **Examples**

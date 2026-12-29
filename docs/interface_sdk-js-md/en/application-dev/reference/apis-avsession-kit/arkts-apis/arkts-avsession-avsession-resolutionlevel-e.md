@@ -66,7 +66,7 @@ Defination of 480P which typically resolution is 640*480.
 RESOLUTION_4K = 4
 ```
 
-Defination of 4K which typically resolution is 4096*3840.
+Defination of 4K which typically resolution is 3840*2160.
 
 **Since:** 19
 

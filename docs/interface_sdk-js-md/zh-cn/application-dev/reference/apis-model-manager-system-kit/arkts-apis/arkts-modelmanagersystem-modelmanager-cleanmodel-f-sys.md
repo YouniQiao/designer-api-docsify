@@ -54,4 +54,4 @@ export function cleanModel(modelInfo: ModelInfo): Promise<void>
 | [37001001](../errorcode-modelManager.md#37001001-内部服务错误) | Internal service error. |
 | [37002001](../errorcode-modelManager.md#37002001-模型不存在) | Model not found. |
 | [37003001](../errorcode-modelManager.md#37003001-当前模型状态不允许操作) | Operation not allowed in current state. |
-| 37003007 | The model is in use. |
+| [37003007](../errorcode-modelManager.md#37003007-模型正在使用中) | The model is in use. |

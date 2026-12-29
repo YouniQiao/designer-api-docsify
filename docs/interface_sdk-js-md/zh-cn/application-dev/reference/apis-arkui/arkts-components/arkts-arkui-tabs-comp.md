@@ -66,6 +66,9 @@ Tabs(options?: TabsOptions)
 | [TabsBreakpointType](arkts-arkui-tabs-comp-tabsbreakpointtype-i.md) | 定义不同Tabs容器大小的值类型。 |
 | [TabsOptions](arkts-arkui-tabs-comp-tabsoptions-i.md) | Tabs组件参数，设置Tabs的页签位置，当前显示页签的索引，Tabs控制器和页签栏（TabBar）的[通用属性](arkts-arkui-common-comp-commonmethod-c.md)。 |
 | [TabsSidebarSearchableOptions](arkts-arkui-tabs-comp-tabssidebarsearchableoptions-i.md) | 定义可搜索侧边栏标签栏的选项。 |
+| [TabsSidebarTitleBarOptions](arkts-arkui-tabs-comp-tabssidebartitlebaroptions-i.md) | 侧边页签栏标题栏的配置选项。 |
+| [TabViewCustomization](arkts-arkui-tabs-comp-tabviewcustomization-i.md) | Tabs侧边页签栏的自定义配置。 |
+| [TopFloatingTabBarStyle](arkts-arkui-tabs-comp-topfloatingtabbarstyle-i.md) | TabBar顶部悬浮样式的配置选项。 |
 
 ### 类型
 
@@ -87,9 +90,12 @@ Tabs(options?: TabsOptions)
 | --- | --- |
 | [AnimationMode](arkts-arkui-tabs-comp-animationmode-e.md) | 点击[TabBar](arkts-arkui-tabcontent-comp-attribute.md#tabbar)页签时切换TabContent的动画形式枚举。 |
 | [BarMode](arkts-arkui-tabs-comp-barmode-e.md) | TabBar布局模式枚举。 |
+| [BarOverlapMode](arkts-arkui-tabs-comp-baroverlapmode-e.md) | TabBar与TabContent的重叠模式枚举。 |
 | [BarPosition](arkts-arkui-tabs-comp-barposition-e.md) | Tabs页签位置枚举。 |
 | [LayoutStyle](arkts-arkui-tabs-comp-layoutstyle-e.md) | [Scrollable](arkts-arkui-tabs-comp-attribute.md#barmode-2)模式下不滚动时的页签排布方式枚举。 |
 | [TabBarDisplayMode](arkts-arkui-tabs-comp-tabbardisplaymode-e.md) | 枚举不同Tabs容器大小下标签栏的实际显示方式。此枚举用于[barDisplayModeBreakpoint](arkts-arkui-tabs-comp-attribute.md#bardisplaymodebreakpoint)中指定不同断点大小的显示模式。只有当**TabBarStyle**设置为**侧栏自适应表**或**侧栏**。 |
 | [TabBarStyle](arkts-arkui-tabs-comp-tabbarstyle-e.md) | 枚举标签栏的显示样式。 |
 | [TabsCacheMode](arkts-arkui-tabs-comp-tabscachemode-e.md) | 子组件的缓存模式。 |
 | [TabsNestedScrollMode](arkts-arkui-tabs-comp-tabsnestedscrollmode-e.md) | Tabs组件和父组件的嵌套滚动模式枚举。 |
+| [TabsSidebarDisplayStyle](arkts-arkui-tabs-comp-tabssidebardisplaystyle-e.md) | 侧边栏展示模式枚举。 |
+| [TabsSidebarStatus](arkts-arkui-tabs-comp-tabssidebarstatus-e.md) | 侧边页签栏显示状态枚举。该枚举用于[onSidebarStatusChange](arkts-arkui-tabs-comp-attribute.md#onsidebarstatuschange)回调，通知开发者侧边页签栏在隐藏、折叠、展开状态之间切换。仅在页签栏以侧边栏样式显示时有效。 |

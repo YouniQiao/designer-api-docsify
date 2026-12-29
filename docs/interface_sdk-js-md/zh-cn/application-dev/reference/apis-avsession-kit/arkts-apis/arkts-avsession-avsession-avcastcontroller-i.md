@@ -2409,4 +2409,5 @@ update(item: AVQueueItem): Promise<void>
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [6600101](../errorcode-avsession.md#6600101-会话服务端异常) | Session service exception |
+| [6600103](../errorcode-avsession.md#6600103-会话控制器不存在) | The session controller does not exist. |
 | [6600109](../errorcode-avsession.md#6600109-远端会话不存在) | The remote connection is not established |

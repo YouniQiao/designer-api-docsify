@@ -18,7 +18,7 @@ Indicates the enumeration of the tabbar display status. This enumeration is used
 COLLAPSED = 1
 ```
 
-Collapsed state. The sidebar is displayed with the minimum width.
+Collapsed state. The side tab bar is displayed with a fixed width of 96 vp.
 
 **Since:** 26.1.0
 
@@ -36,7 +36,7 @@ Collapsed state. The sidebar is displayed with the minimum width.
 EXPANDED = 2
 ```
 
-Expanded. The sidebar is displayed with a width greater than the minimum width.
+Expanded state. The side tab bar is displayed with a width greater than 96 vp.
 
 **Since:** 26.1.0
 

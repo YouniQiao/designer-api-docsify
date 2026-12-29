@@ -12,6 +12,28 @@ interface FloatingTabBarStyle
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
+## adaptiveTabItemLayout
+
+```TypeScript
+adaptiveTabItemLayout?: boolean
+```
+
+页签图标与文本的布局是否随断点变化自适应切换。设置为true时，会跟随断点变化在上下布局和水平布局间切换。设置为false时，不跟随切换。
+
+默认值：false。
+
+**类型：** boolean
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-FloatingTabBarStyle-adaptiveTabItemLayout?: boolean--><!--Device-FloatingTabBarStyle-adaptiveTabItemLayout?: boolean-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
 ## adaptToHandedness
 
 ```TypeScript
@@ -131,6 +153,46 @@ maskHeight?: Length
 **原子化服务API：** 从API版本26.0.0开始，该接口支持在原子化服务中使用。
 
 <!--Device-FloatingTabBarStyle-maskHeight?: Length--><!--Device-FloatingTabBarStyle-maskHeight?: Length-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+## maxWidth
+
+```TypeScript
+maxWidth?: Length
+```
+
+页签栏的最大宽度。不能以百分比形式设置。
+
+**类型：** [Length](../arkts-apis/arkts-arkui-length-t.md)
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-FloatingTabBarStyle-maxWidth?: Length--><!--Device-FloatingTabBarStyle-maxWidth?: Length-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+## offset
+
+```TypeScript
+offset?: Position | Edges | LocalizedEdges
+```
+
+条形的偏移量。
+
+**类型：** Position &#124; Edges &#124; [LocalizedEdges](../arkts-apis/arkts-arkui-localizededges-i.md)
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-FloatingTabBarStyle-offset?: Position | Edges | LocalizedEdges--><!--Device-FloatingTabBarStyle-offset?: Position | Edges | LocalizedEdges-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 

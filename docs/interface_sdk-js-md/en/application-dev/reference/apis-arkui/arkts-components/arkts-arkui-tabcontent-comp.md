@@ -57,8 +57,8 @@ Creates the **TabContent** component, which represents the content associated wi
 | [DrawableTabBarIndicator](arkts-arkui-tabcontent-comp-drawabletabbarindicator-i.md) | Uses an image resource as the indicator. |
 | [IndicatorStyle](arkts-arkui-tabcontent-comp-indicatorstyle-i.md) | Represents an indicator style object. |
 | [LabelStyle](arkts-arkui-tabcontent-comp-labelstyle-i.md) | Represents a style object for the label text and font. |
-| [SidebarSection](arkts-arkui-tabcontent-comp-sidebarsection-i.md) | Defines a partial grouping of sidebars with headings. |
-| [TabBarBadgeStyle](arkts-arkui-tabcontent-comp-tabbarbadgestyle-i.md) | Represents a tab bar badge style object. |
+| [SidebarSection](arkts-arkui-tabcontent-comp-sidebarsection-i.md) | Defines a sidebar section object, which is used to classify and display tabs by title. |
+| [TabBarBadgeStyle](arkts-arkui-tabcontent-comp-tabbarbadgestyle-i.md) | Defines the style object for the tab badge. |
 | [TabBarIconStyle](arkts-arkui-tabcontent-comp-tabbariconstyle-i.md) | Represents a tab bar icon style object. |
 | [TabBarOptions](arkts-arkui-tabcontent-comp-tabbaroptions-i.md) | Defines the options for configuring images and text content on the tabs. |
 
@@ -67,7 +67,7 @@ Creates the **TabContent** component, which represents the content associated wi
 | Name | Description |
 | --- | --- |
 | [DrawableDescriptor](arkts-arkui-tabcontent-comp-drawabledescriptor-t.md) | Defines the input parameter object of the **drawable** attribute in the **DrawableTabBarIndicator** object. |
-| [TabBarBadgeType](arkts-arkui-tabcontent-comp-tabbarbadgetype-t.md) | Types for TabBar badge. |
+| [TabBarBadgeType](arkts-arkui-tabcontent-comp-tabbarbadgetype-t.md) | Defines the union type of the content displayed by the badge. |
 
 ### Enums
 

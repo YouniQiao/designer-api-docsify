@@ -15,77 +15,77 @@ enum AssetStatus
 ## ASSET_ABNORMAL
 
 ```TypeScript
-ASSET_ABNORMAL = 5
+ASSET_ABNORMAL
 ```
 
 表示资产状态异常。
 
 **起始版本：** 10
 
-<!--Device-AssetStatus-ASSET_ABNORMAL = 5--><!--Device-AssetStatus-ASSET_ABNORMAL = 5-End-->
+<!--Device-AssetStatus-ASSET_ABNORMAL--><!--Device-AssetStatus-ASSET_ABNORMAL-End-->
 
 **系统能力：** SystemCapability.DistributedDataManager.RelationalStore.Core
 
 ## ASSET_DELETE
 
 ```TypeScript
-ASSET_DELETE = 4
+ASSET_DELETE
 ```
 
 表示资产需要在云端删除。
 
 **起始版本：** 10
 
-<!--Device-AssetStatus-ASSET_DELETE = 4--><!--Device-AssetStatus-ASSET_DELETE = 4-End-->
+<!--Device-AssetStatus-ASSET_DELETE--><!--Device-AssetStatus-ASSET_DELETE-End-->
 
 **系统能力：** SystemCapability.DistributedDataManager.RelationalStore.Core
 
 ## ASSET_DOWNLOADING
 
 ```TypeScript
-ASSET_DOWNLOADING = 6
+ASSET_DOWNLOADING
 ```
 
 表示资产正在下载到本地设备。
 
 **起始版本：** 10
 
-<!--Device-AssetStatus-ASSET_DOWNLOADING = 6--><!--Device-AssetStatus-ASSET_DOWNLOADING = 6-End-->
+<!--Device-AssetStatus-ASSET_DOWNLOADING--><!--Device-AssetStatus-ASSET_DOWNLOADING-End-->
 
 **系统能力：** SystemCapability.DistributedDataManager.RelationalStore.Core
 
 ## ASSET_INSERT
 
 ```TypeScript
-ASSET_INSERT = 2
+ASSET_INSERT
 ```
 
 表示资产需要插入到云端。
 
 **起始版本：** 10
 
-<!--Device-AssetStatus-ASSET_INSERT = 2--><!--Device-AssetStatus-ASSET_INSERT = 2-End-->
+<!--Device-AssetStatus-ASSET_INSERT--><!--Device-AssetStatus-ASSET_INSERT-End-->
 
 **系统能力：** SystemCapability.DistributedDataManager.RelationalStore.Core
 
 ## ASSET_NORMAL
 
 ```TypeScript
-ASSET_NORMAL = 1
+ASSET_NORMAL
 ```
 
 表示资产状态正常。
 
 **起始版本：** 10
 
-<!--Device-AssetStatus-ASSET_NORMAL = 1--><!--Device-AssetStatus-ASSET_NORMAL = 1-End-->
+<!--Device-AssetStatus-ASSET_NORMAL--><!--Device-AssetStatus-ASSET_NORMAL-End-->
 
 **系统能力：** SystemCapability.DistributedDataManager.RelationalStore.Core
 
 ## ASSET_TO_DOWNLOAD
 
 ```TypeScript
-ASSET_TO_DOWNLOAD = 7
+ASSET_TO_DOWNLOAD
 ```
 
 表示资产待下载。
@@ -94,20 +94,20 @@ ASSET_TO_DOWNLOAD = 7
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-<!--Device-AssetStatus-ASSET_TO_DOWNLOAD = 7--><!--Device-AssetStatus-ASSET_TO_DOWNLOAD = 7-End-->
+<!--Device-AssetStatus-ASSET_TO_DOWNLOAD--><!--Device-AssetStatus-ASSET_TO_DOWNLOAD-End-->
 
 **系统能力：** SystemCapability.DistributedDataManager.RelationalStore.Core
 
 ## ASSET_UPDATE
 
 ```TypeScript
-ASSET_UPDATE = 3
+ASSET_UPDATE
 ```
 
 表示资产需要更新到云端。
 
 **起始版本：** 10
 
-<!--Device-AssetStatus-ASSET_UPDATE = 3--><!--Device-AssetStatus-ASSET_UPDATE = 3-End-->
+<!--Device-AssetStatus-ASSET_UPDATE--><!--Device-AssetStatus-ASSET_UPDATE-End-->
 
 **系统能力：** SystemCapability.DistributedDataManager.RelationalStore.Core

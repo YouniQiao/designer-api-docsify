@@ -18,7 +18,7 @@ function injectText(text: string): Promise<void>
 
 **起始版本：** 26.1.0
 
-**需要权限：** [ohos.permission.OPERATE_TEXT_ACROSS_APPLICATION](../../../security/AccessToken/restricted-permissions.md#ohospermissionoperate_text_across_application) or [ohos.permission.CONTROL_DEVICE](../../../security/AccessToken/restricted-permissions.md#ohospermissioncontrol_device)
+**需要权限：** [ohos.permission.OPERATE_TEXT_ACROSS_APPLICATION](../../../security/AccessToken/permissions-for-all-manual-settings.md#ohospermissionoperate_text_across_application) or [ohos.permission.CONTROL_DEVICE](../../../security/AccessToken/restricted-permissions.md#ohospermissioncontrol_device)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 

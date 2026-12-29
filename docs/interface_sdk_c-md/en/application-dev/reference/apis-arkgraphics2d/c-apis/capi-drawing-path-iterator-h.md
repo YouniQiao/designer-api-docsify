@@ -77,6 +77,8 @@ Creates an **OH_Drawing_PathIterator** object.
 
 **Since**: 23
 
+**Resource release**: [OH_Drawing_PathIteratorDestroy()](#oh_drawing_pathiteratordestroy)
+
 **Parameters**:
 
 | Parameter | Description |

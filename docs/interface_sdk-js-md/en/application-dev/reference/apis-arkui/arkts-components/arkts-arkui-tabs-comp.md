@@ -73,7 +73,7 @@ Creates a **Tabs** container.
 | [TabsSidebarSearchableOptions](arkts-arkui-tabs-comp-tabssidebarsearchableoptions-i.md) | Defines the options for the searchable sidebar tab bar. |
 | [TabsSidebarTitleBarOptions](arkts-arkui-tabs-comp-tabssidebartitlebaroptions-i.md) | Defines ths options for the title bar of the sidebar tab bar. The title bar is displayed above the header area. When the title bar is set, the expand/collapse button moves from the default left side to the right side of the title bar. |
 | [TabViewCustomization](arkts-arkui-tabs-comp-tabviewcustomization-i.md) | Defines the centralized customization configuration for the sidebar tab bar. |
-| [TopFloatingTabBarStyle](arkts-arkui-tabs-comp-topfloatingtabbarstyle-i.md) | Provides an interface for the options for the top floating tab bar style. |
+| [TopFloatingTabBarStyle](arkts-arkui-tabs-comp-topfloatingtabbarstyle-i.md) | Defines the configuration options for the top floating style of the tab bar. |
 
 ### Types
 
@@ -108,5 +108,5 @@ Creates a **Tabs** container.
 | [TabsMiniBarLayoutMode](arkts-arkui-tabs-comp-tabsminibarlayoutmode-e.md) | Defines the bar layout mode for MiniBar and TabBar arrangement. |
 | [TabsMiniBarStyle](arkts-arkui-tabs-comp-tabsminibarstyle-e.md) | Enumerates the display styles of the MiniBar. |
 | [TabsNestedScrollMode](arkts-arkui-tabs-comp-tabsnestedscrollmode-e.md) | Enumerates the nested scrolling modes of the **Tabs** component and its parent container. |
-| [TabsSidebarDisplayStyle](arkts-arkui-tabs-comp-tabssidebardisplaystyle-e.md) | Enumerates the display styles of the tab side bar. |
+| [TabsSidebarDisplayStyle](arkts-arkui-tabs-comp-tabssidebardisplaystyle-e.md) | Enumerates the sidebar display modes. |
 | [TabsSidebarStatus](arkts-arkui-tabs-comp-tabssidebarstatus-e.md) | Indicates the enumeration of the tabbar display status. This enumeration is used for [onSidebarStatusChange](arkts-arkui-tabs-comp-attribute.md#onsidebarstatuschange) callback to notify developers when the sidebar switches between the hidden, collapsed, and expanded states. This parameter is valid only when the tab bar is displayed as a sidebar. |

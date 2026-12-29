@@ -172,5 +172,5 @@ sendSync(data: Record<string, Object>): Record<string, Object>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [100011](../errorcode-uiextension.md#100011-未注册同步回调) | No callback has been registered to response this request. |
+| [100011](../errorcode-uiextension.md#100011-未注册同步回调) | No callback has been registered to respond to this request. |
 | [100012](../errorcode-uiextension.md#100012-数据发送失败) | Transferring data failed. |

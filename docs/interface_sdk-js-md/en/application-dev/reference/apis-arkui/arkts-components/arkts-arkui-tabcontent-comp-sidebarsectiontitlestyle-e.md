@@ -18,7 +18,7 @@ Enumeration of the title font style.
 EMPHASIZED = 1
 ```
 
-Heading style for accent fonts.
+Title style of the emphasized font. The font is larger and bolder.
 
 **Since:** 26.1.0
 

@@ -98,6 +98,8 @@ Divides the image into lattices. The lattices on both even columns and even rows
 
 **Since**: 23
 
+**Resource release**: [OH_Drawing_LatticeDestroy()](#oh_drawing_latticedestroy)
+
 **Parameters**:
 
 | Parameter | Description |
@@ -111,7 +113,7 @@ Divides the image into lattices. The lattices on both even columns and even rows
 | uint32_t rectTypeCount | Size of the **rectTypes** array. If **rectTypes** is not a null pointer, the array size must be **(xCount + 1)*(yCount + 1)**. If **rectTypes** is a null pointer, the array size must be **0**. |
 | const uint32_t\* colors | Array of colors used to fill the lattice. |
 | uint32_t colorCount | Size of the **colors** array. If **colors** is not a null pointer, the array size must be **( xCount + 1)*(yCount + 1)**. If **colors** is a null pointer, the array size must be **0**. |
-| [OH_Drawing_Lattice](capi-drawing-oh-drawing-lattice.md)\*\* lattice | Double pointer to an [OH_Drawing_Lattice](capi-drawing-oh-drawing-lattice.md) object, which serves as an output parameter returned to the caller. |
+| [OH_Drawing_Lattice](capi-drawing-oh-drawing-lattice.md)\*\* lattice | Level-2 pointer to the rectangular grid object [OH_Drawing_Lattice](capi-drawing-oh-drawing-lattice.md), which is returned as an output parameter to the caller. Use [OH_Drawing_LatticeDestroy()](capi-drawing-lattice-h.md#oh_drawing_latticedestroy) to release the object when it is no longer needed. |
 
 **Returns**:
 

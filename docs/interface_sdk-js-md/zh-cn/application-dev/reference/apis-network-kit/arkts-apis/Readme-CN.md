@@ -139,7 +139,9 @@
   <!--Del-->
   - [getAllActiveIfaces（系统接口）](arkts-network-ethernet-getallactiveifaces-f-sys.md)<!--DelEnd-->
   - [getEthernetDeviceInfos](arkts-network-ethernet-getethernetdeviceinfos-f.md)
-  - [getIfaceConfig](arkts-network-ethernet-getifaceconfig-f.md)
+  - [getEthernetIfaceConfig](arkts-network-ethernet-getethernetifaceconfig-f.md)
+  <!--Del-->
+  - [getIfaceConfig（系统接口）](arkts-network-ethernet-getifaceconfig-f-sys.md)<!--DelEnd-->
   - [getMacAddress](arkts-network-ethernet-getmacaddress-f.md)
   <!--Del-->
   - [isEthernetEnabled（系统接口）](arkts-network-ethernet-isethernetenabled-f-sys.md)<!--DelEnd-->
@@ -150,10 +152,14 @@
   <!--Del-->
   - [setIfaceConfig（系统接口）](arkts-network-ethernet-setifaceconfig-f-sys.md)<!--DelEnd-->
   - [EthernetDeviceInfos](arkts-network-ethernet-ethernetdeviceinfos-i.md)
-  - [InterfaceConfiguration](arkts-network-ethernet-interfaceconfiguration-i.md)
+  - [EthernetIfaceConfig](arkts-network-ethernet-ethernetifaceconfig-i.md)
+  <!--Del-->
+  - [InterfaceConfiguration（系统接口）](arkts-network-ethernet-interfaceconfiguration-i-sys.md)<!--DelEnd-->
   - [InterfaceStateInfo](arkts-network-ethernet-interfacestateinfo-i.md)
+  - [IpInfo](arkts-network-ethernet-ipinfo-i.md)
   - [MacAddressInfo](arkts-network-ethernet-macaddressinfo-i.md)
   - [HttpProxy](arkts-network-ethernet-httpproxy-t.md)
+  - [NetAddress](arkts-network-ethernet-netaddress-t.md)
   - [DeviceConnectionType](arkts-network-ethernet-deviceconnectiontype-e.md)
   - [IPSetMode](arkts-network-ethernet-ipsetmode-e.md)
 - [@ohos.net.http（数据请求）](arkts-network-net-http.md)

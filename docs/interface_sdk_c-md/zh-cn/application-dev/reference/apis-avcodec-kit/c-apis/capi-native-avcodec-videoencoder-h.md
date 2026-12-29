@@ -4,8 +4,6 @@
 
 声明用于视频编码的接口。
 
-**引用文件：** <multimedia/player_framework/native_avcodec_videoencoder.h>
-
 **库：** libnative_media_venc.so
 
 **系统能力：** SystemCapability.Multimedia.Media.VideoEncoder
@@ -110,7 +108,7 @@ typedef void (*OH_VideoEncoder_OnNeedInputParameter)(OH_AVCodec *codec, uint32_t
 | -- | -- |
 | [OH_AVCodec](capi-codecbase-oh-avcodec.md) \*codec | 指向视频编码实例的指针。 |
 | uint32_t index | 对应编码帧的index。 |
-| OH_AVFormat \*parameter |  编码参数。 |
+| OH_AVFormat \*parameter | 编码参数。 |
 | void \*userData | 开发者执行回调所依赖的数据。 |
 
 ### OH_VideoEncoder_CreateByMime()
@@ -847,7 +845,7 @@ OH_AVFormat *OH_VideoEncoder_GetInputDescription(OH_AVCodec *codec)
 
 | 类型 | 说明 |
 | -- | -- |
-| OH_AVFormat \* | 返回指向OH_AVFormat实例的指针。当codec指针非编码实例，或者为空指针，则返回NULL。 |
+| OH_AVFormat \* | 返回指向OH_AVFormat实例的指针。当codec指针为非编码实例或空指针，则返回NULL。 |
 
 ### OH_VideoEncoder_IsValid()
 

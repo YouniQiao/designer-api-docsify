@@ -13,7 +13,7 @@ export declare function sendMouseEvent(event: MouseEvent): boolean
 
 发送鼠标事件。此接口仅用于对应用的测试，使用时建议等应用启动且布局完成后再调用此接口。由于耗时长，不建议使用。
 
-**起始版本：** 11
+**起始版本：** 9
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 

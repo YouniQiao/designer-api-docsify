@@ -1257,13 +1257,13 @@ Obtains the rectangular bounding box for each glyph in the glyph array.
 | [const OH_Drawing_Font](capi-drawing-oh-drawing-font.md)\* font | Pointer to the [OH_Drawing_Font](capi-drawing-oh-drawing-font.md) object. |
 | const uint16_t\* glyphs | Pointer to a glyph array. |
 | uint32_t count | Length of the glyph array. |
-| [OH_Drawing_Array](capi-drawing-oh-drawing-array.md)\* bounds | Pointer to a rectangular bounding box array. |
+| [OH_Drawing_Array](capi-drawing-oh-drawing-array.md)\* bounds | Rectangle boundary array, which stores the obtained glyph rectangle boundary and is used as an output parameter. The number of elements in the array must be greater than or equal to count. Otherwise, OH_DRAWING_ERROR_INVALID_PARAMETER is returned. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| [OH_Drawing_ErrorCode](capi-drawing-error-code-h.md#oh_drawing_errorcode) | Returns one of the following result codes: **OH_DRAWING_SUCCESS** if the operation is successful. **OH_DRAWING_ERROR_INVALID_PARAMETER** if any of **font**, **glyphs**, or **bounds** is NULL or **count** is **0**. |
+| [OH_Drawing_ErrorCode](capi-drawing-error-code-h.md#oh_drawing_errorcode) | The function returns the execution error code. If OH_DRAWING_SUCCESS is returned, the execution is successful. Returns OH_DRAWING_ERROR_INVALID_PARAMETER, indicating that font, glyphs, or bounds are empty, count is zero, or the number of elements in the bounds array is less than count. |
 
 ### OH_Drawing_FontGetPathForGlyph()
 

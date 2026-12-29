@@ -2475,7 +2475,7 @@ This interface is used to report the node path information of the XComponent com
 | Parameter | Description |
 | -- | -- |
 | [OH_NativeXComponent](capi-oh-nativexcomponent-native-xcomponent-oh-nativexcomponent.md) \*component | [in] indicates the pointer to the [OH_NativeXComponent](capi-oh-nativexcomponent-native-xcomponent-oh-nativexcomponent.md) instance. The value cannot be NULL. |
-| const char \*path | [in] indicates the component node path, which cannot be null or empty. |
+| const char \*path | [in] indicates the component node path string, which cannot be null or empty and contains a maximum of 1024 bytes. |
 
 **Returns**:
 

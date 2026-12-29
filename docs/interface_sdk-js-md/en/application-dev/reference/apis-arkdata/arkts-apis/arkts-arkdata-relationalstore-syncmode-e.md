@@ -15,28 +15,28 @@ Defines the database synchronization mode. Use the enum name rather than the enu
 ## SYNC_MODE_CLOUD_FIRST
 
 ```TypeScript
-SYNC_MODE_CLOUD_FIRST = 6
+SYNC_MODE_CLOUD_FIRST
 ```
 
 Synchronize data from the cloud to a local device.
 
 **Since:** 10
 
-<!--Device-SyncMode-SYNC_MODE_CLOUD_FIRST = 6--><!--Device-SyncMode-SYNC_MODE_CLOUD_FIRST = 6-End-->
+<!--Device-SyncMode-SYNC_MODE_CLOUD_FIRST--><!--Device-SyncMode-SYNC_MODE_CLOUD_FIRST-End-->
 
 **System capability:** SystemCapability.DistributedDataManager.CloudSync.Client
 
 ## SYNC_MODE_NATIVE_FIRST
 
 ```TypeScript
-SYNC_MODE_NATIVE_FIRST = 5
+SYNC_MODE_NATIVE_FIRST
 ```
 
 Synchronize data from a local device to the cloud.
 
 **Since:** 10
 
-<!--Device-SyncMode-SYNC_MODE_NATIVE_FIRST = 5--><!--Device-SyncMode-SYNC_MODE_NATIVE_FIRST = 5-End-->
+<!--Device-SyncMode-SYNC_MODE_NATIVE_FIRST--><!--Device-SyncMode-SYNC_MODE_NATIVE_FIRST-End-->
 
 **System capability:** SystemCapability.DistributedDataManager.CloudSync.Client
 
@@ -71,13 +71,13 @@ Data is pushed from a local device to a remote device.
 ## SYNC_MODE_TIME_FIRST
 
 ```TypeScript
-SYNC_MODE_TIME_FIRST = 4
+SYNC_MODE_TIME_FIRST
 ```
 
 Synchronize with the data with the latest modification time.
 
 **Since:** 10
 
-<!--Device-SyncMode-SYNC_MODE_TIME_FIRST = 4--><!--Device-SyncMode-SYNC_MODE_TIME_FIRST = 4-End-->
+<!--Device-SyncMode-SYNC_MODE_TIME_FIRST--><!--Device-SyncMode-SYNC_MODE_TIME_FIRST-End-->
 
 **System capability:** SystemCapability.DistributedDataManager.CloudSync.Client

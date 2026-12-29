@@ -4821,11 +4821,11 @@ key(value: string): T
 
 Sets a unique identifier for this component, with uniqueness guaranteed by the user.<br>This API is used only for test purposes. When this attribute is used with **id**, the last assigned value takes effect. You are advised to set only **id**.
 
-**Since:** 23
+**Since:** 12
 
 **Model restriction:** This API can be used only in the stage model.
 
-**Atomic service API:** This API can be used in atomic services since API version 23.
+**Atomic service API:** This API can be used in atomic services since API version 12.
 
 <!--Device-CommonMethod-key(value: string): T--><!--Device-CommonMethod-key(value: string): T-End-->
 

@@ -356,9 +356,9 @@ getRow(): ValuesBucket
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not System Application. |
-| 15600000 | Internal error. Possible causes: System error. |
-| 15600001 | The DataShareResultSet instance is already closed. |
-| 15600002 | The DataShareResultSet is empty or the row index is out of bounds. |
+| [15600000](../errorcode-data-DataShareResultSet-sys.md#15600000-内部错误) | Internal error. Possible causes: System error. |
+| [15600001](../errorcode-data-DataShareResultSet-sys.md#15600001-datashareresultset结果集被关闭) | The DataShareResultSet instance is already closed. |
+| [15600002](../errorcode-data-DataShareResultSet-sys.md#15600002-结果集为空或行索引越界) | The DataShareResultSet is empty or the row index is out of bounds. |
 
 ## getRows
 
@@ -396,10 +396,10 @@ getRows(maxCount: number, position?: number): Promise<ValuesBucket[]>
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not System Application. |
-| 15600000 | Internal error. Possible causes: System error. |
-| 15600001 | The DataShareResultSet instance is already closed. |
-| 15600002 | The DataShareResultSet is empty or the row index is out of bounds. |
-| 15600003 | Invalid arguments. Possible causes: The input arguments are out of the valid range. |
+| [15600000](../errorcode-data-DataShareResultSet-sys.md#15600000-内部错误) | Internal error. Possible causes: System error. |
+| [15600001](../errorcode-data-DataShareResultSet-sys.md#15600001-datashareresultset结果集被关闭) | The DataShareResultSet instance is already closed. |
+| [15600002](../errorcode-data-DataShareResultSet-sys.md#15600002-结果集为空或行索引越界) | The DataShareResultSet is empty or the row index is out of bounds. |
+| [15600003](../errorcode-data-DataShareResultSet-sys.md#15600003-参数错误) | Invalid arguments. Possible causes: The input arguments are out of the valid range. |
 
 ## getString
 

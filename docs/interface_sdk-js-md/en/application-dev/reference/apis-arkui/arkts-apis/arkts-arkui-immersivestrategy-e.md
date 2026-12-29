@@ -80,11 +80,7 @@ BIND_SHEET_EXPAND_SAFE_AREA = 7
 
 Expand the title area of bindSheet as safe area for the content region.
 
-> **NOTE:** 
-> 
-> When this strategy is applied via [applyDefaultImmersiveStrategy](arkts-arkui-arkui-uicontext-uicontext-c.md#applydefaultimmersivestrategy),
-> bindSheet's [titleBarHoverMode](../arkts-components/arkts-arkui-common-comp-sheetoptions-i.md#titlebarhovermode) defaults to
-> [SAFE_AREA_PADDING](../arkts-components/arkts-arkui-common-comp-sheettitlebarhovermode-e.md#safe_area_padding).
+When this strategy is applied via [applyDefaultImmersiveStrategy](arkts-arkui-arkui-uicontext-uicontext-c.md#applydefaultimmersivestrategy), bindSheet's [titleBarHoverMode](../arkts-components/arkts-arkui-common-comp-sheetoptions-i.md#titlebarhovermode) defaults to [SAFE_AREA_PADDING](../arkts-components/arkts-arkui-common-comp-sheettitlebarhovermode-e.md#safe_area_padding).
 
 **Since:** 26.1.0
 
@@ -138,7 +134,7 @@ Expands the clip content of the List component to the safe area.
 NAVIGATION_EXPAND_SAFE_AREA = 8
 ```
 
-Expands the TitleBar and ToolBar of Navigation/NavDestination as safe areas for the content region.
+Expands the title bar and toolbar of the Navigation/NavDestination component as the safe area of the content area. If the title bar or toolbar style is explicitly set on the Navigation/NavDestination component, the explicit setting takes precedence over this configuration.
 
 **Since:** 26.1.0
 
@@ -174,7 +170,7 @@ Expands the clip content of the Scroll component to the safe area.
 TABS_EXPAND_SAFE_AREA = 9
 ```
 
-Expands the TabBar of Tabs as safe areas for the content region.
+Extends the TabBar of the Tabs component to the safe area of the content area. After this strategy is applied through UIContext.applyDefaultImmersiveStrategy, a Tabs component for which barOverlap is not explicitly set uses the BarOverlapMode.SAFE_AREA_PADDING mode by default.
 
 **Since:** 26.1.0
 

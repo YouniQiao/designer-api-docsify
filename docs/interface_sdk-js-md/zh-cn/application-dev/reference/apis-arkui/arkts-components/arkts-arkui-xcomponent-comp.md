@@ -136,3 +136,11 @@ XComponent(value: { id: string; type: string; libraryname?: string; controller?:
 | 名称 | 说明 |
 | --- | --- |
 | [HdrType](arkts-arkui-xcomponent-comp-hdrtype-e.md) | HDR内容的高动态范围渲染类型。 |
+
+<!--Del-->
+### 枚举（系统接口）
+
+| 名称 | 说明 |
+| --- | --- |
+| [XComponentExtraFlag](arkts-arkui-xcomponent-comp-xcomponentextraflag-e-sys.md) | XComponent额外标志的枚举定义。 |
+<!--DelEnd-->

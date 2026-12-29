@@ -48,12 +48,12 @@ Declare the interface used for video encoding.
 | [OH_AVErrCode OH_VideoEncoder_PushInputBuffer(OH_AVCodec \*codec, uint32_t index)](#oh_videoencoder_pushinputbuffer) | - | Pushes the OH_AVBuffer corresponding to the index to a video encoder in buffer mode. |
 | [OH_AVErrCode OH_VideoEncoder_PushInputParameter(OH_AVCodec \*codec, uint32_t index)](#oh_videoencoder_pushinputparameter) | - | Pushes the parameter configured for a frame with the given index to a video encoder in surface mode. |
 | [OH_AVErrCode OH_VideoEncoder_FreeOutputBuffer(OH_AVCodec \*codec, uint32_t index)](#oh_videoencoder_freeoutputbuffer) | - | Returns the processed OH_AVBuffer corresponding to the index to a video encoder. You need to call this function to release the output buffer in a timely manner. Otherwise, the encoding process is blocked.<br> For details, see step 13 in surface mode or step 11 in buffer mode in [Video Encoding](../../../media/avcodec/video-encoding.md#surface-mode). |
+| [OH_AVFormat \*OH_VideoEncoder_GetInputDescription(OH_AVCodec \*codec)](#oh_videoencoder_getinputdescription) | - | Obtains the description of the image received by a video encoder. This function must be called after [OH_VideoEncoder_Configure()](capi-native-avcodec-videoencoder-h.md#oh_videoencoder_configure) is called.<br> You must call [OH_AVFormat_Destroy()](capi-native-avformat-h.md#oh_avformat_destroy) to release the OH_AVFormat instance in the return value. |
+| [OH_AVErrCode OH_VideoEncoder_IsValid(OH_AVCodec \*codec, bool \*isValid)](#oh_videoencoder_isvalid) | - | Check whether the current codec instance is valid. |
 | [OH_AVErrCode OH_VideoEncoder_QueryInputBuffer(struct OH_AVCodec \*codec, uint32_t \*index, int64_t timeoutUs)](#oh_videoencoder_queryinputbuffer) | - | Obtains the index of the next available input buffer.<br> After calling this function, you must call [OH_VideoEncoder_GetInputBuffer()](capi-native-avcodec-videoencoder-h.md#oh_videoencoder_getinputbuffer) to obtain the buffer instance and call [OH_VideoEncoder_PushInputBuffer()](capi-native-avcodec-videoencoder-h.md#oh_videoencoder_pushinputbuffer) to pass the buffer instance to the encoder.<br> Note that the preceding operations are supported only in synchronous mode. |
 | [OH_AVBuffer \*OH_VideoEncoder_GetInputBuffer(struct OH_AVCodec \*codec, uint32_t index)](#oh_videoencoder_getinputbuffer) | - | Obtains the instance of the available input buffer.<br> Note that this function works only in synchronous mode. |
 | [OH_AVErrCode OH_VideoEncoder_QueryOutputBuffer(struct OH_AVCodec \*codec, uint32_t \*index, int64_t timeoutUs)](#oh_videoencoder_queryoutputbuffer) | - | Obtains the index of the next available output buffer. Through the buffer instance obtained via [OH_VideoEncoder_GetOutputBuffer()](capi-native-avcodec-videoencoder-h.md#oh_videoencoder_getoutputbuffer), you can return the processed output buffer to the encoder by calling [OH_VideoEncoder_FreeOutputBuffer()](capi-native-avcodec-videoencoder-h.md#oh_videoencoder_freeoutputbuffer).<br> Note that the preceding operations are supported only in synchronous mode. |
 | [OH_AVBuffer \*OH_VideoEncoder_GetOutputBuffer(struct OH_AVCodec \*codec, uint32_t index)](#oh_videoencoder_getoutputbuffer) | - | Obtains the instance of the available output buffer.<br> Note that this function works only in synchronous mode. |
-| [OH_AVFormat \*OH_VideoEncoder_GetInputDescription(OH_AVCodec \*codec)](#oh_videoencoder_getinputdescription) | - | Obtains the description of the image received by a video encoder. This function must be called after [OH_VideoEncoder_Configure()](capi-native-avcodec-videoencoder-h.md#oh_videoencoder_configure) is called.<br> You must call [OH_AVFormat_Destroy()](capi-native-avformat-h.md#oh_avformat_destroy) to release the OH_AVFormat instance in the return value. |
-| [OH_AVErrCode OH_VideoEncoder_IsValid(OH_AVCodec \*codec, bool \*isValid)](#oh_videoencoder_isvalid) | - | Check whether the current codec instance is valid. |
 
 ## Enum type description
 
@@ -819,6 +819,63 @@ Returns the processed OH_AVBuffer corresponding to the index to a video encoder.
 | -- | -- |
 | OH_AVErrCode | [AV_ERR_OK](capi-native-averrors-h.md#oh_averrcode): The operation is successful. <br>[AV_ERR_NO_MEMORY](capi-native-averrors-h.md#oh_averrcode): An internal exception occurs in the encoder instance, for example, an unexpected nullptr. <br>[AV_ERR_INVALID_VAL](capi-native-averrors-h.md#oh_averrcode):<br>1. The value of **codec** is nullptr or does not point to an encoder instance. <br>2. The index is invalid. This error does not affect the subsequent encoding process. <br>[AV_ERR_UNKNOWN](capi-native-averrors-h.md#oh_averrcode): An unknown error occurs. <br>[AV_ERR_OPERATE_NOT_PERMIT](capi-native-averrors-h.md#oh_averrcode): The operation is not allowed. <br>[AV_ERR_INVALID_STATE](capi-native-averrors-h.md#oh_averrcode): This API cannot be called in the current encoder state. |
 
+### OH_VideoEncoder_GetInputDescription()
+
+```c
+OH_AVFormat *OH_VideoEncoder_GetInputDescription(OH_AVCodec *codec)
+```
+
+**Description**
+
+Obtains the description of the image received by a video encoder. This function must be called after [OH_VideoEncoder_Configure()](capi-native-avcodec-videoencoder-h.md#oh_videoencoder_configure) is called.<br> You must call [OH_AVFormat_Destroy()](capi-native-avformat-h.md#oh_avformat_destroy) to release the OH_AVFormat instance in the return value.
+
+<!--Device-OH_AVFormat *OH_VideoEncoder_GetInputDescription(OH_AVCodec *codec)--><!--Device-OH_AVFormat *OH_VideoEncoder_GetInputDescription(OH_AVCodec *codec)-End-->
+
+**System capability**: SystemCapability.Multimedia.Media.VideoEncoder
+
+**Since**: 10
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [OH_AVCodec](capi-codecbase-oh-avcodec.md) \*codec | Pointer to a video encoder instance. |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| OH_AVFormat \* | Returns a pointer to an OH_AVFormat instance. If the codec pointer is a non-encoding instance or a null pointer, NULL is returned. |
+
+### OH_VideoEncoder_IsValid()
+
+```c
+OH_AVErrCode OH_VideoEncoder_IsValid(OH_AVCodec *codec, bool *isValid)
+```
+
+**Description**
+
+Check whether the current codec instance is valid.
+
+<!--Device-OH_AVErrCode OH_VideoEncoder_IsValid(OH_AVCodec *codec, bool *isValid)--><!--Device-OH_AVErrCode OH_VideoEncoder_IsValid(OH_AVCodec *codec, bool *isValid)-End-->
+
+**System capability**: SystemCapability.Multimedia.Media.VideoEncoder
+
+**Since**: 10
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [OH_AVCodec](capi-codecbase-oh-avcodec.md) \*codec | Pointer to a video encoder instance. |
+| bool \*isValid | Pointer of the Boolean type. The value indicates the validity of the encoder instance only when the function returns [AV_ERR_OK](capi-native-averrors-h.md#oh_averrcode). The value **true** means that the encoder instance is valid, and **false** means the opposite. It is recommended that you initialize **isValid** to **false**. |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| OH_AVErrCode | [AV_ERR_OK](capi-native-averrors-h.md#oh_averrcode): The operation is successful. <br>[AV_ERR_INVALID_VAL](capi-native-averrors-h.md#oh_averrcode): The value of **codec** is nullptr or does not point to an encoder instance. |
+
 ### OH_VideoEncoder_QueryInputBuffer()
 
 ```c
@@ -936,62 +993,5 @@ Obtains the instance of the available output buffer.<br> Note that this function
 | Type | Description |
 | -- | -- |
 | OH_AVBuffer \* | Pointer to the OH_AVBuffer instance created. If the operation fails, NULL is returned. |
-
-### OH_VideoEncoder_GetInputDescription()
-
-```c
-OH_AVFormat *OH_VideoEncoder_GetInputDescription(OH_AVCodec *codec)
-```
-
-**Description**
-
-Obtains the description of the image received by a video encoder. This function must be called after [OH_VideoEncoder_Configure()](capi-native-avcodec-videoencoder-h.md#oh_videoencoder_configure) is called.<br> You must call [OH_AVFormat_Destroy()](capi-native-avformat-h.md#oh_avformat_destroy) to release the OH_AVFormat instance in the return value.
-
-<!--Device-OH_AVFormat *OH_VideoEncoder_GetInputDescription(OH_AVCodec *codec)--><!--Device-OH_AVFormat *OH_VideoEncoder_GetInputDescription(OH_AVCodec *codec)-End-->
-
-**System capability**: SystemCapability.Multimedia.Media.VideoEncoder
-
-**Since**: 10
-
-**Parameters**:
-
-| Parameter | Description |
-| -- | -- |
-| [OH_AVCodec](capi-codecbase-oh-avcodec.md) \*codec | Pointer to a video encoder instance. |
-
-**Returns**:
-
-| Type | Description |
-| -- | -- |
-| OH_AVFormat \* | Pointer to an OH_AVFormat instance. <br>If the value of **codec** is nullptr or does not point to an encoder instance, NULL is returned. |
-
-### OH_VideoEncoder_IsValid()
-
-```c
-OH_AVErrCode OH_VideoEncoder_IsValid(OH_AVCodec *codec, bool *isValid)
-```
-
-**Description**
-
-Check whether the current codec instance is valid.
-
-<!--Device-OH_AVErrCode OH_VideoEncoder_IsValid(OH_AVCodec *codec, bool *isValid)--><!--Device-OH_AVErrCode OH_VideoEncoder_IsValid(OH_AVCodec *codec, bool *isValid)-End-->
-
-**System capability**: SystemCapability.Multimedia.Media.VideoEncoder
-
-**Since**: 10
-
-**Parameters**:
-
-| Parameter | Description |
-| -- | -- |
-| [OH_AVCodec](capi-codecbase-oh-avcodec.md) \*codec | Pointer to a video encoder instance. |
-| bool \*isValid | Pointer of the Boolean type. The value indicates the validity of the encoder instance only when the function returns [AV_ERR_OK](capi-native-averrors-h.md#oh_averrcode). The value **true** means that the encoder instance is valid, and **false** means the opposite. It is recommended that you initialize **isValid** to **false**. |
-
-**Returns**:
-
-| Type | Description |
-| -- | -- |
-| OH_AVErrCode | [AV_ERR_OK](capi-native-averrors-h.md#oh_averrcode): The operation is successful. <br>[AV_ERR_INVALID_VAL](capi-native-averrors-h.md#oh_averrcode): The value of **codec** is nullptr or does not point to an encoder instance. |
 
 

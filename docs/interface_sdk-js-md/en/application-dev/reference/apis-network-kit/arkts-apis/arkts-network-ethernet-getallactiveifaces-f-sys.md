@@ -28,7 +28,7 @@ Obtains the active network interfaces. This API uses an asynchronous callback to
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;Array&lt;string&gt;&gt; | Yes | Callback used to return the result. |
+| callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;Array&lt;string&gt;&gt; | Yes | Callback used to return the result. The return value is the corresponding interface name. |
 
 **Error codes:**
 
@@ -83,7 +83,7 @@ Obtains the active network interfaces. This API uses a promise to return the res
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;Array&lt;string&gt;&gt; | Promise used to return the result. The return value is the corresponding API name. |
+| Promise&lt;Array&lt;string&gt;&gt; | Promise used to return the result. The return value is the corresponding interface name. |
 
 **Error codes:**
 

@@ -2,7 +2,7 @@
 
 ## 概述
 
-定义Navigation或Router组件的枚举和接口。
+定义 NavDestination 和 Router 组件的相关枚举。
 
 **库：** libace_ndk.z.so
 

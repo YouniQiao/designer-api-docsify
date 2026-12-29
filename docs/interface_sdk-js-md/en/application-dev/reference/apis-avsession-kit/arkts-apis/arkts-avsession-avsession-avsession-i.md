@@ -1952,7 +1952,7 @@ currentAVSession.offRewind();
 on(type: 'play', callback: () => void): void
 ```
 
-Register play command callback. As long as it is registered, it means that the ability supports this command. If you cancel the callback, you need to call off off When canceling the callback, need to update the supported commands list. Each playback command only supports registering one callback, and the new callback will replace the previous one.
+Register play command callback. As long as it is registered, it means that the ability supports this command. If you cancel the callback, you need to call off off When canceling the callback, need to update the supported commands list. Multiple callbacks can be registered for this event. To ensure only the latest callback executes, unregister previous callbacks first. Otherwise, all registered callbacks will fire on state changes.
 
 **Since:** 10
 
@@ -1991,7 +1991,7 @@ currentAVSession.on('play', () => {
 on(type: 'pause', callback: () => void): void
 ```
 
-Register pause command callback. As long as it is registered, it means that the ability supports this command. If you cancel the callback, you need to call off off When canceling the callback, need to update the supported commands list. Each playback command only supports registering one callback, and the new callback will replace the previous one.
+Register pause command callback. As long as it is registered, it means that the ability supports this command. If you cancel the callback, you need to call off off When canceling the callback, need to update the supported commands list. Multiple callbacks can be registered for this event. To ensure only the latest callback executes, unregister previous callbacks first. Otherwise, all registered callbacks will fire on state changes.
 
 **Since:** 10
 
@@ -2030,7 +2030,7 @@ currentAVSession.on('pause', () => {
 on(type: 'stop', callback: () => void): void
 ```
 
-Register stop command callback. As long as it is registered, it means that the ability supports this command. If you cancel the callback, you need to call off off When canceling the callback, need to update the supported commands list. Each playback command only supports registering one callback, and the new callback will replace the previous one.
+Register stop command callback. As long as it is registered, it means that the ability supports this command. If you cancel the callback, you need to call off off When canceling the callback, need to update the supported commands list. Multiple callbacks can be registered for this event. To ensure only the latest callback executes, unregister previous callbacks first. Otherwise, all registered callbacks will fire on state changes.
 
 **Since:** 10
 
@@ -2069,7 +2069,7 @@ currentAVSession.on('stop', () => {
 on(type: 'playNext', callback: () => void): void
 ```
 
-Register playNext command callback. As long as it is registered, it means that the ability supports this command. If you cancel the callback, you need to call off off When canceling the callback, need to update the supported commands list. Each playback command only supports registering one callback, and the new callback will replace the previous one.
+Register playNext command callback. As long as it is registered, it means that the ability supports this command. If you cancel the callback, you need to call off off When canceling the callback, need to update the supported commands list. Multiple callbacks can be registered for this event. To ensure only the latest callback executes, unregister previous callbacks first. Otherwise, all registered callbacks will fire on state changes.
 
 **Since:** 10
 
@@ -2108,7 +2108,7 @@ currentAVSession.on('playNext', () => {
 on(type: 'playPrevious', callback: () => void): void
 ```
 
-Register playPrevious command callback. As long as it is registered, it means that the ability supports this command. If you cancel the callback, you need to call off off When canceling the callback, need to update the supported commands list. Each playback command only supports registering one callback, and the new callback will replace the previous one.
+Register playPrevious command callback. As long as it is registered, it means that the ability supports this command. If you cancel the callback, you need to call off off When canceling the callback, need to update the supported commands list. Multiple callbacks can be registered for this event. To ensure only the latest callback executes, unregister previous callbacks first. Otherwise, all registered callbacks will fire on state changes.
 
 **Since:** 10
 
@@ -2147,7 +2147,7 @@ currentAVSession.on('playPrevious', () => {
 on(type: 'fastForward', callback: (time ?: number) => void): void
 ```
 
-Register fastForward command callback. As long as it is registered, it means that the ability supports this command. If you cancel the callback, you need to call off off When canceling the callback, need to update the supported commands list. Each playback command only supports registering one callback, and the new callback will replace the previous one.
+Register fastForward command callback. As long as it is registered, it means that the ability supports this command. If you cancel the callback, you need to call off off When canceling the callback, need to update the supported commands list. Multiple callbacks can be registered for this event. To ensure only the latest callback executes, unregister previous callbacks first. Otherwise, all registered callbacks will fire on state changes.
 
 **Since:** 10
 
@@ -2162,7 +2162,7 @@ Register fastForward command callback. As long as it is registered, it means tha
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | type | 'fastForward' | Yes | Command to register 'fastForward'. |
-| callback | (time ?: number) =&gt; void | Yes | Used to handle ('fastForward') command, described by milliseconds. |
+| callback | (time ?: number) =&gt; void | Yes | Callback used to return the result. The **time** parameter in the callback indicates the time to seek to, in seconds. |
 
 **Error codes:**
 
@@ -2186,7 +2186,7 @@ currentAVSession.on('fastForward', (time?: number) => {
 on(type: 'rewind', callback: (time ?: number) => void): void
 ```
 
-Register rewind command callback. As long as it is registered, it means that the ability supports this command. If you cancel the callback, you need to call off off When canceling the callback, need to update the supported commands list. Each playback command only supports registering one callback, and the new callback will replace the previous one.
+Register rewind command callback. As long as it is registered, it means that the ability supports this command. If you cancel the callback, you need to call off off When canceling the callback, need to update the supported commands list. Multiple callbacks can be registered for this event. To ensure only the latest callback executes, unregister previous callbacks first. Otherwise, all registered callbacks will fire on state changes.
 
 **Since:** 10
 

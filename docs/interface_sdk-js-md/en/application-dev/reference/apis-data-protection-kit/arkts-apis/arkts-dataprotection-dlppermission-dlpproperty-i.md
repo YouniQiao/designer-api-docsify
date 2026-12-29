@@ -156,7 +156,7 @@ Extended attribute of a DLP file. This parameter is left empty by default.
 fileId?: string
 ```
 
-System account ID. This parameter is left empty by default. The value contains a maximum of 255 bytes. If the value is out of range, error code 401 is thrown.
+File ID. This parameter is left empty by default. The value contains a maximum of 255 bytes. If the value is out of range, error code 401 is thrown.
 
 **Type:** string
 

@@ -32,6 +32,24 @@ FOLLOW_HOST_DPI = 0
 
 **系统接口：** 此接口为系统接口。
 
+## FOLLOW_HOST_DPI_ALL
+
+```TypeScript
+FOLLOW_HOST_DPI_ALL = 2
+```
+
+表示UIExtensionAbility的UI和子窗DPI均跟随宿主。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-DpiFollowStrategy-FOLLOW_HOST_DPI_ALL = 2--><!--Device-DpiFollowStrategy-FOLLOW_HOST_DPI_ALL = 2-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+**系统接口：** 此接口为系统接口。
+
 ## FOLLOW_UI_EXTENSION_ABILITY_DPI
 
 ```TypeScript

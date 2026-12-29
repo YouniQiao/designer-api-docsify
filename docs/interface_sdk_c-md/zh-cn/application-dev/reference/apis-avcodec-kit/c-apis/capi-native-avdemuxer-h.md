@@ -4,8 +4,6 @@
 
 声明用于音视频媒体数据解析的接口。
 
-**引用文件：** <multimedia/player_framework/native_avdemuxer.h>
-
 **库：** libnative_media_avdemuxer.so
 
 **系统能力：** SystemCapability.Multimedia.Media.Spliter
@@ -27,7 +25,7 @@
 
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
-| [typedef void (\*DRM_MediaKeySystemInfoCallback)(DRM_MediaKeySystemInfo\* mediaKeySystemInfo)](#drm_mediakeysysteminfocallback) | DRM_MediaKeySystemInfoCallback | DRM_MediaKeySystemInfo回调函数指针类型，不返回解封装器实例，适用于单个解封装器实例场景。<br> 需要使用[OH_AVDemuxer_SetMediaKeySystemInfoCallback()](capi-native-avdemuxer-h.md#oh_avdemuxer_setmediakeysysteminfocallback)接口将其设置为回调。(已废弃) |
+| [typedef void (\*DRM_MediaKeySystemInfoCallback)(DRM_MediaKeySystemInfo \*mediaKeySystemInfo)](#drm_mediakeysysteminfocallback) | DRM_MediaKeySystemInfoCallback | DRM_MediaKeySystemInfo回调函数指针类型，不返回解封装器实例，适用于单个解封装器实例场景。<br> 需要使用[OH_AVDemuxer_SetMediaKeySystemInfoCallback()](capi-native-avdemuxer-h.md#oh_avdemuxer_setmediakeysysteminfocallback)接口将其设置为回调。(已废弃) |
 | [typedef void (\*Demuxer_MediaKeySystemInfoCallback)(OH_AVDemuxer \*demuxer, DRM_MediaKeySystemInfo \*mediaKeySystemInfo)](#demuxer_mediakeysysteminfocallback) | Demuxer_MediaKeySystemInfoCallback | DRM_MediaKeySystemInfo回调函数指针类型，返回解封装器实例，适用于多个解封装器实例场景。<br> 需要使用[OH_AVDemuxer_SetDemuxerMediaKeySystemInfoCallback()](capi-native-avdemuxer-h.md#oh_avdemuxer_setdemuxermediakeysysteminfocallback)接口将其设置为回调，推荐使用。 |
 | [OH_AVDemuxer \*OH_AVDemuxer_CreateWithSource(OH_AVSource \*source)](#oh_avdemuxer_createwithsource) | - | 通过source实例创建OH_AVDemuxer实例。<br> source的创建、销毁及使用，详情请参考[OH_AVSource](capi-avsource-oh-avsource.md)。 |
 | [OH_AVErrCode OH_AVDemuxer_Destroy(OH_AVDemuxer \*demuxer)](#oh_avdemuxer_destroy) | - | 销毁OH_AVDemuxer实例并清理内部资源。同一实例只能被销毁一次。<br> 注意，销毁的实例在被重新创建之前不能再被使用。建议实例销毁成功后将指针置为NULL。 |
@@ -45,14 +43,14 @@
 ### DRM_MediaKeySystemInfoCallback()
 
 ```c
-typedef void (*DRM_MediaKeySystemInfoCallback)(DRM_MediaKeySystemInfo* mediaKeySystemInfo)
+typedef void (*DRM_MediaKeySystemInfoCallback)(DRM_MediaKeySystemInfo *mediaKeySystemInfo)
 ```
 
 **描述：**
 
 DRM_MediaKeySystemInfo回调函数指针类型，不返回解封装器实例，适用于单个解封装器实例场景。<br> 需要使用[OH_AVDemuxer_SetMediaKeySystemInfoCallback()](capi-native-avdemuxer-h.md#oh_avdemuxer_setmediakeysysteminfocallback)接口将其设置为回调。
 
-<!--Device-typedef void (*DRM_MediaKeySystemInfoCallback)(DRM_MediaKeySystemInfo* mediaKeySystemInfo)--><!--Device-typedef void (*DRM_MediaKeySystemInfoCallback)(DRM_MediaKeySystemInfo* mediaKeySystemInfo)-End-->
+<!--Device-typedef void (*DRM_MediaKeySystemInfoCallback)(DRM_MediaKeySystemInfo *mediaKeySystemInfo)--><!--Device-typedef void (*DRM_MediaKeySystemInfoCallback)(DRM_MediaKeySystemInfo *mediaKeySystemInfo)-End-->
 
 **系统能力：** SystemCapability.Multimedia.Media.Spliter
 

@@ -6768,10 +6768,10 @@ ArkUI_ErrorCode OH_ArkUI_ImageAttachment_SetResizableSlice(OH_ArkUI_ImageAttachm
 | 参数项 | 描述 |
 | -- | -- |
 | [OH_ArkUI_ImageAttachment](capi-arkui-nativemodule-oh-arkui-imageattachment.md)\* imageAttachment | [in] 指向[OH_ArkUI_ImageAttachment](capi-arkui-nativemodule-oh-arkui-imageattachment.md)对象的指针。 |
-| float left | [in] 左边缘宽度，单位为vp。取值范围：[0, +∞)。传入负数时使用默认值0。 |
-| float top | [in] 上边缘宽度，单位为vp。取值范围：[0, +∞)。传入负数时使用默认值0。 |
-| float right | [in] 右边缘宽度，单位为vp。取值范围：[0, +∞)。传入负数时使用默认值0。 |
-| float bottom | [in] 下边缘宽度，单位为vp。取值范围：[0, +∞)。传入负数时使用默认值0。 |
+| float left | [in] 左边缘宽度，单位为vp。 |
+| float top | [in] 上边缘宽度，单位为vp。 |
+| float right | [in] 右边缘宽度，单位为vp。 |
+| float bottom | [in] 下边缘宽度，单位为vp。 |
 
 **返回值：**
 
@@ -6800,10 +6800,10 @@ ArkUI_ErrorCode OH_ArkUI_ImageAttachment_GetResizableSlice(const OH_ArkUI_ImageA
 | 参数项 | 描述 |
 | -- | -- |
 | [const OH_ArkUI_ImageAttachment](capi-arkui-nativemodule-oh-arkui-imageattachment.md)\* imageAttachment | [in] 指向[OH_ArkUI_ImageAttachment](capi-arkui-nativemodule-oh-arkui-imageattachment.md)对象的指针。 |
-| float\* left | [out] 输出参数，指向左边缘宽度的指针，单位为vp。取值范围[0, +∞)。 |
-| float\* top | [out] 输出参数，指向上边缘宽度的指针，单位为vp。取值范围[0, +∞)。 |
-| float\* right | [out] 输出参数，指向右边缘宽度的指针，单位为vp。取值范围[0, +∞)。 |
-| float\* bottom | [out] 输出参数，指向下边缘宽度的指针，单位为vp。取值范围[0, +∞)。 |
+| float\* left | [out] 输出参数，指向左边缘宽度的指针，单位为vp。 |
+| float\* top | [out] 输出参数，指向上边缘宽度的指针，单位为vp。 |
+| float\* right | [out] 输出参数，指向右边缘宽度的指针，单位为vp。 |
+| float\* bottom | [out] 输出参数，指向下边缘宽度的指针，单位为vp。 |
 
 **返回值：**
 

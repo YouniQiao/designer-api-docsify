@@ -155,7 +155,7 @@ backupEx(backupConfig: BackupConfig): Promise<void>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [15100000](../errorcode-distributedKVStore.md#15100000-无效的参数) | Input parameters do not meet the API requirements, such as invalid value ranges, length limits, or incorrect formats. |
+| [15100000](../errorcode-distributedKVStore.md#15100000-无效的参数) | Parameter error.Possible causes:1.Mandatory parameters are left unspecified; <br>2.Incorrect parameter types; <br>3.Parameter verification failed. |
 | [15100005](../errorcode-distributedKVStore.md#15100005-数据库或查询结果集已关闭) | Database or result set already closed. |
 
 **示例**
@@ -649,7 +649,7 @@ deleteBackupEx(backupConfig: BackupConfig): Promise<void>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [15100000](../errorcode-distributedKVStore.md#15100000-无效的参数) | Input parameters do not meet the API requirements, such as invalid value ranges, length limits, or incorrect formats. |
+| [15100000](../errorcode-distributedKVStore.md#15100000-无效的参数) | Parameter error.Possible causes:1.Mandatory parameters are left unspecified; <br>2.Incorrect parameter types; <br>3.Parameter verification failed. |
 
 **示例**
 
@@ -2621,7 +2621,7 @@ restoreEx(backupConfig: BackupConfig): Promise<void>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [15100000](../errorcode-distributedKVStore.md#15100000-无效的参数) | Input parameters do not meet the API requirements, such as invalid value ranges, length limits, or incorrect formats. |
+| [15100000](../errorcode-distributedKVStore.md#15100000-无效的参数) | Parameter error.Possible causes:1.Mandatory parameters are left unspecified; <br>2.Incorrect parameter types; <br>3.Parameter verification failed. |
 | [15100005](../errorcode-distributedKVStore.md#15100005-数据库或查询结果集已关闭) | Database or result set already closed. |
 
 **示例**

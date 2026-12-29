@@ -4631,7 +4631,7 @@ injectOfflineResources(resourceMaps: Array<OfflineResourceMap>): void
 | --- | --- |
 | [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified.  2. Incorrect parameter types. 3. Parameter verification failed. |
 | [17100001](../errorcode-webview.md#17100001-webviewcontroller没有和具体的web组件关联) | Init error. The WebviewController must be associated with a Web component. |
-| [17100002](../errorcode-webview.md#17100002-url格式错误) | URL error. The webpage corresponding to the URL is invalid, or the URL length exceeds 2*1024*1024.<br>**适用版本：** 22+ |
+| [17100002](../errorcode-webview.md#17100002-url错误) | URL error. The webpage corresponding to the URL is invalid, or the URL length exceeds 2*1024*1024.<br>**适用版本：** 22+ |
 
 ## isActiveWebEngineEvergreen
 
@@ -5129,7 +5129,7 @@ data数据必须使用base64编码或将内容中的任何#字符编码为%23。
 | --- | --- |
 | [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. 3.Parameter verification failed. |
 | [17100001](../errorcode-webview.md#17100001-webviewcontroller没有和具体的web组件关联) | Init error. The WebviewController must be associated with a Web component. |
-| [17100002](../errorcode-webview.md#17100002-url格式错误) | URL error. The webpage corresponding to the URL is invalid, or the URL length exceeds 2048.<br>**适用版本：** 9 - 10 |
+| [17100002](../errorcode-webview.md#17100002-url错误) | URL error. The webpage corresponding to the URL is invalid, or the URL length exceeds 2048.<br>**适用版本：** 9 - 10 |
 
 **示例**
 
@@ -5326,8 +5326,8 @@ loadUrl(url: string | Resource, headers?: Array<WebHeader>): void
 | --- | --- |
 | [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. 3.Parameter verification failed. |
 | [17100001](../errorcode-webview.md#17100001-webviewcontroller没有和具体的web组件关联) | Init error. The WebviewController must be associated with a Web component. |
-| [17100002](../errorcode-webview.md#17100002-url格式错误) | URL error. The webpage corresponding to the URL is invalid. |
-| [17100003](../errorcode-webview.md#17100003-resource路径错误) | Invalid resource path or file type. |
+| [17100002](../errorcode-webview.md#17100002-url错误) | URL error. The webpage corresponding to the URL is invalid. |
+| [17100003](../errorcode-webview.md#17100003-resource路径错误或文件类型错误或runjavascript返回空arraybuffer) | Invalid resource path or file type. |
 
 **示例**
 
@@ -6466,7 +6466,7 @@ postUrl(url: string, postData: ArrayBuffer): void
 | --- | --- |
 | [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. |
 | [17100001](../errorcode-webview.md#17100001-webviewcontroller没有和具体的web组件关联) | Init error. The WebviewController must be associated with a Web component. |
-| [17100002](../errorcode-webview.md#17100002-url格式错误) | URL error. The webpage corresponding to the URL is invalid. |
+| [17100002](../errorcode-webview.md#17100002-url错误) | URL error. The webpage corresponding to the URL is invalid. |
 
 **示例**
 
@@ -6804,7 +6804,7 @@ prefetchPage(url: string, additionalHeaders?: Array<WebHeader>): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [17100001](../errorcode-webview.md#17100001-webviewcontroller没有和具体的web组件关联) | Init error. The WebviewController must be associated with a Web component. |
-| [17100002](../errorcode-webview.md#17100002-url格式错误) | URL error. The webpage corresponding to the URL is invalid, or the URL length exceeds 2*1024*1024.<br>**适用版本：** 22+ |
+| [17100002](../errorcode-webview.md#17100002-url错误) | URL error. The webpage corresponding to the URL is invalid, or the URL length exceeds 2*1024*1024.<br>**适用版本：** 22+ |
 
 **示例**
 
@@ -6873,7 +6873,7 @@ prefetchPage(url: string, additionalHeaders?: Array<WebHeader>, prefetchOptions?
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [17100001](../errorcode-webview.md#17100001-webviewcontroller没有和具体的web组件关联) | Init error. The WebviewController must be associated with a Web component. |
-| [17100002](../errorcode-webview.md#17100002-url格式错误) | URL error. The webpage corresponding to the URL is invalid, or the URL length exceeds 2*1024*1024.<br>**适用版本：** 22+ |
+| [17100002](../errorcode-webview.md#17100002-url错误) | URL error. The webpage corresponding to the URL is invalid, or the URL length exceeds 2*1024*1024.<br>**适用版本：** 22+ |
 
 **示例**
 
@@ -6939,7 +6939,7 @@ static prefetchResource(request: RequestInfo, additionalHeaders?: Array<WebHeade
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error.Possible causes: 1. Mandatory parameters are left unspecified. 2. Incorrect parameter types. 3. Parameter verification failed. |
-| [17100002](../errorcode-webview.md#17100002-url格式错误) | URL error. The webpage corresponding to the URL is invalid, or the URL length exceeds 2*1024*1024.<br>**适用版本：** 22+ |
+| [17100002](../errorcode-webview.md#17100002-url错误) | URL error. The webpage corresponding to the URL is invalid, or the URL length exceeds 2*1024*1024.<br>**适用版本：** 22+ |
 
 **示例**
 
@@ -6998,7 +6998,7 @@ static prepareForPageLoad(url: string, preconnectable: boolean, numSockets: numb
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [17100002](../errorcode-webview.md#17100002-url格式错误) | URL error. The webpage corresponding to the URL is invalid, or the URL length exceeds 2*1024*1024.<br>**适用版本：** 22+ |
+| [17100002](../errorcode-webview.md#17100002-url错误) | URL error. The webpage corresponding to the URL is invalid, or the URL length exceeds 2*1024*1024.<br>**适用版本：** 22+ |
 | [17100013](../errorcode-webview.md#17100013-预连接时输入socket数目无效) | The number of preconnect sockets is invalid. |
 
 **示例**
@@ -8122,7 +8122,7 @@ runJavaScript(script: string): Promise<string>
 | --- | --- |
 | [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. 3.Parameter verification failed. |
 | [17100001](../errorcode-webview.md#17100001-webviewcontroller没有和具体的web组件关联) | Init error. The WebviewController must be associated with a Web component. |
-| [17100003](../errorcode-webview.md#17100003-resource路径错误) | Calling a JS method that returns an empty ArrayBuffer via runJavaScript. |
+| [17100003](../errorcode-webview.md#17100003-resource路径错误或文件类型错误或runjavascript返回空arraybuffer) | Calling a JS method that returns an empty ArrayBuffer via runJavaScript. |
 
 **示例**
 
@@ -8225,7 +8225,7 @@ runJavaScript(script: string, callback: AsyncCallback<string>): void
 | --- | --- |
 | [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. 3.Parameter verification failed. |
 | [17100001](../errorcode-webview.md#17100001-webviewcontroller没有和具体的web组件关联) | Init error. The WebviewController must be associated with a Web component. |
-| [17100003](../errorcode-webview.md#17100003-resource路径错误) | Calling a JS method that returns an empty ArrayBuffer via runJavaScript. |
+| [17100003](../errorcode-webview.md#17100003-resource路径错误或文件类型错误或runjavascript返回空arraybuffer) | Calling a JS method that returns an empty ArrayBuffer via runJavaScript. |
 
 **示例**
 
@@ -12033,7 +12033,7 @@ startDownload(url: string): void
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [17100001](../errorcode-webview.md#17100001-webviewcontroller没有和具体的web组件关联) | Init error. The WebviewController must be associated with a Web component. |
-| [17100002](../errorcode-webview.md#17100002-url格式错误) | URL error. The webpage corresponding to the URL is invalid, or the URL length exceeds 2*1024*1024.<br>**适用版本：** 22+ |
+| [17100002](../errorcode-webview.md#17100002-url错误) | URL error. The webpage corresponding to the URL is invalid, or the URL length exceeds 2*1024*1024.<br>**适用版本：** 22+ |
 
 **示例**
 
@@ -12257,7 +12257,7 @@ storeWebArchive(baseName: string, autoName: boolean): Promise<string>
 | --- | --- |
 | [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. 3. Parameter verification failed. |
 | [17100001](../errorcode-webview.md#17100001-webviewcontroller没有和具体的web组件关联) | Init error. The WebviewController must be associated with a Web component. |
-| [17100003](../errorcode-webview.md#17100003-resource路径错误) | Invalid resource path or file type. |
+| [17100003](../errorcode-webview.md#17100003-resource路径错误或文件类型错误或runjavascript返回空arraybuffer) | Invalid resource path or file type. |
 
 **示例**
 
@@ -12325,7 +12325,7 @@ storeWebArchive(baseName: string, autoName: boolean, callback: AsyncCallback<str
 | --- | --- |
 | [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. 3. Parameter verification failed. |
 | [17100001](../errorcode-webview.md#17100001-webviewcontroller没有和具体的web组件关联) | Init error. The WebviewController must be associated with a Web component. |
-| [17100003](../errorcode-webview.md#17100003-resource路径错误) | Invalid resource path or file type. |
+| [17100003](../errorcode-webview.md#17100003-resource路径错误或文件类型错误或runjavascript返回空arraybuffer) | Invalid resource path or file type. |
 
 **示例**
 
@@ -12565,7 +12565,7 @@ static warmupServiceWorker(url: string): void
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [17100002](../errorcode-webview.md#17100002-url格式错误) | URL error. The webpage corresponding to the URL is invalid, or the URL length exceeds 2*1024*1024.<br>**适用版本：** 22+ |
+| [17100002](../errorcode-webview.md#17100002-url错误) | URL error. The webpage corresponding to the URL is invalid, or the URL length exceeds 2*1024*1024.<br>**适用版本：** 22+ |
 
 **示例**
 

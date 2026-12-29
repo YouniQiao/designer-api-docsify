@@ -4,7 +4,7 @@
 declare interface SidebarSection
 ```
 
-Defines a partial grouping of sidebars with headings.
+Defines a sidebar section object, which is used to classify and display tabs by title.
 
 **Since:** 26.1.0
 

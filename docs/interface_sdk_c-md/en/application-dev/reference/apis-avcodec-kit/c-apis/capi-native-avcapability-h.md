@@ -27,7 +27,7 @@ Declare the Native API used for querying encoding and decoding capabilities.
 | -- | -- | -- |
 | [OH_AVCodecCategory](#oh_avcodeccategory) | OH_AVCodecCategory | The codec category |
 | [OH_AVCodecType](#oh_avcodectype) | OH_AVCodecType | The codec type |
-| [OH_AVCapabilityFeature](#oh_avcapabilityfeature) | OH_AVCapabilityFeature | The enum of optional features that can be used in specific codec seenarios. |
+| [OH_AVCapabilityFeature](#oh_avcapabilityfeature) | OH_AVCapabilityFeature | Enumerates the optional features that can be used in specific codec scenarios.<br> You can use [OH_AVCapability_IsFeatureSupported()](capi-native-avcapability-h.md#oh_avcapability_isfeaturesupported) to check whether a feature is supported. |
 
 ### Functions
 
@@ -47,7 +47,6 @@ Declare the Native API used for querying encoding and decoding capabilities.
 | [OH_AVErrCode OH_AVCapability_GetEncoderQualityRange(OH_AVCapability \*capability, OH_AVRange \*qualityRange)](#oh_avcapability_getencoderqualityrange) | Get the encoder's supported quality range. |
 | [OH_AVErrCode OH_AVCapability_GetEncoderComplexityRange(OH_AVCapability \*capability, OH_AVRange \*complexityRange)](#oh_avcapability_getencodercomplexityrange) | Get the encoder's supported encoder complexity range. |
 | [OH_AVErrCode OH_AVCapability_GetAudioSupportedSampleRates(OH_AVCapability \*capability, const int32_t \*\*sampleRates, uint32_t \*sampleRateNum)](#oh_avcapability_getaudiosupportedsamplerates) | Get the audio codec's supported sample rates. |
-| [OH_AVErrCode OH_AVCapability_GetAudioSupportedSampleRateRanges(OH_AVCapability \*capability, OH_AVRange \*\*sampleRateRanges, uint32_t \*rangesNum)](#oh_avcapability_getaudiosupportedsamplerateranges) | Get the audio codec's supported sample rate ranges. |
 | [OH_AVErrCode OH_AVCapability_GetAudioChannelCountRange(OH_AVCapability \*capability, OH_AVRange \*channelCountRange)](#oh_avcapability_getaudiochannelcountrange) | Get the audio codec's supported audio channel count range. |
 | [OH_AVErrCode OH_AVCapability_GetVideoWidthAlignment(OH_AVCapability \*capability, int32_t \*widthAlignment)](#oh_avcapability_getvideowidthalignment) | Get the video codec's supported video width alignment. |
 | [OH_AVErrCode OH_AVCapability_GetVideoHeightAlignment(OH_AVCapability \*capability, int32_t \*heightAlignment)](#oh_avcapability_getvideoheightalignment) | Get the video codec's supported video height alignment. |
@@ -66,6 +65,7 @@ Declare the Native API used for querying encoding and decoding capabilities.
 | [bool OH_AVCapability_AreProfileAndLevelSupported(OH_AVCapability \*capability, int32_t profile, int32_t level)](#oh_avcapability_areprofileandlevelsupported) | Check if the codec supports the specific combination of the profile and level. |
 | [bool OH_AVCapability_IsFeatureSupported(OH_AVCapability \*capability, OH_AVCapabilityFeature feature)](#oh_avcapability_isfeaturesupported) | Check if the codec supports the specified feature. |
 | [OH_AVFormat \*OH_AVCapability_GetFeatureProperties(OH_AVCapability \*capability, OH_AVCapabilityFeature feature)](#oh_avcapability_getfeatureproperties) | Get the properties of the specified feature. It should be noted that the life cycle of the OH_AVFormat instance pointed to by the return value * needs to be manually released by the caller. |
+| [OH_AVErrCode OH_AVCapability_GetAudioSupportedSampleRateRanges(OH_AVCapability \*capability, OH_AVRange \*\*sampleRateRanges, uint32_t \*rangesNum)](#oh_avcapability_getaudiosupportedsamplerateranges) | Get the audio codec's supported sample rate ranges. |
 
 ## Enum type description
 
@@ -121,7 +121,7 @@ enum OH_AVCapabilityFeature
 
 **Description**
 
-The enum of optional features that can be used in specific codec seenarios.
+Enumerates the optional features that can be used in specific codec scenarios.<br> You can use [OH_AVCapability_IsFeatureSupported()](capi-native-avcapability-h.md#oh_avcapability_isfeaturesupported) to check whether a feature is supported.
 
 <!--Device-enum OH_AVCapabilityFeature--><!--Device-enum OH_AVCapabilityFeature-End-->
 
@@ -140,7 +140,7 @@ The enum of optional features that can be used in specific codec seenarios.
 | VIDEO_ENCODER_PREPROC_CROP = 10 | Feature for codec supports Crop preprocessing. It is only used in video encoder.<br>**Since**: 26.0.0<br><!--Device-VIDEO_ENCODER_PREPROC_CROP = 10--><!--Device-VIDEO_ENCODER_PREPROC_CROP = 10-End--> |
 | VIDEO_ENCODER_OPEN_GOP = 11 | The codec supports Open Group of Pictures (GOP) encoding. Used only for video encoders.<br>**Since**: 26.1.0<br><!--Device-VIDEO_ENCODER_OPEN_GOP = 11--><!--Device-VIDEO_ENCODER_OPEN_GOP = 11-End--> |
 | VIDEO_DECODER_ONLY_I_FRAME = 12 | The decoder can decode only I frames which is available only for video decoders.<br>**Since**: 26.1.0<br><!--Device-VIDEO_DECODER_ONLY_I_FRAME = 12--><!--Device-VIDEO_DECODER_ONLY_I_FRAME = 12-End--> |
-| VIDEO_ENCODER_ROI = 13 | Queries whether a video encoder supports ROI encoding.<br>**Since**: 26.1.0<br><!--Device-VIDEO_ENCODER_ROI = 13--><!--Device-VIDEO_ENCODER_ROI = 13-End--> |
+| VIDEO_ENCODER_ROI = 13 | Feature for querying whether the video encoder supports ROI encoding.<br>**Since**: 26.1.0<br><!--Device-VIDEO_ENCODER_ROI = 13--><!--Device-VIDEO_ENCODER_ROI = 13-End--> |
 
 
 ## Function description
@@ -551,36 +551,6 @@ Get the audio codec's supported sample rates.
 | Type | Description |
 | -- | -- |
 | [OH_AVErrCode](capi-native-averrors-h.md#oh_averrcode) | Returns AV_ERR_OK if the execution is successful, otherwise returns a specific error code, refer to [OH_AVErrCode](capi-native-averrors-h.md#oh_averrcode) [AV_ERR_INVALID_VAL](capi-native-averrors-h.md#oh_averrcode), the capability is invalid, the sampleRates is nullptr, or sampleRateNum is nullptr. [AV_ERR_UNKNOWN](capi-native-averrors-h.md#oh_averrcode), unknown error. [AV_ERR_NO_MEMORY](capi-native-averrors-h.md#oh_averrcode), internal use memory malloc failed. |
-
-### OH_AVCapability_GetAudioSupportedSampleRateRanges()
-
-```c
-OH_AVErrCode OH_AVCapability_GetAudioSupportedSampleRateRanges(OH_AVCapability *capability, OH_AVRange **sampleRateRanges, uint32_t *rangesNum)
-```
-
-**Description**
-
-Get the audio codec's supported sample rate ranges.
-
-<!--Device-OH_AVErrCode OH_AVCapability_GetAudioSupportedSampleRateRanges(OH_AVCapability *capability, OH_AVRange **sampleRateRanges, uint32_t *rangesNum)--><!--Device-OH_AVErrCode OH_AVCapability_GetAudioSupportedSampleRateRanges(OH_AVCapability *capability, OH_AVRange **sampleRateRanges, uint32_t *rangesNum)-End-->
-
-**System capability**: SystemCapability.Multimedia.Media.CodecBase
-
-**Since**: 20
-
-**Parameters**:
-
-| Parameter | Description |
-| -- | -- |
-| [OH_AVCapability](capi-avcapability-oh-avcapability.md) \*capability | Audio codec capability pointer. Do not give a video codec capability pointer |
-| [OH_AVRange](capi-avcapability-oh-avrange.md) \*\*sampleRateRanges | Output parameter. A pointer to the sample rate ranges array |
-| uint32_t \*rangesNum | Output parameter. The element number of the sample rate ranges array |
-
-**Returns**:
-
-| Type | Description |
-| -- | -- |
-| [OH_AVErrCode](capi-native-averrors-h.md#oh_averrcode) | Returns AV_ERR_OK if the execution is successful, otherwise returns a specific error code, refer to [OH_AVErrCode](capi-native-averrors-h.md#oh_averrcode) [AV_ERR_INVALID_VAL](capi-native-averrors-h.md#oh_averrcode), the capability is invalid, the sampleRateRanges is nullptr, or rangesNum is nullptr. [AV_ERR_UNKNOWN](capi-native-averrors-h.md#oh_averrcode), unknown error. [AV_ERR_NO_MEMORY](capi-native-averrors-h.md#oh_averrcode), internal use memory malloc failed. |
 
 ### OH_AVCapability_GetAudioChannelCountRange()
 
@@ -1116,5 +1086,35 @@ Get the properties of the specified feature. It should be noted that the life cy
 | Type | Description |
 | -- | -- |
 | [OH_AVFormat \*](capi-core-oh-avformat.md) | Returns a pointer to an OH_AVFormat instance |
+
+### OH_AVCapability_GetAudioSupportedSampleRateRanges()
+
+```c
+OH_AVErrCode OH_AVCapability_GetAudioSupportedSampleRateRanges(OH_AVCapability *capability, OH_AVRange **sampleRateRanges, uint32_t *rangesNum)
+```
+
+**Description**
+
+Get the audio codec's supported sample rate ranges.
+
+<!--Device-OH_AVErrCode OH_AVCapability_GetAudioSupportedSampleRateRanges(OH_AVCapability *capability, OH_AVRange **sampleRateRanges, uint32_t *rangesNum)--><!--Device-OH_AVErrCode OH_AVCapability_GetAudioSupportedSampleRateRanges(OH_AVCapability *capability, OH_AVRange **sampleRateRanges, uint32_t *rangesNum)-End-->
+
+**System capability**: SystemCapability.Multimedia.Media.CodecBase
+
+**Since**: 20
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [OH_AVCapability](capi-avcapability-oh-avcapability.md) \*capability | Audio codec capability pointer. Do not give a video codec capability pointer |
+| [OH_AVRange](capi-avcapability-oh-avrange.md) \*\*sampleRateRanges | Output parameter. A pointer to the sample rate ranges array |
+| uint32_t \*rangesNum | Output parameter. The element number of the sample rate ranges array |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| [OH_AVErrCode](capi-native-averrors-h.md#oh_averrcode) | Returns AV_ERR_OK if the execution is successful, otherwise returns a specific error code, refer to [OH_AVErrCode](capi-native-averrors-h.md#oh_averrcode) [AV_ERR_INVALID_VAL](capi-native-averrors-h.md#oh_averrcode), the capability is invalid, the sampleRateRanges is nullptr, or rangesNum is nullptr. [AV_ERR_UNKNOWN](capi-native-averrors-h.md#oh_averrcode), unknown error. [AV_ERR_NO_MEMORY](capi-native-averrors-h.md#oh_averrcode), internal use memory malloc failed. |
 
 

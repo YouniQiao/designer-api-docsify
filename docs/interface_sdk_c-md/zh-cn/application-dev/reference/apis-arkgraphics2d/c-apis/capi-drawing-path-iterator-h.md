@@ -77,6 +77,8 @@ OH_Drawing_ErrorCode OH_Drawing_PathIteratorCreate(const OH_Drawing_Path* path, 
 
 **起始版本：** 23
 
+**资源释放：** [OH_Drawing_PathIteratorDestroy()](#oh_drawing_pathiteratordestroy)
+
 **参数：**
 
 | 参数项 | 描述 |

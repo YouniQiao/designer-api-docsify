@@ -36,7 +36,7 @@
 | [water_flow.h](capi-water-flow-h.md) | 定义WaterFlow组件相关的枚举和接口。 |
 | [swiper.h](capi-swiper-h.md) | 定义Swiper组件的枚举和接口。 |
 | [common_attributes.h](capi-common-attributes-h.md) | 提供NativeModule通用属性和事件的类型定义，用于支持组件通用属性配置和事件处理，便于Native开发者统一管理组件行为。 |
-| [navigation_router.h](capi-navigation-router-h.md) | 定义Navigation或Router组件的枚举和接口。 |
+| [navigation_router.h](capi-navigation-router-h.md) | 定义 NavDestination 和 Router 组件的相关枚举。 |
 | [scroll.h](capi-scroll-h.md) | 提供滚动方向、边缘效果、滚动条状态、内容裁剪、嵌套滚动、滚动状态和滚动来源等枚举，用于配置和监听Scroll组件及相关可滚动组件的行为。 |
 | [list_item.h](capi-list-item-h.md) | 为<b>NativeNode</b>API提供共享的列表项相关类型和函数定义。 |
 | [grid.h](capi-grid-h.md) | 定义Grid组件相关的枚举和接口。 |

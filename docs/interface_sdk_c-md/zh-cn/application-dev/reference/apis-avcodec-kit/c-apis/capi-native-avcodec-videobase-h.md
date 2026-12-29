@@ -4,8 +4,6 @@
 
 声明用于基础视频编解码功能以及视频特定配置和参数的Native API。
 
-**引用文件：** <multimedia/player_framework/native_avcodec_videobase.h>
-
 **库：** libnative_media_codecbase.so
 
 **系统能力：** SystemCapability.Multimedia.Media.CodecBase
@@ -95,14 +93,14 @@ OH_AVErrCode OH_VideoMetadata_AppendRoiString(char **roiStrInOut, OH_AVFormat *f
 
 | 参数项 | 描述 |
 | -- | -- |
-| char \*\*roiStrInOut | 指向目标字符串的双重指针。指针本身不能为NULL。如果*roiStrInOut为NULL，则分配一个新字符串。 |
+| char \*\*roiStrInOut | 指向目标字符串的双重指针。指针本身不能为NULL。如果*roiStrInOut为NULL，则分配一个新字符串。 追加后ROI字符串的总长度不得超过256字节，包括所有分号，不包括末尾的空字符。 如果追加字符串长度超出该上限，*roiStrInOut的值和未追加前的字符串的内容一致。 |
 | [OH_AVFormat](capi-core-oh-avformat.md) \*format | 包含要追加的ROI参数的OH_AVFormat句柄，不能为NULL。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| [OH_AVErrCode](capi-native-averrors-h.md#oh_averrcode) | AV_ERR_OK：表示字符串成功格式化并追加。<br>AV_ERR_INVALID_VAL：表示roiStrInOut指针或format句柄为NULL，或者格式缺少必需的ROI键。<br>AV_ERR_NO_MEMORY：表示内部内存分配或重新分配失败。 |
+| [OH_AVErrCode](capi-native-averrors-h.md#oh_averrcode) | AV_ERR_OK：表示字符串成功格式化并追加。<br>AV_ERR_INVALID_VAL：表示roiStrInOut指针或format句柄为NULL，或者格式缺少必需的ROI键。<br>AV_ERR_NO_MEMORY：表示ROI字符串的总长度将超过256字节，或内部内存分配或重新分配失败。 |
 
 ### OH_VideoMetadata_GetRoiCount()
 

@@ -98,6 +98,8 @@ OH_Drawing_ErrorCode OH_Drawing_LatticeCreate(const int* xDivs, const int* yDivs
 
 **起始版本：** 23
 
+**资源释放：** [OH_Drawing_LatticeDestroy()](#oh_drawing_latticedestroy)
+
 **参数：**
 
 | 参数项 | 描述 |
@@ -111,7 +113,7 @@ OH_Drawing_ErrorCode OH_Drawing_LatticeCreate(const int* xDivs, const int* yDivs
 | uint32_t rectTypeCount | rectTypes数组的大小。如果rectTypes不是空指针，数组大小必须等于`(xCount + 1)*(yCount + 1)`。 <br>如果rectTypes是空指针，数组大小必须等于0。 |
 | const uint32_t\* colors | 填充网格的颜色数组，颜色值为ARGB格式（0xAARRGGBB）。当rectTypes中包含FIXED_COLOR时， colors中对应位置的颜色会被绘制到对应矩形网格中，且colors不能为空指针。 当rectTypes不包含FIXED_COLOR且colors为空指针时，默认不使用自定义颜色填充网格。 |
 | uint32_t colorCount | colors数组的大小。如果colors不是空指针，数组大小必须等于`(xCount + 1)*(yCount + 1)`。 <br>如果colors是空指针，数组大小必须等于0。 |
-| [OH_Drawing_Lattice](capi-drawing-oh-drawing-lattice.md)\*\* lattice | 指向矩形网格对象[OH_Drawing_Lattice](capi-drawing-oh-drawing-lattice.md)的二级指针，作为出参，返回给调用者，且不能为空指针。 |
+| [OH_Drawing_Lattice](capi-drawing-oh-drawing-lattice.md)\*\* lattice | [out] 指向矩形网格对象[OH_Drawing_Lattice](capi-drawing-oh-drawing-lattice.md)的二级指针，作为出参，返回给调用者，且不能为空指针。 不再需要该对象时，请使用[OH_Drawing_LatticeDestroy()](capi-drawing-lattice-h.md#oh_drawing_latticedestroy)释放该对象。 |
 
 **返回值：**
 

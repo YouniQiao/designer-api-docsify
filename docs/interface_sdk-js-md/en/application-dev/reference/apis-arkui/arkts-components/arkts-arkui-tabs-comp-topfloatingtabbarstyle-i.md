@@ -4,7 +4,7 @@
 interface TopFloatingTabBarStyle
 ```
 
-Provides an interface for the options for the top floating tab bar style.
+Defines the configuration options for the top floating style of the tab bar.
 
 **Since:** 26.1.0
 

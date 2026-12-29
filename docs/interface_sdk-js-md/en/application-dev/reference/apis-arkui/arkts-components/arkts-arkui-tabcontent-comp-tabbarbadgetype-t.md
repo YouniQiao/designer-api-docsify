@@ -4,7 +4,7 @@
 declare type TabBarBadgeType = number | ResourceStr
 ```
 
-Types for TabBar badge.
+Defines the union type of the content displayed by the badge.
 
 **Since:** 26.1.0
 

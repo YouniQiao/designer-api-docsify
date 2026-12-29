@@ -125,6 +125,8 @@ OH_Drawing_ErrorCode OH_Drawing_RecordCmdUtilsFinishRecording(OH_Drawing_RecordC
 
 **起始版本：** 13
 
+**资源释放：** [OH_Drawing_RecordCmdDestroy()](#oh_drawing_recordcmddestroy)
+
 **参数：**
 
 | 参数项 | 描述 |

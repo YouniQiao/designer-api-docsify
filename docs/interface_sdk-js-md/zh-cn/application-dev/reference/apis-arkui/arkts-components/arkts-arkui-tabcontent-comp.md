@@ -55,6 +55,8 @@ TabContent()
 | [DrawableTabBarIndicator](arkts-arkui-tabcontent-comp-drawabletabbarindicator-i.md) | 使用图片资源作为下划线的对象。 |
 | [IndicatorStyle](arkts-arkui-tabcontent-comp-indicatorstyle-i.md) | 下划线风格对象。 |
 | [LabelStyle](arkts-arkui-tabcontent-comp-labelstyle-i.md) | label文本和字体的样式对象。 |
+| [SidebarSection](arkts-arkui-tabcontent-comp-sidebarsection-i.md) | 侧边页签栏分组对象，用于将页签按标题归类展示。 |
+| [TabBarBadgeStyle](arkts-arkui-tabcontent-comp-tabbarbadgestyle-i.md) | 页签信息标记样式对象。 |
 | [TabBarIconStyle](arkts-arkui-tabcontent-comp-tabbariconstyle-i.md) | Label图标样式对象。 |
 | [TabBarOptions](arkts-arkui-tabcontent-comp-tabbaroptions-i.md) | 设置页签内的图片和文字内容。 |
 
@@ -63,6 +65,7 @@ TabContent()
 | 名称 | 说明 |
 | --- | --- |
 | [DrawableDescriptor](arkts-arkui-tabcontent-comp-drawabledescriptor-t.md) | 作为DrawableTabBarIndicator对象中drawable属性的入参对象。 |
+| [TabBarBadgeType](arkts-arkui-tabcontent-comp-tabbarbadgetype-t.md) | 信息标记显示内容的联合类型。 |
 
 ### 枚举
 
@@ -70,4 +73,5 @@ TabContent()
 | --- | --- |
 | [LayoutMode](arkts-arkui-tabcontent-comp-layoutmode-e.md) | 页签内容排布方式枚举。 |
 | [SelectedMode](arkts-arkui-tabcontent-comp-selectedmode-e.md) | 选中子页签的显示模式枚举。 |
+| [SidebarSectionTitleStyle](arkts-arkui-tabcontent-comp-sidebarsectiontitlestyle-e.md) | 分组标题字体样式枚举。 |
 | [TabVisibility](arkts-arkui-tabcontent-comp-tabvisibility-e.md) | 选项卡可见性。 |

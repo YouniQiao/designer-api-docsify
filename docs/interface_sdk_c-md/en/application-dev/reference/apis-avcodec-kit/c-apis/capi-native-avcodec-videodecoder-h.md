@@ -45,14 +45,14 @@ The file declares the native APIs used for video decoding.
 | [OH_AVErrCode OH_VideoDecoder_RenderOutputBuffer(OH_AVCodec \*codec, uint32_t index)](#oh_videodecoder_renderoutputbuffer) | - | Returns the output buffer corresponding to the index to a video decoder. The buffer carries the decoded data and is used to instruct the decoder to finish rendering on the output surface.<br> If no output surface is configured, calling this API only returns the output buffer corresponding to the specified index to the decoder. |
 | [OH_AVErrCode OH_VideoDecoder_RenderOutputBufferAtTime(OH_AVCodec \*codec, uint32_t index, int64_t renderTimestampNs)](#oh_videodecoder_renderoutputbufferattime) | - | Returns the output buffer corresponding to the index to a video decoder. The buffer carries the decoded data and is used to instruct the decoder to finish rendering within the specified duration on the output surface.<br> If no output surface is configured, calling this API only returns the output buffer corresponding to the specified index to the decoder.<br> You can request the system to render the buffer at a specific time (after the VSYNC or buffer timestamp) based on the timestamp. To render the buffer at the specified timestamp, that timestamp should approximate the current system time within an acceptable margin of error. Pay attention to the following:<br> 1. Buffers are processed sequentially, which may result in the display of subsequent buffers on the surface being blocked. This is particularly important for interactive scenarios, such as responding to user actions like stopping, fast-forwarding, or rewinding a video.<br> 2. If multiple buffers are sent to the surface for rendering on a single VSYNC event, the last buffer is rendered and other buffers are discarded.<br> 3. If the difference between the timestamp and the current system time exceeds the acceptable margin of error, the surface ignores the timestamp and renders the buffer at the earliest feasible time. In this case, no frames are discarded.<br> 4. If you want the system to handle frame-dropping based on the display's refresh rate, you have to use this function. Otherwise, your application manages frame-dropping on its own. |
 | [OH_AVErrCode OH_VideoDecoder_FreeOutputBuffer(OH_AVCodec \*codec, uint32_t index)](#oh_videodecoder_freeoutputbuffer) | - | Frees an output buffer of a video decoder. You need to call this function to release the output buffer in a timely manner. Otherwise, the decoding process is blocked.<br> For details, see step 12 in surface mode or step 10 in buffer mode in [Video Decoding](../../../media/avcodec/video-decoding.md). |
+| [OH_AVErrCode OH_VideoDecoder_IsValid(OH_AVCodec \*codec, bool \*isValid)](#oh_videodecoder_isvalid) | - | Check whether the current codec instance is valid. |
+| [OH_AVErrCode OH_VideoDecoder_SetDecryptionConfig(OH_AVCodec \*codec, MediaKeySession \*mediaKeySession, bool secureVideoPath)](#oh_videodecoder_setdecryptionconfig) | - | Sets the decryption configuration. This function can be called prior to [OH_VideoDecoder_Prepare()](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_prepare). |
 | [OH_AVErrCode OH_VideoDecoder_QueryInputBuffer(struct OH_AVCodec \*codec, uint32_t \*index, int64_t timeoutUs)](#oh_videodecoder_queryinputbuffer) | - | Obtains the index of the next available input buffer.<br> After calling this function, you must call [OH_VideoDecoder_GetInputBuffer()](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_getinputbuffer) to obtain the buffer instance and call [OH_VideoDecoder_PushInputBuffer()](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_pushinputbuffer) to pass the buffer instance to the decoder.<br> Note that the preceding operations are supported only in synchronous mode. |
 | [OH_AVBuffer \*OH_VideoDecoder_GetInputBuffer(struct OH_AVCodec \*codec, uint32_t index)](#oh_videodecoder_getinputbuffer) | - | Obtains the instance of the available input buffer.<br> Note that this function works only in synchronous mode. |
 | [OH_AVErrCode OH_VideoDecoder_QueryOutputBuffer(struct OH_AVCodec \*codec, uint32_t \*index, int64_t timeoutUs)](#oh_videodecoder_queryoutputbuffer) | - | Obtains the index of the next available output buffer.<br> You can perform the following operations to display or release the decoded frame of the buffer instance obtained through [OH_VideoDecoder_GetOutputBuffer()](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_getoutputbuffer): 1. Return the processed output buffer to the decoder by calling [OH_VideoDecoder_FreeOutputBuffer()](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_freeoutputbuffer).<br> 2. Render the output surface by calling [OH_VideoDecoder_RenderOutputBuffer()](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_renderoutputbuffer).<br> 3. Render the output surface within the specified time by calling [OH_VideoDecoder_RenderOutputBufferAtTime()](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_renderoutputbufferattime).<br> Note that the preceding operations are supported only in synchronous mode. |
 | [OH_AVBuffer \*OH_VideoDecoder_GetOutputBuffer(struct OH_AVCodec \*codec, uint32_t index)](#oh_videodecoder_getoutputbuffer) | - | Obtains the instance of the available output buffer. Note that this function works only in synchronous mode. |
-| [OH_AVErrCode OH_VideoDecoder_IsValid(OH_AVCodec \*codec, bool \*isValid)](#oh_videodecoder_isvalid) | - | Check whether the current codec instance is valid. |
-| [OH_AVErrCode OH_VideoDecoder_SetDecryptionConfig(OH_AVCodec \*codec, MediaKeySession \*mediaKeySession, bool secureVideoPath)](#oh_videodecoder_setdecryptionconfig) | - | Sets the decryption configuration. This function can be called prior to [OH_VideoDecoder_Prepare()](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_prepare). |
-| [typedef void (\*OH_AVCodecOnReclaim)(OH_AVCodec \*codec, void \*userData)](#oh_avcodeconreclaim) | OH_AVCodecOnReclaim | The OH_AVCodec instance is reclaimed by the system due to resource pressure, for example, high hardware decoding resources or memory usage. The system experience is affected. This function pointer will be invoked. After this callback is invoked, [OH_VideoDecoder_Destroy()](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_destroy) can be invoked normally, Any other interface calls to the codec return [AV_ERR_RECLAIM](capi-native-averrors-h.md#oh_averrcode). After receiving the callback, the user needs to release the service object in time. If decoding is still required, re-create a decoder instance. |
-| [OH_AVErrCode OH_VideoDecoder_RegisterReclaimCallback(OH_AVCodec \*codec, OH_AVCodecOnReclaim onReclaim, void \*userData)](#oh_videodecoder_registerreclaimcallback) | - | The video decoder registers the recycling callback function so that the application can receive a notification when the decoding instance is reclaimed by the system. This interface must be called before [OH_VideoDecoder_Prepare()](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_prepare). After a successful registration, duplicate registration is not allowed, but re-registration is allowed after a successful [OH_VideoDecoder_Reset()](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_reset). Only instances that have registered recycling callbacks enter the recycling candidate and call back notifications after the instance is reclaimed. |
+| [typedef void (\*OH_AVCodecOnReclaim)(OH_AVCodec \*codec, void \*userData)](#oh_avcodeconreclaim) | OH_AVCodecOnReclaim | This callback function is triggered when the OH_AVCodec instance is reclaimed by the system due to system resource limitation(for example, insufficient hardware decoding resources or high memory). After this callback function is invoked, only [OH_VideoDecoder_Destroy()](#oh_videodecoder_destroy) can be invoked and AV_ERR_RECLAIM is returned for other APIs. After receiving the callback, you need to release the service object in time. To continue decoding, create a decoding instance again. |
+| [OH_AVErrCode OH_VideoDecoder_RegisterReclaimCallback(OH_AVCodec \*codec, OH_AVCodecOnReclaim onReclaim, void \*userData)](#oh_videodecoder_registerreclaimcallback) | - | This API is used to register the resource recycling callback function of the video decoding instance. When the instance is reclaimed by the system, a notification is sent to the application. Registration must be completed by [OH_VideoDecoder_Prepare()](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_prepare). After successful registration, repeated registration is not allowed, but re-registration is allowed after [OH_VideoDecoder_Reset()](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_reset) is successfully invoked. Only instances that have registered recycling callbacks are included in the recycling candidate range. After being reclaimed, the application is notified through the callback. |
 
 ## Function description
 
@@ -692,6 +692,65 @@ Frees an output buffer of a video decoder. You need to call this function to rel
 | -- | -- |
 | OH_AVErrCode | [AV_ERR_OK](capi-native-averrors-h.md#oh_averrcode): The operation is successful. <br>[AV_ERR_NO_MEMORY](capi-native-averrors-h.md#oh_averrcode): The decoder instance has been destroyed. <br>[AV_ERR_INVALID_VAL](capi-native-averrors-h.md#oh_averrcode): <br>1. The value of **codec** is nullptr or does not point to a decoder instance. <br>2. The index is invalid. This error does not affect the subsequent decoding process. <br>[AV_ERR_UNKNOWN](capi-native-averrors-h.md#oh_averrcode): An unknown error occurs. <br>[AV_ERR_INVALID_STATE](capi-native-averrors-h.md#oh_averrcode): This API cannot be called in the current decoder state. <br>[AV_ERR_OPERATE_NOT_PERMIT](capi-native-averrors-h.md#oh_averrcode): The operation is not allowed. <br>[AV_ERR_RECLAIM](capi-native-averrors-h.md#oh_averrcode): The instance has been reclaimed by the system. |
 
+### OH_VideoDecoder_IsValid()
+
+```c
+OH_AVErrCode OH_VideoDecoder_IsValid(OH_AVCodec *codec, bool *isValid)
+```
+
+**Description**
+
+Check whether the current codec instance is valid.
+
+<!--Device-OH_AVErrCode OH_VideoDecoder_IsValid(OH_AVCodec *codec, bool *isValid)--><!--Device-OH_AVErrCode OH_VideoDecoder_IsValid(OH_AVCodec *codec, bool *isValid)-End-->
+
+**System capability**: SystemCapability.Multimedia.Media.VideoDecoder
+
+**Since**: 10
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [OH_AVCodec](capi-codecbase-oh-avcodec.md) \*codec | Pointer to a video decoder instance. |
+| bool \*isValid | Pointer of the Boolean type. The value indicates the validity of the decoder instance only when the function returns [AV_ERR_OK](capi-native-averrors-h.md#oh_averrcode). The value **true** means that the decoder instance is valid, and **false** means the opposite. It is recommended that you initialize **isValid** to **false**. |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| OH_AVErrCode | [AV_ERR_OK](capi-native-averrors-h.md#oh_averrcode): The operation is successful. <br>[AV_ERR_INVALID_VAL](capi-native-averrors-h.md#oh_averrcode): The value of **codec** is nullptr or does not point to a decoder instance. |
+
+### OH_VideoDecoder_SetDecryptionConfig()
+
+```c
+OH_AVErrCode OH_VideoDecoder_SetDecryptionConfig(OH_AVCodec *codec, MediaKeySession *mediaKeySession, bool secureVideoPath)
+```
+
+**Description**
+
+Sets the decryption configuration. This function can be called prior to [OH_VideoDecoder_Prepare()](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_prepare).
+
+<!--Device-OH_AVErrCode OH_VideoDecoder_SetDecryptionConfig(OH_AVCodec *codec, MediaKeySession *mediaKeySession, bool secureVideoPath)--><!--Device-OH_AVErrCode OH_VideoDecoder_SetDecryptionConfig(OH_AVCodec *codec, MediaKeySession *mediaKeySession, bool secureVideoPath)-End-->
+
+**System capability**: SystemCapability.Multimedia.Media.VideoDecoder
+
+**Since**: 11
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [OH_AVCodec](capi-codecbase-oh-avcodec.md) \*codec | Pointer to a video decoder instance. |
+| [MediaKeySession](capi-videodecoder-mediakeysession.md) \*mediaKeySession | Pointer to a media key session instance with decryption capabilities. |
+| bool secureVideoPath | Whether a secure video channel is used. The value **true** means a secure video channel, and **false** means a non-secure video channel. In [surface mode](../../../media/avcodec/video-decoding.md#surface-mode), both secure and non-secure video channels are supported. In [buffer mode](../../../media/avcodec/video-decoding.md#buffer-mode), only non-secure video channels are supported. |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| OH_AVErrCode | [AV_ERR_OK](capi-native-averrors-h.md#oh_averrcode): The operation is successful. <br>[AV_ERR_OPERATE_NOT_PERMIT](capi-native-averrors-h.md#oh_averrcode):<br>1. The operation is not allowed. <br>2. The decoding service process is abnormal.<br>3.The media key session service is in an error state. <br>[AV_ERR_INVALID_VAL](capi-native-averrors-h.md#oh_averrcode):<br>1. The value of **codec** is nullptr or does not point to a decoder instance. <br>2. The valueof **mediaKeySession** is nullptr or invalid. <br>[AV_ERR_NO_MEMORY](capi-native-averrors-h.md#oh_averrcode): The decoder instance has been destroyed. <br>[AV_ERR_RECLAIM](capi-native-averrors-h.md#oh_averrcode): The instance has been reclaimed by the system. |
+
 ### OH_VideoDecoder_QueryInputBuffer()
 
 ```c
@@ -813,65 +872,6 @@ Obtains the instance of the available output buffer. Note that this function wor
 | -- | -- |
 | OH_AVBuffer \* | Pointer to the OH_AVBuffer instance created. If the operation fails, NULL is returned. |
 
-### OH_VideoDecoder_IsValid()
-
-```c
-OH_AVErrCode OH_VideoDecoder_IsValid(OH_AVCodec *codec, bool *isValid)
-```
-
-**Description**
-
-Check whether the current codec instance is valid.
-
-<!--Device-OH_AVErrCode OH_VideoDecoder_IsValid(OH_AVCodec *codec, bool *isValid)--><!--Device-OH_AVErrCode OH_VideoDecoder_IsValid(OH_AVCodec *codec, bool *isValid)-End-->
-
-**System capability**: SystemCapability.Multimedia.Media.VideoDecoder
-
-**Since**: 10
-
-**Parameters**:
-
-| Parameter | Description |
-| -- | -- |
-| [OH_AVCodec](capi-codecbase-oh-avcodec.md) \*codec | Pointer to a video decoder instance. |
-| bool \*isValid | Pointer of the Boolean type. The value indicates the validity of the decoder instance only when the function returns [AV_ERR_OK](capi-native-averrors-h.md#oh_averrcode). The value **true** means that the decoder instance is valid, and **false** means the opposite. It is recommended that you initialize **isValid** to **false**. |
-
-**Returns**:
-
-| Type | Description |
-| -- | -- |
-| OH_AVErrCode | [AV_ERR_OK](capi-native-averrors-h.md#oh_averrcode): The operation is successful. <br>[AV_ERR_INVALID_VAL](capi-native-averrors-h.md#oh_averrcode): The value of **codec** is nullptr or does not point to a decoder instance. |
-
-### OH_VideoDecoder_SetDecryptionConfig()
-
-```c
-OH_AVErrCode OH_VideoDecoder_SetDecryptionConfig(OH_AVCodec *codec, MediaKeySession *mediaKeySession, bool secureVideoPath)
-```
-
-**Description**
-
-Sets the decryption configuration. This function can be called prior to [OH_VideoDecoder_Prepare()](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_prepare).
-
-<!--Device-OH_AVErrCode OH_VideoDecoder_SetDecryptionConfig(OH_AVCodec *codec, MediaKeySession *mediaKeySession, bool secureVideoPath)--><!--Device-OH_AVErrCode OH_VideoDecoder_SetDecryptionConfig(OH_AVCodec *codec, MediaKeySession *mediaKeySession, bool secureVideoPath)-End-->
-
-**System capability**: SystemCapability.Multimedia.Media.VideoDecoder
-
-**Since**: 11
-
-**Parameters**:
-
-| Parameter | Description |
-| -- | -- |
-| [OH_AVCodec](capi-codecbase-oh-avcodec.md) \*codec | Pointer to a video decoder instance. |
-| [MediaKeySession](capi-videodecoder-mediakeysession.md) \*mediaKeySession | Pointer to a media key session instance with decryption capabilities. |
-| bool secureVideoPath | Whether a secure video channel is used. The value **true** means a secure video channel, and **false** means a non-secure video channel. In [surface mode](../../../media/avcodec/video-decoding.md#surface-mode), both secure and non-secure video channels are supported. In [buffer mode](../../../media/avcodec/video-decoding.md#buffer-mode), only non-secure video channels are supported. |
-
-**Returns**:
-
-| Type | Description |
-| -- | -- |
-| OH_AVErrCode | [AV_ERR_OK](capi-native-averrors-h.md#oh_averrcode): The operation is successful. <br>[AV_ERR_OPERATE_NOT_PERMIT](capi-native-averrors-h.md#oh_averrcode):<br>1. The operation is not allowed. <br>2. The decoding service process is abnormal.<br>3.The media key session service is in an error state. <br>[AV_ERR_INVALID_VAL](capi-native-averrors-h.md#oh_averrcode):<br>1. The value of **codec** is nullptr or does not point to a decoder instance. <br>2. The valueof **mediaKeySession** is nullptr or invalid. <br>[AV_ERR_NO_MEMORY](capi-native-averrors-h.md#oh_averrcode): The decoder instance has been destroyed. <br>[AV_ERR_RECLAIM](capi-native-averrors-h.md#oh_averrcode): The instance has been reclaimed by the system. |
-
 ### OH_AVCodecOnReclaim()
 
 ```c
@@ -880,7 +880,7 @@ typedef void (*OH_AVCodecOnReclaim)(OH_AVCodec *codec, void *userData)
 
 **Description**
 
-The OH_AVCodec instance is reclaimed by the system due to resource pressure, for example, high hardware decoding resources or memory usage. The system experience is affected. This function pointer will be invoked. After this callback is invoked, [OH_VideoDecoder_Destroy()](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_destroy) can be invoked normally, Any other interface calls to the codec return [AV_ERR_RECLAIM](capi-native-averrors-h.md#oh_averrcode). After receiving the callback, the user needs to release the service object in time. If decoding is still required, re-create a decoder instance.
+This callback function is triggered when the OH_AVCodec instance is reclaimed by the system due to system resource limitation(for example, insufficient hardware decoding resources or high memory). After this callback function is invoked, only [OH_VideoDecoder_Destroy()](#oh_videodecoder_destroy) can be invoked and AV_ERR_RECLAIM is returned for other APIs. After receiving the callback, you need to release the service object in time. To continue decoding, create a decoding instance again.
 
 <!--Device-typedef void (*OH_AVCodecOnReclaim)(OH_AVCodec *codec, void *userData)--><!--Device-typedef void (*OH_AVCodecOnReclaim)(OH_AVCodec *codec, void *userData)-End-->
 
@@ -892,8 +892,8 @@ The OH_AVCodec instance is reclaimed by the system due to resource pressure, for
 
 | Parameter | Description |
 | -- | -- |
-| [OH_AVCodec](capi-codecbase-oh-avcodec.md) \*codec | [in] OH_AV codec instance. The value cannot be NULL. Ensure that the codec is valid during function execution. |
-| void \*userData | [in] Data used by users to execute callbacks, The value can be NULL. |
+| [OH_AVCodec](capi-codecbase-oh-avcodec.md) \*codec | [in] OH_AVCodec codec instance. The value cannot be null. Ensure that the codec is valid during function execution. |
+| void \*userData | [in] Data used by the user to perform callback. The value can be NULL. |
 
 ### OH_VideoDecoder_RegisterReclaimCallback()
 
@@ -903,7 +903,7 @@ OH_AVErrCode OH_VideoDecoder_RegisterReclaimCallback(OH_AVCodec *codec, OH_AVCod
 
 **Description**
 
-The video decoder registers the recycling callback function so that the application can receive a notification when the decoding instance is reclaimed by the system. This interface must be called before [OH_VideoDecoder_Prepare()](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_prepare). After a successful registration, duplicate registration is not allowed, but re-registration is allowed after a successful [OH_VideoDecoder_Reset()](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_reset). Only instances that have registered recycling callbacks enter the recycling candidate and call back notifications after the instance is reclaimed.
+This API is used to register the resource recycling callback function of the video decoding instance. When the instance is reclaimed by the system, a notification is sent to the application. Registration must be completed by [OH_VideoDecoder_Prepare()](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_prepare). After successful registration, repeated registration is not allowed, but re-registration is allowed after [OH_VideoDecoder_Reset()](capi-native-avcodec-videodecoder-h.md#oh_videodecoder_reset) is successfully invoked. Only instances that have registered recycling callbacks are included in the recycling candidate range. After being reclaimed, the application is notified through the callback.
 
 <!--Device-OH_AVErrCode OH_VideoDecoder_RegisterReclaimCallback(OH_AVCodec *codec, OH_AVCodecOnReclaim onReclaim, void *userData)--><!--Device-OH_AVErrCode OH_VideoDecoder_RegisterReclaimCallback(OH_AVCodec *codec, OH_AVCodecOnReclaim onReclaim, void *userData)-End-->
 
@@ -916,13 +916,13 @@ The video decoder registers the recycling callback function so that the applicat
 | Parameter | Description |
 | -- | -- |
 | [OH_AVCodec](capi-codecbase-oh-avcodec.md) \*codec | [in] Pointer to the OH_AVCodec instance. NULL is not allowed. The codec must be valid during execution. |
-| [OH_AVCodecOnReclaim](capi-native-avcodec-videodecoder-h.md#oh_avcodeconreclaim) onReclaim | [in] Callback function [in]. For details, see OH_AVCodecReclaimCallback. The value cannot be NULL. |
-| void \*userData | [in] Data used by the user to execute the callback[in], The value can be NULL. |
+| [OH_AVCodecOnReclaim](capi-native-avcodec-videodecoder-h.md#oh_avcodeconreclaim) onReclaim | [in] Callback function. For details, see OH_AVCodecReclaimCallback. The value cannot be NULL. |
+| void \*userData | [in] Data used when the user executes the callback. The value can be NULL. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| OH_AVErrCode | If the interface is successfully executed, [AV_ERR_OK](capi-native-averrors-h.md#oh_averrcode) is returned, Otherwise, an error code is returned. For details, see [OH_AVErrCode](capi-native-averrors-h.md#oh_averrcode). The different return values and their possible causes are as follows: <ul><li>[AV_ERR_RECLAIM](capi-native-averrors-h.md#oh_averrcode): The instance has been reclaimed by the system. [AV_ERR_INVALID_STATE](capi-native-averrors-h.md#oh_averrcode): This interface is called in invalid state. [AV_ERR_INVALID_VAL](capi-native-averrors-h.md#oh_averrcode). Error cause: 1. The input codec pointer is not a decoder instance or is empty. 2. The callback value is NULL. [AV_ERR_OPERATE_NOT_PERMIT](capi-native-averrors-h.md#oh_averrcode): indicates repeated registration. </li></ul> |
+| OH_AVErrCode | If the interface is successfully executed, [AV_ERR_OK](capi-native-averrors-h.md#oh_averrcode) is returned, Otherwise, an error code is returned. For details, see [OH_AVErrCode](capi-native-averrors-h.md#oh_averrcode). The different return values and their possible causes are as follows: <ul><li>[AV_ERR_RECLAIM](capi-native-averrors-h.md#oh_averrcode): The instance has been reclaimed by the system. [AV_ERR_INVALID_STATE](capi-native-averrors-h.md#oh_averrcode): This interface is invoked in the invalid state. [AV_ERR_INVALID_VAL](capi-native-averrors-h.md#oh_averrcode), Error cause: 1. The input codec pointer is not a decoder instance or is empty. 2. The callback value is NULL. [AV_ERR_OPERATE_NOT_PERMIT](capi-native-averrors-h.md#oh_averrcode): indicates repeated registration. </li></ul> |
 
 

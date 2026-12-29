@@ -6,7 +6,7 @@ typedef struct ArkUI_TranslationOptions {...} ArkUI_TranslationOptions
 
 ## 概述
 
-Defines the translation options for component transition.
+定义组件转场时平移效果的配置选项，用于设置组件在转场过程中横向、纵向和深度方向的平移距离。
 
 <!--Device-typedef struct ArkUI_TranslationOptions {...} ArkUI_TranslationOptions--><!--Device-typedef struct ArkUI_TranslationOptions {...} ArkUI_TranslationOptions-End-->
 
@@ -24,8 +24,8 @@ Defines the translation options for component transition.
 
 | 名称 | 描述 |
 | -- | -- |
-| float x | Translation distance along the x-axis.<br><!--Device-float x--><!--Device-float x-End--> |
-| float y | Translation distance along the y-axis.<br><!--Device-float y--><!--Device-float y-End--> |
-| float z | Translation distance along the z-axis.<br><!--Device-float z--><!--Device-float z-End--> |
+| float x | 横向的平移距离，单位为vp。取值原则：正值表示向右平移，负值表示向左平移，0表示不平移。默认值：0<br><!--Device-float x--><!--Device-float x-End--> |
+| float y | 纵向的平移距离，单位为vp。取值原则：正值表示向下平移，负值表示向上平移，0表示不平移。默认值：0<br><!--Device-float y--><!--Device-float y-End--> |
+| float z | 深度方向的平移距离，单位为vp。取值原则：正值表示向靠近观察者方向平移，负值表示向远离观察者方向平移，0表示不平移。z轴方向移动时由于观察点位置不变，z的值接近观察点组件会有放大效果，远离则缩小。默认值：0<br><!--Device-float z--><!--Device-float z-End--> |
 
 

@@ -4,7 +4,7 @@
 declare enum TabsSidebarDisplayStyle
 ```
 
-Enumerates the display styles of the tab side bar.
+Enumerates the sidebar display modes.
 
 **Since:** 26.0.1
 
@@ -18,7 +18,7 @@ Enumerates the display styles of the tab side bar.
 DISPLACE = 1
 ```
 
-The displaced style. The tab bar is displayed as a sidebar, pushing the content area of the **Tabs** container aside.
+Displace mode. The width of the content area remains unchanged. When the sidebar is displayed, part of the content area is pushed out of the container. This mode applies to scenarios where the width of the content area needs to remain unchanged.
 
 **Since:** 26.0.1
 
@@ -36,7 +36,7 @@ The displaced style. The tab bar is displayed as a sidebar, pushing the content 
 EMBED = 0
 ```
 
-The embedded style. The tab bar is embedded in the content area of the **Tabs** container, taking up space within it.
+Embedded mode. The sidebar is embedded in the container and displayed side by side with the content area. When the sidebar is displayed, the width of the content area is reduced accordingly, and the sidebar and the content area together occupy the full width of the container. This mode applies to scenarios where the sidebar and the content area need to be displayed simultaneously.
 
 **Since:** 26.0.1
 

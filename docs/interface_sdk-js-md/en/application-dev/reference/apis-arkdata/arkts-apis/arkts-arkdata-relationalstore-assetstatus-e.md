@@ -15,77 +15,77 @@ Enumerates the asset statuses. Use the enum name rather than the enum value.
 ## ASSET_ABNORMAL
 
 ```TypeScript
-ASSET_ABNORMAL = 5
+ASSET_ABNORMAL
 ```
 
 The asset is in abnormal status.
 
 **Since:** 10
 
-<!--Device-AssetStatus-ASSET_ABNORMAL = 5--><!--Device-AssetStatus-ASSET_ABNORMAL = 5-End-->
+<!--Device-AssetStatus-ASSET_ABNORMAL--><!--Device-AssetStatus-ASSET_ABNORMAL-End-->
 
 **System capability:** SystemCapability.DistributedDataManager.RelationalStore.Core
 
 ## ASSET_DELETE
 
 ```TypeScript
-ASSET_DELETE = 4
+ASSET_DELETE
 ```
 
 The asset is to be deleted from the cloud.
 
 **Since:** 10
 
-<!--Device-AssetStatus-ASSET_DELETE = 4--><!--Device-AssetStatus-ASSET_DELETE = 4-End-->
+<!--Device-AssetStatus-ASSET_DELETE--><!--Device-AssetStatus-ASSET_DELETE-End-->
 
 **System capability:** SystemCapability.DistributedDataManager.RelationalStore.Core
 
 ## ASSET_DOWNLOADING
 
 ```TypeScript
-ASSET_DOWNLOADING = 6
+ASSET_DOWNLOADING
 ```
 
 The asset is being downloaded to a local device.
 
 **Since:** 10
 
-<!--Device-AssetStatus-ASSET_DOWNLOADING = 6--><!--Device-AssetStatus-ASSET_DOWNLOADING = 6-End-->
+<!--Device-AssetStatus-ASSET_DOWNLOADING--><!--Device-AssetStatus-ASSET_DOWNLOADING-End-->
 
 **System capability:** SystemCapability.DistributedDataManager.RelationalStore.Core
 
 ## ASSET_INSERT
 
 ```TypeScript
-ASSET_INSERT = 2
+ASSET_INSERT
 ```
 
 The asset is to be inserted to the cloud.
 
 **Since:** 10
 
-<!--Device-AssetStatus-ASSET_INSERT = 2--><!--Device-AssetStatus-ASSET_INSERT = 2-End-->
+<!--Device-AssetStatus-ASSET_INSERT--><!--Device-AssetStatus-ASSET_INSERT-End-->
 
 **System capability:** SystemCapability.DistributedDataManager.RelationalStore.Core
 
 ## ASSET_NORMAL
 
 ```TypeScript
-ASSET_NORMAL = 1
+ASSET_NORMAL
 ```
 
 The asset is in normal status.
 
 **Since:** 10
 
-<!--Device-AssetStatus-ASSET_NORMAL = 1--><!--Device-AssetStatus-ASSET_NORMAL = 1-End-->
+<!--Device-AssetStatus-ASSET_NORMAL--><!--Device-AssetStatus-ASSET_NORMAL-End-->
 
 **System capability:** SystemCapability.DistributedDataManager.RelationalStore.Core
 
 ## ASSET_TO_DOWNLOAD
 
 ```TypeScript
-ASSET_TO_DOWNLOAD = 7
+ASSET_TO_DOWNLOAD
 ```
 
 ASSET_TO_DOWNLOAD: means the asset will be downloaded.
@@ -94,20 +94,20 @@ ASSET_TO_DOWNLOAD: means the asset will be downloaded.
 
 **Model restriction:** This API can be used only in the stage model.
 
-<!--Device-AssetStatus-ASSET_TO_DOWNLOAD = 7--><!--Device-AssetStatus-ASSET_TO_DOWNLOAD = 7-End-->
+<!--Device-AssetStatus-ASSET_TO_DOWNLOAD--><!--Device-AssetStatus-ASSET_TO_DOWNLOAD-End-->
 
 **System capability:** SystemCapability.DistributedDataManager.RelationalStore.Core
 
 ## ASSET_UPDATE
 
 ```TypeScript
-ASSET_UPDATE = 3
+ASSET_UPDATE
 ```
 
 The asset is to be updated to the cloud.
 
 **Since:** 10
 
-<!--Device-AssetStatus-ASSET_UPDATE = 3--><!--Device-AssetStatus-ASSET_UPDATE = 3-End-->
+<!--Device-AssetStatus-ASSET_UPDATE--><!--Device-AssetStatus-ASSET_UPDATE-End-->
 
 **System capability:** SystemCapability.DistributedDataManager.RelationalStore.Core

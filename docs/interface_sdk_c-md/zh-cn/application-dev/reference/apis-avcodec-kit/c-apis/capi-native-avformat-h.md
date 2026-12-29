@@ -4,8 +4,6 @@
 
 声明了OH_AVFormat相关的函数和枚举。
 
-**引用文件：** <multimedia/player_framework/native_avformat.h>
-
 **库：** libnative_media_core.so
 
 **系统能力：** SystemCapability.Multimedia.Media.Core
@@ -51,8 +49,8 @@
 | [bool OH_AVFormat_GetDoubleValue(struct OH_AVFormat \*format, const char \*key, double \*out)](#oh_avformat_getdoublevalue) | 从OH_AVFormat的[key](capi-codecbase.md#媒体数据键值对)获取double类型的值。参数类型定义详见[媒体数据键值对](capi-codecbase.md#媒体数据键值对)。 |
 | [bool OH_AVFormat_GetStringValue(struct OH_AVFormat \*format, const char \*key, const char \*\*out)](#oh_avformat_getstringvalue) | 从OH_AVFormat的[key](capi-codecbase.md#媒体数据键值对)获取string类型的值。参数类型定义详见[媒体数据键值对](capi-codecbase.md#媒体数据键值对)。 |
 | [bool OH_AVFormat_GetBuffer(struct OH_AVFormat \*format, const char \*key, uint8_t \*\*addr, size_t \*size)](#oh_avformat_getbuffer) | 从OH_AVFormat中读取指定长度的数据块。 |
-| [bool OH_AVFormat_GetIntBuffer(struct OH_AVFormat \*format, const char \*key, int32_t \*\*addr, size_t \*size)](#oh_avformat_getintbuffer) | 从OH_AVFormat中读取一个int32_t数据的数组。<br> 需要注意的是，获取的buffer生命周期与OH_AVFormat对象绑定，当format销毁时自动失效。<br> 如果开发者需要长时间保持绑定，应用程序必须将数据显式复制到新分配的内存。 |
 | [const char \*OH_AVFormat_DumpInfo(struct OH_AVFormat \*format)](#oh_avformat_dumpinfo) | 返回OH_AVFormat中包含的key-value组成的字符串。最大可返回1024字节的字符串，销毁format时释放字符串指针。 |
+| [bool OH_AVFormat_GetIntBuffer(struct OH_AVFormat \*format, const char \*key, int32_t \*\*addr, size_t \*size)](#oh_avformat_getintbuffer) | 从OH_AVFormat中读取一个int32_t数据的数组。<br> 需要注意的是，获取的buffer生命周期与OH_AVFormat对象绑定，当format销毁时自动失效。<br> 如果开发者需要长时间保持绑定，应用程序必须将数据显式复制到新分配的内存。 |
 | [bool OH_AVFormat_SetIntBuffer(struct OH_AVFormat \*format, const char \*key, const int32_t \*addr, size_t size)](#oh_avformat_setintbuffer) | 将指定长度int32_t类型的数据块写入OH_AVFormat。 |
 | [uint32_t OH_AVFormat_GetKeyCount(OH_AVFormat \*format)](#oh_avformat_getkeycount) | 获取OH_AVFormat中包含的键总数。 |
 | [bool OH_AVFormat_GetKey(OH_AVFormat \*format, uint32_t index, const char \*\*key)](#oh_avformat_getkey) | 通过索引从OH_AVFormat中获取键名字符串。 |
@@ -77,9 +75,9 @@ enum OH_AVPixelFormat
 
 | 枚举项 | 描述 |
 | -- | -- |
-| AV_PIXEL_FORMAT_YUVI420 = 1 | yuv 420 planar。<br>**起始版本：** 9<br><!--Device-AV_PIXEL_FORMAT_YUVI420 = 1--><!--Device-AV_PIXEL_FORMAT_YUVI420 = 1-End--> |
-| AV_PIXEL_FORMAT_NV12 = 2 | NV12. yuv 420 semiplanar。<br>**起始版本：** 9<br><!--Device-AV_PIXEL_FORMAT_NV12 = 2--><!--Device-AV_PIXEL_FORMAT_NV12 = 2-End--> |
-| AV_PIXEL_FORMAT_NV21 = 3 | NV21. yvu 420 semiplanar。<br>**起始版本：** 9<br><!--Device-AV_PIXEL_FORMAT_NV21 = 3--><!--Device-AV_PIXEL_FORMAT_NV21 = 3-End--> |
+| AV_PIXEL_FORMAT_YUVI420 = 1 | YUV 420 Planar.<br>**起始版本：** 9<br><!--Device-AV_PIXEL_FORMAT_YUVI420 = 1--><!--Device-AV_PIXEL_FORMAT_YUVI420 = 1-End--> |
+| AV_PIXEL_FORMAT_NV12 = 2 | NV12. YUV 420 semi-planar.<br>**起始版本：** 9<br><!--Device-AV_PIXEL_FORMAT_NV12 = 2--><!--Device-AV_PIXEL_FORMAT_NV12 = 2-End--> |
+| AV_PIXEL_FORMAT_NV21 = 3 | NV21. YVU 420 semi-planar.<br>**起始版本：** 9<br><!--Device-AV_PIXEL_FORMAT_NV21 = 3--><!--Device-AV_PIXEL_FORMAT_NV21 = 3-End--> |
 | AV_PIXEL_FORMAT_SURFACE_FORMAT = 4 | 像素格式从surface获取。只作用于Surface模式，Buffer模式不生效。<br>**起始版本：** 9<br><!--Device-AV_PIXEL_FORMAT_SURFACE_FORMAT = 4--><!--Device-AV_PIXEL_FORMAT_SURFACE_FORMAT = 4-End--> |
 | AV_PIXEL_FORMAT_RGBA = 5 | RGBA8888。<br>**起始版本：** 9<br><!--Device-AV_PIXEL_FORMAT_RGBA = 5--><!--Device-AV_PIXEL_FORMAT_RGBA = 5-End--> |
 | AV_PIXEL_FORMAT_RGBA1010102 = 6 | RGBA1010102。<br>**起始版本：** 20<br><!--Device-AV_PIXEL_FORMAT_RGBA1010102 = 6--><!--Device-AV_PIXEL_FORMAT_RGBA1010102 = 6-End--> |
@@ -423,7 +421,7 @@ bool OH_AVFormat_SetBuffer(struct OH_AVFormat *format, const char *key, const ui
 | [struct OH_AVFormat](capi-core-oh-avformat.md) \*format | 指向OH_AVFormat实例的指针。 |
 | const char \*key | 写入数据的键。 |
 | const uint8_t \*addr | 写入数据的地址，生命周期由开发者管理。 |
-| size_t size | 	写入数据的长度，范围为(0, 1]MB。 |
+| size_t size | 写入数据的长度，范围为(0, 1]MB。 |
 
 **返回值：**
 
@@ -642,6 +640,34 @@ bool OH_AVFormat_GetBuffer(struct OH_AVFormat *format, const char *key, uint8_t 
 | -- | -- |
 | bool | 返回值为true表示成功，为false表示失败。<br>可能的失败原因：<br>1. 输入format为空指针。<br>2. 输入format参数结构校验失败。<br>3. 输入key为空指针。<br>4. 输入addr为空指针。<br>5. 输入size为空指针。<br>6. 获取的key不存在或者未设置。 |
 
+### OH_AVFormat_DumpInfo()
+
+```c
+const char *OH_AVFormat_DumpInfo(struct OH_AVFormat *format)
+```
+
+**描述：**
+
+返回OH_AVFormat中包含的key-value组成的字符串。最大可返回1024字节的字符串，销毁format时释放字符串指针。
+
+<!--Device-const char *OH_AVFormat_DumpInfo(struct OH_AVFormat *format)--><!--Device-const char *OH_AVFormat_DumpInfo(struct OH_AVFormat *format)-End-->
+
+**系统能力：** SystemCapability.Multimedia.Media.Core
+
+**起始版本：** 9
+
+**参数：**
+
+| 参数项 | 描述 |
+| -- | -- |
+| [struct OH_AVFormat](capi-core-oh-avformat.md) \*format | 指向OH_AVFormat实例的指针。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| -- | -- |
+| const char \* | 如果获取成功，返回一个由key-value组成的字符串，如果失败，则返回NULL。可能的失败原因：<br>1.  传入的format为NULL。<br>2. 系统资源不足。 |
+
 ### OH_AVFormat_GetIntBuffer()
 
 ```c
@@ -672,34 +698,6 @@ bool OH_AVFormat_GetIntBuffer(struct OH_AVFormat *format, const char *key, int32
 | 类型 | 说明 |
 | -- | -- |
 | bool | 返回值为true表示成功，为false表示失败。<br>可能的失败原因：<br>1. 输入format为空指针。<br>2. 输入format参数结构校验失败。<br>3. 输入key为空指针。<br>4. 输入addr为空指针。<br>5. 输入size为空指针。 |
-
-### OH_AVFormat_DumpInfo()
-
-```c
-const char *OH_AVFormat_DumpInfo(struct OH_AVFormat *format)
-```
-
-**描述：**
-
-返回OH_AVFormat中包含的key-value组成的字符串。最大可返回1024字节的字符串，销毁format时释放字符串指针。
-
-<!--Device-const char *OH_AVFormat_DumpInfo(struct OH_AVFormat *format)--><!--Device-const char *OH_AVFormat_DumpInfo(struct OH_AVFormat *format)-End-->
-
-**系统能力：** SystemCapability.Multimedia.Media.Core
-
-**起始版本：** 9
-
-**参数：**
-
-| 参数项 | 描述 |
-| -- | -- |
-| [struct OH_AVFormat](capi-core-oh-avformat.md) \*format | 指向OH_AVFormat实例的指针。 |
-
-**返回值：**
-
-| 类型 | 说明 |
-| -- | -- |
-| const char \* | 如果获取成功，返回一个由key-value组成的字符串，如果失败，则返回NULL。可能的失败原因：<br>1.  传入的format为NULL。<br>2. 系统资源不足。 |
 
 ### OH_AVFormat_SetIntBuffer()
 
@@ -758,7 +756,7 @@ uint32_t OH_AVFormat_GetKeyCount(OH_AVFormat *format)
 
 | 类型 | 说明 |
 | -- | -- |
-| uint32_t | 成功时返回键的数量；失败时返回 0。 |
+| uint32_t | 成功时返回键的数量；失败时返回 0，可能的失败原因：<br>1. 输入的format为空指针; <br>2. 系统资源不足。 |
 
 ### OH_AVFormat_GetKey()
 
@@ -788,6 +786,6 @@ bool OH_AVFormat_GetKey(OH_AVFormat *format, uint32_t index, const char **key)
 
 | 类型 | 说明 |
 | -- | -- |
-| bool | 成功时返回true，失败时返回false。 |
+| bool | 成功时返回true，失败时返回false，可能的失败原因：<br>1. 输入的format为空指针; <br>2. index超出有效范围; <br>3. key为空指针; <br>4. 系统资源不足。 |
 
 

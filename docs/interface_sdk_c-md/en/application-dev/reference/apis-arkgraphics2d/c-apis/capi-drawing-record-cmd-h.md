@@ -125,6 +125,8 @@ Stops video recording. This function must be called after [OH_Drawing_RecordCmdU
 
 **Since**: 13
 
+**Resource release**: [OH_Drawing_RecordCmdDestroy()](#oh_drawing_recordcmddestroy)
+
 **Parameters**:
 
 | Parameter | Description |

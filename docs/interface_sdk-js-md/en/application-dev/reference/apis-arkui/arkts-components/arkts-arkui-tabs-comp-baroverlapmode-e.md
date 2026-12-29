@@ -18,7 +18,7 @@ Enumerates the overlap modes of the tab bar and tab content.
 SAFE_AREA_PADDING = 2
 ```
 
-The tab bar area becomes part of the safe area padding for the tab content. The tab content can extend into the tab bar area.
+The tab bar area becomes part of the safe area padding (safeAreaPadding) of the tab content. The tab content can extend into the tab bar area, and the background of the tab bar is blurred.
 
 **Since:** 26.1.0
 

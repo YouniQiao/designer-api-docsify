@@ -4,7 +4,7 @@
 declare interface TabBarBadgeStyle
 ```
 
-Represents a tab bar badge style object.
+Defines the style object for the tab badge.
 
 **Since:** 26.1.0
 

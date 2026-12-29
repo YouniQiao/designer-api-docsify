@@ -1257,13 +1257,13 @@ OH_Drawing_ErrorCode OH_Drawing_FontGetBounds(const OH_Drawing_Font* font, const
 | [const OH_Drawing_Font](capi-drawing-oh-drawing-font.md)\* font | 指向字型对象OH_Drawing_Font的指针。 |
 | const uint16_t\* glyphs | 字形索引数组。 |
 | uint32_t count | 字形数组的长度。 |
-| [OH_Drawing_Array](capi-drawing-oh-drawing-array.md)\* bounds | 矩形边界数组，用于存储得到的字形矩形边界，作为出参使用。 |
+| [OH_Drawing_Array](capi-drawing-oh-drawing-array.md)\* bounds | 矩形边界数组，用于存储得到的字形矩形边界，作为出参使用。数组元素个数必须不少于count， 否则返回OH_DRAWING_ERROR_INVALID_PARAMETER。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| [OH_Drawing_ErrorCode](capi-drawing-error-code-h.md#oh_drawing_errorcode) | 函数返回执行错误码。<br>返回OH_DRAWING_SUCCESS，表示执行成功。<br>返回OH_DRAWING_ERROR_INVALID_PARAMETER，表示参数font、glyphs或bounds为空，或者count为零。 |
+| [OH_Drawing_ErrorCode](capi-drawing-error-code-h.md#oh_drawing_errorcode) | 函数返回执行错误码。<br>返回OH_DRAWING_SUCCESS，表示执行成功。<br>返回OH_DRAWING_ERROR_INVALID_PARAMETER，表示参数font、glyphs或bounds为空，或者count为零，或者bounds数组元素个数少于count。 |
 
 ### OH_Drawing_FontGetPathForGlyph()
 

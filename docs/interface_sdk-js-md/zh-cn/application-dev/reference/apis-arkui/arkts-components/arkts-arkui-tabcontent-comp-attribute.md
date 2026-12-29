@@ -16,6 +16,30 @@ declare class TabContentAttribute extends CommonMethod<TabContentAttribute>
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
+## keepAlive
+
+```TypeScript
+keepAlive(keepAlive: Optional<boolean>)
+```
+
+标记该TabContent为不可回收状态。当配置了cachedMaxCount时，若该TabContent的keepAlive设置为true，即使其超出缓存范围，也不会被缓存机制销毁。未通过该接口设置时，标记该TabContent为可回收状态。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-TabContentAttribute-keepAlive(keepAlive: Optional<boolean>): TabContentAttribute--><!--Device-TabContentAttribute-keepAlive(keepAlive: Optional<boolean>): TabContentAttribute-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| keepAlive | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;boolean&gt; | 是 | 是否将该TabContent保持为常驻不可回收状态。设置为true时该TabContent不会被缓存机制销毁，设置为false时会被缓存机制销毁。设置undefined时恢复默认值false。 |
+
 ## onWillHide
 
 ```TypeScript
@@ -71,6 +95,30 @@ onWillShow(event: VoidCallback)
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | event | [VoidCallback](../arkts-apis/arkts-arkui-voidcallback-t.md) | 是 | TabContent将要显示的回调函数。 |
+
+## sidebarSection
+
+```TypeScript
+sidebarSection(value: Optional<SidebarSection>)
+```
+
+设置该TabContent所属的侧边页签栏分组，用于将页签按标题归类的形式展示。未通过该接口设置时，该页签不属于任何分组。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-TabContentAttribute-sidebarSection(value: Optional<SidebarSection>): TabContentAttribute--><!--Device-TabContentAttribute-sidebarSection(value: Optional<SidebarSection>): TabContentAttribute-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[SidebarSection](arkts-arkui-tabcontent-comp-sidebarsection-i.md)&gt; | 是 | 侧边页签栏分组信息。设置undefined时，该页签不属于任何分组。 |
 
 ## tabBar
 

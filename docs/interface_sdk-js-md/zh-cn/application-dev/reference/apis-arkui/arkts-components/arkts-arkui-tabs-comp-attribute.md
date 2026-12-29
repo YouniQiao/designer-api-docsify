@@ -413,6 +413,30 @@ barOverlap(value: boolean)
 | --- | --- | --- | --- |
 | value | boolean | 是 | TabBar是否背后变模糊并叠加在TabContent之上。当barOverlap设置为true时，TabBar背后变模糊并叠加在TabContent之上，并且TabBar默认模糊材质的BlurStyle值修改为'BlurStyle.COMPONENT_THICK'。当barOverlap设置为false时，无模糊和叠加效果。<br>默认值：false |
 
+## barOverlap
+
+```TypeScript
+barOverlap(value: BarOverlapMode | boolean)
+```
+
+设置TabBar与TabContent的重叠模式。未通过该接口设置时，默认为false。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-TabsAttribute-barOverlap(value: BarOverlapMode | boolean): TabsAttribute--><!--Device-TabsAttribute-barOverlap(value: BarOverlapMode | boolean): TabsAttribute-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| value | [BarOverlapMode](arkts-arkui-tabs-comp-baroverlapmode-e.md) &#124; boolean | 是 | TabBar与TabContent的重叠模式。 |
+
 ## barPosition
 
 ```TypeScript
@@ -622,6 +646,78 @@ fadingEdge(value: boolean)
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | value | boolean | 是 | 页签超过容器宽度时是否渐隐消失。<br>默认值：true，页签超过容器宽度时会渐隐消失。设置为false时，页签超过容器宽度直接截断显示，不产生任何渐变效果?。 |
+
+## maxSidebarWidth
+
+```TypeScript
+maxSidebarWidth(value: Optional<Length>)
+```
+
+设置Tabs侧边页签栏在分割线拖拽场景中的最大宽度，不使用该接口设置时不限制最大宽度，此时最大可达到Tabs容器的宽度。分割线拖拽规格详见[sidebarDivider](#sidebardivider)属性说明。
+
+**起始版本：** 26.0.1
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.0.1开始，该接口支持在原子化服务中使用。
+
+<!--Device-TabsAttribute-maxSidebarWidth(value: Optional<Length>): TabsAttribute--><!--Device-TabsAttribute-maxSidebarWidth(value: Optional<Length>): TabsAttribute-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[Length](../arkts-apis/arkts-arkui-length-t.md)&gt; | 是 | Tabs侧边页签栏的最大宽度。设置undefined或者异常值时，不限制最大宽度，最大可达到Tabs容器的宽度。 |
+
+## minContentWidth
+
+```TypeScript
+minContentWidth(value: Optional<Length>)
+```
+
+设置Tabs显示侧边页签栏模式时，在分割线拖拽场景中内容区的最小宽度。不使用该接口设置属性时不限制最小宽度，此时最小宽度默认为0。分割线拖拽规格详见[sidebarDivider](#sidebardivider)属性说明。
+
+**起始版本：** 26.0.1
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.0.1开始，该接口支持在原子化服务中使用。
+
+<!--Device-TabsAttribute-minContentWidth(value: Optional<Length>): TabsAttribute--><!--Device-TabsAttribute-minContentWidth(value: Optional<Length>): TabsAttribute-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[Length](../arkts-apis/arkts-arkui-length-t.md)&gt; | 是 | 设置Tabs显示侧边页签栏模式时，内容区的最小宽度。设置undefined或者异常值时，不限制最小宽度，最小宽度为0。 |
+
+## minSidebarWidth
+
+```TypeScript
+minSidebarWidth(value: Optional<Length>)
+```
+
+设置Tabs侧边页签栏在分割线拖拽场景中的最小宽度。未开启无级拖拽功能且不使用该接口设置时，不限制最小宽度，最小宽度默认为0。从API版本26.1.0开始，设置[sidebarResizable()](#sidebarresizable)属性开启无级拖拽功能时，最小宽度默认为96vp。分割线拖拽规格详见[sidebarDivider()](#sidebardivider)属性说明。
+
+**起始版本：** 26.0.1
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.0.1开始，该接口支持在原子化服务中使用。
+
+<!--Device-TabsAttribute-minSidebarWidth(value: Optional<Length>): TabsAttribute--><!--Device-TabsAttribute-minSidebarWidth(value: Optional<Length>): TabsAttribute-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[Length](../arkts-apis/arkts-arkui-length-t.md)&gt; | 是 | Tabs侧边页签栏的最小宽度。未开启无级拖拽功能时，若设置undefined或者异常值，则不限制最小宽度，最小宽度为0。 |
 
 ## nestedScroll
 
@@ -916,6 +1012,30 @@ onShouldBuiltInRecognizerParallelWith(callback: Optional<ShouldBuiltInRecognizer
 | --- | --- | --- | --- |
 | callback | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[ShouldBuiltInRecognizerParallelWithCallback](arkts-arkui-common-comp-shouldbuiltinrecognizerparallelwithcallback-t.md)&gt; | 是 | 使用了一个回调实例当组件进行触摸测试时。 |
 
+## onSidebarStatusChange
+
+```TypeScript
+onSidebarStatusChange(callback: Optional<Callback<TabsSidebarStatus>>)
+```
+
+侧边页签栏显示状态变化时触发该回调。仅在开启侧边页签栏的无级拖拽功能（即[sidebarResizable](#sidebarresizable)设置为true）时才会触发该回调。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-TabsAttribute-onSidebarStatusChange(callback: Optional<Callback<TabsSidebarStatus>>): TabsAttribute--><!--Device-TabsAttribute-onSidebarStatusChange(callback: Optional<Callback<TabsSidebarStatus>>): TabsAttribute-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| callback | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[Callback](arkts-arkui-common-comp-callback-i.md)&lt;[TabsSidebarStatus](arkts-arkui-tabs-comp-tabssidebarstatus-e.md)&gt;&gt; | 是 | 当侧边页签栏显示状态变化时，触发该回调。回调返回当前的侧边页签栏显示状态。 |
+
 ## onTabBarClick
 
 ```TypeScript
@@ -1025,6 +1145,198 @@ scrollable(value: boolean)
 | --- | --- | --- | --- |
 | value | boolean | 是 | 是否可以通过滑动页面进行页面切换。<br>默认值：true，可以通过滑动页面进行页面切换。为false时不可滑动切换页面。 |
 
+## showBottomBarOnSidebarCollapse
+
+```TypeScript
+showBottomBarOnSidebarCollapse(value: Optional<boolean>)
+```
+
+当用户通过侧边页签栏控制按钮收起侧边页签栏时，设置是否同步显示底部页签栏。未通过该接口设置时，不同步显示底部页签栏。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-TabsAttribute-showBottomBarOnSidebarCollapse(value: Optional<boolean>): TabsAttribute--><!--Device-TabsAttribute-showBottomBarOnSidebarCollapse(value: Optional<boolean>): TabsAttribute-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;boolean&gt; | 是 | 收起侧边页签栏时是否同步显示底部页签栏。true表示会显示底部页签栏；false表示不会显示底部页签栏。设置undefined时，取默认值false。 |
+
+## showSidebarControlButton
+
+```TypeScript
+showSidebarControlButton(value: Optional<boolean>)
+```
+
+设置是否显示控制侧边页签栏展开或收起的按钮。点击该按钮可以控制侧边页签栏展开或收起。未通过该接口设置时，默认不显示按钮。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-TabsAttribute-showSidebarControlButton(value: Optional<boolean>): TabsAttribute--><!--Device-TabsAttribute-showSidebarControlButton(value: Optional<boolean>): TabsAttribute-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;boolean&gt; | 是 | 侧边页签栏是否显示控制按钮。true表示显示按钮；false表示不显示按钮。设置undefined时，取默认值false。 |
+
+## sidebarBackgroundBlurStyle
+
+```TypeScript
+sidebarBackgroundBlurStyle(value: Optional<BlurStyle>)
+```
+
+设置Tabs侧边页签栏背景模糊样式。
+
+**起始版本：** 26.0.1
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.0.1开始，该接口支持在原子化服务中使用。
+
+<!--Device-TabsAttribute-sidebarBackgroundBlurStyle(value: Optional<BlurStyle>): TabsAttribute--><!--Device-TabsAttribute-sidebarBackgroundBlurStyle(value: Optional<BlurStyle>): TabsAttribute-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[BlurStyle](arkts-arkui-common-comp-blurstyle-e.md)&gt; | 是 | Tabs侧边页签栏背景模糊样式。 |
+
+## sidebarBackgroundColor
+
+```TypeScript
+sidebarBackgroundColor(value: Optional<ResourceColor>)
+```
+
+设置Tabs侧边页签栏背景颜色。
+
+**起始版本：** 26.0.1
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.0.1开始，该接口支持在原子化服务中使用。
+
+<!--Device-TabsAttribute-sidebarBackgroundColor(value: Optional<ResourceColor>): TabsAttribute--><!--Device-TabsAttribute-sidebarBackgroundColor(value: Optional<ResourceColor>): TabsAttribute-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md)&gt; | 是 | Tabs侧边页签栏背景颜色。 |
+
+## sidebarBottomBar
+
+```TypeScript
+sidebarBottomBar(bottomBar: Optional<ComponentContent>)
+```
+
+设置侧边页签栏的固定底部内容，未通过该接口设置时，侧边页签栏不显示自定义固定底部区域。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-TabsAttribute-sidebarBottomBar(bottomBar: Optional<ComponentContent>): TabsAttribute--><!--Device-TabsAttribute-sidebarBottomBar(bottomBar: Optional<ComponentContent>): TabsAttribute-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| bottomBar | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[ComponentContent](../arkts-apis/arkts-arkui-componentcontent-c.md)&gt; | 是 | 侧边页签栏的固定底部内容。设置undefined时，侧边页签栏不显示自定义固定底部区域。 |
+
+## sidebarDisplayStyle
+
+```TypeScript
+sidebarDisplayStyle(style: Optional<TabsSidebarDisplayStyle>)
+```
+
+设置Tabs的侧边栏展示模式。未通过该接口设置时，展示模式默认为TabsSidebarDisplayStyle.EMBED。
+
+**起始版本：** 26.0.1
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.0.1开始，该接口支持在原子化服务中使用。
+
+<!--Device-TabsAttribute-sidebarDisplayStyle(style: Optional<TabsSidebarDisplayStyle>): TabsAttribute--><!--Device-TabsAttribute-sidebarDisplayStyle(style: Optional<TabsSidebarDisplayStyle>): TabsAttribute-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| style | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[TabsSidebarDisplayStyle](arkts-arkui-tabs-comp-tabssidebardisplaystyle-e.md)&gt; | 是 | 侧边栏展示模式。设置undefined时，恢复默认展示模式。 |
+
+## sidebarDivider
+
+```TypeScript
+sidebarDivider(value: Optional<DividerStyle>)
+```
+
+设置Tabs侧边页签栏与内容区之间的分割线样式。
+
+**起始版本：** 26.0.1
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.0.1开始，该接口支持在原子化服务中使用。
+
+<!--Device-TabsAttribute-sidebarDivider(value: Optional<DividerStyle>): TabsAttribute--><!--Device-TabsAttribute-sidebarDivider(value: Optional<DividerStyle>): TabsAttribute-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[DividerStyle](arkts-arkui-tabs-comp-dividerstyle-i.md)&gt; | 是 | Tabs侧边页签栏与内容区之间的分割线样式。设置undefined时，不显示分割线。 |
+
+## sidebarFooter
+
+```TypeScript
+sidebarFooter(footer: Optional<ComponentContent>)
+```
+
+设置侧边页签栏的尾部内容，该区域随页签列表滚动，未通过该接口设置时，侧边页签栏不显示自定义尾部区域。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-TabsAttribute-sidebarFooter(footer: Optional<ComponentContent>): TabsAttribute--><!--Device-TabsAttribute-sidebarFooter(footer: Optional<ComponentContent>): TabsAttribute-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| footer | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[ComponentContent](../arkts-apis/arkts-arkui-componentcontent-c.md)&gt; | 是 | 侧边页签栏的尾部内容，该区域随页签列表滚动。设置undefined时，侧边页签栏不显示自定义尾部区域。 |
+
 ## sidebarHeader
 
 ```TypeScript
@@ -1072,6 +1384,30 @@ sidebarPosition(position: Optional<BarPosition>)
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | position | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[BarPosition](arkts-arkui-tabs-comp-barposition-e.md)&gt; | 是 | 侧边栏标签栏的位置。开始**。 |
+
+## sidebarResizable
+
+```TypeScript
+sidebarResizable(value: Optional<boolean>)
+```
+
+设置是否开启侧边页签栏的无级拖拽功能。开启后，侧边页签栏支持通过无级拖拽调整宽度，并在折叠、展开状态之间切换；若同时设置了显示侧边页签栏的展开或收起按钮，还可切换至隐藏状态。未通过该接口设置时，不开启无级拖拽功能。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-TabsAttribute-sidebarResizable(value: Optional<boolean>): TabsAttribute--><!--Device-TabsAttribute-sidebarResizable(value: Optional<boolean>): TabsAttribute-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;boolean&gt; | 是 | 是否开启侧边页签栏的无级拖拽功能。true表示开启无级拖拽功能；false表示关闭无级拖拽功能。设置undefined时，取默认值false。 |
 
 ## sidebarSearchable
 
@@ -1169,6 +1505,30 @@ sidebarSelectedTextColor(value: Optional<ResourceColor>)
 | --- | --- | --- | --- |
 | value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md)&gt; | 是 | 侧边栏模式下选项卡文本的选定颜色。<br>默认值：**#ff182431**。 |
 
+## sidebarTitleBar
+
+```TypeScript
+sidebarTitleBar(value: Optional<TabsSidebarTitleBarOptions>)
+```
+
+设置侧边页签栏的标题栏，标题栏显示在[sidebarHeader](#sidebarheader)设置的头部区域上方。设置标题栏后，[showSidebarControlButton](#showsidebarcontrolbutton)控制的展开或收起按钮会从其显示时的默认左侧位置移动到标题栏的右侧。未通过该接口设置时，侧边页签栏不显示标题栏。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-TabsAttribute-sidebarTitleBar(value: Optional<TabsSidebarTitleBarOptions>): TabsAttribute--><!--Device-TabsAttribute-sidebarTitleBar(value: Optional<TabsSidebarTitleBarOptions>): TabsAttribute-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[TabsSidebarTitleBarOptions](arkts-arkui-tabs-comp-tabssidebartitlebaroptions-i.md)&gt; | 是 | 侧边页签栏的标题栏配置。设置undefined时，侧边页签栏不显示标题栏。 |
+
 ## sidebarUnselectedIconColor
 
 ```TypeScript
@@ -1216,6 +1576,78 @@ sidebarUnselectedTextColor(value: Optional<ResourceColor>)
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md)&gt; | 是 | 侧边栏模式下选项卡文本的未选中颜色。<br>默认值：**#99182431**。 |
+
+## sidebarWidth
+
+```TypeScript
+sidebarWidth(value: Optional<Length>)
+```
+
+设置Tabs侧边页签栏的宽度。
+
+**起始版本：** 26.0.1
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.0.1开始，该接口支持在原子化服务中使用。
+
+<!--Device-TabsAttribute-sidebarWidth(value: Optional<Length>): TabsAttribute--><!--Device-TabsAttribute-sidebarWidth(value: Optional<Length>): TabsAttribute-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[Length](../arkts-apis/arkts-arkui-length-t.md)&gt; | 是 | Tabs侧边页签栏的宽度。 |
+
+## tabViewCustomization
+
+```TypeScript
+tabViewCustomization(value: Optional<TabViewCustomization>)
+```
+
+设置Tabs侧边页签栏自定义配置，主要用于控制页签可见性、分组、排序。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-TabsAttribute-tabViewCustomization(value: Optional<TabViewCustomization>): TabsAttribute--><!--Device-TabsAttribute-tabViewCustomization(value: Optional<TabViewCustomization>): TabsAttribute-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[TabViewCustomization](arkts-arkui-tabs-comp-tabviewcustomization-i.md)&gt; | 是 | 侧边页签栏自定义配置项，设置为undefined时清空自定义配置。 |
+
+## topBarFloatingStyle
+
+```TypeScript
+topBarFloatingStyle(style: Optional<TopFloatingTabBarStyle>)
+```
+
+设置TabBar的顶部悬浮样式。仅当[barStyle](#barstyle)设置为TabBarStyle.TOP时生效。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-TabsAttribute-topBarFloatingStyle(style: Optional<TopFloatingTabBarStyle>): TabsAttribute--><!--Device-TabsAttribute-topBarFloatingStyle(style: Optional<TopFloatingTabBarStyle>): TabsAttribute-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| style | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[TopFloatingTabBarStyle](arkts-arkui-tabs-comp-topfloatingtabbarstyle-i.md)&gt; | 是 | TabBar的顶部悬浮样式配置。设置undefined时，取消顶部悬浮样式，恢复默认样式。 |
 
 ## vertical
 

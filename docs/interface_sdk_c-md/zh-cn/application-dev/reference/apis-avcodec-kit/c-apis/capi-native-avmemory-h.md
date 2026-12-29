@@ -4,8 +4,6 @@
 
 声明了媒体数据结构AVMemory的定义。
 
-**引用文件：** <multimedia/player_framework/native_avmemory.h>
-
 **库：** libnative_media_core.so
 
 **系统能力：** SystemCapability.Multimedia.Media.Core
