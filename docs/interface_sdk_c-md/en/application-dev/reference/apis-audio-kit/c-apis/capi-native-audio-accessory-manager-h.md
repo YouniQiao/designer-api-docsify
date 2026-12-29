@@ -26,10 +26,10 @@ Declare audio accessory manager related interfaces.
 | [OH_AudioCommon_Result OH_AudioAccessoryManager_SetDmDeviceType(OH_AudioAccessoryManager \*manager, OH_AudioAccessory \*accessory, OH_Audio_AccessoryDmDeviceType dmDeviceType)](#oh_audioaccessorymanager_setdmdevicetype) | - | Sets the distributed device type of an audio accessory. For details, see [OH_Audio_AccessoryDmDeviceType](capi-native-audio-accessory-common-h.md#oh_audio_accessorydmdevicetype).<br> This function can be called only when **type** is set to OH_AUDIO_ACCESSORY_TYPE_WLAN in [OH_AudioAccessoryInfo](capi-ohaudio-oh-audioaccessoryinfo.md) of the audio accessory. This function can be called to update the distributed device type only before [OH_AudioAccessoryManager_Connected()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_connected) is called or after [OH_AudioAccessoryManager_Disconnected()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_disconnected) is called. If it is called at other times, the update will fail. |
 | [OH_AudioCommon_Result OH_AudioAccessoryManager_RegisterNoiseReductionCapability(OH_AudioAccessoryManager \*manager, OH_AudioAccessory \*accessory, const OH_AudioAccessoryNoiseReductionCapability \*capability, OH_AudioAccessory_SetNoiseReductionCallback onNoiseReduction)](#oh_audioaccessorymanager_registernoisereductioncapability) | - | Registers the noise reduction capability of an audio accessory.<br> The framework performs a deep copy of the supportedModes array and other fields in the capability structure. The caller may free the capability structure and the supportedModes array after this function returns. |
 | [OH_AudioCommon_Result OH_AudioAccessoryManager_SetNoiseReductionMode(OH_AudioAccessoryManager \*manager, OH_AudioAccessory \*accessory, OH_AudioNoiseReductionMode mode)](#oh_audioaccessorymanager_setnoisereductionmode) | - | Sets the noise reduction mode of an audio accessory.<br> This function allows the accessory service to actively synchronize the current noise reduction mode to the framework. It is typically used when the mode is changed through other means (e.g., hardware buttons or a companion app), ensuring the framework stays updated with the accessory's actual state. |
+| [OH_AudioCommon_Result OH_AudioAccessoryManager_RequestOutputAuthorization(OH_AudioAccessoryManager \*manager, OH_AudioAccessory \*accessory, OH_AudioAccessory_OnOutputAuthorizationCallback callback, void \*userData)](#oh_audioaccessorymanager_requestoutputauthorization) | - | Asynchronously requests user authorization to connect the virtual speaker (output accessory).<br> This function is non-blocking. After receiving the request, the system asynchronously processes the user authorization. The final authorization result is returned through [OH_AudioAccessory_OnOutputAuthorizationCallback](capi-native-audio-accessory-output-stream-manager-h.md#oh_audioaccessory_onoutputauthorizationcallback). Only when the callback reports AUDIO_ACCESSORY_OUTPUT_AUTHORIZATION_STATE_AUTHORIZED, the caller can call [OH_AudioAccessoryManager_Connected()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_connected) to connect the virtual speaker. If **Connected** is called for an unauthorized output accessory, [AUDIOCOMMON_RESULT_ERROR_ILLEGAL_STATE](capi-native-audio-common-h.md#oh_audiocommon_result) will be returned. This authorization is required only for output accessories created using [OH_AudioAccessoryManager_CreateOutput()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_createoutput), not input accessories. If this authorization is required for an input accessory, [AUDIOCOMMON_RESULT_ERROR_INVALID_PARAM](capi-native-audio-common-h.md#oh_audiocommon_result) will be returned. |
 | [OH_AudioCommon_Result OH_AudioAccessoryManager_Connected(OH_AudioAccessoryManager \*manager, OH_AudioAccessory \*accessory)](#oh_audioaccessorymanager_connected) | - | Connects an audio accessory to the audio system. Before calling this function, you must obtain the audio accessory manager instance by calling [OH_AudioManager_GetAccessoryManager()](capi-native-audio-accessory-manager-h.md#oh_audiomanager_getaccessorymanager) and create an accessory instance by calling [OH_AudioAccessoryManager_CreateInput()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_createinput). For an output(virtual speaker) accessory created by calling [OH_AudioAccessoryManager_CreateOutput()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_createoutput), you must have obtained user authorization by calling [OH_AudioAccessoryManager_RequestOutputAuthorization()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_requestoutputauthorization) before calling this function. ([OH_AudioAccessory_OnOutputAuthorizationCallback](capi-native-audio-accessory-output-stream-manager-h.md#oh_audioaccessory_onoutputauthorizationcallback) reports AUDIO_ACCESSORY_OUTPUT_AUTHORIZATION_STATE_AUTHORIZED).<br> <b>Suggestion:</b> It is recommended that the audio accessory manager be connected to the AI Life app first to provide users with consistent device discovery and connection experience. If an independent audio accessory manager app is used, you need to apply for the ACL permission **ohos.permission.MANAGE_AUDIO_ACCESSORY**. |
 | [OH_AudioCommon_Result OH_AudioAccessoryManager_Disconnected(OH_AudioAccessoryManager \*manager, OH_AudioAccessory \*accessory)](#oh_audioaccessorymanager_disconnected) | - | Disconnects the audio accessory from the audio framework. |
 | [OH_AudioCommon_Result OH_AudioAccessoryManager_Destroy(OH_AudioAccessoryManager \*manager, OH_AudioAccessory \*accessory)](#oh_audioaccessorymanager_destroy) | - | Destroys the audio accessory instance.<br> The accessory must be disconnected before destroying. |
-| [OH_AudioCommon_Result OH_AudioAccessoryManager_RequestOutputAuthorization(OH_AudioAccessoryManager \*manager, OH_AudioAccessory \*accessory, OH_AudioAccessory_OnOutputAuthorizationCallback callback, void \*userData)](#oh_audioaccessorymanager_requestoutputauthorization) | - | Asynchronously requests user authorization to connect the virtual speaker (output accessory).<br> This function is non-blocking. After receiving the request, the system asynchronously processes the user authorization. The final authorization result is returned through [OH_AudioAccessory_OnOutputAuthorizationCallback](capi-native-audio-accessory-output-stream-manager-h.md#oh_audioaccessory_onoutputauthorizationcallback). Only when the callback reports AUDIO_ACCESSORY_OUTPUT_AUTHORIZATION_STATE_AUTHORIZED, the caller can call [OH_AudioAccessoryManager_Connected()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_connected) to connect the virtual speaker. If **Connected** is called for an unauthorized output accessory, [AUDIOCOMMON_RESULT_ERROR_ILLEGAL_STATE](capi-native-audio-common-h.md#oh_audiocommon_result) will be returned. This authorization is required only for output accessories created using [OH_AudioAccessoryManager_CreateOutput()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_createoutput), not input accessories. If this authorization is required for an input accessory, [AUDIOCOMMON_RESULT_ERROR_INVALID_PARAM](capi-native-audio-common-h.md#oh_audiocommon_result) will be returned. |
 
 ## Function description
 
@@ -122,7 +122,7 @@ Creates an input audio accessory instance and registers its capabilities.<br> Th
 
 | Type | Description |
 | -- | -- |
-| OH_AudioCommon_Result | <ul> <li>[AUDIOCOMMON_RESULT_SUCCESS](capi-native-audio-common-h.md#oh_audiocommon_result) if execution succeeds. </li> <li>[AUDIOCOMMON_RESULT_ERROR_INVALID_PARAM](capi-native-audio-common-h.md#oh_audiocommon_result) if any parameter is invalid. For example, **info**, **capabilities** **openInputStream**, or **outOwnedAccessory** is **NULL**; **info** or **capabilities** is not complete; or **outOwnedAccessory** is created by calling [OH_AudioAccessoryManager_CreateInput()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_createinput). </li> <li>[AUDIOCOMMON_RESULT_ERROR_ILLEGAL_STATE](capi-native-audio-common-h.md#oh_audiocommon_result) if the **manager** parameter is not initialized using [OH_AudioManager_GetAccessoryManager()](capi-native-audio-accessory-manager-h.md#oh_audiomanager_getaccessorymanager). </li> </ul> |
+| OH_AudioCommon_Result | <ul> <li>[AUDIOCOMMON_RESULT_SUCCESS](capi-native-audio-common-h.md#oh_audiocommon_result) if execution succeeds. </li> <li>[AUDIOCOMMON_RESULT_ERROR_INVALID_PARAM](capi-native-audio-common-h.md#oh_audiocommon_result) if an input parameter is incorrect. For example, **info**, **capabilities**, or **openInputStream** is null; **outOwnedAccessory** is null; **info** or **capabilities** is not complete; or **outOwnedAccessory** is created using [OH_AudioAccessoryManager_CreateInput()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_createinput); the value of the **structSize** field in **info** is less than the actual size of the [OH_AudioAccessoryInfo](capi-ohaudio-oh-audioaccessoryinfo.md) struct; the value of the **structSize** field in **capabilities** is less than the actual size of the [OH_AudioAccessoryCapabilities](capi-ohaudio-oh-audioaccessorycapabilities.md) struct. </li> <li>[AUDIOCOMMON_RESULT_ERROR_ILLEGAL_STATE](capi-native-audio-common-h.md#oh_audiocommon_result) if the **manager** parameter is not initialized using [OH_AudioManager_GetAccessoryManager()](capi-native-audio-accessory-manager-h.md#oh_audiomanager_getaccessorymanager). </li> </ul> |
 
 ### OH_AudioAccessoryManager_CreateOutput()
 
@@ -140,6 +140,8 @@ Creates an audio accessory output instance and registers its capabilities.<br> T
 
 **Since**: 26.1.0
 
+**Resource release**: [OH_AudioAccessoryManager_Destroy()](#oh_audioaccessorymanager_destroy)
+
 **Parameters**:
 
 | Parameter | Description |
@@ -154,7 +156,7 @@ Creates an audio accessory output instance and registers its capabilities.<br> T
 
 | Type | Description |
 | -- | -- |
-| OH_AudioCommon_Result | <ul> <li>[AUDIOCOMMON_RESULT_SUCCESS](capi-native-audio-common-h.md#oh_audiocommon_result): The function is executed successfully. </li> <li>[AUDIOCOMMON_RESULT_ERROR_INVALID_PARAM](capi-native-audio-common-h.md#oh_audiocommon_result): The parameter is null. </li> <li>[AUDIOCOMMON_RESULT_ERROR_ILLEGAL_STATE](capi-native-audio-common-h.md#oh_audiocommon_result): The **manager** parameter is not initialized using [OH_AudioManager_GetAccessoryManager()](capi-native-audio-accessory-manager-h.md#oh_audiomanager_getaccessorymanager). </li> </ul> |
+| OH_AudioCommon_Result | <ul> <li>[AUDIOCOMMON_RESULT_SUCCESS](capi-native-audio-common-h.md#oh_audiocommon_result) if execution succeeds. </li> <li>[AUDIOCOMMON_RESULT_ERROR_INVALID_PARAM](capi-native-audio-common-h.md#oh_audiocommon_result) if an input parameter is incorrect. For example, **info**, **capabilities**, **openOutputStream**, or **outOwnedAccessory** is null; **info** or **capabilities** is not complete; or **outOwnedAccessory** is created using [OH_AudioAccessoryManager_CreateInput()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_createinput); the value of the **structSize** field in **info** is less than the actual size of the [OH_AudioAccessoryInfo](capi-ohaudio-oh-audioaccessoryinfo.md) struct; the value of the **structSize** field in **capabilities** is less than the actual size of the [OH_AudioAccessoryCapabilities](capi-ohaudio-oh-audioaccessorycapabilities.md) struct. </li> <li>[AUDIOCOMMON_RESULT_ERROR_ILLEGAL_STATE](capi-native-audio-common-h.md#oh_audiocommon_result) if the **manager** parameter is not initialized using [OH_AudioManager_GetAccessoryManager()](capi-native-audio-accessory-manager-h.md#oh_audiomanager_getaccessorymanager). </li> </ul> |
 
 ### OH_AudioAccessoryManager_SetAssociatedMacAddresses()
 
@@ -278,6 +280,37 @@ Sets the noise reduction mode of an audio accessory.<br> This function allows th
 | -- | -- |
 | OH_AudioCommon_Result | <ul> <li>[AUDIOCOMMON_RESULT_SUCCESS](capi-native-audio-common-h.md#oh_audiocommon_result) if execution succeeds.</li> <li>[AUDIOCOMMON_RESULT_ERROR_INVALID_PARAM](capi-native-audio-common-h.md#oh_audiocommon_result) if parameters are invalid.</li> <li>[AUDIOCOMMON_RESULT_ERROR_ILLEGAL_STATE](capi-native-audio-common-h.md#oh_audiocommon_result) if the accessory is not connected.</li> <li>[AUDIOCOMMON_RESULT_ERROR_UNSUPPORTED](capi-native-audio-common-h.md#oh_audiocommon_result) if the mode is not supported.</li> </ul> |
 
+### OH_AudioAccessoryManager_RequestOutputAuthorization()
+
+```c
+OH_AudioCommon_Result OH_AudioAccessoryManager_RequestOutputAuthorization(OH_AudioAccessoryManager *manager, OH_AudioAccessory *accessory, OH_AudioAccessory_OnOutputAuthorizationCallback callback, void *userData)
+```
+
+**Description**
+
+Asynchronously requests user authorization to connect the virtual speaker (output accessory).<br> This function is non-blocking. After receiving the request, the system asynchronously processes the user authorization. The final authorization result is returned through [OH_AudioAccessory_OnOutputAuthorizationCallback](capi-native-audio-accessory-output-stream-manager-h.md#oh_audioaccessory_onoutputauthorizationcallback). Only when the callback reports AUDIO_ACCESSORY_OUTPUT_AUTHORIZATION_STATE_AUTHORIZED, the caller can call [OH_AudioAccessoryManager_Connected()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_connected) to connect the virtual speaker. If **Connected** is called for an unauthorized output accessory, [AUDIOCOMMON_RESULT_ERROR_ILLEGAL_STATE](capi-native-audio-common-h.md#oh_audiocommon_result) will be returned. This authorization is required only for output accessories created using [OH_AudioAccessoryManager_CreateOutput()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_createoutput), not input accessories. If this authorization is required for an input accessory, [AUDIOCOMMON_RESULT_ERROR_INVALID_PARAM](capi-native-audio-common-h.md#oh_audiocommon_result) will be returned.
+
+<!--Device-OH_AudioCommon_Result OH_AudioAccessoryManager_RequestOutputAuthorization(OH_AudioAccessoryManager *manager, OH_AudioAccessory *accessory, OH_AudioAccessory_OnOutputAuthorizationCallback callback, void *userData)--><!--Device-OH_AudioCommon_Result OH_AudioAccessoryManager_RequestOutputAuthorization(OH_AudioAccessoryManager *manager, OH_AudioAccessory *accessory, OH_AudioAccessory_OnOutputAuthorizationCallback callback, void *userData)-End-->
+
+**System capability**: SystemCapability.Multimedia.Audio.Core
+
+**Since**: 26.1.0
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| OH_AudioAccessoryManager \*manager | [in] Pointer to the audio accessory manager instance obtained by calling [OH_AudioManager_GetAccessoryManager()](capi-native-audio-accessory-manager-h.md#oh_audiomanager_getaccessorymanager). |
+| OH_AudioAccessory \*accessory | [in] Pointer to the output accessory instance created by calling [OH_AudioAccessoryManager_CreateOutput()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_createoutput). |
+| [OH_AudioAccessory_OnOutputAuthorizationCallback](capi-native-audio-accessory-output-stream-manager-h.md#oh_audioaccessory_onoutputauthorizationcallback) callback | [in] Callback invoked when the user authorization result is available. This parameter cannot be null. |
+| void \*userData | [in] Pointer to the app data passed to the callback. This parameter can be null. |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| OH_AudioCommon_Result | <ul> <li>[AUDIOCOMMON_RESULT_SUCCESS](capi-native-audio-common-h.md#oh_audiocommon_result): The request is accepted. </li> <li>[AUDIOCOMMON_RESULT_ERROR_INVALID_PARAM](capi-native-audio-common-h.md#oh_audiocommon_result): The parameter is null or the accessory is not an output accessory. </li> <li>[AUDIOCOMMON_RESULT_ERROR_ILLEGAL_STATE](capi-native-audio-common-h.md#oh_audiocommon_result): The accessory is not created or it has been connected or authorized. </li> <li>[AUDIOCOMMON_RESULT_ERROR_SYSTEM](capi-native-audio-common-h.md#oh_audiocommon_result): The audio service process is dead. </li> </ul> |
+
 ### OH_AudioAccessoryManager_Connected()
 
 ```c
@@ -368,37 +401,5 @@ Destroys the audio accessory instance.<br> The accessory must be disconnected be
 | Type | Description |
 | -- | -- |
 | OH_AudioCommon_Result | <ul> <li>[AUDIOCOMMON_RESULT_SUCCESS](capi-native-audio-common-h.md#oh_audiocommon_result) if execution succeeds.</li> <li>[AUDIOCOMMON_RESULT_ERROR_INVALID_PARAM](capi-native-audio-common-h.md#oh_audiocommon_result) if accessory is null.</li> <li>[AUDIOCOMMON_RESULT_ERROR_ILLEGAL_STATE](capi-native-audio-common-h.md#oh_audiocommon_result) if the accessory is still connected.</li> </ul> |
-
-### OH_AudioAccessoryManager_RequestOutputAuthorization()
-
-```c
- 
-OH_AudioCommon_Result OH_AudioAccessoryManager_RequestOutputAuthorization(OH_AudioAccessoryManager *manager, OH_AudioAccessory *accessory, OH_AudioAccessory_OnOutputAuthorizationCallback callback, void *userData)
-```
-
-**Description**
-
-Asynchronously requests user authorization to connect the virtual speaker (output accessory).<br> This function is non-blocking. After receiving the request, the system asynchronously processes the user authorization. The final authorization result is returned through [OH_AudioAccessory_OnOutputAuthorizationCallback](capi-native-audio-accessory-output-stream-manager-h.md#oh_audioaccessory_onoutputauthorizationcallback). Only when the callback reports AUDIO_ACCESSORY_OUTPUT_AUTHORIZATION_STATE_AUTHORIZED, the caller can call [OH_AudioAccessoryManager_Connected()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_connected) to connect the virtual speaker. If **Connected** is called for an unauthorized output accessory, [AUDIOCOMMON_RESULT_ERROR_ILLEGAL_STATE](capi-native-audio-common-h.md#oh_audiocommon_result) will be returned. This authorization is required only for output accessories created using [OH_AudioAccessoryManager_CreateOutput()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_createoutput), not input accessories. If this authorization is required for an input accessory, [AUDIOCOMMON_RESULT_ERROR_INVALID_PARAM](capi-native-audio-common-h.md#oh_audiocommon_result) will be returned.
-
-<!--Device-OH_AudioCommon_Result OH_AudioAccessoryManager_RequestOutputAuthorization(OH_AudioAccessoryManager *manager, OH_AudioAccessory *accessory, OH_AudioAccessory_OnOutputAuthorizationCallback callback, void *userData)--><!--Device-OH_AudioCommon_Result OH_AudioAccessoryManager_RequestOutputAuthorization(OH_AudioAccessoryManager *manager, OH_AudioAccessory *accessory, OH_AudioAccessory_OnOutputAuthorizationCallback callback, void *userData)-End-->
-
-**System capability**: SystemCapability.Multimedia.Audio.Core
-
-**Since**: 26.1.0
-
-**Parameters**:
-
-| Parameter | Description |
-| -- | -- |
-| OH_AudioAccessoryManager \*manager | [in] Pointer to the audio accessory manager instance obtained by calling [OH_AudioManager_GetAccessoryManager()](capi-native-audio-accessory-manager-h.md#oh_audiomanager_getaccessorymanager). |
-| OH_AudioAccessory \*accessory | [in] Pointer to the output accessory instance created by calling [OH_AudioAccessoryManager_CreateOutput()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_createoutput). |
-| [OH_AudioAccessory_OnOutputAuthorizationCallback](capi-native-audio-accessory-output-stream-manager-h.md#oh_audioaccessory_onoutputauthorizationcallback) callback | [in] Callback invoked when the user authorization result is available. This parameter cannot be null. |
-| void \*userData | [in] Pointer to the app data passed to the callback. This parameter can be null. |
-
-**Returns**:
-
-| Type | Description |
-| -- | -- |
-| OH_AudioCommon_Result | <ul> <li>[AUDIOCOMMON_RESULT_SUCCESS](capi-native-audio-common-h.md#oh_audiocommon_result): The request is accepted. </li> <li>[AUDIOCOMMON_RESULT_ERROR_INVALID_PARAM](capi-native-audio-common-h.md#oh_audiocommon_result): The parameter is null or the accessory is not an output accessory. </li> <li>[AUDIOCOMMON_RESULT_ERROR_ILLEGAL_STATE](capi-native-audio-common-h.md#oh_audiocommon_result): The accessory is not created or it has been connected or authorized. </li> <li>[AUDIOCOMMON_RESULT_ERROR_SYSTEM](capi-native-audio-common-h.md#oh_audiocommon_result): The audio service process is dead. </li> </ul> |
 
 

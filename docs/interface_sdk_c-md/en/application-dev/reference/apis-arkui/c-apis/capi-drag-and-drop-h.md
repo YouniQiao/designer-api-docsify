@@ -29,7 +29,7 @@ Declares the APIs of **NativeDrag**, supporting obtaining drag events, setting a
 | -- | -- | -- |
 | [ArkUI_DragResult](#arkui_dragresult) | ArkUI_DragResult | Enumerates drag results, which are set by the data receiver and transferred by the system to the drag source so that the drag source is aware of the data processing result of the receiver. |
 | [ArkUI_DropOperation](#arkui_dropoperation) | ArkUI_DropOperation | Enumerates data processing modes used when data is dropped, which affects the display of the badge. When the copy operation is set, the badge displays a plus sign (+). When the cut operation is set, the badge does not display a plus sign (+). |
-| [ArkUI_PreDragStatus](#arkui_predragstatus) | ArkUI_PreDragStatus | Enumerates interaction states prior to a drop and drop operation. |
+| [ArkUI_PreDragStatus](#arkui_predragstatus) | ArkUI_PreDragStatus | Define the changed state during the long-press interaction phase before drag initiation. |
 | [ArkUI_DragPreviewScaleMode](#arkui_dragpreviewscalemode) | ArkUI_DragPreviewScaleMode | Enumerates drag preview scale modes. |
 | [ArkUI_DragStatus](#arkui_dragstatus) | ArkUI_DragStatus | Enumerates drag operation states. |
 
@@ -161,7 +161,7 @@ enum ArkUI_PreDragStatus
 
 **Description**
 
-Enumerates interaction states prior to a drop and drop operation.
+Define the changed state during the long-press interaction phase before drag initiation.
 
 <!--Device-enum ArkUI_PreDragStatus--><!--Device-enum ArkUI_PreDragStatus-End-->
 

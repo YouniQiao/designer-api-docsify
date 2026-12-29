@@ -51,6 +51,8 @@ ArkWeb_ErrorCode (*fetchCookieSync)(const char* url, bool incognito, bool includ
 
 <!--Device-ArkWeb_ErrorCode (*fetchCookieSync)(const char* url, bool incognito, bool includeHttpOnly, char** cookieValue)--><!--Device-ArkWeb_ErrorCode (*fetchCookieSync)(const char* url, bool incognito, bool includeHttpOnly, char** cookieValue)-End-->
 
+**资源释放：** OH_ArkWeb_ReleaseString {cookieValue}
+
 **参数：**
 
 | 参数项 | 描述 |

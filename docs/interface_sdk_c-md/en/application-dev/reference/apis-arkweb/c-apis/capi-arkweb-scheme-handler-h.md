@@ -59,7 +59,7 @@ The `arkweb_scheme_handler.h` file is a complete C API header file in ArkWeb for
 | [int32_t OH_ArkWebHttpBodyStream_SetAsyncReadCallback(ArkWeb_HttpBodyStream\* httpBodyStream, ArkWeb_HttpBodyStreamAsyncReadCallback readCallback)](#oh_arkwebhttpbodystream_setasyncreadcallback) | - | Sets a callback for **OH_ArkWebHttpBodyStream_AsyncRead**. The result of **OH_ArkWebHttpBodyStream_AsyncRead**<br>is notified to the caller through **readCallback**, which runs in the ArkWeb worker thread. |
 | [int32_t OH_ArkWebHttpBodyStream_Init(ArkWeb_HttpBodyStream\* httpBodyStream, ArkWeb_HttpBodyStreamInitCallback initCallback)](#oh_arkwebhttpbodystream_init) | - | Initializes **ArkWeb_HttpBodyStream**. This function establishes the internal data structures and connections of **httpBodyStream** in preparation for subsequent read operations. During initialization, it allocates necessary resources and establishes a communication mechanism with the worker thread. This function must be called before any other function; otherwise, other operations will not execute properly. This API needs to be called on the IO thread to ensure thread safety and correct initialization order. |
 | [void OH_ArkWebHttpBodyStream_Read(const ArkWeb_HttpBodyStream\* httpBodyStream, uint8_t\* buffer, int bufLen)](#oh_arkwebhttpbodystream_read) | - | Reads the upload data of a request into the buffer. This function uses an asynchronous read mechanism, submitting the read task to the worker thread for execution and returning the result through a callback. The buffer size must be greater than or equal to **bufLen** to accommodate the data to be read. Data is read from the worker thread into the buffer, so the buffer should not be used in other threads before the callback returns, to avoid concurrency issues. After the read operation completes, the caller is notified through the previously set callback, which returns the actual number of bytes read. |
-| [void OH_ArkWebHttpBodyStream_AsyncRead(const ArkWeb_HttpBodyStream\* httpBodyStream, uint8_t\* buffer, int bufLen)](#oh_arkwebhttpbodystream_asyncread) | - | Exports the uploaded data of a request to the buffer. The buffer size must be greater than **bufLen**. The data from the worker thread is exported to the buffer. Therefore, before the callback returns the data, the buffer should not be used in other threads to avoid concurrency problems. |
+| [void OH_ArkWebHttpBodyStream_AsyncRead(const ArkWeb_HttpBodyStream\* httpBodyStream, uint8_t\* buffer, int bufLen)](#oh_arkwebhttpbodystream_asyncread) | - | Reads the requested data to be uploaded to the buffer. The size of the buffer must be greater than or equal to bufLen. The data will be read to the buffer by the worker thread, so the buffer should not be used in other threads until the callback function returns to avoid concurrency problems. |
 | [uint64_t OH_ArkWebHttpBodyStream_GetSize(const ArkWeb_HttpBodyStream\* httpBodyStream)](#oh_arkwebhttpbodystream_getsize) | - | Obtains the size of **httpBodyStream**. When data is chunked or **httpBodyStream** is invalid, **0** is always returned. |
 | [uint64_t OH_ArkWebHttpBodyStream_GetPosition(const ArkWeb_HttpBodyStream\* httpBodyStream)](#oh_arkwebhttpbodystream_getposition) | - | Obtains the position of **httpBodyStream**. |
 | [bool OH_ArkWebHttpBodyStream_IsChunked(const ArkWeb_HttpBodyStream\* httpBodyStream)](#oh_arkwebhttpbodystream_ischunked) | - | Determines whether **httpBodyStream** is chunked. |
@@ -180,7 +180,7 @@ Enumerates the resource types of the request. The resource types match the corre
 | PREFETCH = 11 | Explicit prefetch request.<br><!--Device-PREFETCH = 11--><!--Device-PREFETCH = 11-End--> |
 | FAVICON = 12 | Website icon.<br><!--Device-FAVICON = 12--><!--Device-FAVICON = 12-End--> |
 | XHR = 13 | XMLHttpRequest.<br><!--Device-XHR = 13--><!--Device-XHR = 13-End--> |
-| PING = 14 | Ping request for <a ping>/sendBeacon.<br><!--Device-PING = 14--><!--Device-PING = 14-End--> |
+| PING = 14 | A network request triggered by the ping attribute of the HTML <a> element or through the navigator.sendBeacon() method.<br><!--Device-PING = 14--><!--Device-PING = 14-End--> |
 | SERVICE_WORKER = 15 | Main resource of a service worker.<br><!--Device-SERVICE_WORKER = 15--><!--Device-SERVICE_WORKER = 15-End--> |
 | CSP_REPORT = 16 | Report of Content Security Policy violation.<br><!--Device-CSP_REPORT = 16--><!--Device-CSP_REPORT = 16-End--> |
 | PLUGIN_RESOURCE = 17 | Resource requested by the plug-in.<br><!--Device-PLUGIN_RESOURCE = 17--><!--Device-PLUGIN_RESOURCE = 17-End--> |
@@ -380,6 +380,8 @@ Obtains a specified request header.
 
 **Since**: 12
 
+**Resource release**: [OH_ArkWeb_ReleaseString()](#oh_arkweb_releasestring)
+
 **Parameters**:
 
 | Parameter | Description |
@@ -462,6 +464,8 @@ Obtains the method of a request.
 
 **Since**: 12
 
+**Resource release**: [OH_ArkWeb_ReleaseString()](#oh_arkweb_releasestring)
+
 **Parameters**:
 
 | Parameter | Description |
@@ -485,6 +489,8 @@ Obtains the URL of a request.
 
 **Since**: 12
 
+**Resource release**: [OH_ArkWeb_ReleaseString()](#oh_arkweb_releasestring)
+
 **Parameters**:
 
 | Parameter | Description |
@@ -507,6 +513,8 @@ Creates an **ArkWeb_HttpBodyStream** to read the uploaded data of the request.
 **System capability**: SystemCapability.Web.Webview.Core
 
 **Since**: 12
+
+**Resource release**: [OH_ArkWebResourceRequest_DestroyHttpBodyStream()](#oh_arkwebresourcerequest_destroyhttpbodystream)
 
 **Parameters**:
 
@@ -580,6 +588,8 @@ Obtains the URL of the frame that triggers this request.
 **System capability**: SystemCapability.Web.Webview.Core
 
 **Since**: 12
+
+**Resource release**: [OH_ArkWeb_ReleaseString()](#oh_arkweb_releasestring)
 
 **Parameters**:
 
@@ -753,7 +763,7 @@ Reads the upload data of a request into the buffer. This function uses an asynch
 | Parameter | Description |
 | -- | -- |
 | [const ArkWeb_HttpBodyStream](capi-web-arkweb-httpbodystream-.md)\* httpBodyStream | **ArkWeb_HttpBodyStream**. |
-| uint8_t\* buffer | Buffer for receiving data. The buffer size must be greater than bufLen. |
+| uint8_t\* buffer | Indicates the buffer for receiving data. The size of the buffer must be greater than or equal to bufLen. |
 | int bufLen | Number of bytes to read. The value must be a positive integer. The behavior is undefined if a negative number is passed. |
 
 ### OH_ArkWebHttpBodyStream_AsyncRead()
@@ -764,7 +774,7 @@ void OH_ArkWebHttpBodyStream_AsyncRead(const ArkWeb_HttpBodyStream* httpBodyStre
 
 **Description**
 
-Exports the uploaded data of a request to the buffer. The buffer size must be greater than **bufLen**. The data from the worker thread is exported to the buffer. Therefore, before the callback returns the data, the buffer should not be used in other threads to avoid concurrency problems.
+Reads the requested data to be uploaded to the buffer. The size of the buffer must be greater than or equal to bufLen. The data will be read to the buffer by the worker thread, so the buffer should not be used in other threads until the callback function returns to avoid concurrency problems.
 
 <!--Device-void OH_ArkWebHttpBodyStream_AsyncRead(const ArkWeb_HttpBodyStream* httpBodyStream, uint8_t* buffer, int bufLen)--><!--Device-void OH_ArkWebHttpBodyStream_AsyncRead(const ArkWeb_HttpBodyStream* httpBodyStream, uint8_t* buffer, int bufLen)-End-->
 
@@ -777,7 +787,7 @@ Exports the uploaded data of a request to the buffer. The buffer size must be gr
 | Parameter | Description |
 | -- | -- |
 | [const ArkWeb_HttpBodyStream](capi-web-arkweb-httpbodystream-.md)\* httpBodyStream | **ArkWeb_HttpBodyStream**. |
-| uint8_t\* buffer | Buffer that receives data. |
+| uint8_t\* buffer | Buffer for receiving data. The size of the buffer must be greater than or equal to bufLen. |
 | int bufLen | Number of bytes to read. |
 
 ### OH_ArkWebHttpBodyStream_GetSize()
@@ -964,6 +974,8 @@ Obtains the referrer of a request.
 
 **Since**: 12
 
+**Resource release**: [OH_ArkWeb_ReleaseString()](#oh_arkweb_releasestring)
+
 **Parameters**:
 
 | Parameter | Description |
@@ -986,6 +998,8 @@ Obtains the request header list **ArkWeb_RequestHeaderList** of the request. Thi
 **System capability**: SystemCapability.Web.Webview.Core
 
 **Since**: 12
+
+**Resource release**: [OH_ArkWebRequestHeaderList_Destroy()](#oh_arkwebrequestheaderlist_destroy)
 
 **Parameters**:
 
@@ -1242,6 +1256,8 @@ Creates an **ArkWeb_SchemeHandler** object.
 
 **Since**: 12
 
+**Resource release**: [OH_ArkWeb_DestroySchemeHandler()](#oh_arkweb_destroyschemehandler)
+
 **Parameters**:
 
 | Parameter | Description |
@@ -1401,6 +1417,8 @@ Creates an **ArkWeb_Response** object for the intercepted request.
 
 **Since**: 12
 
+**Resource release**: [OH_ArkWeb_DestroyResponse()](#oh_arkweb_destroyresponse)
+
 **Parameters**:
 
 | Parameter | Description |
@@ -1473,6 +1491,8 @@ Obtains the parsed URL that has been redirected or changed due to HSTS.
 **System capability**: SystemCapability.Web.Webview.Core
 
 **Since**: 12
+
+**Resource release**: [OH_ArkWeb_ReleaseString()](#oh_arkweb_releasestring)
 
 **Parameters**:
 
@@ -1640,6 +1660,8 @@ Obtains the status text of **ArkWeb_Response**.
 
 **Since**: 12
 
+**Resource release**: [OH_ArkWeb_ReleaseString()](#oh_arkweb_releasestring)
+
 **Parameters**:
 
 | Parameter | Description |
@@ -1692,6 +1714,8 @@ Obtains the mime type of **ArkWeb_Response**.
 
 **Since**: 12
 
+**Resource release**: [OH_ArkWeb_ReleaseString()](#oh_arkweb_releasestring)
+
 **Parameters**:
 
 | Parameter | Description |
@@ -1743,6 +1767,8 @@ Obtains the character set of **ArkWeb_Response**.
 **System capability**: SystemCapability.Web.Webview.Core
 
 **Since**: 12
+
+**Resource release**: [OH_ArkWeb_ReleaseString()](#oh_arkweb_releasestring)
 
 **Parameters**:
 
@@ -1797,6 +1823,8 @@ Obtains the header from **ArkWeb_Response**.
 **System capability**: SystemCapability.Web.Webview.Core
 
 **Since**: 12
+
+**Resource release**: [OH_ArkWeb_ReleaseString()](#oh_arkweb_releasestring)
 
 **Parameters**:
 
@@ -1995,6 +2023,8 @@ Creates an ArkWeb_ErrorInfo object. If errorInfo is nullptr, this function does 
 **System capability**: SystemCapability.Web.Webview.Core
 
 **Since**: 26.0.1
+
+**Resource release**: [OH_ArkWeb_DestroyErrorInfo()](#oh_arkweb_destroyerrorinfo)
 
 **Parameters**:
 

@@ -58,7 +58,7 @@ Translation distance along the y-axis. For the number type, the unit is VP, and 
 z?: number | string
 ```
 
-Distance to translate along the z-axis. The value is a floating point number, the default value is 0.0, and the unit is px.
+Distance to translate along the z-axis. The value is a floating point number, the default value is 0.0, and the unit is vp.
 
 **Type:** number &#124; string
 

@@ -154,6 +154,8 @@ Creates a Post Message port. The Post Message port provides a bidirectional comm
 
 <!--Device-ArkWeb_WebMessagePortPtr* (*createWebMessagePorts)(const char* webTag, size_t* size)--><!--Device-ArkWeb_WebMessagePortPtr* (*createWebMessagePorts)(const char* webTag, size_t* size)-End-->
 
+**Resource release**: destroyWebMessagePorts {return}
+
 **Parameters**:
 
 | Parameter | Description |

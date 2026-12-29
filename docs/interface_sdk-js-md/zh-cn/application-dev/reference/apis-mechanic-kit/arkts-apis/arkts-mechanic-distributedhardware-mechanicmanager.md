@@ -25,9 +25,9 @@ import { mechanicManager } from '@kit.MechanicKit';
 | [getCameraTrackingLayout](arkts-mechanic-mechanicmanager-getcameratrackinglayout-f.md#getcameratrackinglayout-1) | 获取当前摄像头跟踪布局 |
 | [isControlSupported](arkts-mechanic-mechanicmanager-iscontrolsupported-f.md#iscontrolsupported-1) | 判断当前设备是否支持某类设备的具身控制 |
 | [off('attachStateChange')](arkts-mechanic-mechanicmanager-off-f.md#offattachstatechange) | 取消注册连接状态变化事件的回调监听。使用callback异步回调。 |
-| [off('trackingStateChange')](arkts-mechanic-mechanicmanager-off-f.md#offtrackingstatechange) | 取消注册跟踪状态变化事件的回调监听。使用callback异步回调。 |
+| [off('trackingStateChange')](arkts-mechanic-mechanicmanager-off-f.md#offtrackingstatechange) | 取消注册摄像头跟踪状态变化事件的回调监听。使用callback异步回调。 |
 | [on('attachStateChange')](arkts-mechanic-mechanicmanager-on-f.md#onattachstatechange) | 注册连接状态变化事件的回调监听，等待连接状态变化。使用callback异步回调。 |
-| [on('trackingStateChange')](arkts-mechanic-mechanicmanager-on-f.md#ontrackingstatechange) | 注册跟踪状态变化事件的回调监听。使用callback异步回调。 |
+| [on('trackingStateChange')](arkts-mechanic-mechanicmanager-on-f.md#ontrackingstatechange) | 注册摄像头跟踪状态变化事件的回调监听。当摄像头跟踪状态发生变化时（例如：用户启用摄像头跟踪，取值为TrackingEvent.CAMERA_TRACKING_USER_ENABLED；用户禁用摄像头跟踪，取值为TrackingEvent.CAMERA_TRACKING_USER_DISABLED；摄像头跟踪构图变更，取值为TrackingEvent.CAMERA_TRACKING_LAYOUT_CHANGED）在状态变化完成后执行回调，返回本次跟踪事件信息。使用callback异步回调。 |
 | [setCameraTrackingEnabled](arkts-mechanic-mechanicmanager-setcameratrackingenabled-f.md#setcameratrackingenabled-1) | 启用或禁用摄像机跟踪 |
 
 <!--Del-->
@@ -58,7 +58,7 @@ import { mechanicManager } from '@kit.MechanicKit';
 | [setCameraTrackingLayout](arkts-mechanic-mechanicmanager-setcameratrackinglayout-f-sys.md#setcameratrackinglayout-1) | 设置相机跟踪布局 |
 | [setUserOperation](arkts-mechanic-mechanicmanager-setuseroperation-f-sys.md#setuseroperation-1) | 设置用户的连接或断开操作 |
 | [stopMoving](arkts-mechanic-mechanicmanager-stopmoving-f-sys.md#stopmoving-1) | 停止机械体设备的移动。使用Promise异步回调 |
-| [subscribe](arkts-mechanic-mechanicmanager-subscribe-f-sys.md#subscribe-1) | 订阅具身设备事件回调 |
+| [subscribe](arkts-mechanic-mechanicmanager-subscribe-f-sys.md#subscribe-1) | 订阅指定的具身设备事件。当已订阅的任一事件发生时触发回调。典型触发场景包括：机械设备吸附到底座（[DEVICE_ADSORBED](arkts-mechanic-mechanicmanager-mecheventtype-e-sys.md#device_adsorbed)）、机械设备从底座脱离（[DEVICE_UNADSORBED](arkts-mechanic-mechanicmanager-mecheventtype-e-sys.md#device_unadsorbed)）、机械设备在移动过程中遇到悬崖（[REACH_CLIFF](arkts-mechanic-mechanicmanager-mecheventtype-e-sys.md#reach_cliff)）、机械设备在移动过程中遇到障碍物（[REACH_OBSTACLE](arkts-mechanic-mechanicmanager-mecheventtype-e-sys.md#reach_obstacle)），以及机械设备电量过低（[LOW_POWER](arkts-mechanic-mechanicmanager-mecheventtype-e-sys.md#low_power)）。 |
 | [turnBySpeed](arkts-mechanic-mechanicmanager-turnbyspeed-f-sys.md#turnbyspeed-1) | 以固定速度原地旋转 |
 | [unSubscribe](arkts-mechanic-mechanicmanager-unsubscribe-f-sys.md#unsubscribe-1) | 取消事件注册 |
 <!--DelEnd-->

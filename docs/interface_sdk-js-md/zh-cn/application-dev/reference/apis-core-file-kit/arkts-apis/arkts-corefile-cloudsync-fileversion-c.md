@@ -54,6 +54,7 @@ clearFileConflict(uri: string): Promise<void>
 | 13900012 | Permission denied by the file system. |
 | 13900020 | Invalid argument. Possible causes: <br>1.Mandatory parameters are left unspecified; 2.Incorrect parameter types. |
 | 14000002 | Invalid URI. |
+| 22400001 | Cloud status not ready. |
 | 22400005 | Inner error. Possible causes: <br>1.Failed to access the database or execute the SQL statement. <br>2.System error, such as a null pointer, insufficient memory or a JS engine exception. |
 
 **示例**
@@ -189,6 +190,7 @@ getHistoryVersionList(uri: string, versionNumLimit: number): Promise<Array<Histo
 | 13900012 | Permission denied by the file system. |
 | 13900020 | Invalid argument. Possible causes: <br>1.Mandatory parameters are left unspecified; 2.Incorrect parameter types. |
 | 14000002 | Invalid URI. |
+| 22400001 | Cloud status not ready. |
 | 22400002 | Network unavailable. |
 | 22400005 | Inner error. Possible causes: <br>1.Failed to access the database or execute the SQL statement. <br>2.System error, such as a null pointer, insufficient memory or a JS engine exception. |
 
@@ -251,6 +253,7 @@ isFileConflict(uri: string): Promise<boolean>
 | 13900012 | Permission denied by the file system. |
 | 13900020 | Invalid argument. Possible causes: <br>1.Mandatory parameters are left unspecified; 2.Incorrect parameter types. |
 | 14000002 | Invalid URI. |
+| 22400001 | Cloud status not ready. |
 | 22400005 | Inner error. Possible causes: <br>1.Failed to access the database or execute the SQL statement. <br>2.System error, such as a null pointer, insufficient memory or a JS engine exception. |
 
 **示例**
@@ -310,6 +313,7 @@ replaceFileWithHistoryVersion(originalUri: string, versionUri: string): Promise<
 | 13900012 | Permission denied by the file system. |
 | 13900020 | Invalid argument. Possible causes: <br>1.Mandatory parameters are left unspecified; 2.Incorrect parameter types. |
 | 14000002 | Invalid URI. Possible causes: 1.originalUri invalid; 2.versionUri invalid. |
+| 22400001 | Cloud status not ready. |
 | 22400005 | Inner error. Possible causes: <br>1.Failed to access the database or execute the SQL statement. <br>2.System error, such as a null pointer, insufficient memory or a JS engine exception. |
 | 22400007 | The version file specified to replace the original file does not exist. |
 

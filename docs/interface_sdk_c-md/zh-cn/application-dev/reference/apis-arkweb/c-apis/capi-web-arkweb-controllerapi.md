@@ -153,6 +153,8 @@ ArkWeb_WebMessagePortPtr* (*createWebMessagePorts)(const char* webTag, size_t* s
 
 <!--Device-ArkWeb_WebMessagePortPtr* (*createWebMessagePorts)(const char* webTag, size_t* size)--><!--Device-ArkWeb_WebMessagePortPtr* (*createWebMessagePorts)(const char* webTag, size_t* size)-End-->
 
+**资源释放：** destroyWebMessagePorts {return}
+
 **参数：**
 
 | 参数项 | 描述 |

@@ -56,6 +56,11 @@ function startVpnExtensionAbility(want: Want, systemProxyKeepalive?: boolean): P
 
 启动VPN扩展能力，可选择启用系统代理保活。使用Promise异步返回结果。
 
+> **说明：** 
+> 
+> 当启用系统代理保活且存在VPN连接时，VPN扩展能力不会随应用主进程退出而停止。<br>
+> 若要使用系统代理保活能力，请确保应用内存在用户可以主动关闭VPN连接的方式，否则可能出现用户无法关闭VPN连接的场景，影响用户上网体验。
+
 **起始版本：** 26.1.0
 
 **模型约束：** 此接口仅可在Stage模型下使用。

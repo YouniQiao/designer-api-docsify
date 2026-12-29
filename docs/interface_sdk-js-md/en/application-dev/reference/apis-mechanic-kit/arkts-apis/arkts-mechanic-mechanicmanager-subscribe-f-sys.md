@@ -12,7 +12,7 @@ import { mechanicManager } from '@kit.MechanicKit';
 function subscribe(events: MechEventType[], callback: Callback<MechEvent>): void
 ```
 
-Subscribe to the specified events.
+Subscribes to the specified device event. The callback is triggered when any of the subscribed events occurs. Typical triggering scenarios include: mechanical equipment is attached to the base(DEVICE_ADSORBED), mechanical equipment is detached from the base(DEVICE_UNADSORBED), mechanical equipment encounters a cliff during movement(REACH_CLIFF), and mechanical equipment encounters an obstacle during movement(REACH_OBSTACLE)., and the mechanical device power is too low(LOW_POWER).
 
 **Since:** 26.0.0
 
@@ -27,7 +27,7 @@ Subscribe to the specified events.
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | events | [MechEventType](arkts-mechanic-mechanicmanager-mecheventtype-e-sys.md)[] | Yes | Events to subscribe to. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[MechEvent](arkts-mechanic-mechanicmanager-mechevent-i-sys.md)&gt; | Yes | Callback of event. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[MechEvent](arkts-mechanic-mechanicmanager-mechevent-i-sys.md)&gt; | Yes | Callback function triggered when any subscribed event occurs. The event type and corresponding device ID are returned. |
 
 **Error codes:**
 

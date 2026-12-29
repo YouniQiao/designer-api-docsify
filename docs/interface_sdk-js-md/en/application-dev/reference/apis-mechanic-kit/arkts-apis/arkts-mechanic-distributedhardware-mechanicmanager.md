@@ -25,9 +25,9 @@ import { mechanicManager } from '@kit.MechanicKit';
 | [getCameraTrackingLayout](arkts-mechanic-mechanicmanager-getcameratrackinglayout-f.md#getcameratrackinglayout-1) | Obtains the camera tracking layout of this mechanical device. |
 | [isControlSupported](arkts-mechanic-mechanicmanager-iscontrolsupported-f.md#iscontrolsupported-1) | Checks whether the current device supports embodied control for a specific type of device. |
 | [off('attachStateChange')](arkts-mechanic-mechanicmanager-off-f.md#offattachstatechange) | Unsubscribes from device attachment state change events. |
-| [off('trackingStateChange')](arkts-mechanic-mechanicmanager-off-f.md#offtrackingstatechange) | Unsubscribes from tracking events. |
+| [off('trackingStateChange')](arkts-mechanic-mechanicmanager-off-f.md#offtrackingstatechange) | This interface is used to unregister the callback listener for camera tracing status change events. Use the callback asynchronous callback. |
 | [on('attachStateChange')](arkts-mechanic-mechanicmanager-on-f.md#onattachstatechange) | Subscribes to device attachment state change events. |
-| [on('trackingStateChange')](arkts-mechanic-mechanicmanager-on-f.md#ontrackingstatechange) | Subscribes to tracking events. |
+| [on('trackingStateChange')](arkts-mechanic-mechanicmanager-on-f.md#ontrackingstatechange) | Registers the callback listener of the camera tracing status change event. When the camera tracking status changes(For example, if the user enables camera tracing, the value is TrackingEvent.CAMERA_TRACKING_USER_ENABLED. If the user disables camera tracing, the value is TrackingEvent.CAMERA_TRACKING_USER_DISABLED. If the image composition is changed, the value is TrackingEvent.CAMERA_TRACKING_LAYOUT_CHANGED.) After the status change is complete, the callback function is executed to return the tracing event information. Use the callback asynchronous callback. |
 | [setCameraTrackingEnabled](arkts-mechanic-mechanicmanager-setcameratrackingenabled-f.md#setcameratrackingenabled-1) | Enables or disables camera tracking. |
 
 <!--Del-->
@@ -58,7 +58,7 @@ import { mechanicManager } from '@kit.MechanicKit';
 | [setCameraTrackingLayout](arkts-mechanic-mechanicmanager-setcameratrackinglayout-f-sys.md#setcameratrackinglayout-1) | Sets the camera tracking layout for this mechanical device. |
 | [setUserOperation](arkts-mechanic-mechanicmanager-setuseroperation-f-sys.md#setuseroperation-1) | Sets a user operation. |
 | [stopMoving](arkts-mechanic-mechanicmanager-stopmoving-f-sys.md#stopmoving-1) | Stops a mechanical device from moving. |
-| [subscribe](arkts-mechanic-mechanicmanager-subscribe-f-sys.md#subscribe-1) | Subscribe to the specified events. |
+| [subscribe](arkts-mechanic-mechanicmanager-subscribe-f-sys.md#subscribe-1) | Subscribes to the specified device event. The callback is triggered when any of the subscribed events occurs. Typical triggering scenarios include: mechanical equipment is attached to the base(DEVICE_ADSORBED), mechanical equipment is detached from the base(DEVICE_UNADSORBED), mechanical equipment encounters a cliff during movement(REACH_CLIFF), and mechanical equipment encounters an obstacle during movement(REACH_OBSTACLE)., and the mechanical device power is too low(LOW_POWER). |
 | [turnBySpeed](arkts-mechanic-mechanicmanager-turnbyspeed-f-sys.md#turnbyspeed-1) | Rotate in place according to the speed. |
 | [unSubscribe](arkts-mechanic-mechanicmanager-unsubscribe-f-sys.md#unsubscribe-1) | Unsubscribes the specified events. |
 <!--DelEnd-->

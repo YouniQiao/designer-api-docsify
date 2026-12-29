@@ -166,7 +166,7 @@ Formats a number as a rich text object.
 
 | Type | Description |
 | --- | --- |
-| StyledString | Rich text object after formatting. |
+| [StyledString](../../apis-arkui/arkts-apis/arkts-arkui-styledstring-c.md) | Rich text object after formatting. |
 
 **Examples**
 

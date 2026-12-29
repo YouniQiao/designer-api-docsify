@@ -155,11 +155,11 @@ Crops the PixelMap.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [7600104](../errorcode-image.md#7600104-failed-to-obtain-image-data) | Failed to get image data. Possible cause: Internal data is corrupted. Please check the logs for detailed information. |
+| [7600104](../errorcode-image.md#7600104-failed-to-obtain-image-data) | Failed to get image data. Possible causes: <br>1. Internal data is corrupted. Please check the logs for detailed information. <br>2. The PixelMap format is not supported. <br>3. In ASTC format, the specified region is invalid or out of range of the current PixelMap. |
 | [7600105](../errorcode-image.md#7600105-pixelmap-object-has-been-released) | The PixelMap has been released. |
 | [7600106](../errorcode-image.md#7600106-pixelmap-has-been-passed-to-another-thread) | The PixelMap has been passed to another thread. |
 | [7600201](../errorcode-image.md#7600201-unsupported-operation) | Unsupported operation because the PixelMap is locked. |
-| [7600204](../errorcode-image.md#7600204-invalid-region) | The specified region is invalid or out of range. |
+| [7600204](../errorcode-image.md#7600204-invalid-region) | In non-ASTC formats, the specified region is invalid or out of the range of the current PixelMap. |
 | [7600301](../errorcode-image.md#7600301-memory-allocation-failure) | Failed to allocate memory. Possible causes: 1. Failed to process pixel data. 2. The system is out of memory. |
 
 **Examples**
@@ -218,11 +218,11 @@ Crops the PixelMap.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [7600104](../errorcode-image.md#7600104-failed-to-obtain-image-data) | Failed to get image data. Possible cause: Internal data is corrupted. Please check the logs for detailed information. |
+| [7600104](../errorcode-image.md#7600104-failed-to-obtain-image-data) | Failed to get image data. Possible causes: <br>1. Internal data is corrupted. Please check the logs for detailed information. <br>2. The PixelMap format is not supported. <br>3. In ASTC format, the specified region is invalid or out of range of the current PixelMap. |
 | [7600105](../errorcode-image.md#7600105-pixelmap-object-has-been-released) | The PixelMap has been released. |
 | [7600106](../errorcode-image.md#7600106-pixelmap-has-been-passed-to-another-thread) | The PixelMap has been passed to another thread. |
 | [7600201](../errorcode-image.md#7600201-unsupported-operation) | Unsupported operation because the PixelMap is locked. |
-| [7600204](../errorcode-image.md#7600204-invalid-region) | The specified region is invalid or out of range. |
+| [7600204](../errorcode-image.md#7600204-invalid-region) | In non-ASTC formats, the specified region is invalid or out of the range of the current PixelMap. |
 | [7600301](../errorcode-image.md#7600301-memory-allocation-failure) | Failed to allocate memory. Possible causes: 1. Failed to process pixel data. 2. The system is out of memory. |
 
 **Examples**
@@ -288,7 +288,7 @@ Flips the PixelMap in the horizontal and/or vertical directions.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [7600104](../errorcode-image.md#7600104-failed-to-obtain-image-data) | Failed to get image data. Possible cause: Internal data is corrupted. Please check the logs for detailed information. |
+| [7600104](../errorcode-image.md#7600104-failed-to-obtain-image-data) | Failed to get image data. Possible causes: <br>1. Internal data is corrupted. Please check the logs for detailed information. <br>2. The PixelMap format is not supported. |
 | [7600105](../errorcode-image.md#7600105-pixelmap-object-has-been-released) | The PixelMap has been released. |
 | [7600106](../errorcode-image.md#7600106-pixelmap-has-been-passed-to-another-thread) | The PixelMap has been passed to another thread. |
 | [7600201](../errorcode-image.md#7600201-unsupported-operation) | Unsupported operation because the PixelMap is locked. |
@@ -344,7 +344,7 @@ Flips the PixelMap in the horizontal and/or vertical directions.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [7600104](../errorcode-image.md#7600104-failed-to-obtain-image-data) | Failed to get image data. Possible cause: Internal data is corrupted. Please check the logs for detailed information. |
+| [7600104](../errorcode-image.md#7600104-failed-to-obtain-image-data) | Failed to get image data. Possible causes: <br>1. Internal data is corrupted. Please check the logs for detailed information. <br>2. The PixelMap format is not supported. |
 | [7600105](../errorcode-image.md#7600105-pixelmap-object-has-been-released) | The PixelMap has been released. |
 | [7600106](../errorcode-image.md#7600106-pixelmap-has-been-passed-to-another-thread) | The PixelMap has been passed to another thread. |
 | [7600201](../errorcode-image.md#7600201-unsupported-operation) | Unsupported operation because the PixelMap is locked. |
@@ -407,12 +407,12 @@ Note: YUV format PixelMaps only support rotation angles that are multiples of 90
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [7600104](../errorcode-image.md#7600104-failed-to-obtain-image-data) | Failed to get image data. Possible cause: Internal data is corrupted. Please check the logs for detailed information. |
+| [7600104](../errorcode-image.md#7600104-failed-to-obtain-image-data) | Failed to get image data. Possible causes: <br>1. Internal data is corrupted. Please check the logs for detailed information. <br>2. The PixelMap format is not supported. |
 | [7600105](../errorcode-image.md#7600105-pixelmap-object-has-been-released) | The PixelMap has been released. |
 | [7600106](../errorcode-image.md#7600106-pixelmap-has-been-passed-to-another-thread) | The PixelMap has been passed to another thread. |
 | [7600201](../errorcode-image.md#7600201-unsupported-operation) | Unsupported operation because the PixelMap is locked. |
-| [7600206](../errorcode-image.md#7600206-invalid-parameter) | Invalid parameter. |
-| [7600301](../errorcode-image.md#7600301-memory-allocation-failure) | Failed to allocate memory. Possible causes: 1. The resulting PixelMap size is too large. 2. The system is out of memory. |
+| [7600206](../errorcode-image.md#7600206-invalid-parameter) | Invalid parameter. Possible cause: angle is not a finite value in the float range. |
+| [7600301](../errorcode-image.md#7600301-memory-allocation-failure) | Failed to allocate memory. Possible causes: <br>1. The resulting PixelMap occupies too much memory. <br>2. The system is out of memory. |
 
 **Examples**
 
@@ -463,12 +463,12 @@ Note: YUV format PixelMaps only support rotation angles that are multiples of 90
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [7600104](../errorcode-image.md#7600104-failed-to-obtain-image-data) | Failed to get image data. Possible cause: Internal data is corrupted. Please check the logs for detailed information. |
+| [7600104](../errorcode-image.md#7600104-failed-to-obtain-image-data) | Failed to get image data. Possible causes: <br>1. Internal data is corrupted. Please check the logs for detailed information. <br>2. The PixelMap format is not supported. |
 | [7600105](../errorcode-image.md#7600105-pixelmap-object-has-been-released) | The PixelMap has been released. |
 | [7600106](../errorcode-image.md#7600106-pixelmap-has-been-passed-to-another-thread) | The PixelMap has been passed to another thread. |
 | [7600201](../errorcode-image.md#7600201-unsupported-operation) | Unsupported operation because the PixelMap is locked. |
-| [7600206](../errorcode-image.md#7600206-invalid-parameter) | Invalid parameter. |
-| [7600301](../errorcode-image.md#7600301-memory-allocation-failure) | Failed to allocate memory. Possible causes: 1. The resulting PixelMap size is too large. 2. The system is out of memory. |
+| [7600206](../errorcode-image.md#7600206-invalid-parameter) | Invalid parameter. Possible cause: angle is not a finite value in the float range. |
+| [7600301](../errorcode-image.md#7600301-memory-allocation-failure) | Failed to allocate memory. Possible causes: <br>1. The resulting PixelMap occupies too much memory. <br>2. The system is out of memory. |
 
 **Examples**
 
@@ -525,12 +525,12 @@ Scales the PixelMap in the horizontal and/or vertical dimensions.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [7600104](../errorcode-image.md#7600104-failed-to-obtain-image-data) | Failed to get image data. Possible cause: Internal data is corrupted. Please check the logs for detailed information. |
+| [7600104](../errorcode-image.md#7600104-failed-to-obtain-image-data) | Failed to get image data. Possible causes: <br>1. Internal data is corrupted. Please check the logs for detailed information. <br>2. The PixelMap format is not supported. |
 | [7600105](../errorcode-image.md#7600105-pixelmap-object-has-been-released) | The PixelMap has been released. |
 | [7600106](../errorcode-image.md#7600106-pixelmap-has-been-passed-to-another-thread) | The PixelMap has been passed to another thread. |
 | [7600201](../errorcode-image.md#7600201-unsupported-operation) | Unsupported operation because the PixelMap is locked. |
-| [7600206](../errorcode-image.md#7600206-invalid-parameter) | Invalid parameter. |
-| [7600301](../errorcode-image.md#7600301-memory-allocation-failure) | Failed to allocate memory. Possible causes: 1. The resulting PixelMap size is too large. 2. The system is out of memory. |
+| [7600206](../errorcode-image.md#7600206-invalid-parameter) | Invalid parameter. Possible causes: <br>1. x or y is 0. <br>2. x or y is not a finite value in the float range. |
+| [7600301](../errorcode-image.md#7600301-memory-allocation-failure) | Failed to allocate memory. Possible causes: <br>1. The resulting PixelMap occupies too much memory. <br>2. The system is out of memory. |
 
 **Examples**
 
@@ -582,12 +582,12 @@ Scales the PixelMap in the horizontal and/or vertical dimensions.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [7600104](../errorcode-image.md#7600104-failed-to-obtain-image-data) | Failed to get image data. Possible cause: Internal data is corrupted. Please check the logs for detailed information. |
+| [7600104](../errorcode-image.md#7600104-failed-to-obtain-image-data) | Failed to get image data. Possible causes: <br>1. Internal data is corrupted. Please check the logs for detailed information. <br>2. The PixelMap format is not supported. |
 | [7600105](../errorcode-image.md#7600105-pixelmap-object-has-been-released) | The PixelMap has been released. |
 | [7600106](../errorcode-image.md#7600106-pixelmap-has-been-passed-to-another-thread) | The PixelMap has been passed to another thread. |
 | [7600201](../errorcode-image.md#7600201-unsupported-operation) | Unsupported operation because the PixelMap is locked. |
-| [7600206](../errorcode-image.md#7600206-invalid-parameter) | Invalid parameter. |
-| [7600301](../errorcode-image.md#7600301-memory-allocation-failure) | Failed to allocate memory. Possible causes: 1. The resulting PixelMap size is too large. 2. The system is out of memory. |
+| [7600206](../errorcode-image.md#7600206-invalid-parameter) | Invalid parameter. Possible causes: <br>1. x or y is 0. <br>2. x or y is not a finite value in the float range. |
+| [7600301](../errorcode-image.md#7600301-memory-allocation-failure) | Failed to allocate memory. Possible causes: <br>1. The resulting PixelMap occupies too much memory. <br>2. The system is out of memory. |
 
 **Examples**
 
@@ -644,12 +644,12 @@ Repositions the PixelMap in the horizontal and/or vertical directions.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [7600104](../errorcode-image.md#7600104-failed-to-obtain-image-data) | Failed to get image data. Possible cause: Internal data is corrupted. Please check the logs for detailed information. |
+| [7600104](../errorcode-image.md#7600104-failed-to-obtain-image-data) | Failed to get image data. Possible causes: <br>1. Internal data is corrupted. Please check the logs for detailed information. <br>2. The PixelMap format is not supported. |
 | [7600105](../errorcode-image.md#7600105-pixelmap-object-has-been-released) | The PixelMap has been released. |
 | [7600106](../errorcode-image.md#7600106-pixelmap-has-been-passed-to-another-thread) | The PixelMap has been passed to another thread. |
 | [7600201](../errorcode-image.md#7600201-unsupported-operation) | Unsupported operation because the PixelMap is locked. |
-| [7600206](../errorcode-image.md#7600206-invalid-parameter) | Invalid parameter. |
-| [7600301](../errorcode-image.md#7600301-memory-allocation-failure) | Failed to allocate memory. Possible causes: 1. The resulting PixelMap size is too large. 2. The system is out of memory. |
+| [7600206](../errorcode-image.md#7600206-invalid-parameter) | Invalid parameter. Possible causes: <br>1. x or y is not a finite value in the float range. <br>2. In YUV or ASTC formats, the parameters cause the width or height after translation to be less than or equal to 0. <br>3. In ASTC format, the parameters cause the width or height after translation to be beyond the int32 range. <br>4. In YUV format, x and y are both 0 after the fractional part is discarded, or the width or height after translation exceeds one quarter of the maximum int32 value. |
+| [7600301](../errorcode-image.md#7600301-memory-allocation-failure) | Failed to allocate memory. Possible causes: <br>1. The resulting PixelMap occupies too much memory. <br>2. The system is out of memory. <br>3. In non-YUV, non-ASTC formats, the parameters cause the width or height after translation to be less than or equal to 0, or beyond the int32 range. |
 
 **Examples**
 
@@ -700,12 +700,12 @@ Repositions the PixelMap in the horizontal and/or vertical directions.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [7600104](../errorcode-image.md#7600104-failed-to-obtain-image-data) | Failed to get image data. Possible cause: Internal data is corrupted. Please check the logs for detailed information. |
+| [7600104](../errorcode-image.md#7600104-failed-to-obtain-image-data) | Failed to get image data. Possible causes: <br>1. Internal data is corrupted. Please check the logs for detailed information. <br>2. The PixelMap format is not supported. |
 | [7600105](../errorcode-image.md#7600105-pixelmap-object-has-been-released) | The PixelMap has been released. |
 | [7600106](../errorcode-image.md#7600106-pixelmap-has-been-passed-to-another-thread) | The PixelMap has been passed to another thread. |
 | [7600201](../errorcode-image.md#7600201-unsupported-operation) | Unsupported operation because the PixelMap is locked. |
-| [7600206](../errorcode-image.md#7600206-invalid-parameter) | Invalid parameter. |
-| [7600301](../errorcode-image.md#7600301-memory-allocation-failure) | Failed to allocate memory. Possible causes: 1. The resulting PixelMap size is too large. 2. The system is out of memory. |
+| [7600206](../errorcode-image.md#7600206-invalid-parameter) | Invalid parameter. Possible causes: <br>1. x or y is not a finite value in the float range. <br>2. In YUV or ASTC formats, the parameters cause the width or height after translation to be less than or equal to 0. <br>3. In ASTC format, the parameters cause the width or height after translation to be beyond the int32 range. <br>4. In YUV format, x and y are both 0 after the fractional part is discarded, or the width or height after translation exceeds one quarter of the maximum int32 value. |
+| [7600301](../errorcode-image.md#7600301-memory-allocation-failure) | Failed to allocate memory. Possible causes: <br>1. The resulting PixelMap occupies too much memory. <br>2. The system is out of memory. <br>3. In non-YUV, non-ASTC formats, the parameters cause the width or height after translation to be less than or equal to 0, or beyond the int32 range. |
 
 **Examples**
 
@@ -1029,10 +1029,10 @@ Creates an image that has been cropped and resized based on the specified croppi
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [7600201](../errorcode-image.md#7600201-unsupported-operation) | The PixelMap has been released. |
-| [7600204](../errorcode-image.md#7600204-invalid-region) | Invalid region. |
+| [7600201](../errorcode-image.md#7600201-unsupported-operation) | Unsupported operation. Possible causes: <br>1. The PixelMap has been released. <br>2. The PixelMap is used across threads. <br>3. The number of arguments is invalid, or x, y, or level is invalid. |
+| [7600204](../errorcode-image.md#7600204-invalid-region) | Invalid region. Possible causes: <br>1. The specified region is invalid or cannot be cropped from the source PixelMap. <br>2. The PixelMap has been locked. <br>3. The crop operation fails, for example because memory allocation for the crop operation fails or pixel format conversion fails. |
 | [7600205](../errorcode-image.md#7600205-unsupported-format) | Unsupported memory format or pixel format. |
-| [7600301](../errorcode-image.md#7600301-memory-allocation-failure) | Memory alloc failed. |
+| [7600301](../errorcode-image.md#7600301-memory-allocation-failure) | Memory allocation, data copying, or size validation failed when creating the copy of the source PixelMap (for example, the byte count exceeds the upper limit, or copying the pixel data fails). |
 
 **Examples**
 
@@ -1091,10 +1091,10 @@ Creates an image that has been cropped and resized based on the specified croppi
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [7600201](../errorcode-image.md#7600201-unsupported-operation) | The PixelMap has been released. |
-| [7600204](../errorcode-image.md#7600204-invalid-region) | Invalid region. |
+| [7600201](../errorcode-image.md#7600201-unsupported-operation) | Unsupported operation. Possible causes: <br>1. The PixelMap has been released. <br>2. The PixelMap is used across threads. <br>3. The number of arguments is invalid, or x, y, or level is invalid. |
+| [7600204](../errorcode-image.md#7600204-invalid-region) | Invalid region. Possible causes: <br>1. The specified region is invalid or cannot be cropped from the source PixelMap. <br>2. The PixelMap has been locked. <br>3. The crop operation fails, for example because memory allocation for the crop operation fails or pixel format conversion fails. |
 | [7600205](../errorcode-image.md#7600205-unsupported-format) | Unsupported memory format or pixel format. |
-| [7600301](../errorcode-image.md#7600301-memory-allocation-failure) | Memory alloc failed. |
+| [7600301](../errorcode-image.md#7600301-memory-allocation-failure) | Memory allocation, data copying, or size validation failed when creating the copy of the source PixelMap (for example, the byte count exceeds the upper limit, or copying the pixel data fails). |
 
 **Examples**
 
@@ -1152,7 +1152,7 @@ Creates an image that has been resized based on the specified anti-aliasing leve
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1.Mandatory parameters are left unspecified. 2.Incorrect parameter types. 3.Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. <br>3. Parameter verification failed. <br>4. The PixelMap format is not supported. |
 | [501](../../errorcode-universal.md#501-resource-occupied-by-another-thread-access-denied) | Access denied because the resource is occupied by another thread. |
 
 **Examples**
@@ -1203,7 +1203,7 @@ Creates an image that has been resized based on the specified anti-aliasing leve
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1.Mandatory parameters are left unspecified. 2.Incorrect parameter types. 3.Parameter verification failed. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: <br>1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. <br>3. Parameter verification failed. <br>4. The PixelMap format is not supported. |
 | [501](../../errorcode-universal.md#501-resource-occupied-by-another-thread-access-denied) | Access denied because the resource is occupied by another thread. |
 
 **Examples**
@@ -1701,7 +1701,7 @@ Obtains the color space of this image.
 | Error Code ID | Error Message |
 | --- | --- |
 | [62980101](../errorcode-image.md#62980101-incorrect-input-image-data) | The image data is abnormal. |
-| [62980103](../errorcode-image.md#62980103-unsupported-image-type) | The image data is not supported. |
+| [62980103](../errorcode-image.md#62980103-unsupported-image-type) | The image data is not supported. Possible cause: No color space is set for the PixelMap. |
 | [62980115](../errorcode-image.md#62980115-invalid-image-parameter) | Invalid image parameter. |
 
 **Examples**
@@ -4177,7 +4177,7 @@ function writeAllPixelsFromBuffer(pixelMap: image.PixelMap) {
 writeAllPixelsFromBuffer(src: ArrayBuffer, sourcePixelFormat: PixelMapFormat): Promise<void>
 ```
 
-Writes pixel data in the specified pixel format from a buffer to the entire PixelMap. The supported source pixel formats are RGBA_8888, RGB_888, RGB_565, and RGBA_F16.
+Writes pixel data in the specified pixel format from a buffer to the entire PixelMap. This API supports PixelMap with the following pixel formats: BGRA_8888, RGBA_8888, ARGB_8888, RGB_888, RGB_565, RGBA_F16, and RGBA_1010102.
 
 Source rows must be tightly packed without row padding. The minimum required buffer size is the PixelMap width multiplied by the PixelMap height and the number of bytes per pixel of sourcePixelFormat. To write source data with a customized row stride or offset, use [writePixelsFromArea](#writepixelsfromarea) instead.
 
@@ -4194,7 +4194,7 @@ Source rows must be tightly packed without row padding. The minimum required buf
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | src | ArrayBuffer | Yes | Buffer that contains the source pixel data. |
-| sourcePixelFormat | [PixelMapFormat](arkts-image-image-pixelmapformat-e.md) | Yes | Pixel format of the source data. The supported values are RGBA_8888, RGB_888, RGB_565, and RGBA_F16. |
+| sourcePixelFormat | [PixelMapFormat](arkts-image-image-pixelmapformat-e.md) | Yes | Pixel format of the source data. The supported values are BGRA_8888, RGBA_8888, RGB_888, RGB_565, and RGBA_F16. |
 
 **Return value:**
 
@@ -4283,7 +4283,7 @@ function writeAllPixelsFromBufferSync(pixelMap: image.PixelMap) {
 writeAllPixelsFromBufferSync(src: ArrayBuffer, sourcePixelFormat: PixelMapFormat): void
 ```
 
-Writes pixel data in the specified pixel format from a buffer to the entire PixelMap. The supported source pixel formats are RGBA_8888, RGB_888, RGB_565, and RGBA_F16.
+Writes pixel data in the specified pixel format from a buffer to the entire PixelMap. This API supports PixelMap with the following pixel formats: BGRA_8888, RGBA_8888, ARGB_8888, RGB_888, RGB_565, RGBA_F16, and RGBA_1010102.
 
 Source rows must be tightly packed without row padding. The minimum required buffer size is the PixelMap width multiplied by the PixelMap height and the number of bytes per pixel of sourcePixelFormat. To write source data with a customized row stride or offset, use [writePixelsFromAreaSync](#writepixelsfromareasync) instead. This API returns the result synchronously.
 
@@ -4300,7 +4300,7 @@ Source rows must be tightly packed without row padding. The minimum required buf
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | src | ArrayBuffer | Yes | Buffer that contains the source pixel data. |
-| sourcePixelFormat | [PixelMapFormat](arkts-image-image-pixelmapformat-e.md) | Yes | Pixel format of the source data. The supported values are RGBA_8888, RGB_888, RGB_565, and RGBA_F16. |
+| sourcePixelFormat | [PixelMapFormat](arkts-image-image-pixelmapformat-e.md) | Yes | Pixel format of the source data. The supported values are BGRA_8888, RGBA_8888, RGB_888, RGB_565, and RGBA_F16. |
 
 **Error codes:**
 
@@ -4725,7 +4725,7 @@ function writePixelsFromAreaYUV(pixelMap: image.PixelMap) {
 writePixelsFromArea(area: PositionArea, sourcePixelFormat: PixelMapFormat): Promise<void>
 ```
 
-Writes pixel data in the specified pixel format from a buffer to a certain area of the PixelMap. The supported source pixel formats are RGBA_8888, RGB_888, RGB_565, and RGBA_F16.
+Writes pixel data in the specified pixel format from a buffer to a certain area of the PixelMap. This API supports PixelMap with the following pixel formats: BGRA_8888, RGBA_8888, ARGB_8888, RGB_888, RGB_565, RGBA_F16, and RGBA_1010102.
 
 The value of PositionArea.stride must be greater than or equal to PositionArea.region.size.width multiplied by the number of bytes per pixel of sourcePixelFormat. The minimum required buffer size is calculated as follows: PositionArea.offset + (PositionArea.region.size.height - 1) * PositionArea.stride + PositionArea.region.size.width * bytesPerPixel(sourcePixelFormat).
 
@@ -4742,7 +4742,7 @@ The value of PositionArea.stride must be greater than or equal to PositionArea.r
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | area | [PositionArea](arkts-image-image-positionarea-i.md) | Yes | Area of the PixelMap to write the data. Data will be copied from PositionArea.pixels to the PixelMap. |
-| sourcePixelFormat | [PixelMapFormat](arkts-image-image-pixelmapformat-e.md) | Yes | Pixel format of the source data. The supported values are RGBA_8888, RGB_888, RGB_565, and RGBA_F16. |
+| sourcePixelFormat | [PixelMapFormat](arkts-image-image-pixelmapformat-e.md) | Yes | Pixel format of the source data. The supported values are BGRA_8888, RGBA_8888, RGB_888, RGB_565, and RGBA_F16. |
 
 **Return value:**
 
@@ -4869,7 +4869,7 @@ function writePixelsFromAreaSyncYUV(pixelMap: image.PixelMap) {
 writePixelsFromAreaSync(area: PositionArea, sourcePixelFormat: PixelMapFormat): void
 ```
 
-Writes pixel data in the specified pixel format from a buffer to a certain area of the PixelMap. The supported source pixel formats are RGBA_8888, RGB_888, RGB_565, and RGBA_F16.
+Writes pixel data in the specified pixel format from a buffer to a certain area of the PixelMap. This API supports PixelMap with the following pixel formats: BGRA_8888, RGBA_8888, ARGB_8888, RGB_888, RGB_565, RGBA_F16, and RGBA_1010102.
 
 The value of PositionArea.stride must be greater than or equal to PositionArea.region.size.width multiplied by the number of bytes per pixel of sourcePixelFormat. The minimum required buffer size is calculated as follows: PositionArea.offset + (PositionArea.region.size.height - 1) * PositionArea.stride + PositionArea.region.size.width * bytesPerPixel(sourcePixelFormat). This API returns the result synchronously.
 
@@ -4886,7 +4886,7 @@ The value of PositionArea.stride must be greater than or equal to PositionArea.r
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | area | [PositionArea](arkts-image-image-positionarea-i.md) | Yes | Area of the PixelMap to write the data. Data will be copied from PositionArea.pixels to the PixelMap. |
-| sourcePixelFormat | [PixelMapFormat](arkts-image-image-pixelmapformat-e.md) | Yes | Pixel format of the source data. The supported values are RGBA_8888, RGB_888, RGB_565, and RGBA_F16. |
+| sourcePixelFormat | [PixelMapFormat](arkts-image-image-pixelmapformat-e.md) | Yes | Pixel format of the source data. The supported values are BGRA_8888, RGBA_8888, RGB_888, RGB_565, and RGBA_F16. |
 
 **Error codes:**
 

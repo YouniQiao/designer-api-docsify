@@ -56,6 +56,11 @@ function startVpnExtensionAbility(want: Want, systemProxyKeepalive?: boolean): P
 
 Enables the VPN extension ability, with the option to enable system proxy keepalive. This API uses a promise to return the result.
 
+> **Note:** 
+> 
+> When system proxy keep-alive is enabled and a VPN connection is active, VPN extension ability do not stop when the main app process exits.<br>
+> If you use the system proxy keep-alive feature, make sure the app provides a way for users to manually disconnect the VPN; otherwise, users may be unable to turn off the VPN connection, negatively affecting their browsing experience.
+
 **Since:** 26.1.0
 
 **Model restriction:** This API can be used only in the stage model.

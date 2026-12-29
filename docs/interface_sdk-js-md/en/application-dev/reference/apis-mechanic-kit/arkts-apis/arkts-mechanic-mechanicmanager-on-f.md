@@ -56,7 +56,7 @@ console.info('Succeeded in registering callback.');
 function on(type: 'trackingStateChange', callback: Callback<TrackingEventInfo>): void
 ```
 
-Subscribes to tracking events.
+Registers the callback listener of the camera tracing status change event. When the camera tracking status changes(For example, if the user enables camera tracing, the value is TrackingEvent.CAMERA_TRACKING_USER_ENABLED. If the user disables camera tracing, the value is TrackingEvent.CAMERA_TRACKING_USER_DISABLED. If the image composition is changed, the value is TrackingEvent.CAMERA_TRACKING_LAYOUT_CHANGED.) After the status change is complete, the callback function is executed to return the tracing event information. Use the callback asynchronous callback.
 
 **Since:** 20
 
@@ -68,8 +68,8 @@ Subscribes to tracking events.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'trackingStateChange' | Yes | Event type. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[TrackingEventInfo](arkts-mechanic-mechanicmanager-trackingeventinfo-i.md)&gt; | Yes | Callback used to return the tracking event information. |
+| type | 'trackingStateChange' | Yes | Register the type of the listening event. The value is'trackingStateChange'. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[TrackingEventInfo](arkts-mechanic-mechanicmanager-trackingeventinfo-i.md)&gt; | Yes | Callback function, which is invoked after the camera tracing status changes to return tracing event information. |
 
 **Error codes:**
 

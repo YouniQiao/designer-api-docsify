@@ -52,6 +52,8 @@ ArkWeb_WebMessagePtr (*createWebMessage)()
 
 <!--Device-ArkWeb_WebMessagePtr (*createWebMessage)()--><!--Device-ArkWeb_WebMessagePtr (*createWebMessage)()-End-->
 
+**资源释放：** destroyWebMessage {return}
+
 **返回值：**
 
 | 类型 | 说明 |

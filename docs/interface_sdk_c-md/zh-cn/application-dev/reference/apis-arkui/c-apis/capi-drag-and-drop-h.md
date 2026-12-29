@@ -62,7 +62,7 @@
 | [float OH_ArkUI_DragEvent_GetTouchPointYToGlobalDisplay(ArkUI_DragEvent\* event)](#oh_arkui_dragevent_gettouchpointytoglobaldisplay) | 从ArkUI_DragEvent中获取跟手点相对于全局屏幕的y轴坐标。 |
 | [float OH_ArkUI_DragEvent_GetVelocityX(ArkUI_DragEvent\* event)](#oh_arkui_dragevent_getvelocityx) | 获取当前拖拽的x轴方向拖动速度。 |
 | [float OH_ArkUI_DragEvent_GetVelocityY(ArkUI_DragEvent\* event)](#oh_arkui_dragevent_getvelocityy) | 获取当前拖拽的y轴方向拖动速度。 |
-| [float OH_ArkUI_DragEvent_GetVelocity(ArkUI_DragEvent\* event)](#oh_arkui_dragevent_getvelocity) | 获取当前拖拽的主方向拖动速度。 |
+| [float OH_ArkUI_DragEvent_GetVelocity(ArkUI_DragEvent\* event)](#oh_arkui_dragevent_getvelocity) | 获取当前拖拽的主轴方向拖动速度。 |
 | [int32_t OH_ArkUI_DragEvent_GetModifierKeyStates(ArkUI_DragEvent\* event, uint64_t\* keys)](#oh_arkui_dragevent_getmodifierkeystates) | 获取功能键按压状态。 |
 | [ArkUI_ErrorCode OH_ArkUI_DragEvent_GetDisplayId(ArkUI_DragEvent\* event, int32_t\* displayId)](#oh_arkui_dragevent_getdisplayid) | 获取当前拖拽事件发生时所在的屏幕ID，不支持当eventType为NODE_ON_DRAG_END时获取。 |
 | [int32_t OH_ArkUI_DragEvent_StartDataLoading(ArkUI_DragEvent\* event, OH_UdmfGetDataParams\* options, char\* key, unsigned int keyLen)](#oh_arkui_dragevent_startdataloading) | 使用指定的同步参数开始数据同步。 |
@@ -947,7 +947,7 @@ float OH_ArkUI_DragEvent_GetVelocity(ArkUI_DragEvent* event)
 
 **描述：**
 
-获取当前拖拽的主方向拖动速度。
+获取当前拖拽的主轴方向拖动速度。
 
 <!--Device-float OH_ArkUI_DragEvent_GetVelocity(ArkUI_DragEvent* event)--><!--Device-float OH_ArkUI_DragEvent_GetVelocity(ArkUI_DragEvent* event)-End-->
 

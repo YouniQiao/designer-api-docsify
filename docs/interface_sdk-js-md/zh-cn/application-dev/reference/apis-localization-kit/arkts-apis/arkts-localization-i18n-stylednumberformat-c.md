@@ -166,7 +166,7 @@ format(value: number): StyledString
 
 | 类型 | 说明 |
 | --- | --- |
-| StyledString | 格式化后的富文本对象。 |
+| [StyledString](../../apis-arkui/arkts-apis/arkts-arkui-styledstring-c.md) | 格式化后的富文本对象。 |
 
 **示例**
 

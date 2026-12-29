@@ -52,6 +52,8 @@ Creates a message. Used to create a message object to be sent before postMessage
 
 <!--Device-ArkWeb_WebMessagePtr (*createWebMessage)()--><!--Device-ArkWeb_WebMessagePtr (*createWebMessage)()-End-->
 
+**Resource release**: destroyWebMessage {return}
+
 **Returns**:
 
 | Type | Description |

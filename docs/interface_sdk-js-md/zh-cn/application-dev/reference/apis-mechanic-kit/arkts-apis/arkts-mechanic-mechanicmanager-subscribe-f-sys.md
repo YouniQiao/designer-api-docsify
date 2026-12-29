@@ -12,7 +12,7 @@ import { mechanicManager } from '@kit.MechanicKit';
 function subscribe(events: MechEventType[], callback: Callback<MechEvent>): void
 ```
 
-订阅具身设备事件回调
+订阅指定的具身设备事件。当已订阅的任一事件发生时触发回调。典型触发场景包括：机械设备吸附到底座（[DEVICE_ADSORBED](arkts-mechanic-mechanicmanager-mecheventtype-e-sys.md#device_adsorbed)）、机械设备从底座脱离（[DEVICE_UNADSORBED](arkts-mechanic-mechanicmanager-mecheventtype-e-sys.md#device_unadsorbed)）、机械设备在移动过程中遇到悬崖（[REACH_CLIFF](arkts-mechanic-mechanicmanager-mecheventtype-e-sys.md#reach_cliff)）、机械设备在移动过程中遇到障碍物（[REACH_OBSTACLE](arkts-mechanic-mechanicmanager-mecheventtype-e-sys.md#reach_obstacle)），以及机械设备电量过低（[LOW_POWER](arkts-mechanic-mechanicmanager-mecheventtype-e-sys.md#low_power)）。
 
 **起始版本：** 26.0.0
 
@@ -27,7 +27,7 @@ function subscribe(events: MechEventType[], callback: Callback<MechEvent>): void
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | events | [MechEventType](arkts-mechanic-mechanicmanager-mecheventtype-e-sys.md)[] | 是 | 订阅的事件列表。 |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[MechEvent](arkts-mechanic-mechanicmanager-mechevent-i-sys.md)&gt; | 是 | 事件回调函数。 |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[MechEvent](arkts-mechanic-mechanicmanager-mechevent-i-sys.md)&gt; | 是 | 当已订阅的任一事件发生时触发的回调函数，返回事件类型及对应的设备ID。 |
 
 **错误码：**
 

@@ -60,7 +60,7 @@ console.info('Succeeded in unregistering callback.');
 function off(type: 'trackingStateChange', callback?: Callback<TrackingEventInfo>): void
 ```
 
-取消注册跟踪状态变化事件的回调监听。使用callback异步回调。
+取消注册摄像头跟踪状态变化事件的回调监听。使用callback异步回调。
 
 **起始版本：** 20
 
@@ -73,7 +73,7 @@ function off(type: 'trackingStateChange', callback?: Callback<TrackingEventInfo>
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | type | 'trackingStateChange' | 是 | 取消注册的监听事件类型。取值为：'trackingStateChange'。 |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[TrackingEventInfo](arkts-mechanic-mechanicmanager-trackingeventinfo-i.md)&gt; | 否 | 回调函数，返回跟踪事件信息。 |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[TrackingEventInfo](arkts-mechanic-mechanicmanager-trackingeventinfo-i.md)&gt; | 否 | 需要取消注册的回调函数。若不传入该参数，则取消注册当前所有已注册的摄像头跟踪状态变化事件的回调。 |
 
 **错误码：**
 

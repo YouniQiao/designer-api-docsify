@@ -189,6 +189,8 @@ typedef void (*OH_ArkWeb_OnCookieFetchCallback)(ArkWeb_ErrorCode errorCode, char
 
 **起始版本：** 26.0.0
 
+**资源释放：** OH_ArkWeb_ReleaseString {cookieValue}
+
 **参数：**
 
 | 参数项 | 描述 |
@@ -708,6 +710,8 @@ ArkWeb_ErrorCode OH_ArkWebCookieManager_FetchCookieSync(const char* url, bool in
 **系统能力：** SystemCapability.Web.Webview.Core
 
 **起始版本：** 26.0.0
+
+**资源释放：** OH_ArkWeb_ReleaseString {cookieValue}
 
 **参数：**
 

@@ -335,6 +335,7 @@ Calling **stop** will stop the sync process. To resume the sync, call [start](#s
 | --- | --- |
 | [401](../../errorcode-universal.md#401-parameter-check-failed) | The input parameter is invalid.Possible causes:Incorrect parameter types. |
 | 13600001 | IPC error. |
+| 22400001 | Cloud status not ready. |
 
 **Examples**
 
@@ -378,6 +379,7 @@ Calling **stop** will stop the sync process. To resume the sync, call [start](#s
 | --- | --- |
 | [401](../../errorcode-universal.md#401-parameter-check-failed) | The input parameter is invalid.Possible causes:1.Mandatory parameters are left unspecified; <br>2.Incorrect parameter types. |
 | 13600001 | IPC error. |
+| 22400001 | Cloud status not ready. |
 
 **Examples**
 

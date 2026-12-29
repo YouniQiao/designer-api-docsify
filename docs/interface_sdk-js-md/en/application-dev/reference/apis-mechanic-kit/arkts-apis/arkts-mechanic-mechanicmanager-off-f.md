@@ -54,7 +54,7 @@ console.info('Succeeded in unregistering callback.');
 function off(type: 'trackingStateChange', callback?: Callback<TrackingEventInfo>): void
 ```
 
-Unsubscribes from tracking events.
+This interface is used to unregister the callback listener for camera tracing status change events. Use the callback asynchronous callback.
 
 **Since:** 20
 
@@ -66,8 +66,8 @@ Unsubscribes from tracking events.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| type | 'trackingStateChange' | Yes | Event type. |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[TrackingEventInfo](arkts-mechanic-mechanicmanager-trackingeventinfo-i.md)&gt; | No | Callback used to return the tracking event information. |
+| type | 'trackingStateChange' | Yes | Type of the unregistered listening event. The value is'trackingStateChange'. |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[TrackingEventInfo](arkts-mechanic-mechanicmanager-trackingeventinfo-i.md)&gt; | No | Callback function to be unregistered. If this parameter is not transferred, all registered camera tracing status change events are unregistered. |
 
 **Error codes:**
 

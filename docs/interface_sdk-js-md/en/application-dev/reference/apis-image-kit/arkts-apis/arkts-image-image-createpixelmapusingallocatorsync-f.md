@@ -40,8 +40,6 @@ Create pixelmap by data buffer based on opts, the memory type used by the PixelM
 | Error Code ID | Error Message |
 | --- | --- |
 | [7600201](../errorcode-image.md#7600201-unsupported-operation) | Unsupported operation. |
-| [7600301](../errorcode-image.md#7600301-memory-allocation-failure) | Memory alloc failed. |
-| [7600302](../errorcode-image.md#7600302-memory-copy-failure) | Memory copy failed. |
 
 **Examples**
 
@@ -99,7 +97,6 @@ Create an empty pixelmap by data buffer based on opts, the memory type used by t
 | Error Code ID | Error Message |
 | --- | --- |
 | [7600201](../errorcode-image.md#7600201-unsupported-operation) | Unsupported operation. |
-| [7600301](../errorcode-image.md#7600301-memory-allocation-failure) | Memory alloc failed. |
 
 **Examples**
 

@@ -139,7 +139,7 @@ custom scheme的配置信息。
 | 枚举项 | 描述 |
 | -- | -- |
 | OH_ARKWEB_SCHEME_OPTION_NONE = 0 | 表示注册自定义scheme时不赋予它任何特殊行为或能力。<br><!--Device-OH_ARKWEB_SCHEME_OPTION_NONE = 0--><!--Device-OH_ARKWEB_SCHEME_OPTION_NONE = 0-End--> |
-| ARKWEB_SCHEME_OPTION_STANDARD = 1 << 0 | 如果设置了ARKWEB_SCHEME_OPTION_STANDARD，那么该scheme将被视为标准scheme来处理。<br><!--Device-ARKWEB_SCHEME_OPTION_STANDARD = 1 << 0--><!--Device-ARKWEB_SCHEME_OPTION_STANDARD = 1 << 0-End--> |
+| ARKWEB_SCHEME_OPTION_STANDARD = 1 << 0 | 如果设置了ARKWEB_SCHEME_OPTION_STANDARD，那么该scheme将被视为标准scheme来处理。 标准scheme需要遵守RFC 1738第3.1节中定义的URL规范化和解析规则，具体可参见https://www.rfc-editor.org/rfc/rfc1738.txt。<br><!--Device-ARKWEB_SCHEME_OPTION_STANDARD = 1 << 0--><!--Device-ARKWEB_SCHEME_OPTION_STANDARD = 1 << 0-End--> |
 | ARKWEB_SCHEME_OPTION_LOCAL = 1 << 1 | 如果设置了ARKWEB_SCHEME_OPTION_LOCAL，则将使用与“file” URL相同的安全规则来处理该scheme。<br><!--Device-ARKWEB_SCHEME_OPTION_LOCAL = 1 << 1--><!--Device-ARKWEB_SCHEME_OPTION_LOCAL = 1 << 1-End--> |
 | ARKWEB_SCHEME_OPTION_DISPLAY_ISOLATED = 1 << 2 | 如果设置了ARKWEB_SCHEME_OPTION_DISPLAY_ISOLATED，则该scheme的请求只能由使用相同scheme加载的页面中发起。<br><!--Device-ARKWEB_SCHEME_OPTION_DISPLAY_ISOLATED = 1 << 2--><!--Device-ARKWEB_SCHEME_OPTION_DISPLAY_ISOLATED = 1 << 2-End--> |
 | ARKWEB_SCHEME_OPTION_SECURE = 1 << 3 | 如果设置了ARKWEB_SCHEME_OPTION_SECURE，则将使用与“https” URL相同的安全规则来处理该scheme。<br><!--Device-ARKWEB_SCHEME_OPTION_SECURE = 1 << 3--><!--Device-ARKWEB_SCHEME_OPTION_SECURE = 1 << 3-End--> |
@@ -180,7 +180,7 @@ enum ArkWeb_ResourceType
 | PREFETCH = 11 | 明确的预取请求。<br><!--Device-PREFETCH = 11--><!--Device-PREFETCH = 11-End--> |
 | FAVICON = 12 | 网站图标。<br><!--Device-FAVICON = 12--><!--Device-FAVICON = 12-End--> |
 | XHR = 13 | XMLHttpRequest。<br><!--Device-XHR = 13--><!--Device-XHR = 13-End--> |
-| PING = 14 | sendBeacon的Ping请求。<br><!--Device-PING = 14--><!--Device-PING = 14-End--> |
+| PING = 14 | 由HTML <a>元素的ping属性触发或通过navigator.sendBeacon()方法发起的网络请求。<br><!--Device-PING = 14--><!--Device-PING = 14-End--> |
 | SERVICE_WORKER = 15 | service worker的主资源。<br><!--Device-SERVICE_WORKER = 15--><!--Device-SERVICE_WORKER = 15-End--> |
 | CSP_REPORT = 16 | 内容安全策略违规报告。<br><!--Device-CSP_REPORT = 16--><!--Device-CSP_REPORT = 16-End--> |
 | PLUGIN_RESOURCE = 17 | 插件请求的资源。<br><!--Device-PLUGIN_RESOURCE = 17--><!--Device-PLUGIN_RESOURCE = 17-End--> |
@@ -379,6 +379,8 @@ void OH_ArkWebRequestHeaderList_GetHeader(const ArkWeb_RequestHeaderList* reques
 
 **起始版本：** 12
 
+**资源释放：** [OH_ArkWeb_ReleaseString()](#oh_arkweb_releasestring)
+
 **参数：**
 
 | 参数项 | 描述 |
@@ -461,6 +463,8 @@ void OH_ArkWebResourceRequest_GetMethod(const ArkWeb_ResourceRequest* resourceRe
 
 **起始版本：** 12
 
+**资源释放：** [OH_ArkWeb_ReleaseString()](#oh_arkweb_releasestring)
+
 **参数：**
 
 | 参数项 | 描述 |
@@ -484,6 +488,8 @@ void OH_ArkWebResourceRequest_GetUrl(const ArkWeb_ResourceRequest* resourceReque
 
 **起始版本：** 12
 
+**资源释放：** [OH_ArkWeb_ReleaseString()](#oh_arkweb_releasestring)
+
 **参数：**
 
 | 参数项 | 描述 |
@@ -506,6 +512,8 @@ void OH_ArkWebResourceRequest_GetHttpBodyStream(const ArkWeb_ResourceRequest* re
 **系统能力：** SystemCapability.Web.Webview.Core
 
 **起始版本：** 12
+
+**资源释放：** [OH_ArkWebResourceRequest_DestroyHttpBodyStream()](#oh_arkwebresourcerequest_destroyhttpbodystream)
 
 **参数：**
 
@@ -579,6 +587,8 @@ void OH_ArkWebResourceRequest_GetFrameUrl(const ArkWeb_ResourceRequest* resource
 **系统能力：** SystemCapability.Web.Webview.Core
 
 **起始版本：** 12
+
+**资源释放：** [OH_ArkWeb_ReleaseString()](#oh_arkweb_releasestring)
 
 **参数：**
 
@@ -963,6 +973,8 @@ void OH_ArkWebResourceRequest_GetReferrer(const ArkWeb_ResourceRequest* resource
 
 **起始版本：** 12
 
+**资源释放：** [OH_ArkWeb_ReleaseString()](#oh_arkweb_releasestring)
+
 **参数：**
 
 | 参数项 | 描述 |
@@ -985,6 +997,8 @@ void OH_ArkWebResourceRequest_GetRequestHeaders(const ArkWeb_ResourceRequest* re
 **系统能力：** SystemCapability.Web.Webview.Core
 
 **起始版本：** 12
+
+**资源释放：** [OH_ArkWebRequestHeaderList_Destroy()](#oh_arkwebrequestheaderlist_destroy)
 
 **参数：**
 
@@ -1239,6 +1253,8 @@ void OH_ArkWeb_CreateSchemeHandler(ArkWeb_SchemeHandler** schemeHandler)
 
 **起始版本：** 12
 
+**资源释放：** [OH_ArkWeb_DestroySchemeHandler()](#oh_arkweb_destroyschemehandler)
+
 **参数：**
 
 | 参数项 | 描述 |
@@ -1398,6 +1414,8 @@ void OH_ArkWeb_CreateResponse(ArkWeb_Response** response)
 
 **起始版本：** 12
 
+**资源释放：** [OH_ArkWeb_DestroyResponse()](#oh_arkweb_destroyresponse)
+
 **参数：**
 
 | 参数项 | 描述 |
@@ -1470,6 +1488,8 @@ void OH_ArkWebResponse_GetUrl(const ArkWeb_Response* response, char** url)
 **系统能力：** SystemCapability.Web.Webview.Core
 
 **起始版本：** 12
+
+**资源释放：** [OH_ArkWeb_ReleaseString()](#oh_arkweb_releasestring)
 
 **参数：**
 
@@ -1637,6 +1657,8 @@ void OH_ArkWebResponse_GetStatusText(const ArkWeb_Response* response, char** sta
 
 **起始版本：** 12
 
+**资源释放：** [OH_ArkWeb_ReleaseString()](#oh_arkweb_releasestring)
+
 **参数：**
 
 | 参数项 | 描述 |
@@ -1689,6 +1711,8 @@ void OH_ArkWebResponse_GetMimeType(const ArkWeb_Response* response, char** mimeT
 
 **起始版本：** 12
 
+**资源释放：** [OH_ArkWeb_ReleaseString()](#oh_arkweb_releasestring)
+
 **参数：**
 
 | 参数项 | 描述 |
@@ -1740,6 +1764,8 @@ void OH_ArkWebResponse_GetCharset(const ArkWeb_Response* response, char** charse
 **系统能力：** SystemCapability.Web.Webview.Core
 
 **起始版本：** 12
+
+**资源释放：** [OH_ArkWeb_ReleaseString()](#oh_arkweb_releasestring)
 
 **参数：**
 
@@ -1794,6 +1820,8 @@ void OH_ArkWebResponse_GetHeaderByName(const ArkWeb_Response* response, const ch
 **系统能力：** SystemCapability.Web.Webview.Core
 
 **起始版本：** 12
+
+**资源释放：** [OH_ArkWeb_ReleaseString()](#oh_arkweb_releasestring)
 
 **参数：**
 
@@ -1992,6 +2020,8 @@ void OH_ArkWeb_CreateErrorInfo(ArkWeb_ErrorInfo** errorInfo)
 **系统能力：** SystemCapability.Web.Webview.Core
 
 **起始版本：** 26.0.1
+
+**资源释放：** [OH_ArkWeb_DestroyErrorInfo()](#oh_arkweb_destroyerrorinfo)
 
 **参数：**
 

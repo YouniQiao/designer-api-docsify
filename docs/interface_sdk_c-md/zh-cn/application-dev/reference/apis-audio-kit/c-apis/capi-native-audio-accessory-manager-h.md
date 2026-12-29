@@ -18,7 +18,7 @@
 
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
-| [typedef bool (\*OH_AudioAccessory_SetNoiseReductionCallback)(OH_AudioAccessory \*accessory, OH_AudioNoiseReductionMode mode)](#oh_audioaccessory_setnoisereductioncallback) | OH_AudioAccessory_SetNoiseReductionCallback | 配件降噪模式切换回调。<br> <b>When Called:</b>当系统请求更改噪音时 附件上的还原模式。此回调可以在任何时候调用 连接附件后。 |
+| [typedef bool (\*OH_AudioAccessory_SetNoiseReductionCallback)(OH_AudioAccessory \*accessory, OH_AudioNoiseReductionMode mode)](#oh_audioaccessory_setnoisereductioncallback) | OH_AudioAccessory_SetNoiseReductionCallback | 音频配件降噪模式变更回调函数。 触发时机：当配件的降噪模式发生变更时触发，此回调可以在配件连接后的任意时间触发。 |
 | [OH_AudioCommon_Result OH_AudioManager_GetAccessoryManager(OH_AudioAccessoryManager \*\*outManager)](#oh_audiomanager_getaccessorymanager) | - | 获取音频配件管理器实例。 |
 | [OH_AudioCommon_Result OH_AudioAccessoryManager_CreateInput(OH_AudioAccessoryManager \*manager, const OH_AudioAccessoryInfo \*info, const OH_AudioAccessoryCapabilities \*capabilities, OH_AudioAccessory_OpenInputStreamCallback openInputStream, OH_AudioAccessory \*\*outOwnedAccessory)](#oh_audioaccessorymanager_createinput) | - | 创建音频配件实例并注册其能力。<br> 此函数仅用于创建音频配件实例，不会创建任何输入流。 函数执行成功时，系统通过outOwnedAccessory指针返回创建好的[OH_AudioAccessory](capi-ohaudio-oh-audioaccessory.md)句柄。 当应用请求从该音频配件采集音频时，系统会触发openInputStream回调函数。 在一个音频配件的生命周期内，输入流可能被创建和释放多次。 如果需要释放outOwnedAccessory，请先调用 [OH_AudioAccessoryManager_Disconnected()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_disconnected)断开已连接的音频配件， 然后调用[OH_AudioAccessoryManager_Destroy()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_destroy)销毁音频配件句柄。 销毁成功后，音频配件句柄失效，不可再继续使用。 |
 | [OH_AudioCommon_Result OH_AudioAccessoryManager_CreateOutput(OH_AudioAccessoryManager \*manager, const OH_AudioAccessoryInfo \*info, const OH_AudioAccessoryCapabilities \*capabilities, OH_AudioAccessory_OpenOutputStreamCallback openOutputStream, OH_AudioAccessory \*\*outOwnedAccessory)](#oh_audioaccessorymanager_createoutput) | - | 创建音频配件输出实例并注册其能力。<br> 此函数仅用于创建输出（渲染 sink）方向的音频配件实例，不会立即创建任何输出流。 函数执行成功时，系统通过outOwnedAccessory指针返回创建好的[OH_AudioAccessory](capi-ohaudio-oh-audioaccessory.md)句柄。 当应用播放路由到该虚拟输出配件的音频时，系统会触发openOutputStream回调函数， 创建新的OH_AudioAccessoryOutputStream句柄并打开输出流。 回调接收新建流句柄与请求的流信息，调用方必须在此注册必需的流回调。 流句柄由框架管理，调用方不得释放。流在框架调用 OH_AudioAccessoryOutputStreamManager_RegisterReleaseCallback之前保持有效。 该回调返回后，流句柄失效，不得继续使用。在一个配件句柄的生命周期内，输出流可能被创建和释放多次。 对于同时支持输入和输出的双向配件，分别通过[OH_AudioAccessoryManager_CreateInput()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_createinput) 和本函数各创建一个实例，两个实例相互独立，分别连接和断开。 |
@@ -26,10 +26,10 @@
 | [OH_AudioCommon_Result OH_AudioAccessoryManager_SetDmDeviceType(OH_AudioAccessoryManager \*manager, OH_AudioAccessory \*accessory, OH_Audio_AccessoryDmDeviceType dmDeviceType)](#oh_audioaccessorymanager_setdmdevicetype) | - | 设置音频配件的分布式设备类型，具体值见[OH_Audio_AccessoryDmDeviceType](capi-native-audio-accessory-common-h.md#oh_audio_accessorydmdevicetype)。<br> 只有在音频配件的[OH_AudioAccessoryInfo](capi-ohaudio-oh-audioaccessoryinfo.md)中的type字段为OH_AUDIO_ACCESSORY_TYPE_WLAN时，才允许调用此函数。 只允许在调用[OH_AudioAccessoryManager_Connected()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_connected)之前，或调用[OH_AudioAccessoryManager_Disconnected()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_disconnected)之后的 时机调用此函数更新分布式设备类型，其他时机调用此函数更新分布式设备类型将失败。 |
 | [OH_AudioCommon_Result OH_AudioAccessoryManager_RegisterNoiseReductionCapability(OH_AudioAccessoryManager \*manager, OH_AudioAccessory \*accessory, const OH_AudioAccessoryNoiseReductionCapability \*capability, OH_AudioAccessory_SetNoiseReductionCallback onNoiseReduction)](#oh_audioaccessorymanager_registernoisereductioncapability) | - | 注册音频配件的降噪能力。 |
 | [OH_AudioCommon_Result OH_AudioAccessoryManager_SetNoiseReductionMode(OH_AudioAccessoryManager \*manager, OH_AudioAccessory \*accessory, OH_AudioNoiseReductionMode mode)](#oh_audioaccessorymanager_setnoisereductionmode) | - | 设置音频配件的降噪模式。 |
+| [OH_AudioCommon_Result OH_AudioAccessoryManager_RequestOutputAuthorization(OH_AudioAccessoryManager \*manager, OH_AudioAccessory \*accessory, OH_AudioAccessory_OnOutputAuthorizationCallback callback, void \*userData)](#oh_audioaccessorymanager_requestoutputauthorization) | - | 异步请求用户授权，以使虚拟扬声器（输出配件）上线。<br> 本函数为非阻塞接口。系统收到请求后异步处理用户授权，最终授权结果通过 [OH_AudioAccessory_OnOutputAuthorizationCallback](capi-native-audio-accessory-output-stream-manager-h.md#oh_audioaccessory_onoutputauthorizationcallback)回调返回。仅当回调上报 AUDIO_ACCESSORY_OUTPUT_AUTHORIZATION_STATE_AUTHORIZED时，调用方才可调用 [OH_AudioAccessoryManager_Connected()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_connected)使虚拟扬声器上线。对未授权的输出配件调用Connected 将返回[AUDIOCOMMON_RESULT_ERROR_ILLEGAL_STATE](capi-native-audio-common-h.md#oh_audiocommon_result)。 仅通过[OH_AudioAccessoryManager_CreateOutput()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_createoutput)创建的输出配件需要此授权，输入配件不需要。 对输入配件请求授权返回[AUDIOCOMMON_RESULT_ERROR_INVALID_PARAM](capi-native-audio-common-h.md#oh_audiocommon_result)。 |
 | [OH_AudioCommon_Result OH_AudioAccessoryManager_Connected(OH_AudioAccessoryManager \*manager, OH_AudioAccessory \*accessory)](#oh_audioaccessorymanager_connected) | - | 将音频配件连接到音频系统。 调用此函数前，必须通过[OH_AudioManager_GetAccessoryManager()](capi-native-audio-accessory-manager-h.md#oh_audiomanager_getaccessorymanager)获取的音频配件管理器实例，并通过[OH_AudioAccessoryManager_CreateInput()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_createinput)创建accessory实例。 对于通过[OH_AudioAccessoryManager_CreateOutput()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_createoutput)创建的输出（虚拟扬声器）配件，调用本函数前必须已通过[OH_AudioAccessoryManager_RequestOutputAuthorization()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_requestoutputauthorization)获得用户授权 （[OH_AudioAccessory_OnOutputAuthorizationCallback](capi-native-audio-accessory-output-stream-manager-h.md#oh_audioaccessory_onoutputauthorizationcallback)回调上报 AUDIO_ACCESSORY_OUTPUT_AUTHORIZATION_STATE_AUTHORIZED）。<br> <b>建议：</b>建议音频配件管理程序优先接入智慧生活应用，为用户提供设备发现与连接体验的一致性； 若以独立音频配件管理应用方式，需要申请ACL权限ohos.permission.MANAGE_AUDIO_ACCESSORY |
 | [OH_AudioCommon_Result OH_AudioAccessoryManager_Disconnected(OH_AudioAccessoryManager \*manager, OH_AudioAccessory \*accessory)](#oh_audioaccessorymanager_disconnected) | - | 断开音频配件连接。 |
 | [OH_AudioCommon_Result OH_AudioAccessoryManager_Destroy(OH_AudioAccessoryManager \*manager, OH_AudioAccessory \*accessory)](#oh_audioaccessorymanager_destroy) | - | 销毁音频配件实例。 |
-| [OH_AudioCommon_Result OH_AudioAccessoryManager_RequestOutputAuthorization(OH_AudioAccessoryManager \*manager, OH_AudioAccessory \*accessory, OH_AudioAccessory_OnOutputAuthorizationCallback callback, void \*userData)](#oh_audioaccessorymanager_requestoutputauthorization) | - | 异步请求用户授权，以使虚拟扬声器（输出配件）上线。<br> 本函数为非阻塞接口。系统收到请求后异步处理用户授权，最终授权结果通过 [OH_AudioAccessory_OnOutputAuthorizationCallback](capi-native-audio-accessory-output-stream-manager-h.md#oh_audioaccessory_onoutputauthorizationcallback)回调返回。仅当回调上报 AUDIO_ACCESSORY_OUTPUT_AUTHORIZATION_STATE_AUTHORIZED时，调用方才可调用 [OH_AudioAccessoryManager_Connected()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_connected)使虚拟扬声器上线。对未授权的输出配件调用Connected 将返回[AUDIOCOMMON_RESULT_ERROR_ILLEGAL_STATE](capi-native-audio-common-h.md#oh_audiocommon_result)。 仅通过[OH_AudioAccessoryManager_CreateOutput()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_createoutput)创建的输出配件需要此授权，输入配件不需要。 对输入配件请求授权返回[AUDIOCOMMON_RESULT_ERROR_INVALID_PARAM](capi-native-audio-common-h.md#oh_audiocommon_result)。 |
 
 ## 函数说明
 
@@ -41,7 +41,7 @@ typedef bool (*OH_AudioAccessory_SetNoiseReductionCallback)(OH_AudioAccessory *a
 
 **描述：**
 
-配件降噪模式切换回调。<br> <b>When Called:</b>当系统请求更改噪音时 附件上的还原模式。此回调可以在任何时候调用 连接附件后。
+音频配件降噪模式变更回调函数。 触发时机：当配件的降噪模式发生变更时触发，此回调可以在配件连接后的任意时间触发。
 
 <!--Device-typedef bool (*OH_AudioAccessory_SetNoiseReductionCallback)(OH_AudioAccessory *accessory, OH_AudioNoiseReductionMode mode)--><!--Device-typedef bool (*OH_AudioAccessory_SetNoiseReductionCallback)(OH_AudioAccessory *accessory, OH_AudioNoiseReductionMode mode)-End-->
 
@@ -53,14 +53,14 @@ typedef bool (*OH_AudioAccessory_SetNoiseReductionCallback)(OH_AudioAccessory *a
 
 | 参数项 | 描述 |
 | -- | -- |
-| OH_AudioAccessory \*accessory | 音频配件。 |
-| OH_AudioNoiseReductionMode mode | 要在附件上设置的降噪模式。 |
+| OH_AudioAccessory \*accessory | [in] 指向[OH_AudioAccessoryManager_CreateInput()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_createinput)创建的音频配件实例。 |
+| OH_AudioNoiseReductionMode mode | [in] 配件当前的降噪模式。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| bool | <ul> <li>`true`如果请求的模式处理成功</li> <li>`false`否则。</li> </ul> |
+| bool | 返回降噪模式变更事件是否处理成功，true表示降噪模式变更事件处理成功，false表示降噪模式变更事件处理失败。 |
 
 ### OH_AudioManager_GetAccessoryManager()
 
@@ -122,7 +122,7 @@ OH_AudioCommon_Result OH_AudioAccessoryManager_CreateInput(OH_AudioAccessoryMana
 
 | 类型 | 说明 |
 | -- | -- |
-| OH_AudioCommon_Result | <ul> <li>[AUDIOCOMMON_RESULT_SUCCESS](capi-native-audio-common-h.md#oh_audiocommon_result)：函数执行成功。</li> <li>[AUDIOCOMMON_RESULT_ERROR_INVALID_PARAM](capi-native-audio-common-h.md#oh_audiocommon_result)：参数无效，包括info为NULL、capabilities为NULL、openInputStream为NULL、outOwnedAccessory为NULL、info信息未全部填写、capabilities信息未全部填写，或outOwnedAccessory已通过[OH_AudioAccessoryManager_CreateInput()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_createinput)创建。</li> <li>[AUDIOCOMMON_RESULT_ERROR_ILLEGAL_STATE](capi-native-audio-common-h.md#oh_audiocommon_result)：参数manager未通过[OH_AudioManager_GetAccessoryManager()](capi-native-audio-accessory-manager-h.md#oh_audiomanager_getaccessorymanager)进行初始化。</li> </ul> |
+| OH_AudioCommon_Result | <ul> <li>[AUDIOCOMMON_RESULT_SUCCESS](capi-native-audio-common-h.md#oh_audiocommon_result)：函数执行成功。</li> <li>[AUDIOCOMMON_RESULT_ERROR_INVALID_PARAM](capi-native-audio-common-h.md#oh_audiocommon_result)：入参错误，包括info、capabilities、openInputStream为NULL、outOwnedAccessory为NULL；info、capabilities信息未全部填写；outOwnedAccessory已通过[OH_AudioAccessoryManager_CreateInput()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_createinput)创建；info的structSize字段值小于[OH_AudioAccessoryInfo](capi-ohaudio-oh-audioaccessoryinfo.md)结构体实际大小；capabilities的structSize字段值小于[OH_AudioAccessoryCapabilities](capi-ohaudio-oh-audioaccessorycapabilities.md)结构体实际大小。</li> <li>[AUDIOCOMMON_RESULT_ERROR_ILLEGAL_STATE](capi-native-audio-common-h.md#oh_audiocommon_result)：参数manager未通过[OH_AudioManager_GetAccessoryManager()](capi-native-audio-accessory-manager-h.md#oh_audiomanager_getaccessorymanager)进行初始化。</li> </ul> |
 
 ### OH_AudioAccessoryManager_CreateOutput()
 
@@ -140,6 +140,8 @@ OH_AudioCommon_Result OH_AudioAccessoryManager_CreateOutput(OH_AudioAccessoryMan
 
 **起始版本：** 26.1.0
 
+**资源释放：** [OH_AudioAccessoryManager_Destroy()](#oh_audioaccessorymanager_destroy)
+
 **参数：**
 
 | 参数项 | 描述 |
@@ -154,7 +156,7 @@ OH_AudioCommon_Result OH_AudioAccessoryManager_CreateOutput(OH_AudioAccessoryMan
 
 | 类型 | 说明 |
 | -- | -- |
-| OH_AudioCommon_Result | <ul> <li>[AUDIOCOMMON_RESULT_SUCCESS](capi-native-audio-common-h.md#oh_audiocommon_result)：函数执行成功。</li> <li>[AUDIOCOMMON_RESULT_ERROR_INVALID_PARAM](capi-native-audio-common-h.md#oh_audiocommon_result)：参数为空。</li> <li>[AUDIOCOMMON_RESULT_ERROR_ILLEGAL_STATE](capi-native-audio-common-h.md#oh_audiocommon_result)：参数manager未通过[OH_AudioManager_GetAccessoryManager()](capi-native-audio-accessory-manager-h.md#oh_audiomanager_getaccessorymanager)进行初始化。</li> </ul> |
+| OH_AudioCommon_Result | <ul> <li>[AUDIOCOMMON_RESULT_SUCCESS](capi-native-audio-common-h.md#oh_audiocommon_result)：函数执行成功。</li> <li>[AUDIOCOMMON_RESULT_ERROR_INVALID_PARAM](capi-native-audio-common-h.md#oh_audiocommon_result)：入参错误，包括info、capabilities、openOutputStream、outOwnedAccessory为NULL；info或capabilities的信息未全部填写；outOwnedAccessory已通过[OH_AudioAccessoryManager_CreateInput()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_createinput)创建； info的structSize字段值小于[OH_AudioAccessoryInfo](capi-ohaudio-oh-audioaccessoryinfo.md)结构体的实际大小；capabilities的structSize字段值小于[OH_AudioAccessoryCapabilities](capi-ohaudio-oh-audioaccessorycapabilities.md)结构体的实际大小。</li> <li>[AUDIOCOMMON_RESULT_ERROR_ILLEGAL_STATE](capi-native-audio-common-h.md#oh_audiocommon_result)：参数manager未通过[OH_AudioManager_GetAccessoryManager()](capi-native-audio-accessory-manager-h.md#oh_audiomanager_getaccessorymanager)进行初始化。</li> </ul> |
 
 ### OH_AudioAccessoryManager_SetAssociatedMacAddresses()
 
@@ -278,6 +280,37 @@ OH_AudioCommon_Result OH_AudioAccessoryManager_SetNoiseReductionMode(OH_AudioAcc
 | -- | -- |
 | OH_AudioCommon_Result | AUDIOCOMMON_RESULT_SUCCESS：函数执行成功。<br>AUDIOCOMMON_RESULT_ERROR_INVALID_PARAM：参数accessory为NULL。<br>AUDIOCOMMON_RESULT_ERROR_ILLEGAL_STATE：参数accessory未通过OH_AudioAccessoryManager_CreateInput创建，或未通过OH_AudioAccessoryManager_Connected连接。<br>AUDIOCOMMON_RESULT_ERROR_UNSUPPORTED：设置的降噪模式未通过OH_AudioAccessoryManager_RegisterNoiseReductionCapability注册。 |
 
+### OH_AudioAccessoryManager_RequestOutputAuthorization()
+
+```c
+OH_AudioCommon_Result OH_AudioAccessoryManager_RequestOutputAuthorization(OH_AudioAccessoryManager *manager, OH_AudioAccessory *accessory, OH_AudioAccessory_OnOutputAuthorizationCallback callback, void *userData)
+```
+
+**描述：**
+
+异步请求用户授权，以使虚拟扬声器（输出配件）上线。<br> 本函数为非阻塞接口。系统收到请求后异步处理用户授权，最终授权结果通过 [OH_AudioAccessory_OnOutputAuthorizationCallback](capi-native-audio-accessory-output-stream-manager-h.md#oh_audioaccessory_onoutputauthorizationcallback)回调返回。仅当回调上报 AUDIO_ACCESSORY_OUTPUT_AUTHORIZATION_STATE_AUTHORIZED时，调用方才可调用 [OH_AudioAccessoryManager_Connected()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_connected)使虚拟扬声器上线。对未授权的输出配件调用Connected 将返回[AUDIOCOMMON_RESULT_ERROR_ILLEGAL_STATE](capi-native-audio-common-h.md#oh_audiocommon_result)。 仅通过[OH_AudioAccessoryManager_CreateOutput()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_createoutput)创建的输出配件需要此授权，输入配件不需要。 对输入配件请求授权返回[AUDIOCOMMON_RESULT_ERROR_INVALID_PARAM](capi-native-audio-common-h.md#oh_audiocommon_result)。
+
+<!--Device-OH_AudioCommon_Result OH_AudioAccessoryManager_RequestOutputAuthorization(OH_AudioAccessoryManager *manager, OH_AudioAccessory *accessory, OH_AudioAccessory_OnOutputAuthorizationCallback callback, void *userData)--><!--Device-OH_AudioCommon_Result OH_AudioAccessoryManager_RequestOutputAuthorization(OH_AudioAccessoryManager *manager, OH_AudioAccessory *accessory, OH_AudioAccessory_OnOutputAuthorizationCallback callback, void *userData)-End-->
+
+**系统能力：** SystemCapability.Multimedia.Audio.Core
+
+**起始版本：** 26.1.0
+
+**参数：**
+
+| 参数项 | 描述 |
+| -- | -- |
+| OH_AudioAccessoryManager \*manager | [in] 指向通过[OH_AudioManager_GetAccessoryManager()](capi-native-audio-accessory-manager-h.md#oh_audiomanager_getaccessorymanager)获取的音频配件管理器实例。 |
+| OH_AudioAccessory \*accessory | [in] 指向通过[OH_AudioAccessoryManager_CreateOutput()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_createoutput)创建的输出配件实例。 |
+| [OH_AudioAccessory_OnOutputAuthorizationCallback](capi-native-audio-accessory-output-stream-manager-h.md#oh_audioaccessory_onoutputauthorizationcallback) callback | [in] 用户授权结果可用时调用的回调函数，不可为NULL。 |
+| void \*userData | [in] 传递给回调的应用数据指针，可以为NULL。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| -- | -- |
+| OH_AudioCommon_Result | <ul> <li>[AUDIOCOMMON_RESULT_SUCCESS](capi-native-audio-common-h.md#oh_audiocommon_result)：请求被接受。</li> <li>[AUDIOCOMMON_RESULT_ERROR_INVALID_PARAM](capi-native-audio-common-h.md#oh_audiocommon_result)：参数为空或accessory不是输出配件。</li> <li>[AUDIOCOMMON_RESULT_ERROR_ILLEGAL_STATE](capi-native-audio-common-h.md#oh_audiocommon_result)：accessory未创建、已连接或已授权。</li> <li>[AUDIOCOMMON_RESULT_ERROR_SYSTEM](capi-native-audio-common-h.md#oh_audiocommon_result)：音频服务进程死亡。</li> </ul> |
+
 ### OH_AudioAccessoryManager_Connected()
 
 ```c
@@ -368,37 +401,5 @@ OH_AudioCommon_Result OH_AudioAccessoryManager_Destroy(OH_AudioAccessoryManager 
 | 类型 | 说明 |
 | -- | -- |
 | OH_AudioCommon_Result | AUDIOCOMMON_RESULT_SUCCESS：函数执行成功。<br>AUDIOCOMMON_RESULT_ERROR_INVALID_PARAM：参数无效，包括manager为NULL、manager未通过OH_AudioManager_GetAccessoryManager进行初始化，或accessory为NULL。<br>AUDIOCOMMON_RESULT_ERROR_ILLEGAL_STATE：参数accessory未通过OH_AudioAccessoryManager_Disconnected断开连接。 |
-
-### OH_AudioAccessoryManager_RequestOutputAuthorization()
-
-```c
- 
-OH_AudioCommon_Result OH_AudioAccessoryManager_RequestOutputAuthorization(OH_AudioAccessoryManager *manager, OH_AudioAccessory *accessory, OH_AudioAccessory_OnOutputAuthorizationCallback callback, void *userData)
-```
-
-**描述：**
-
-异步请求用户授权，以使虚拟扬声器（输出配件）上线。<br> 本函数为非阻塞接口。系统收到请求后异步处理用户授权，最终授权结果通过 [OH_AudioAccessory_OnOutputAuthorizationCallback](capi-native-audio-accessory-output-stream-manager-h.md#oh_audioaccessory_onoutputauthorizationcallback)回调返回。仅当回调上报 AUDIO_ACCESSORY_OUTPUT_AUTHORIZATION_STATE_AUTHORIZED时，调用方才可调用 [OH_AudioAccessoryManager_Connected()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_connected)使虚拟扬声器上线。对未授权的输出配件调用Connected 将返回[AUDIOCOMMON_RESULT_ERROR_ILLEGAL_STATE](capi-native-audio-common-h.md#oh_audiocommon_result)。 仅通过[OH_AudioAccessoryManager_CreateOutput()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_createoutput)创建的输出配件需要此授权，输入配件不需要。 对输入配件请求授权返回[AUDIOCOMMON_RESULT_ERROR_INVALID_PARAM](capi-native-audio-common-h.md#oh_audiocommon_result)。
-
-<!--Device-OH_AudioCommon_Result OH_AudioAccessoryManager_RequestOutputAuthorization(OH_AudioAccessoryManager *manager, OH_AudioAccessory *accessory, OH_AudioAccessory_OnOutputAuthorizationCallback callback, void *userData)--><!--Device-OH_AudioCommon_Result OH_AudioAccessoryManager_RequestOutputAuthorization(OH_AudioAccessoryManager *manager, OH_AudioAccessory *accessory, OH_AudioAccessory_OnOutputAuthorizationCallback callback, void *userData)-End-->
-
-**系统能力：** SystemCapability.Multimedia.Audio.Core
-
-**起始版本：** 26.1.0
-
-**参数：**
-
-| 参数项 | 描述 |
-| -- | -- |
-| OH_AudioAccessoryManager \*manager | [in] 指向通过[OH_AudioManager_GetAccessoryManager()](capi-native-audio-accessory-manager-h.md#oh_audiomanager_getaccessorymanager)获取的音频配件管理器实例。 |
-| OH_AudioAccessory \*accessory | [in] 指向通过[OH_AudioAccessoryManager_CreateOutput()](capi-native-audio-accessory-manager-h.md#oh_audioaccessorymanager_createoutput)创建的输出配件实例。 |
-| [OH_AudioAccessory_OnOutputAuthorizationCallback](capi-native-audio-accessory-output-stream-manager-h.md#oh_audioaccessory_onoutputauthorizationcallback) callback | [in] 用户授权结果可用时调用的回调函数，不可为NULL。 |
-| void \*userData | [in] 传递给回调的应用数据指针，可以为NULL。 |
-
-**返回值：**
-
-| 类型 | 说明 |
-| -- | -- |
-| OH_AudioCommon_Result | <ul> <li>[AUDIOCOMMON_RESULT_SUCCESS](capi-native-audio-common-h.md#oh_audiocommon_result)：请求被接受。</li> <li>[AUDIOCOMMON_RESULT_ERROR_INVALID_PARAM](capi-native-audio-common-h.md#oh_audiocommon_result)：参数为空或accessory不是输出配件。</li> <li>[AUDIOCOMMON_RESULT_ERROR_ILLEGAL_STATE](capi-native-audio-common-h.md#oh_audiocommon_result)：accessory未创建、已连接或已授权。</li> <li>[AUDIOCOMMON_RESULT_ERROR_SYSTEM](capi-native-audio-common-h.md#oh_audiocommon_result)：音频服务进程死亡。</li> </ul> |
 
 
