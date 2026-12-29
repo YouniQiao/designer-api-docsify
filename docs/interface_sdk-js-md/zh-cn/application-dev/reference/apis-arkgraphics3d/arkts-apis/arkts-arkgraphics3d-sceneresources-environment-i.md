@@ -52,7 +52,7 @@ environmentImage?: Image | null
 environmentMapFactor: Vec4
 ```
 
-环境地图系数。
+环境地图系数，x、y、z分量分别为红、绿、蓝颜色通道的系数，w分量为强度，默认值为(1, 1, 1, 1)。
 
 **类型：** [Vec4](arkts-arkgraphics3d-scenetypes-vec4-i.md)
 
@@ -88,7 +88,7 @@ environmentRotation?: Quaternion
 indirectDiffuseFactor: Vec4
 ```
 
-间接散射系数。
+间接散射系数，x、y、z分量分别为红、绿、蓝颜色通道的系数，w分量为强度，默认值为(1, 1, 1, 1)。
 
 **类型：** [Vec4](arkts-arkgraphics3d-scenetypes-vec4-i.md)
 
@@ -104,7 +104,7 @@ indirectDiffuseFactor: Vec4
 indirectSpecularFactor: Vec4
 ```
 
-间接反射系数。
+间接反射系数，x、y、z分量分别为红、绿、蓝颜色通道的系数，w分量为强度，默认值为(1, 1, 1, 1)。
 
 **类型：** [Vec4](arkts-arkgraphics3d-scenetypes-vec4-i.md)
 
@@ -120,7 +120,7 @@ indirectSpecularFactor: Vec4
 irradianceCoefficients?: Vec3[]
 ```
 
-辐射系数，默认为undefined。
+辐射系数，球谐（SH）系数数组，默认值为undefined。数组长度必须为9，依次对应L0、L1、L2三个频带（即0~2阶）共9个球谐基函数。各元素需预乘1/π。数组长度不为9时，该设置不生效。
 
 **类型：** [Vec3](arkts-arkgraphics3d-scenetypes-vec3-i.md)[]
 

@@ -6,7 +6,7 @@ typedef struct OH_NativeBuffer_Smpte2086 {...} OH_NativeBuffer_Smpte2086
 
 ## Overview
 
-Indicates the smpte2086 metadata.
+Indicates SMPTE 2086 static metadata.
 
 <!--Device-struct OH_NativeBuffer_Smpte2086 {...}--><!--Device-struct OH_NativeBuffer_Smpte2086 {...}-End-->
 
@@ -24,11 +24,11 @@ Indicates the smpte2086 metadata.
 
 | Name | Description |
 | -- | -- |
-| [OH_NativeBuffer_ColorXY](capi-oh-nativebuffer-oh-nativebuffer-colorxy.md) displayPrimaryRed | primary red<br><!--Device-OH_NativeBuffer_ColorXY displayPrimaryRed--><!--Device-OH_NativeBuffer_ColorXY displayPrimaryRed-End--> |
-| [OH_NativeBuffer_ColorXY](capi-oh-nativebuffer-oh-nativebuffer-colorxy.md) displayPrimaryGreen | primary green<br><!--Device-OH_NativeBuffer_ColorXY displayPrimaryGreen--><!--Device-OH_NativeBuffer_ColorXY displayPrimaryGreen-End--> |
-| [OH_NativeBuffer_ColorXY](capi-oh-nativebuffer-oh-nativebuffer-colorxy.md) displayPrimaryBlue | primary blue<br><!--Device-OH_NativeBuffer_ColorXY displayPrimaryBlue--><!--Device-OH_NativeBuffer_ColorXY displayPrimaryBlue-End--> |
-| [OH_NativeBuffer_ColorXY](capi-oh-nativebuffer-oh-nativebuffer-colorxy.md) whitePoint | white point<br><!--Device-OH_NativeBuffer_ColorXY whitePoint--><!--Device-OH_NativeBuffer_ColorXY whitePoint-End--> |
-| float maxLuminance | max luminance<br><!--Device-float maxLuminance--><!--Device-float maxLuminance-End--> |
-| float minLuminance | min luminance<br><!--Device-float minLuminance--><!--Device-float minLuminance-End--> |
+| [OH_NativeBuffer_ColorXY](capi-oh-nativebuffer-oh-nativebuffer-colorxy.md) displayPrimaryRed | Red base color.<br>**Since**: 12<br><!--Device-OH_NativeBuffer_ColorXY displayPrimaryRed--><!--Device-OH_NativeBuffer_ColorXY displayPrimaryRed-End--> |
+| [OH_NativeBuffer_ColorXY](capi-oh-nativebuffer-oh-nativebuffer-colorxy.md) displayPrimaryGreen | Green base color.<br>**Since**: 12<br><!--Device-OH_NativeBuffer_ColorXY displayPrimaryGreen--><!--Device-OH_NativeBuffer_ColorXY displayPrimaryGreen-End--> |
+| [OH_NativeBuffer_ColorXY](capi-oh-nativebuffer-oh-nativebuffer-colorxy.md) displayPrimaryBlue | Blue base color.<br>**Since**: 12<br><!--Device-OH_NativeBuffer_ColorXY displayPrimaryBlue--><!--Device-OH_NativeBuffer_ColorXY displayPrimaryBlue-End--> |
+| [OH_NativeBuffer_ColorXY](capi-oh-nativebuffer-oh-nativebuffer-colorxy.md) whitePoint | White dots.<br>**Since**: 12<br><!--Device-OH_NativeBuffer_ColorXY whitePoint--><!--Device-OH_NativeBuffer_ColorXY whitePoint-End--> |
+| float maxLuminance | Maximum brightness.<br>**Since**: 12<br><!--Device-float maxLuminance--><!--Device-float maxLuminance-End--> |
+| float minLuminance | Minimal brightness.<br>**Since**: 12<br><!--Device-float minLuminance--><!--Device-float minLuminance-End--> |
 
 

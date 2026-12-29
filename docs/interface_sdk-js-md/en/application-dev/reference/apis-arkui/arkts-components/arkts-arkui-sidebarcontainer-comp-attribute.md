@@ -108,7 +108,7 @@ Sets the maximum width of the sidebar. If a value less than 0 is set, the defaul
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | number | Yes | Maximum width of the sidebar.<br>Default value: **280vp**<br>Unit: vp<br>Value range: [0, +∞)<br>The default value is used when an invalid value is set.<br>The value cannot exceed the width of the sidebar container itself. If it does, the width of the sidebar container itself is used. @returns { SideBarContainerAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform<br>**Since:** 10 |
+| value | number | Yes | Maximum width of the sidebar.<br>Default value: **280vp**<br>Unit: vp<br>Value range: [0, +∞)<br>The default value is used when an invalid value is set.<br>The value cannot exceed the width of the sidebar container itself. If it does, the width of the sidebar container itself is used. |
 
 ## maxSideBarWidth
 
@@ -132,7 +132,7 @@ Sets the maximum width of the sidebar. If a value less than 0 is set, the defaul
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | Yes | Maximum width of the sidebar.<br>Default value: **280vp**<br>Unit: vp<br>Value range: [0, +∞)<br>The default value is used when an exception occurs.<br> The value cannot exceed the width of the sidebar container itself. If it does, the width of the sidebar container itself is used. @returns { SideBarContainerAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform<br>**Since:** 10 |
+| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | Yes | Maximum width of the sidebar.<br>Default value: **280vp**<br>Unit: vp<br>Value range: [0, +∞)<br>The default value is used when an exception occurs.<br> The value cannot exceed the width of the sidebar container itself. If it does, the width of the sidebar container itself is used. |
 
 ## minContentWidth
 
@@ -170,7 +170,7 @@ width reaches the value defined by **minContentWidth**, the content area has its
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | [Dimension](../arkts-apis/arkts-arkui-dimension-t.md) | Yes | Minimum width of the content area of the **SideBarContainer** component.<br>Default value: **360vp**<br>Value range: [0, +∞)<br>If the value is less than 0, the default value is used. @returns { SideBarContainerAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice<br>**Since:** 11 |
+| value | [Dimension](../arkts-apis/arkts-arkui-dimension-t.md) | Yes | Minimum width of the content area of the **SideBarContainer** component.<br>Default value: **360vp**<br>Value range: [0, +∞)<br>If the value is less than 0, the default value is used. |
 
 ## minSideBarWidth
 
@@ -194,7 +194,7 @@ Sets the minimum width of the sidebar. If a value less than 0 is set, the defaul
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | number | Yes | Minimum width of the sidebar.<br>Default value: **200vp** for API version 9 and earlier, and **240vp** for API version 10 and later.<br>Unit: vp<br>Value range: [0, +∞)<br>The default value is used when an invalid value is set. @returns { SideBarContainerAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform<br>**Since:** 10 |
+| value | number | Yes | Minimum width of the sidebar.<br>Default value: **200vp** for API version 9 and earlier, and **240vp** for API version 10 and later.<br>Unit: vp<br>Value range: [0, +∞)<br>The default value is used when an invalid value is set. |
 
 ## minSideBarWidth
 
@@ -218,7 +218,7 @@ Sets the minimum width of the sidebar. If a value less than 0 is set, the defaul
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | Yes | Minimum width of the sidebar.<br>Default value: **200vp** for API version 9 and earlier, and **240vp** for API version 10 and later.<br>Unit: vp<br>Value range: [0, +∞)<br>The default value is used when an invalid value is set. @returns { SideBarContainerAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform<br>**Since:** 10 |
+| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | Yes | Minimum width of the sidebar.<br>Default value: **200vp** for API version 9 and earlier, and **240vp** for API version 10 and later.<br>Unit: vp<br>Value range: [0, +∞)<br>The default value is used when an invalid value is set. |
 
 ## onChange
 
@@ -380,7 +380,7 @@ Since API version 18, this attribute supports two-way binding through [!!](../..
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | number | Yes | Width of the sidebar.<br>Default value: **240vp**<br>Unit: vp<br>Value range: [0, +∞)<br>The default value is used when an invalid value is set.<br>**NOTE:** <br> The default value is **200vp** for API versions earlier than 10, and **240vp** for API version 10 and later. @returns { SideBarContainerAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform<br>**Since:** 10 |
+| value | number | Yes | Width of the sidebar.<br>Default value: **240vp**<br>Unit: vp<br>Value range: [0, +∞)<br>The default value is used when an invalid value is set.<br>**NOTE:** <br> The default value is **200vp** for API versions earlier than 10, and **240vp** for API version 10 and later. |
 
 ## sideBarWidth
 
@@ -404,4 +404,4 @@ Since API version 18, this attribute supports two-way binding through [!!](../..
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | Yes | Width of the sidebar.<br>Default value: **240vp**<br>Unit: vp<br>Value range: [0, +∞)<br>If the value is abnormal, the default value is used.<br> **NOTE:** <br>The default value is **200vp** since API version 9, and **240vp** since API version 10. @returns { SideBarContainerAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform<br>**Since:** 10 |
+| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | Yes | Width of the sidebar.<br>Default value: **240vp**<br>Unit: vp<br>Value range: [0, +∞)<br>If the value is abnormal, the default value is used.<br> **NOTE:** <br>The default value is **200vp** since API version 9, and **240vp** since API version 10. |

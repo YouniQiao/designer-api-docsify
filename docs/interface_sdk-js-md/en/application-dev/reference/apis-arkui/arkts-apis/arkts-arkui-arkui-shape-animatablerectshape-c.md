@@ -75,7 +75,13 @@ Sets the radius of the rectangle border corners. After setting, the arc width an
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| radius | number &#124; string &#124; Array&lt;number &#124; string&gt; | Yes | Corner radius of the rectangle shape. Only the first four elements of the array are accepted, which represent the corner radii of the top-left, top-right, bottom-right, and bottom-left corners of the rectangle, respectively. <br>If the type is number, the value range is [0, +∞); if the type is string, the value is specified by [Length](arkts-arkui-length-t.md). <br>Unit: vp <br>If the value is abnormal, 0 vp is used. @returns { AnimatableRectShape } **AnimatableRectShape** object, which can be used for chained calls. @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 26.1.0 dynamic |
+| radius | number &#124; string &#124; Array&lt;number &#124; string&gt; | Yes | Corner radius of the rectangle shape. Only the first four elements of the array are accepted, which represent the corner radii of the top-left, top-right, bottom-right, and bottom-left corners of the rectangle, respectively. <br>If the type is number, the value range is [0, +∞); if the type is string, the value is specified by [Length](arkts-arkui-length-t.md). <br>Unit: vp <br>If the value is abnormal, 0 vp is used. |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| [AnimatableRectShape](arkts-arkui-arkui-shape-animatablerectshape-c.md) | **AnimatableRectShape** object, which can be used for chained calls. |
 
 ## radiusHeight
 
@@ -99,7 +105,13 @@ Sets the radius height of the rectangle border corners.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| rHeight | number &#124; string | Yes | Height of the corner radius of the rectangle shape. If the type is number, the value range is [0, +∞); if the type is string, the value is specified by [Length](arkts-arkui-length-t.md). Unit: vp. If the value is abnormal, 0 vp is used. @returns { AnimatableRectShape } **AnimatableRectShape** object, which can be used for chained calls. @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 26.1.0 dynamic |
+| rHeight | number &#124; string | Yes | Height of the corner radius of the rectangle shape. If the type is number, the value range is [0, +∞); if the type is string, the value is specified by [Length](arkts-arkui-length-t.md). Unit: vp. If the value is abnormal, 0 vp is used. |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| [AnimatableRectShape](arkts-arkui-arkui-shape-animatablerectshape-c.md) | **AnimatableRectShape** object, which can be used for chained calls. |
 
 ## radiusWidth
 
@@ -123,4 +135,10 @@ Sets the radius width of the rectangle border corners.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| rWidth | number &#124; string | Yes | Width of the corner radius of the rectangle shape. <br>If the type is number, the value range is [0, +∞); if the type is string, the value is specified by [Length](arkts-arkui-length-t.md). <br>Unit: vp <br>If the value is abnormal, 0 vp is used. @returns { AnimatableRectShape } **AnimatableRectShape** object, which can be used for chained calls. @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 26.1.0 dynamic |
+| rWidth | number &#124; string | Yes | Width of the corner radius of the rectangle shape. <br>If the type is number, the value range is [0, +∞); if the type is string, the value is specified by [Length](arkts-arkui-length-t.md). <br>Unit: vp <br>If the value is abnormal, 0 vp is used. |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| [AnimatableRectShape](arkts-arkui-arkui-shape-animatablerectshape-c.md) | **AnimatableRectShape** object, which can be used for chained calls. |

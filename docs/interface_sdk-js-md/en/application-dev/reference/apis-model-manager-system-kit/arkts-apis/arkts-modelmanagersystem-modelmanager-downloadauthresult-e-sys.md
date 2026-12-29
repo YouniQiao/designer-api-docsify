@@ -20,13 +20,31 @@ Enumeration of user download authorization results.
 AUTHORIZED = 1
 ```
 
-The user agrees to download the authorization.
+The user approves the traffic download authorization.
 
 **Since:** 26.1.0
 
 **Model restriction:** This API can be used only in the stage model.
 
 <!--Device-DownloadAuthResult-AUTHORIZED = 1--><!--Device-DownloadAuthResult-AUTHORIZED = 1-End-->
+
+**System capability:** SystemCapability.DistributedDataManager.ModelManager
+
+**System API:** This is a system API.
+
+## AUTHORIZED_WLAN
+
+```TypeScript
+AUTHORIZED_WLAN = 2
+```
+
+The user agrees to the WLAN download authorization.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-DownloadAuthResult-AUTHORIZED_WLAN = 2--><!--Device-DownloadAuthResult-AUTHORIZED_WLAN = 2-End-->
 
 **System capability:** SystemCapability.DistributedDataManager.ModelManager
 

@@ -6,7 +6,7 @@ typedef struct OH_NativeBuffer_Cta861 {...} OH_NativeBuffer_Cta861
 
 ## Overview
 
-Indicates the cta861.3 metadata.
+Represents CTA-861.3 static metadata.
 
 <!--Device-struct OH_NativeBuffer_Cta861 {...}--><!--Device-struct OH_NativeBuffer_Cta861 {...}-End-->
 
@@ -24,7 +24,7 @@ Indicates the cta861.3 metadata.
 
 | Name | Description |
 | -- | -- |
-| float maxContentLightLevel | max content lightLevel<br><!--Device-float maxContentLightLevel--><!--Device-float maxContentLightLevel-End--> |
-| float maxFrameAverageLightLevel | max frame average light level<br><!--Device-float maxFrameAverageLightLevel--><!--Device-float maxFrameAverageLightLevel-End--> |
+| float maxContentLightLevel | Maximum content brightness level.<br><!--Device-float maxContentLightLevel--><!--Device-float maxContentLightLevel-End--> |
+| float maxFrameAverageLightLevel | Maximum frame average luminance level.<br><!--Device-float maxFrameAverageLightLevel--><!--Device-float maxFrameAverageLightLevel-End--> |
 
 

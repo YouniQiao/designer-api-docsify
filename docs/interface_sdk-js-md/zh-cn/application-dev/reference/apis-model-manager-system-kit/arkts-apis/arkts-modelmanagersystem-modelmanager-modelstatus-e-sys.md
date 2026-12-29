@@ -50,6 +50,42 @@ COPYING = 7
 
 **系统接口：** 此接口为系统接口。
 
+## DELETE_FAILED
+
+```TypeScript
+DELETE_FAILED = 13
+```
+
+模型删除失败。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-ModelStatus-DELETE_FAILED = 13--><!--Device-ModelStatus-DELETE_FAILED = 13-End-->
+
+**系统能力：** SystemCapability.DistributedDataManager.ModelManager
+
+**系统接口：** 此接口为系统接口。
+
+## DELETING
+
+```TypeScript
+DELETING = 12
+```
+
+模型正在删除。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-ModelStatus-DELETING = 12--><!--Device-ModelStatus-DELETING = 12-End-->
+
+**系统能力：** SystemCapability.DistributedDataManager.ModelManager
+
+**系统接口：** 此接口为系统接口。
+
 ## DOWNLOAD_FAILED
 
 ```TypeScript

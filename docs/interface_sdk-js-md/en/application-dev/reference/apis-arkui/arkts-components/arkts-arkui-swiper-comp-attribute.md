@@ -101,7 +101,7 @@ Sets the number of child components to be preloaded. Based on the current page, 
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | number | Yes | Number of child components to be preloaded (cached). <br>Default value: **1** <br>Value range: [0, +∞). If a value less than 0 is set, the default value is used. @returns { SwiperAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform<br>**Since:** 10 |
+| value | number | Yes | Number of child components to be preloaded (cached). <br>Default value: **1** <br>Value range: [0, +∞). If a value less than 0 is set, the default value is used. |
 
 ## cachedCount
 
@@ -133,8 +133,8 @@ Sets the number of child components to be cached.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| count | number | Yes | Number of child components to be preloaded (cached). <br>Default value: **1** <br>Value range: [0, +∞). If a value less than 0 is set, the default value is used. @param { boolean } isShown - Whether the cached nodes within the range are rendered without being added to the render tree. <br>**true**: yes; **false**: no <br>If an invalid value is passed, the value **false** is used. @returns { SwiperAttribute } the attribute of the swiper. @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @form @atomicservice @since 15 dynamic |
-| isShown | boolean | Yes |  |
+| count | number | Yes | Number of child components to be preloaded (cached). <br>Default value: **1** <br>Value range: [0, +∞). If a value less than 0 is set, the default value is used. |
+| isShown | boolean | Yes | Whether the cached nodes within the range are rendered without being added to the render tree. <br>**true**: yes; **false**: no <br>If an invalid value is passed, the value **false** is used. |
 
 ## cachedCount
 
@@ -172,8 +172,8 @@ Sets the number of child components to be preloaded and configuration options.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| count | number | Yes | Number of child components to preload.<br>Default value: **1**<br>Value range: [0, +∞). If a value less than 0 is set, 1 is used. @param { CachedCountOptions } options - Configuration options for preloading child components. The object properties include **isShown** (whether to draw nodes within the preload range) and **independent** (whether to calculate based on the actual number of child components). @returns { SwiperAttribute } the attribute of the swiper. @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @form @atomicservice @since 24 dynamic |
-| options | [CachedCountOptions](arkts-arkui-swiper-comp-cachedcountoptions-i.md) | Yes |  |
+| count | number | Yes | Number of child components to preload.<br>Default value: **1**<br>Value range: [0, +∞). If a value less than 0 is set, 1 is used. |
+| options | [CachedCountOptions](arkts-arkui-swiper-comp-cachedcountoptions-i.md) | Yes | Configuration options for preloading child components. The object properties include **isShown** (whether to draw nodes within the preload range) and **independent** (whether to calculate based on the actual number of child components). |
 
 ## curve
 
@@ -426,7 +426,7 @@ The default curve for the animation is [interpolatingSpring](../arkts-apis/arkts
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | number | Yes | Animation duration for switching between child components.<br>Default value: **400** <br>Unit: ms<br>Value range: [0, +∞). If a value less than 0 is set, the default value is used. @returns { SwiperAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform<br>**Since:** 10 |
+| value | number | Yes | Animation duration for switching between child components.<br>Default value: **400** <br>Unit: ms<br>Value range: [0, +∞). If a value less than 0 is set, the default value is used. |
 
 ## effectMode
 
@@ -581,7 +581,7 @@ Sets the interval for automatic playback.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | number | Yes | Time interval for auto play. When this value is less than the [duration](#duration) attribute value, the next auto play starts immediately after the page turn is complete.<br>Default value: **3000**<br>Unit: ms<br>Value range: [0, +∞). If a value less than 0 is set, the default value is used. @returns { SwiperAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform<br>**Since:** 10 |
+| value | number | Yes | Time interval for auto play. When this value is less than the [duration](#duration) attribute value, the next auto play starts immediately after the page turn is complete.<br>Default value: **3000**<br>Unit: ms<br>Value range: [0, +∞). If a value less than 0 is set, the default value is used. |
 
 ## itemSpace
 
@@ -607,7 +607,7 @@ If the type is number, the default unit is vp. If the type is string, the pixel 
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | number &#124; string | Yes | Space between child components. <br>Default value: **0** <br>Value range: [0, +∞). Values less than 0 or exceeding the **Swiper** component width are treated as the default value. @returns { SwiperAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform<br>**Since:** 10 |
+| value | number &#124; string | Yes | Space between child components. <br>Default value: **0** <br>Value range: [0, +∞). Values less than 0 or exceeding the **Swiper** component width are treated as the default value. |
 
 ## loop
 

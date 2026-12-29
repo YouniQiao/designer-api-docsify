@@ -22,7 +22,7 @@ time through callbacks. This helps the phone app respond to connection exception
 Before calling the APIs of this module, complete the following configurations:
 
 1. You have requested the **ohos.permission.ACCESS_BLUETOOTH** permission. For details about how to configure and
-apply for permissions, see [Declaring Permissions](../../../security/AccessToken/declare-permissions.md) and [Requesting User Authorization](../../../security/AccessToken/request-user-authorization.md).
+apply for permissions, see [Declaring Permissions](../../security/AccessToken/declare-permissions.md) and [Requesting User Authorization](../../security/AccessToken/request-user-authorization.md).
 2. In the **module.json5** file, you have configured the **action** field **action.ohos.pull.listener** for the
 phone app process that needs to be started by the proxy module.
 

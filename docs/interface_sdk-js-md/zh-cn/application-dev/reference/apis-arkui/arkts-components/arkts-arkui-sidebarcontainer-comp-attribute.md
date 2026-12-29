@@ -108,7 +108,7 @@ maxSideBarWidth优先于侧边栏子组件maxWidth，maxSideBarWidth未设置时
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | number | 是 | 侧边栏最大宽度。<br>默认值：280vp<br>单位：vp<br>取值范围：[0, +∞)<br>异常值时取默认值。<br>值不能超过侧边栏容器本身宽度，超过则使用侧边栏容器本身宽度。 @returns { SideBarContainerAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform<br>**适用版本：** 10 |
+| value | number | 是 | 侧边栏最大宽度。<br>默认值：280vp<br>单位：vp<br>取值范围：[0, +∞)<br>异常值时取默认值。<br>值不能超过侧边栏容器本身宽度，超过则使用侧边栏容器本身宽度。 |
 
 ## maxSideBarWidth
 
@@ -132,7 +132,7 @@ maxSideBarWidth优先于侧边栏子组件maxWidth，maxSideBarWidth未设置时
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | 是 | 侧边栏最大宽度。<br>默认值：280vp<br>单位：vp<br>取值范围：[0, +∞)<br>异常值时取默认值。<br>值不能超过侧边栏容器本身宽度，超过则使用侧边栏容器本身宽度。 @returns { SideBarContainerAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform<br>**适用版本：** 10 |
+| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | 是 | 侧边栏最大宽度。<br>默认值：280vp<br>单位：vp<br>取值范围：[0, +∞)<br>异常值时取默认值。<br>值不能超过侧边栏容器本身宽度，超过则使用侧边栏容器本身宽度。 |
 
 ## minContentWidth
 
@@ -169,7 +169,7 @@ minContentWidth优先于侧边栏的[maxSideBarWidth](#maxsidebarwidth)与sideBa
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [Dimension](../arkts-apis/arkts-arkui-dimension-t.md) | 是 | SideBarContainer组件内容区可显示的最小宽度。<br>默认值：360vp<br>取值范围：[0, +∞)<br>设置为小于0时按默认值处理。 @returns { SideBarContainerAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice<br>**适用版本：** 11 |
+| value | [Dimension](../arkts-apis/arkts-arkui-dimension-t.md) | 是 | SideBarContainer组件内容区可显示的最小宽度。<br>默认值：360vp<br>取值范围：[0, +∞)<br>设置为小于0时按默认值处理。 |
 
 ## minSideBarWidth
 
@@ -193,7 +193,7 @@ minSideBarWidth优先于侧边栏子组件minWidth，minSideBarWidth未设置时
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | number | 是 | 侧边栏最小宽度。<br>。<br>单位为：vp。取值范围：[0, +∞)。默认值：API version 9及以下版本默认值为200vp，API version 10及以上版本的默认值为240vp。 @returns { SideBarContainerAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform<br>**适用版本：** 10 |
+| value | number | 是 | 侧边栏最小宽度。<br>。<br>单位为：vp。取值范围：[0, +∞)。默认值：API version 9及以下版本默认值为200vp，API version 10及以上版本的默认值为240vp。 |
 
 ## minSideBarWidth
 
@@ -217,7 +217,7 @@ minSideBarWidth优先于侧边栏子组件minWidth，minSideBarWidth未设置时
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | 是 | 侧边栏最小宽度。<br>默认值：API version 9及以下版本默认值为200vp，API version 10的默认值为240vp。<br>单位：vp<br>取值范围：[0, +∞)<br>异常值时取默认值。 @returns { SideBarContainerAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform<br>**适用版本：** 10 |
+| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | 是 | 侧边栏最小宽度。<br>默认值：API version 9及以下版本默认值为200vp，API version 10的默认值为240vp。<br>单位：vp<br>取值范围：[0, +∞)<br>异常值时取默认值。 |
 
 ## onChange
 
@@ -379,7 +379,7 @@ sideBarWidth(value: number)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | number | 是 | 侧边栏的宽度。<br>默认值：240vp<br>单位：vp<br>取值范围：[0, +∞)<br>异常值时取默认值。<br>**说明：** <br>API version 10以下版本的默认值为200vp，API version 10及以上版本的默认值为240vp。 @returns { SideBarContainerAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform<br>**适用版本：** 10 |
+| value | number | 是 | 侧边栏的宽度。<br>默认值：240vp<br>单位：vp<br>取值范围：[0, +∞)<br>异常值时取默认值。<br>**说明：** <br>API version 10以下版本的默认值为200vp，API version 10及以上版本的默认值为240vp。 |
 
 ## sideBarWidth
 
@@ -403,4 +403,4 @@ sideBarWidth(value: Length)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | 是 | 侧边栏的宽度。<br>默认值：240vp<br>单位：vp<br>取值范围：[0, +∞)<br>异常值时取默认值。<br>**说明：** <br>API version 9的默认值为200vp，API version 10及以上版本的默认值为240vp。 @returns { SideBarContainerAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform<br>**适用版本：** 10 |
+| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | 是 | 侧边栏的宽度。<br>默认值：240vp<br>单位：vp<br>取值范围：[0, +∞)<br>异常值时取默认值。<br>**说明：** <br>API version 9的默认值为200vp，API version 10及以上版本的默认值为240vp。 |

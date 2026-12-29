@@ -248,7 +248,7 @@ const diskSN: string
 
 Serial number of the disk. This API will start a temporary process during execution. When the system load is high, blocking may occur. To ensure the response of the main thread of your application, you are advised not to call this API in the main thread. This value varies depending on the device and is fixed. To improve performance, you can store this information on a local device after obtaining it for the first time.
 
-**NOTE:** 
+**Note:** 
 
 This field can be queried only on some 2-in-1 devices. The query result is empty on other devices.
 
@@ -290,7 +290,7 @@ Example: <!--RP8-->XXX X.X.X.X<!--RP8End-->
 const distributionOSApiName: string
 ```
 
-Distribution OS API name.<!--Del--> It is defined by the issuer.<!--DelEnd-->.<!--RP16--> **NOTE:** 
+Distribution OS API name.<!--Del--> It is defined by the issuer.<!--DelEnd-->.<!--RP16--> **Note:** 
 
 It is not recommended that this field be used to determine the version number.
 
@@ -562,7 +562,7 @@ Applications with the same **developerId** use different ODIDs on different devi
 
 Applications with different **developerId**s use different ODIDs on different devices.
 
-**NOTE:** 
+**Note:** 
 
 The data length is 37 bytes (including the terminator).
 
@@ -806,7 +806,7 @@ const serial: string
 
 Serial number of the device. This API will start a temporary process during execution. When the system load is high, blocking may occur. To ensure the response of the main thread of your application, you are advised not to call this API in the main thread. This value varies depending on the device and is fixed. To improve performance, you can store this information on a local device after obtaining it for the first time.
 
-**NOTE:** 
+**Note:** 
 
 The device serial number can be used as the unique identifier of a device.
 
@@ -850,7 +850,7 @@ const udid: string
 
 UDID of the device. This API will start a temporary process during execution. When the system load is high, blocking may occur. To ensure the response of the main thread of your application, you are advised not to call this API in the main thread. This value varies depending on the device and is fixed. To improve performance, you can store this information on a local device after obtaining it for the first time.
 
-**NOTE:** 
+**Note:** 
 
 The data length is 65 bytes (including the terminator). The UDID can be used as the unique identifier of a device.
 
@@ -892,7 +892,7 @@ const hardwareProfile: string
 
 Hardware profile.
 
-**NOTE:** 
+**Note:** 
 
 This API is supported since API version 6 and deprecated since API version 9. You are advised to use [SystemCapability](../../../reference/syscap.md) instead.
 

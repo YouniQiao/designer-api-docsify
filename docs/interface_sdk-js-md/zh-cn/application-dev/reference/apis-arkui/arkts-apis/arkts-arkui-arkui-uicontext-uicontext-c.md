@@ -2033,7 +2033,7 @@ getId(): number
 
 | 类型 | 说明 |
 | --- | --- |
-| number | 后端实例的唯一标识。取值范围为[-1, +∞)。 @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 22 dynamic |
+| number | 后端实例的唯一标识。取值范围为[-1, +∞)。 |
 
 **示例**
 

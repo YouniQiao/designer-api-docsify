@@ -612,7 +612,7 @@ Sets the step size (diameter). If the value is 0, the step size is not displayed
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | Yes | Step size (diameter). <br>Default value: **'4vp'**<br>Value range: [0, [trackThickness](#trackthickness)), in vp @returns { SliderAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice<br>**Since:** 11 |
+| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | Yes | Step size (diameter). <br>Default value: **'4vp'**<br>Value range: [0, [trackThickness](#trackthickness)), in vp |
 
 ## suffix
 

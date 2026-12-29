@@ -50,6 +50,42 @@ Copying model package...
 
 **System API:** This is a system API.
 
+## DELETE_FAILED
+
+```TypeScript
+DELETE_FAILED = 13
+```
+
+Failed to delete the model.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-ModelStatus-DELETE_FAILED = 13--><!--Device-ModelStatus-DELETE_FAILED = 13-End-->
+
+**System capability:** SystemCapability.DistributedDataManager.ModelManager
+
+**System API:** This is a system API.
+
+## DELETING
+
+```TypeScript
+DELETING = 12
+```
+
+The model is being deleted.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-ModelStatus-DELETING = 12--><!--Device-ModelStatus-DELETING = 12-End-->
+
+**System capability:** SystemCapability.DistributedDataManager.ModelManager
+
+**System API:** This is a system API.
+
 ## DOWNLOAD_FAILED
 
 ```TypeScript

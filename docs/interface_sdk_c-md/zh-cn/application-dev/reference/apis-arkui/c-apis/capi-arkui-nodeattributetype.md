@@ -22,6 +22,7 @@
 - [背景显示](capi-arkui-nodeattributetype-background-display.md)
 - [视效属性](capi-arkui-nodeattributetype-visual.md)
 - [交互属性](capi-arkui-nodeattributetype-interaction.md)
+- [视效属性](capi-arkui-nodeattributetype-visual.md)
 - [动效属性](capi-arkui-nodeattributetype-animate.md)
 - [无障碍](capi-arkui-nodeattributetype-accessibility.md)
 - [文本显示](capi-arkui-nodeattributetype-text-display.md)

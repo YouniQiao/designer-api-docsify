@@ -6,7 +6,7 @@ typedef struct OHHDRMetaData {...} OHHDRMetaData
 
 ## Overview
 
-Defines the HDR metadata.
+Definition of the HDR metadata structure.
 
 <!--Device-typedef struct OHHDRMetaData {...} OHHDRMetaData--><!--Device-typedef struct OHHDRMetaData {...} OHHDRMetaData-End-->
 
@@ -26,7 +26,7 @@ Defines the HDR metadata.
 
 | Name | Description |
 | -- | -- |
-| [OHHDRMetadataKey](capi-external-window-h.md#ohhdrmetadatakey) key | <!--Device-OHHDRMetadataKey key--><!--Device-OHHDRMetadataKey key-End--> |
-| float value | <!--Device-float value--><!--Device-float value-End--> |
+| [OHHDRMetadataKey](capi-external-window-h.md#ohhdrmetadatakey) key | HDR metadata keyword.<br><!--Device-OHHDRMetadataKey key--><!--Device-OHHDRMetadataKey key-End--> |
+| float value | Value corresponding to the keyword.<br><!--Device-float value--><!--Device-float value-End--> |
 
 

@@ -26,7 +26,7 @@ Declares the USB DDK APIs used by the host to access the device. These APIs prov
 | [int32_t OH_Usb_GetDeviceDescriptor(uint64_t deviceId, struct UsbDeviceDescriptor \*desc)](#oh_usb_getdevicedescriptor) | Obtains the device descriptor. Ensure that the input pointer parameter is valid. |
 | [int32_t OH_Usb_GetConfigDescriptor(uint64_t deviceId, uint8_t configIndex, struct UsbDdkConfigDescriptor \*\*const config)](#oh_usb_getconfigdescriptor) | Obtains the configuration descriptor. To prevent memory leak, use [OH_Usb_FreeConfigDescriptor()](capi-usb-ddk-api-h.md#oh_usb_freeconfigdescriptor) to release a descriptor after use. |
 | [void OH_Usb_FreeConfigDescriptor(struct UsbDdkConfigDescriptor \*const config)](#oh_usb_freeconfigdescriptor) | Releases the configuration descriptor. To prevent memory leak, use this API to release the configuration descriptor after use. |
-| [int32_t OH_Usb_ClaimInterface(uint64_t deviceId, uint8_t interfaceIndex, uint64_t \*interfaceHandle)](#oh_usb_claiminterface) | Claims a USB interface exclusively. After calling this method, you must call [OH_Usb_ReleaseInterface()](capi-usb-ddk-api-h.md#oh_usb_releaseinterface) to release the interface after use. Otherwise, the interface resources cannot be released. |
+| [int32_t OH_Usb_ClaimInterface(uint64_t deviceId, uint8_t interfaceIndex, uint64_t \*interfaceHandle)](#oh_usb_claiminterface) | Claims a USB interface exclusively. After calling this method to claim the interface, you must call [OH_Usb_ReleaseInterface()](capi-usb-ddk-api-h.md#oh_usb_releaseinterface) to release the interface after use. Otherwise, the interface resources cannot be released. |
 | [int32_t OH_Usb_ReleaseInterface(uint64_t interfaceHandle)](#oh_usb_releaseinterface) | Releases the USB interface that is claimed exclusively. Before calling this method, you must call [OH_Usb_ClaimInterface()](capi-usb-ddk-api-h.md#oh_usb_claiminterface) to claim the interface and obtain the interface handle. |
 | [int32_t OH_Usb_SelectInterfaceSetting(uint64_t interfaceHandle, uint8_t settingIndex)](#oh_usb_selectinterfacesetting) | Activates the alternate setting of a USB interface. Call this method when the interface working mode needs to be changed. |
 | [int32_t OH_Usb_GetCurrentInterfaceSetting(uint64_t interfaceHandle, uint8_t \*settingIndex)](#oh_usb_getcurrentinterfacesetting) | Obtains the activated alternate setting of a USB interface. |
@@ -34,15 +34,15 @@ Declares the USB DDK APIs used by the host to access the device. These APIs prov
 | [int32_t OH_Usb_SendControlWriteRequest(uint64_t interfaceHandle, const struct UsbControlRequestSetup \*setup, uint32_t timeout, const uint8_t \*data, uint32_t dataLen)](#oh_usb_sendcontrolwriterequest) | Sends a control write transfer request. This API works in a synchronous manner. |
 | [int32_t OH_Usb_SendPipeRequest(const struct UsbRequestPipe \*pipe, UsbDeviceMemMap \*devMmap)](#oh_usb_sendpiperequest) | Sends a pipe request. This API works in a synchronous manner. It applies to interrupt transfer and bulk transfer. |
 | [int32_t OH_Usb_SendPipeRequestWithAshmem(const struct UsbRequestPipe \*pipe, DDK_Ashmem \*ashmem)](#oh_usb_sendpiperequestwithashmem) | Sends a pipe request based on the shared memory. This API returns the result synchronously. It applies to interrupt transfer and bulk transfer. |
-| [int32_t OH_Usb_CreateDeviceMemMap(uint64_t deviceId, size_t size, UsbDeviceMemMap \*\*devMmap)](#oh_usb_createdevicememmap) | Creates a buffer. To prevent resource leaks, use [OH_Usb_DestroyDeviceMemMap()](capi-usb-ddk-api-h.md#oh_usb_destroydevicememmap) to destroy a buffer after use. |
-| [void OH_Usb_DestroyDeviceMemMap(UsbDeviceMemMap \*devMmap)](#oh_usb_destroydevicememmap) | Destroys a buffer. To prevent resource leaks, use this API to destroy a buffer after use. |
+| [int32_t OH_Usb_CreateDeviceMemMap(uint64_t deviceId, size_t size, UsbDeviceMemMap \*\*devMmap)](#oh_usb_createdevicememmap) | Creates a buffer. To prevent memory leak, use [OH_Usb_DestroyDeviceMemMap()](capi-usb-ddk-api-h.md#oh_usb_destroydevicememmap) to destroy a buffer after use. |
+| [void OH_Usb_DestroyDeviceMemMap(UsbDeviceMemMap \*devMmap)](#oh_usb_destroydevicememmap) | Destroys a buffer. To prevent memory leak, use this API to destroy a buffer after use. |
 | [int32_t OH_Usb_GetDevices(struct Usb_DeviceArray \*devices)](#oh_usb_getdevices) | Obtains the USB device ID list. Ensure that the pointer parameters passed in are valid. To avoid excessive memory usage, the size of the requested device ID array is recommended not to exceed 128. After using the struct, release the memory of its members; otherwise, resource leaks may occur. Besides, make sure that the obtained USB device ID has been filtered by **vid** in the driver configuration information. |
 | [int32_t OH_Usb_ControlTransfer(uint64_t deviceID, const struct UsbControlRequestSetup \*setupPacket, uint8_t \*data, uint32_t timeout)](#oh_usb_controltransfer) | Performs USB control transfer. This API returns the result synchronously. |
 | [int32_t OH_Usb_GetNonRootHubs(struct Usb_NonRootHubArray \*nonRootHub)](#oh_usb_getnonroothubs) | Queries and returns the non-root hub list. Ensure that the input pointer is valid. It is recommended that the number of non-root hub IDs do not exceed 128 to prevent excessive memory usage. After using the struct, release the memory of its members; otherwise, resource leaks may occur. |
-| [UsbDdkErrCode OH_Usb_CreateDeviceMemBuffer(uint64_t deviceId, uint32_t size, uint8_t \*\*buffer)](#oh_usb_createdevicemembuffer) | Creates a device memory buffer. To avoid resource leakage, call [OH_Usb_DestroyDeviceMemBuffer()](capi-usb-ddk-api-h.md#oh_usb_destroydevicemembuffer) to destroy the buffer after the buffer has been used. |
-| [UsbDdkErrCode OH_Usb_DestroyDeviceMemBuffer(uint8_t \*\*buffer)](#oh_usb_destroydevicemembuffer) | Destroy the device memory buffer. To prevent resource leakage, destroy the buffer immediately after using the buffer. |
-| [UsbDdkErrCode OH_Usb_WritePipe(const struct UsbRequestPipe \*pipe, uint8_t \*buffer, uint32_t bufferSize, uint32_t offset, uint32_t writeLength, uint32_t \*transferredLength)](#oh_usb_writepipe) | Send a pipe write request. This interface operates in synchronous mode and is suitable for interrupt transfers and bulk transfers. |
-| [UsbDdkErrCode OH_Usb_ReadPipe(const struct UsbRequestPipe \*pipe, uint8_t \*buffer, uint32_t bufferSize, uint32_t offset, uint32_t readLength, uint32_t \*transferredLength)](#oh_usb_readpipe) | Send a pipe read request. This interface operates in synchronous mode and is suitable for interrupt transfers and bulk transfers. |
+| [UsbDdkErrCode OH_Usb_CreateDeviceMemBuffer(uint64_t deviceId, uint32_t size, uint8_t \*\*buffer)](#oh_usb_createdevicemembuffer) | Creates a device buffer. To prevent resource leaks, call [OH_Usb_DestroyDeviceMemBuffer()](capi-usb-ddk-api-h.md#oh_usb_destroydevicemembuffer) to destroy the buffer after use is complete. |
+| [UsbDdkErrCode OH_Usb_DestroyDeviceMemBuffer(uint8_t \*\*buffer)](#oh_usb_destroydevicemembuffer) | Destroys a device buffer. To prevent resource leaks, destroy the buffer promptly after use. |
+| [UsbDdkErrCode OH_Usb_WritePipe(const struct UsbRequestPipe \*pipe, uint8_t \*buffer, uint32_t bufferSize, uint32_t offset, uint32_t writeLength, uint32_t \*transferredLength)](#oh_usb_writepipe) | Sends a pipe write request. This API works synchronously and is applicable to interrupt transfer and bulk transfer. |
+| [UsbDdkErrCode OH_Usb_ReadPipe(const struct UsbRequestPipe \*pipe, uint8_t \*buffer, uint32_t bufferSize, uint32_t offset, uint32_t readLength, uint32_t \*transferredLength)](#oh_usb_readpipe) | Sends a pipe read request. This API works synchronously and is applicable to interrupt transfer and bulk transfer. |
 
 ## Function description
 
@@ -134,8 +134,8 @@ Obtains the device descriptor. Ensure that the input pointer parameter is valid.
 
 | Parameter | Description |
 | -- | -- |
-| uint64_t deviceId | Device ID, which can be obtained by calling [OH_Usb_GetDevices()](capi-usb-ddk-api-h.md#oh_usb_getdevices). It identifies the device whose descriptor is to be obtained. |
-| [struct UsbDeviceDescriptor](capi-usbddk-usbdevicedescriptor.md) \*desc | Output parameter, which is used to receive the device descriptor. For details, see [UsbDeviceDescriptor](capi-usbddk-usbdevicedescriptor.md). |
+| uint64_t deviceId | Device ID, which can be obtained through [OH_Usb_GetDevices()](capi-usb-ddk-api-h.md#oh_usb_getdevices). It represents the device whose descriptor is to be obtained. |
+| [struct UsbDeviceDescriptor](capi-usbddk-usbdevicedescriptor.md) \*desc | Output parameter used to receive the obtained device descriptor. For details, see [UsbDeviceDescriptor](capi-usbddk-usbdevicedescriptor.md). |
 
 **Returns**:
 
@@ -165,15 +165,15 @@ Obtains the configuration descriptor. To prevent memory leak, use [OH_Usb_FreeCo
 
 | Parameter | Description |
 | -- | -- |
-| uint64_t deviceId | Device ID, which can be obtained by calling [OH_Usb_GetDevices()](capi-usb-ddk-api-h.md#oh_usb_getdevices). It identifies the device whose configuration descriptor is to be obtained. |
-| uint8_t configIndex | Configuration index, which corresponds to the **bConfigurationValue** field in the USB configuration descriptor. |
-| struct [UsbDdkConfigDescriptor](capi-usbddk-usbddkconfigdescriptor.md) \*\*const config | Output parameter, which is used to receive the configuration descriptor, including the standard configuration descriptor defined in the USB protocol and the associated interface descriptor and endpoint descriptor. |
+| uint64_t deviceId | Device ID, which can be obtained through [OH_Usb_GetDevices()](capi-usb-ddk-api-h.md#oh_usb_getdevices). It represents the device whose configuration descriptor is to be obtained. |
+| uint8_t configIndex | Configuration index, corresponding to the **bConfigurationValue** field in the USB configuration descriptor. |
+| struct [UsbDdkConfigDescriptor](capi-usbddk-usbddkconfigdescriptor.md) \*\*const config | Output parameter used to receive the obtained configuration descriptor, including the standard configuration descriptor defined in the USB protocol, as well as the associated interface descriptors and endpoint descriptors. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| int32_t | [USB_DDK_SUCCESS](capi-usb-ddk-types-h.md#usbddkerrcode): The operation is successful. <br>[USB_DDK_NO_PERM](capi-usb-ddk-types-h.md#usbddkerrcode): The permission check fails. Check whether the app has obtained the **ohos.permission.ACCESS_DDK_USB** permission. <br>[USB_DDK_INVALID_OPERATION](capi-usb-ddk-types-h.md#usbddkerrcode): The USB DDK service connection fails. Call [OH_Usb_Init()](capi-usb-ddk-api-h.md#oh_usb_init) to complete initialization first. <br>[USB_DDK_INVALID_PARAMETER](capi-usb-ddk-types-h.md#usbddkerrcode): The input **config** is a null pointer. Check the parameter validity. <br>[USB_DDK_IO_FAILED](capi-usb-ddk-types-h.md#usbddkerrcode): An I/O exception occurs. Check the parameters and device specifications. <br>[USB_DDK_MEMORY_ERROR](capi-usb-ddk-types-h.md#usbddkerrcode): The memory allocation fails. Check the memory size and validity. |
+| int32_t | [USB_DDK_SUCCESS](capi-usb-ddk-types-h.md#usbddkerrcode): The operation is successful. <br>[USB_DDK_NO_PERM](capi-usb-ddk-types-h.md#usbddkerrcode): The permission check fails. Check whether the app has obtained the **ohos.permission.ACCESS_DDK_USB** permission. <br>[USB_DDK_INVALID_OPERATION](capi-usb-ddk-types-h.md#usbddkerrcode): The USB DDK service connection fails. Call [OH_Usb_Init()](capi-usb-ddk-api-h.md#oh_usb_init) to complete initialization first. <br>[USB_DDK_INVALID_PARAMETER](capi-usb-ddk-types-h.md#usbddkerrcode): The input **config** is a null pointer. Check the parameter validity. <br>[USB_DDK_IO_FAILED](capi-usb-ddk-types-h.md#usbddkerrcode): A data I/O exception occurs. Check the parameters and device specifications. <br>[USB_DDK_MEMORY_ERROR](capi-usb-ddk-types-h.md#usbddkerrcode): The memory allocation fails. Check the memory size and validity. |
 
 ### OH_Usb_FreeConfigDescriptor()
 
@@ -195,7 +195,7 @@ Releases the configuration descriptor. To prevent memory leak, use this API to r
 
 | Parameter | Description |
 | -- | -- |
-| struct [UsbDdkConfigDescriptor](capi-usbddk-usbddkconfigdescriptor.md) \*const config | Configuration descriptor obtained by calling [OH_Usb_GetConfigDescriptor()](capi-usb-ddk-api-h.md#oh_usb_getconfigdescriptor). |
+| struct [UsbDdkConfigDescriptor](capi-usbddk-usbddkconfigdescriptor.md) \*const config | Configuration descriptor obtained through [OH_Usb_GetConfigDescriptor()](capi-usb-ddk-api-h.md#oh_usb_getconfigdescriptor). |
 
 ### OH_Usb_ClaimInterface()
 
@@ -205,7 +205,7 @@ int32_t OH_Usb_ClaimInterface(uint64_t deviceId, uint8_t interfaceIndex, uint64_
 
 **Description**
 
-Claims a USB interface exclusively. After calling this method, you must call [OH_Usb_ReleaseInterface()](capi-usb-ddk-api-h.md#oh_usb_releaseinterface) to release the interface after use. Otherwise, the interface resources cannot be released.
+Claims a USB interface exclusively. After calling this method to claim the interface, you must call [OH_Usb_ReleaseInterface()](capi-usb-ddk-api-h.md#oh_usb_releaseinterface) to release the interface after use. Otherwise, the interface resources cannot be released.
 
 <!--Device-int32_t OH_Usb_ClaimInterface(uint64_t deviceId, uint8_t interfaceIndex, uint64_t *interfaceHandle)--><!--Device-int32_t OH_Usb_ClaimInterface(uint64_t deviceId, uint8_t interfaceIndex, uint64_t *interfaceHandle)-End-->
 
@@ -219,9 +219,9 @@ Claims a USB interface exclusively. After calling this method, you must call [OH
 
 | Parameter | Description |
 | -- | -- |
-| uint64_t deviceId | Device ID, which can be obtained by calling [OH_Usb_GetDevices()](capi-usb-ddk-api-h.md#oh_usb_getdevices). It identifies the device to be operated. |
+| uint64_t deviceId | Device ID, which can be obtained through [OH_Usb_GetDevices()](capi-usb-ddk-api-h.md#oh_usb_getdevices). It represents the device to operate. |
 | uint8_t interfaceIndex | Interface index, which corresponds to **bInterfaceNumber** in the USB protocol. |
-| uint64_t \*interfaceHandle | Output parameter, which is used to receive the declared interface operation handle. After the interface is claimed successfully, a value will be assigned to this parameter. |
+| uint64_t \*interfaceHandle | Output parameter used to receive the claimed interface operation handle. After the interface is successfully claimed, this parameter is assigned a value. |
 
 **Returns**:
 
@@ -251,7 +251,7 @@ Releases the USB interface that is claimed exclusively. Before calling this meth
 
 | Parameter | Description |
 | -- | -- |
-| uint64_t interfaceHandle | Interface operation handle, which needs to be obtained through [OH_Usb_ClaimInterface()](capi-usb-ddk-api-h.md#oh_usb_claiminterface). |
+| uint64_t interfaceHandle | Interface operation handle, representing the interface to release. It must be obtained through [OH_Usb_ClaimInterface()](capi-usb-ddk-api-h.md#oh_usb_claiminterface). |
 
 **Returns**:
 
@@ -282,7 +282,7 @@ Activates the alternate setting of a USB interface. Call this method when the in
 | Parameter | Description |
 | -- | -- |
 | uint64_t interfaceHandle | Interface operation handle, which needs to be obtained through [OH_Usb_ClaimInterface()](capi-usb-ddk-api-h.md#oh_usb_claiminterface). |
-| uint8_t settingIndex | Alternate setting index, which corresponds to the **bAlternateSetting** field of the interface descriptor in the USB protocol. |
+| uint8_t settingIndex | Alternate setting index, corresponding to the **bAlternateSetting** field in the USB protocol interface descriptor. |
 
 **Returns**:
 
@@ -312,8 +312,8 @@ Obtains the activated alternate setting of a USB interface.
 
 | Parameter | Description |
 | -- | -- |
-| uint64_t interfaceHandle | Interface operation handle, which needs to be obtained through [OH_Usb_ClaimInterface()](capi-usb-ddk-api-h.md#oh_usb_claiminterface). |
-| uint8_t \*settingIndex | Output parameter, which is used to receive the alternate setting index corresponding to the **bAlternateSetting** field of the interface descriptor in the USB protocol. |
+| uint64_t interfaceHandle | Interface operation handle, representing the interface to operate. It must be obtained through [OH_Usb_ClaimInterface()](capi-usb-ddk-api-h.md#oh_usb_claiminterface). |
+| uint8_t \*settingIndex | Output parameter used to receive the obtained alternate setting index, corresponding to the **bAlternateSetting** field in the USB protocol interface descriptor. |
 
 **Returns**:
 
@@ -343,17 +343,17 @@ Sends a control read transfer request. This API works in a synchronous manner.
 
 | Parameter | Description |
 | -- | -- |
-| uint64_t interfaceHandle | Interface operation handle, which needs to be obtained through [OH_Usb_ClaimInterface()](capi-usb-ddk-api-h.md#oh_usb_claiminterface). |
-| [const struct UsbControlRequestSetup](capi-usbddk-usbcontrolrequestsetup.md) \*setup | Request parameters. For details, see [UsbControlRequestSetup](capi-usbddk-usbcontrolrequestsetup.md). |
-| uint32_t timeout | Timeout interval, in milliseconds, which is the maximum waiting time before a response is received. The value **0** indicates that the waiting time is unlimited. |
-| uint8_t \*data | Data buffer to be read, which is used to store the data read from the device. |
-| uint32_t \*dataLen | Data length. The value must be greater than or equal to the data length specified by the **wLength**<br>field in the setup data. The return value indicates the length of the actually read data. |
+| uint64_t interfaceHandle | Interface operation handle, representing the interface to operate. It must be obtained through [OH_Usb_ClaimInterface()](capi-usb-ddk-api-h.md#oh_usb_claiminterface). |
+| [const struct UsbControlRequestSetup](capi-usbddk-usbcontrolrequestsetup.md) \*setup | Request-related parameters. For details, see [UsbControlRequestSetup](capi-usbddk-usbcontrolrequestsetup.md). |
+| uint32_t timeout | Timeout period (in milliseconds), indicating the maximum time to wait when no response is received. Setting it to 0 indicates an unlimited wait. |
+| uint8_t \*data | Data buffer to read, used to store the data read from the device. |
+| uint32_t \*dataLen | Indicates the data length of **data**. The value must not be less than the data length specified by the **wLength** field in the setup packet. After the function returns, it indicates the length of the data actually read. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| int32_t | [USB_DDK_SUCCESS](capi-usb-ddk-types-h.md#usbddkerrcode): The operation is successful. <br>[USB_DDK_NO_PERM](capi-usb-ddk-types-h.md#usbddkerrcode): The permission check fails. Check whether the app has obtained the **ohos.permission.ACCESS_DDK_USB** permission. <br>[USB_DDK_INVALID_OPERATION](capi-usb-ddk-types-h.md#usbddkerrcode): The USB DDK service connection fails. Call [OH_Usb_Init()](capi-usb-ddk-api-h.md#oh_usb_init) to complete initialization first. <br>[USB_DDK_INVALID_PARAMETER](capi-usb-ddk-types-h.md#usbddkerrcode): The input **setup**, **data**, or **dataLen** is a null pointer, or the value of **dataLen** is less than the length of the read data. Ensure that the pointer parameters are valid and the value of **dataLen** is large enough. <br>[USB_DDK_MEMORY_ERROR](capi-usb-ddk-types-h.md#usbddkerrcode): The attempt to copy the memory that stores the read data fails. Check the memory size and validity. <br>[USB_DDK_IO_FAILED](capi-usb-ddk-types-h.md#usbddkerrcode): An I/O exception occurs. Check the parameters and device specifications. <br>[USB_DDK_TIMEOUT](capi-usb-ddk-types-h.md#usbddkerrcode): The operation times out. Check the transmission parameters and device status. |
+| int32_t | [USB_DDK_SUCCESS](capi-usb-ddk-types-h.md#usbddkerrcode): The operation is successful. <br>[USB_DDK_NO_PERM](capi-usb-ddk-types-h.md#usbddkerrcode): The permission check fails. Check whether the app has obtained the **ohos.permission.ACCESS_DDK_USB** permission. <br>[USB_DDK_INVALID_OPERATION](capi-usb-ddk-types-h.md#usbddkerrcode): The USB DDK service connection fails. Call [OH_Usb_Init()](capi-usb-ddk-api-h.md#oh_usb_init) to complete initialization first. <br>[USB_DDK_INVALID_PARAMETER](capi-usb-ddk-types-h.md#usbddkerrcode): The input **setup**, **data**, or **dataLen** is a null pointer, or **dataLen** is less than the length of the data read. Ensure that the pointer parameters are valid and **dataLen** is large enough. <br>[USB_DDK_MEMORY_ERROR](capi-usb-ddk-types-h.md#usbddkerrcode): The memory for copying the read data fails. Check the memory size and validity. <br>[USB_DDK_IO_FAILED](capi-usb-ddk-types-h.md#usbddkerrcode): A data I/O exception occurs. Check the parameters and device specifications. <br>[USB_DDK_TIMEOUT](capi-usb-ddk-types-h.md#usbddkerrcode): The API call times out. Check the transfer parameters and device status. |
 
 ### OH_Usb_SendControlWriteRequest()
 
@@ -377,17 +377,17 @@ Sends a control write transfer request. This API works in a synchronous manner.
 
 | Parameter | Description |
 | -- | -- |
-| uint64_t interfaceHandle | Interface operation handle, which needs to be obtained through [OH_Usb_ClaimInterface()](capi-usb-ddk-api-h.md#oh_usb_claiminterface). |
-| [const struct UsbControlRequestSetup](capi-usbddk-usbcontrolrequestsetup.md) \*setup | Request parameters. For details, see [UsbControlRequestSetup](capi-usbddk-usbcontrolrequestsetup.md). |
-| uint32_t timeout | Timeout interval, in milliseconds, which is the maximum waiting time before a response is received. The value **0** indicates that the waiting time is unlimited. |
-| const uint8_t \*data | Data buffer to be written, which points to the data to be sent to the device. |
-| uint32_t dataLen | Data length. The value must be the same as that of the **wLength** field in the setup data and cannot exceed 1024 bytes. |
+| uint64_t interfaceHandle | Interface operation handle, representing the interface to operate. It must be obtained through [OH_Usb_ClaimInterface()](capi-usb-ddk-api-h.md#oh_usb_claiminterface). |
+| [const struct UsbControlRequestSetup](capi-usbddk-usbcontrolrequestsetup.md) \*setup | Request-related parameters. For details, see [UsbControlRequestSetup](capi-usbddk-usbcontrolrequestsetup.md). |
+| uint32_t timeout | Timeout period (in milliseconds), indicating the maximum time to wait when no response is received. Setting it to 0 indicates an unlimited wait. |
+| const uint8_t \*data | Data buffer to write, pointing to the data to be sent to the device. |
+| uint32_t dataLen | Indicates the data length of **data**. The value must be consistent with the **wLength** field in the setup packet and must not exceed 1024. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| int32_t | [USB_DDK_SUCCESS](capi-usb-ddk-types-h.md#usbddkerrcode): The operation is successful. <br>[USB_DDK_NO_PERM](capi-usb-ddk-types-h.md#usbddkerrcode): The permission check fails. Check whether the app has obtained the **ohos.permission.ACCESS_DDK_USB** permission. <br>[USB_DDK_INVALID_OPERATION](capi-usb-ddk-types-h.md#usbddkerrcode): The USB DDK service connection fails. Call [OH_Usb_Init()](capi-usb-ddk-api-h.md#oh_usb_init) to complete initialization first. <br>[USB_DDK_INVALID_PARAMETER](capi-usb-ddk-types-h.md#usbddkerrcode): The input **setup** or **data** is a null pointer. Check the parameter validity. <br>[USB_DDK_MEMORY_ERROR](capi-usb-ddk-types-h.md#usbddkerrcode): The attempt to copy the memory that stores the read data fails. Check the memory size and validity. <br>[USB_DDK_IO_FAILED](capi-usb-ddk-types-h.md#usbddkerrcode): An I/O exception occurs. Check the parameters and device specifications. <br>[USB_DDK_TIMEOUT](capi-usb-ddk-types-h.md#usbddkerrcode): The operation times out. Check the transmission parameters and device status. |
+| int32_t | [USB_DDK_SUCCESS](capi-usb-ddk-types-h.md#usbddkerrcode): The operation is successful. <br>[USB_DDK_NO_PERM](capi-usb-ddk-types-h.md#usbddkerrcode): The permission check fails. Check whether the app has obtained the **ohos.permission.ACCESS_DDK_USB** permission. <br>[USB_DDK_INVALID_OPERATION](capi-usb-ddk-types-h.md#usbddkerrcode): The USB DDK service connection fails. Call [OH_Usb_Init()](capi-usb-ddk-api-h.md#oh_usb_init) to complete initialization first. <br>[USB_DDK_INVALID_PARAMETER](capi-usb-ddk-types-h.md#usbddkerrcode): The input **setup** or **data** is a null pointer. Check the parameter validity. <br>[USB_DDK_MEMORY_ERROR](capi-usb-ddk-types-h.md#usbddkerrcode): The memory copy fails. Check the memory size and validity. <br>[USB_DDK_IO_FAILED](capi-usb-ddk-types-h.md#usbddkerrcode): A data I/O exception occurs. Check the parameters and device specifications. <br>[USB_DDK_TIMEOUT](capi-usb-ddk-types-h.md#usbddkerrcode): The API call times out. Check the transfer parameters and device status. |
 
 ### OH_Usb_SendPipeRequest()
 
@@ -411,14 +411,14 @@ Sends a pipe request. This API works in a synchronous manner. It applies to inte
 
 | Parameter | Description |
 | -- | -- |
-| [const struct UsbRequestPipe](capi-usbddk-usbrequestpipe.md) \*pipe | Pipe used to transfer data. |
-| [UsbDeviceMemMap](capi-usbddk-usbdevicememmap.md) \*devMmap | Device memory map, which can be obtained by calling [OH_Usb_CreateDeviceMemMap()](capi-usb-ddk-api-h.md#oh_usb_createdevicememmap). |
+| [const struct UsbRequestPipe](capi-usbddk-usbrequestpipe.md) \*pipe | Pipe information of the data to be transferred. |
+| [UsbDeviceMemMap](capi-usbddk-usbdevicememmap.md) \*devMmap | Data buffer, which can be obtained through [OH_Usb_CreateDeviceMemMap()](capi-usb-ddk-api-h.md#oh_usb_createdevicememmap). |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| int32_t | [USB_DDK_SUCCESS](capi-usb-ddk-types-h.md#usbddkerrcode): The operation is successful. <br>[USB_DDK_NO_PERM](capi-usb-ddk-types-h.md#usbddkerrcode): The permission check fails. Check whether the app has obtained the **ohos.permission.ACCESS_DDK_USB** permission. <br>[USB_DDK_INVALID_OPERATION](capi-usb-ddk-types-h.md#usbddkerrcode): The USB DDK service connection fails. Call [OH_Usb_Init()](capi-usb-ddk-api-h.md#oh_usb_init) to complete initialization first. <br>[USB_DDK_INVALID_PARAMETER](capi-usb-ddk-types-h.md#usbddkerrcode): The input **pipe** or **devMmap** is a null pointer, or the **devMmap** address is null. Check the parameter validity. <br>[USB_DDK_MEMORY_ERROR](capi-usb-ddk-types-h.md#usbddkerrcode): The attempt to copy the memory that stores the read data fails. Check the memory size and validity. <br>[USB_DDK_IO_FAILED](capi-usb-ddk-types-h.md#usbddkerrcode): An I/O exception occurs. Check the parameters and device specifications. <br>[USB_DDK_TIMEOUT](capi-usb-ddk-types-h.md#usbddkerrcode): The operation times out. Check the transmission parameters and device status. |
+| int32_t | [USB_DDK_SUCCESS](capi-usb-ddk-types-h.md#usbddkerrcode): The operation is successful. <br>[USB_DDK_NO_PERM](capi-usb-ddk-types-h.md#usbddkerrcode): The permission check fails. Check whether the app has obtained the **ohos.permission.ACCESS_DDK_USB** permission. <br>[USB_DDK_INVALID_OPERATION](capi-usb-ddk-types-h.md#usbddkerrcode): The USB DDK service connection fails. Call [OH_Usb_Init()](capi-usb-ddk-api-h.md#oh_usb_init) to complete initialization first. <br>[USB_DDK_INVALID_PARAMETER](capi-usb-ddk-types-h.md#usbddkerrcode): The input **pipe** is a null pointer, **devMmap** is a null pointer, or the address of **devMmap** is null. Check the parameter validity. <br>[USB_DDK_MEMORY_ERROR](capi-usb-ddk-types-h.md#usbddkerrcode): The memory copy fails. Check the memory size and validity. <br>[USB_DDK_IO_FAILED](capi-usb-ddk-types-h.md#usbddkerrcode): A data I/O exception occurs. Check the transfer parameters and device status. <br>[USB_DDK_TIMEOUT](capi-usb-ddk-types-h.md#usbddkerrcode): The API times out. Check the transfer parameters and device status. |
 
 ### OH_Usb_SendPipeRequestWithAshmem()
 
@@ -442,14 +442,14 @@ Sends a pipe request based on the shared memory. This API returns the result syn
 
 | Parameter | Description |
 | -- | -- |
-| [const struct UsbRequestPipe](capi-usbddk-usbrequestpipe.md) \*pipe | Pipe used to transfer data. |
-| [DDK_Ashmem](capi-ddk-ddk-ashmem.md) \*ashmem | Shared memory, which can be obtained through [OH_DDK_CreateAshmem()](capi-ddk-api-h.md#oh_ddk_createashmem). |
+| [const struct UsbRequestPipe](capi-usbddk-usbrequestpipe.md) \*pipe | Pipe information of the data to be transferred. |
+| [DDK_Ashmem](capi-ddk-ddk-ashmem.md) \*ashmem | Shared buffer, which can be obtained through [OH_DDK_CreateAshmem()](capi-ddk-api-h.md#oh_ddk_createashmem). |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| int32_t | [USB_DDK_SUCCESS](capi-usb-ddk-types-h.md#usbddkerrcode): The operation is successful. <br>[USB_DDK_NO_PERM](capi-usb-ddk-types-h.md#usbddkerrcode): The permission check fails. Check whether the app has obtained the **ohos.permission.ACCESS_DDK_USB** permission. <br>[USB_DDK_INVALID_OPERATION](capi-usb-ddk-types-h.md#usbddkerrcode): The USB DDK service connection fails. Call [OH_Usb_Init()](capi-usb-ddk-api-h.md#oh_usb_init) to complete initialization first. <br>[USB_DDK_INVALID_PARAMETER](capi-usb-ddk-types-h.md#usbddkerrcode): The input **pipe** or **ashmem** is a null pointer, or the **ashmem** address is null. Check the parameter validity. <br>[USB_DDK_MEMORY_ERROR](capi-usb-ddk-types-h.md#usbddkerrcode): The attempt to copy the memory that stores the read data fails. Check the memory size and validity. <br>[USB_DDK_IO_FAILED](capi-usb-ddk-types-h.md#usbddkerrcode): An I/O exception occurs. Check the parameters and device specifications. <br>[USB_DDK_TIMEOUT](capi-usb-ddk-types-h.md#usbddkerrcode): The operation times out. Check the transmission parameters and device status. |
+| int32_t | [USB_DDK_SUCCESS](capi-usb-ddk-types-h.md#usbddkerrcode): The operation is successful. <br>[USB_DDK_NO_PERM](capi-usb-ddk-types-h.md#usbddkerrcode): The permission check fails. Check whether the app has obtained the **ohos.permission.ACCESS_DDK_USB** permission. <br>[USB_DDK_INVALID_OPERATION](capi-usb-ddk-types-h.md#usbddkerrcode): The USB DDK service connection fails. Call [OH_Usb_Init()](capi-usb-ddk-api-h.md#oh_usb_init) to complete initialization first. <br>[USB_DDK_INVALID_PARAMETER](capi-usb-ddk-types-h.md#usbddkerrcode): The input **pipe** is a null pointer, **ashmem** is a null pointer, or the address of **ashmem** is null. Check the parameter validity. <br>[USB_DDK_MEMORY_ERROR](capi-usb-ddk-types-h.md#usbddkerrcode): The buffer copy fails. Check the buffer size and validity. <br>[USB_DDK_IO_FAILED](capi-usb-ddk-types-h.md#usbddkerrcode): Data I/O exception. Check the transfer parameters and device status. <br>[USB_DDK_TIMEOUT](capi-usb-ddk-types-h.md#usbddkerrcode): The API times out. Check the transfer parameters and device status. |
 
 ### OH_Usb_CreateDeviceMemMap()
 
@@ -459,7 +459,7 @@ int32_t OH_Usb_CreateDeviceMemMap(uint64_t deviceId, size_t size, UsbDeviceMemMa
 
 **Description**
 
-Creates a buffer. To prevent resource leaks, use [OH_Usb_DestroyDeviceMemMap()](capi-usb-ddk-api-h.md#oh_usb_destroydevicememmap) to destroy a buffer after use.
+Creates a buffer. To prevent memory leak, use [OH_Usb_DestroyDeviceMemMap()](capi-usb-ddk-api-h.md#oh_usb_destroydevicememmap) to destroy a buffer after use.
 
 <!--Device-int32_t OH_Usb_CreateDeviceMemMap(uint64_t deviceId, size_t size, UsbDeviceMemMap **devMmap)--><!--Device-int32_t OH_Usb_CreateDeviceMemMap(uint64_t deviceId, size_t size, UsbDeviceMemMap **devMmap)-End-->
 
@@ -475,9 +475,9 @@ Creates a buffer. To prevent resource leaks, use [OH_Usb_DestroyDeviceMemMap()](
 
 | Parameter | Description |
 | -- | -- |
-| uint64_t deviceId | Device ID, which can be obtained by calling [OH_Usb_GetDevices()](capi-usb-ddk-api-h.md#oh_usb_getdevices). It identifies the device for which a buffer is to be created. |
-| size_t size | Buffer size, in bytes. |
-| [UsbDeviceMemMap](capi-usbddk-usbdevicememmap.md) \*\*devMmap | Output parameter, which is used to return the pointer to the created buffer to the caller. |
+| uint64_t deviceId | Device ID, which can be obtained through [OH_Usb_GetDevices()](capi-usb-ddk-api-h.md#oh_usb_getdevices). Represents the device for which the buffer is to be created. |
+| size_t size | Size of the buffer, in bytes. |
+| [UsbDeviceMemMap](capi-usbddk-usbdevicememmap.md) \*\*devMmap | Output parameter. The pointer to the created buffer is returned to the caller through this parameter. |
 
 **Returns**:
 
@@ -493,7 +493,7 @@ void OH_Usb_DestroyDeviceMemMap(UsbDeviceMemMap *devMmap)
 
 **Description**
 
-Destroys a buffer. To prevent resource leaks, use this API to destroy a buffer after use.
+Destroys a buffer. To prevent memory leak, use this API to destroy a buffer after use.
 
 <!--Device-void OH_Usb_DestroyDeviceMemMap(UsbDeviceMemMap *devMmap)--><!--Device-void OH_Usb_DestroyDeviceMemMap(UsbDeviceMemMap *devMmap)-End-->
 
@@ -529,7 +529,7 @@ Obtains the USB device ID list. Ensure that the pointer parameters passed in are
 
 | Parameter | Description |
 | -- | -- |
-| [struct Usb_DeviceArray](capi-usbddk-usb-devicearray.md) \*devices | Device memory address, which is used to store the obtained device ID list and quantity. After using it, release the memory of its members; otherwise, resource leaks may occur. |
+| [struct Usb_DeviceArray](capi-usbddk-usb-devicearray.md) \*devices | Already requested device buffer address, used to store the obtained device ID list and count. After use, release the member buffer. Otherwise, resource leaks occur. |
 
 **Returns**:
 
@@ -559,16 +559,16 @@ Performs USB control transfer. This API returns the result synchronously.
 
 | Parameter | Description |
 | -- | -- |
-| uint64_t deviceID | Device ID, which can be obtained by calling [OH_Usb_GetDevices()](capi-usb-ddk-api-h.md#oh_usb_getdevices). It identifies the device to be communicated with. |
-| [const struct UsbControlRequestSetup](capi-usbddk-usbcontrolrequestsetup.md) \*setupPacket | Setup parameter that controls the transfer request, including the transfer direction and data length. |
+| uint64_t deviceID | Device ID, which can be obtained through [OH_Usb_GetDevices()](capi-usb-ddk-api-h.md#oh_usb_getdevices). Represents the device to communicate with. |
+| [const struct UsbControlRequestSetup](capi-usbddk-usbcontrolrequestsetup.md) \*setupPacket | Setup packet configuration parameters of the control transfer request, including the transfer direction, transfer data length, and other information. |
 | uint8_t \*data | Requested buffer for storing input or output data. The buffer size must be the same as the value of the **wLength** field in the setup packet and cannot exceed 1,024 bytes. Otherwise, the data will be truncated. |
-| uint32_t timeout | Timeout interval, in milliseconds, which is the maximum waiting time before a response is received. The value **0** indicates that the waiting time is not limited. |
+| uint32_t timeout | Timeout period, in milliseconds. It is the maximum time to wait when no response is received. Setting it to 0 indicates an unlimited wait. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| int32_t | Number of actually transferred bytes upon success (a non-negative number). <br>[USB_DDK_NO_PERM](capi-usb-ddk-types-h.md#usbddkerrcode): The permission check fails. Check whether the app has obtained the **ohos.permission.ACCESS_DDK_USB** permission. <br>[USB_DDK_INVALID_OPERATION](capi-usb-ddk-types-h.md#usbddkerrcode): The USB DDK service connection fails. Call [OH_Usb_Init()](capi-usb-ddk-api-h.md#oh_usb_init) to complete initialization first. <br>[USB_DDK_INVALID_PARAMETER](capi-usb-ddk-types-h.md#usbddkerrcode): **setupPacket** or **data** is a null pointer. Check the parameter validity. <br>[USB_DDK_TIMEOUT](capi-usb-ddk-types-h.md#usbddkerrcode): Controls transfer timeout. Check the transmission parameters and device status. <br>[USB_DDK_IO_FAILED](capi-usb-ddk-types-h.md#usbddkerrcode): Controls transfer request I/O exceptions. Check the parameters and device specifications. |
+| int32_t | The number of actually transferred bytes upon success (a non-negative number). <br>[USB_DDK_NO_PERM](capi-usb-ddk-types-h.md#usbddkerrcode): The permission check fails. Check whether the app has obtained the **ohos.permission.ACCESS_DDK_USB** permission. <br>[USB_DDK_INVALID_OPERATION](capi-usb-ddk-types-h.md#usbddkerrcode): The USB DDK service connection fails. Call [OH_Usb_Init()](capi-usb-ddk-api-h.md#oh_usb_init) to complete initialization first. <br>[USB_DDK_INVALID_PARAMETER](capi-usb-ddk-types-h.md#usbddkerrcode): **setupPacket** or **data** is a null pointer. Check the parameter validity. <br>[USB_DDK_TIMEOUT](capi-usb-ddk-types-h.md#usbddkerrcode): Control transfer times out. Check the transfer parameters and device status. <br>[USB_DDK_IO_FAILED](capi-usb-ddk-types-h.md#usbddkerrcode): Control transfer request I/O exception. Check the parameters and device specifications. |
 
 ### OH_Usb_GetNonRootHubs()
 
@@ -592,13 +592,13 @@ Queries and returns the non-root hub list. Ensure that the input pointer is vali
 
 | Parameter | Description |
 | -- | -- |
-| [struct Usb_NonRootHubArray](capi-usbddk-usb-nonroothubarray.md) \*nonRootHub | Requested non-root hub memory address, which is used to store the queried non-root hub ID list and quantity. After using it, release the memory of its members; otherwise, resource leaks may occur. |
+| [struct Usb_NonRootHubArray](capi-usbddk-usb-nonroothubarray.md) \*nonRootHub | Already requested non-root hub buffer address, used to store the queried non-root hub ID list and count. After use, release the member buffer. Otherwise, resource leaks occur. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| int32_t | [USB_DDK_SUCCESS](capi-usb-ddk-types-h.md#usbddkerrcode): The query is successful. <br>[USB_DDK_NO_PERM](capi-usb-ddk-types-h.md#usbddkerrcode): The permission check fails. Check whether the app has obtained the **ohos.permission.ACCESS_DDK_USB** permission. <br>[USB_DDK_INVALID_OPERATION](capi-usb-ddk-types-h.md#usbddkerrcode): The USB DDK service connection fails. Call [OH_Usb_Init()](capi-usb-ddk-api-h.md#oh_usb_init) to complete initialization first. <br>[USB_DDK_INVALID_PARAMETER](capi-usb-ddk-types-h.md#usbddkerrcode): The input **nonRootHub** is a null pointer. Check the parameter validity. |
+| int32_t | [USB_DDK_SUCCESS](capi-usb-ddk-types-h.md#usbddkerrcode): The query operation is successful. <br>[USB_DDK_NO_PERM](capi-usb-ddk-types-h.md#usbddkerrcode): The permission check fails. Check whether the app has obtained the **ohos.permission.ACCESS_DDK_USB** permission. <br>[USB_DDK_INVALID_OPERATION](capi-usb-ddk-types-h.md#usbddkerrcode): The USB DDK service connection fails. Call [OH_Usb_Init()](capi-usb-ddk-api-h.md#oh_usb_init) to complete initialization first. <br>[USB_DDK_INVALID_PARAMETER](capi-usb-ddk-types-h.md#usbddkerrcode): The input **nonRootHub** is a null pointer. Check the parameter validity. |
 
 ### OH_Usb_CreateDeviceMemBuffer()
 
@@ -608,7 +608,7 @@ UsbDdkErrCode OH_Usb_CreateDeviceMemBuffer(uint64_t deviceId, uint32_t size, uin
 
 **Description**
 
-Creates a device memory buffer. To avoid resource leakage, call [OH_Usb_DestroyDeviceMemBuffer()](capi-usb-ddk-api-h.md#oh_usb_destroydevicemembuffer) to destroy the buffer after the buffer has been used.
+Creates a device buffer. To prevent resource leaks, call [OH_Usb_DestroyDeviceMemBuffer()](capi-usb-ddk-api-h.md#oh_usb_destroydevicemembuffer) to destroy the buffer after use is complete.
 
 <!--Device-UsbDdkErrCode OH_Usb_CreateDeviceMemBuffer(uint64_t deviceId, uint32_t size, uint8_t **buffer)--><!--Device-UsbDdkErrCode OH_Usb_CreateDeviceMemBuffer(uint64_t deviceId, uint32_t size, uint8_t **buffer)-End-->
 
@@ -624,15 +624,15 @@ Creates a device memory buffer. To avoid resource leakage, call [OH_Usb_DestroyD
 
 | Parameter | Description |
 | -- | -- |
-| uint64_t deviceId | [in] Device ID. |
+| uint64_t deviceId | [in] ID of the peripheral device. |
 | uint32_t size | [in] Buffer size, in bytes. |
-| uint8_t \*\*buffer | [out] Data buffer, which is used to return the created buffer to the caller. |
+| uint8_t \*\*buffer | [out] Data buffer. The created buffer is returned to the caller through this parameter. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| [UsbDdkErrCode](capi-usb-ddk-types-h.md#usbddkerrcode) | [USB_DDK_SUCCESS](capi-usb-ddk-types-h.md#usbddkerrcode) The API is successfully called. <br>[USB_DDK_NO_PERM](capi-usb-ddk-types-h.md#usbddkerrcode) Permission check failed. Check whether the app has obtained the ohos.permission.ACCESS_DDK_USB permission. <br>[USB_DDK_INVALID_OPERATION](capi-usb-ddk-types-h.md#usbddkerrcode) Failed to connect to the USB DDK service or the device driver is invalid. Call [OH_Usb_Init()](capi-usb-ddk-api-h.md#oh_usb_init) to complete initialization and check the device status corresponding to **deviceId**. <br>[USB_DDK_INVALID_PARAMETER](capi-usb-ddk-types-h.md#usbddkerrcode)The input parameter **buffer** is a null pointer. Check the parameter validity. <br>[USB_DDK_MEMORY_ERROR](capi-usb-ddk-types-h.md#usbddkerrcode) Memory allocation failed. Check the memory size and validity. |
+| [UsbDdkErrCode](capi-usb-ddk-types-h.md#usbddkerrcode) | [USB_DDK_SUCCESS](capi-usb-ddk-types-h.md#usbddkerrcode) The operation is successful. <br>[USB_DDK_NO_PERM](capi-usb-ddk-types-h.md#usbddkerrcode) The permission check fails. Check whether the app has obtained the **ohos.permission.ACCESS_DDK_USB** permission. <br>[USB_DDK_INVALID_OPERATION](capi-usb-ddk-types-h.md#usbddkerrcode) The USB DDK service connection fails, or the device driver is invalid. Call [OH_Usb_Init()](capi-usb-ddk-api-h.md#oh_usb_init) to complete initialization first, and check the device status corresponding to **deviceId**. <br>[USB_DDK_INVALID_PARAMETER](capi-usb-ddk-types-h.md#usbddkerrcode) The input **buffer** is a null pointer. Check the parameter validity. <br>[USB_DDK_MEMORY_ERROR](capi-usb-ddk-types-h.md#usbddkerrcode) Buffer allocation fails. Check the buffer size and validity. |
 
 ### OH_Usb_DestroyDeviceMemBuffer()
 
@@ -642,7 +642,7 @@ UsbDdkErrCode OH_Usb_DestroyDeviceMemBuffer(uint8_t **buffer)
 
 **Description**
 
-Destroy the device memory buffer. To prevent resource leakage, destroy the buffer immediately after using the buffer.
+Destroys a device buffer. To prevent resource leaks, destroy the buffer promptly after use.
 
 <!--Device-UsbDdkErrCode OH_Usb_DestroyDeviceMemBuffer(uint8_t **buffer)--><!--Device-UsbDdkErrCode OH_Usb_DestroyDeviceMemBuffer(uint8_t **buffer)-End-->
 
@@ -654,13 +654,13 @@ Destroy the device memory buffer. To prevent resource leakage, destroy the buffe
 
 | Parameter | Description |
 | -- | -- |
-| uint8_t \*\*buffer | [in,out] Destroy the buffer created by [OH_Usb_CreateDeviceMemBuffer()](capi-usb-ddk-api-h.md#oh_usb_createdevicemembuffer). |
+| uint8_t \*\*buffer | [in,out] Destroys the buffer created by [OH_Usb_CreateDeviceMemBuffer()](capi-usb-ddk-api-h.md#oh_usb_createdevicemembuffer). |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| [UsbDdkErrCode](capi-usb-ddk-types-h.md#usbddkerrcode) | [USB_DDK_SUCCESS](capi-usb-ddk-types-h.md#usbddkerrcode) The API is successfully called. <br>[USB_DDK_INVALID_PARAMETER](capi-usb-ddk-types-h.md#usbddkerrcode)The input parameter **buffer** or ***buffer** is null, or ***buffer** is invalid. Check the parameter validity. <br>[USB_DDK_MEMORY_ERROR](capi-usb-ddk-types-h.md#usbddkerrcode) Failed to demap the memory. Please check the buffer and device status. |
+| [UsbDdkErrCode](capi-usb-ddk-types-h.md#usbddkerrcode) | [USB_DDK_SUCCESS](capi-usb-ddk-types-h.md#usbddkerrcode) The operation is successful. <br>[USB_DDK_INVALID_PARAMETER](capi-usb-ddk-types-h.md#usbddkerrcode) The input **buffer** or ***buffer** is a null pointer, or ***buffer** is invalid. Check the parameter validity. <br>[USB_DDK_MEMORY_ERROR](capi-usb-ddk-types-h.md#usbddkerrcode) The memory unmapping fails. Check the buffer and device status. |
 
 ### OH_Usb_WritePipe()
 
@@ -670,7 +670,7 @@ UsbDdkErrCode OH_Usb_WritePipe(const struct UsbRequestPipe *pipe, uint8_t *buffe
 
 **Description**
 
-Send a pipe write request. This interface operates in synchronous mode and is suitable for interrupt transfers and bulk transfers.
+Sends a pipe write request. This API works synchronously and is applicable to interrupt transfer and bulk transfer.
 
 <!--Device-UsbDdkErrCode OH_Usb_WritePipe(const struct UsbRequestPipe *pipe, uint8_t *buffer, uint32_t bufferSize, uint32_t offset, uint32_t writeLength, uint32_t *transferredLength)--><!--Device-UsbDdkErrCode OH_Usb_WritePipe(const struct UsbRequestPipe *pipe, uint8_t *buffer, uint32_t bufferSize, uint32_t offset, uint32_t writeLength, uint32_t *transferredLength)-End-->
 
@@ -684,18 +684,18 @@ Send a pipe write request. This interface operates in synchronous mode and is su
 
 | Parameter | Description |
 | -- | -- |
-| [const struct UsbRequestPipe](capi-usbddk-usbrequestpipe.md) \*pipe | [in] Pipe used to transfer data. |
+| [const struct UsbRequestPipe](capi-usbddk-usbrequestpipe.md) \*pipe | [in] Pipe used to transfer the data. |
 | uint8_t \*buffer | [in] Data buffer, that is, the device memory-mapped buffer. |
 | uint32_t bufferSize | [in] Buffer size, in bytes. |
 | uint32_t offset | [in] Start position of the data in the buffer, in bytes. |
-| uint32_t writeLength | [in] Length of the buffer to be used, indicating the length of the data written from the offset position, in bytes. |
-| uint32_t \*transferredLength | [out] Output parameter, indicating the length of the actually transmitted data, in bytes. This parameter is valid only when the function returns 0. |
+| uint32_t writeLength | [in] Length of the buffer to be used, indicating the length of the data written from the **offset** position, in bytes. |
+| uint32_t \*transferredLength | [out] Output parameter, indicating the length of the data actually transferred, in bytes. It is valid only when the function returns 0. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| [UsbDdkErrCode](capi-usb-ddk-types-h.md#usbddkerrcode) | [USB_DDK_SUCCESS](capi-usb-ddk-types-h.md#usbddkerrcode) The API is successfully called. <br>[USB_DDK_NO_PERM](capi-usb-ddk-types-h.md#usbddkerrcode) Permission check failed. Check whether the app has obtained the ohos.permission.ACCESS_DDK_USB permission. <br>[USB_DDK_INVALID_OPERATION](capi-usb-ddk-types-h.md#usbddkerrcode) Failed to connect to the USB DDK service. Call [OH_Usb_Init()](capi-usb-ddk-api-h.md#oh_usb_init) to complete initialization. <br>[USB_DDK_INVALID_PARAMETER](capi-usb-ddk-types-h.md#usbddkerrcode) Parameter verification failed. Check the parameter validity. Possible causes: 1. **pipe**, **buffer**, or **transferredLength** is a null pointer. <br>2. **offset** is greater than **bufferSize** or the sum of **offset** and **writeLength** is greater than **bufferSize**. 3. The direction of the endpoint in **pipe** is incorrect. <br>[USB_DDK_MEMORY_ERROR](capi-usb-ddk-types-h.md#usbddkerrcode) Failed to copy the memory for storing write data. Check the memory size and validity. <br>[USB_DDK_IO_FAILED](capi-usb-ddk-types-h.md#usbddkerrcode) Data I/O error. Check parameters and device specifications. <br>[USB_DDK_TIMEOUT](capi-usb-ddk-types-h.md#usbddkerrcode) Operation timed out. Check the transmission parameters and device status. |
+| [UsbDdkErrCode](capi-usb-ddk-types-h.md#usbddkerrcode) | [USB_DDK_SUCCESS](capi-usb-ddk-types-h.md#usbddkerrcode) The operation is successful. <br>[USB_DDK_NO_PERM](capi-usb-ddk-types-h.md#usbddkerrcode) The permission check fails. Check whether the app has obtained the **ohos.permission.ACCESS_DDK_USB** permission. <br>[USB_DDK_INVALID_OPERATION](capi-usb-ddk-types-h.md#usbddkerrcode) The USB DDK service connection fails. Call [OH_Usb_Init()](capi-usb-ddk-api-h.md#oh_usb_init) to complete initialization first. <br>[USB_DDK_INVALID_PARAMETER](capi-usb-ddk-types-h.md#usbddkerrcode) Parameter verification fails. Check the parameter validity. Possible causes: 1. **pipe**, **buffer**, or **transferredLength** is a null pointer; 2. **offset** is greater than **bufferSize**, or the sum of **offset** and **writeLength** is greater than **bufferSize**; 3. The endpoint direction in **pipe** is incorrect. <br>[USB_DDK_MEMORY_ERROR](capi-usb-ddk-types-h.md#usbddkerrcode) The buffer for copying the written data to storage fails. Check the buffer size and validity. <br>[USB_DDK_IO_FAILED](capi-usb-ddk-types-h.md#usbddkerrcode) Data I/O exception. Check the parameters and device specifications. <br>[USB_DDK_TIMEOUT](capi-usb-ddk-types-h.md#usbddkerrcode) Operation timeout. Check the transfer parameters and device status. |
 
 ### OH_Usb_ReadPipe()
 
@@ -705,7 +705,7 @@ UsbDdkErrCode OH_Usb_ReadPipe(const struct UsbRequestPipe *pipe, uint8_t *buffer
 
 **Description**
 
-Send a pipe read request. This interface operates in synchronous mode and is suitable for interrupt transfers and bulk transfers.
+Sends a pipe read request. This API works synchronously and is applicable to interrupt transfer and bulk transfer.
 
 <!--Device-UsbDdkErrCode OH_Usb_ReadPipe(const struct UsbRequestPipe *pipe, uint8_t *buffer, uint32_t bufferSize, uint32_t offset, uint32_t readLength, uint32_t *transferredLength)--><!--Device-UsbDdkErrCode OH_Usb_ReadPipe(const struct UsbRequestPipe *pipe, uint8_t *buffer, uint32_t bufferSize, uint32_t offset, uint32_t readLength, uint32_t *transferredLength)-End-->
 
@@ -719,17 +719,17 @@ Send a pipe read request. This interface operates in synchronous mode and is sui
 
 | Parameter | Description |
 | -- | -- |
-| [const struct UsbRequestPipe](capi-usbddk-usbrequestpipe.md) \*pipe | [in] Pipe used to transfer data. |
+| [const struct UsbRequestPipe](capi-usbddk-usbrequestpipe.md) \*pipe | [in] Pipe used to transfer the data. |
 | uint8_t \*buffer | [in] Data buffer, that is, the device memory-mapped buffer. |
 | uint32_t bufferSize | [in] Buffer size, in bytes. |
 | uint32_t offset | [in] Start position of the data in the buffer, in bytes. |
-| uint32_t readLength | [in] Length of the buffer to be used, indicating the length of the data read from the offset position, in bytes. |
-| uint32_t \*transferredLength | [out] Output parameter, indicating the length of the actually transmitted data, in bytes. This parameter is valid only when the function returns 0. |
+| uint32_t readLength | [in] Length of the buffer to be used, indicating the length of the data read from the **offset** position, in bytes. |
+| uint32_t \*transferredLength | [out] Output parameter, indicating the length of the data actually transferred, in bytes. It is valid only when the function returns 0. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| [UsbDdkErrCode](capi-usb-ddk-types-h.md#usbddkerrcode) | [USB_DDK_SUCCESS](capi-usb-ddk-types-h.md#usbddkerrcode) The API is successfully called. <br>[USB_DDK_NO_PERM](capi-usb-ddk-types-h.md#usbddkerrcode) Permission check failed. Check whether the app has obtained the ohos.permission.ACCESS_DDK_USB permission. <br>[USB_DDK_INVALID_OPERATION](capi-usb-ddk-types-h.md#usbddkerrcode) Failed to connect to the USB DDK service. Call [OH_Usb_Init()](capi-usb-ddk-api-h.md#oh_usb_init) to complete initialization. <br>[USB_DDK_INVALID_PARAMETER](capi-usb-ddk-types-h.md#usbddkerrcode) Parameter verification failed. Check the parameter validity. Possible causes: 1. **pipe**, **buffer**, or **transferredLength** is a null pointer. <br>2. **offset** is greater than **bufferSize** or the sum of **offset** and **readLength** is greater than **bufferSize**. 3. The direction of the endpoint in **pipe** is incorrect. <br>[USB_DDK_MEMORY_ERROR](capi-usb-ddk-types-h.md#usbddkerrcode) Failed to copy the memory for storing read data. Check the memory size and validity. <br>[USB_DDK_IO_FAILED](capi-usb-ddk-types-h.md#usbddkerrcode) Data I/O error. Check parameters and device specifications. <br>[USB_DDK_TIMEOUT](capi-usb-ddk-types-h.md#usbddkerrcode) Operation timed out. Check the transmission parameters and device status. |
+| [UsbDdkErrCode](capi-usb-ddk-types-h.md#usbddkerrcode) | [USB_DDK_SUCCESS](capi-usb-ddk-types-h.md#usbddkerrcode) The operation is successful. <br>[USB_DDK_NO_PERM](capi-usb-ddk-types-h.md#usbddkerrcode) The permission check fails. Check whether the app has obtained the **ohos.permission.ACCESS_DDK_USB** permission. <br>[USB_DDK_INVALID_OPERATION](capi-usb-ddk-types-h.md#usbddkerrcode) The USB DDK service connection fails. Call [OH_Usb_Init()](capi-usb-ddk-api-h.md#oh_usb_init) to complete initialization first. <br>[USB_DDK_INVALID_PARAMETER](capi-usb-ddk-types-h.md#usbddkerrcode) Parameter verification fails. Check the parameter validity. Possible causes: 1. **pipe**, **buffer**, or **transferredLength** is a null pointer;<br>2. **offset** is greater than **bufferSize**, or the sum of **offset** and **readLength** is greater than **bufferSize**; 3. The endpoint direction in **pipe** is incorrect. <br>[USB_DDK_MEMORY_ERROR](capi-usb-ddk-types-h.md#usbddkerrcode) The buffer for copying the read data to storage fails. Check the buffer size and validity. <br>[USB_DDK_IO_FAILED](capi-usb-ddk-types-h.md#usbddkerrcode) Data I/O exception. Check the parameters and device specifications. <br>[USB_DDK_TIMEOUT](capi-usb-ddk-types-h.md#usbddkerrcode) Operation timeout. Check the transfer parameters and device status. |
 
 

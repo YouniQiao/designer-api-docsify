@@ -20,13 +20,31 @@ export enum DownloadAuthResult
 AUTHORIZED = 1
 ```
 
-用户同意下载授权。
+用户同意流量下载授权。
 
 **起始版本：** 26.1.0
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
 <!--Device-DownloadAuthResult-AUTHORIZED = 1--><!--Device-DownloadAuthResult-AUTHORIZED = 1-End-->
+
+**系统能力：** SystemCapability.DistributedDataManager.ModelManager
+
+**系统接口：** 此接口为系统接口。
+
+## AUTHORIZED_WLAN
+
+```TypeScript
+AUTHORIZED_WLAN = 2
+```
+
+用户同意WLAN下载授权。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-DownloadAuthResult-AUTHORIZED_WLAN = 2--><!--Device-DownloadAuthResult-AUTHORIZED_WLAN = 2-End-->
 
 **系统能力：** SystemCapability.DistributedDataManager.ModelManager
 

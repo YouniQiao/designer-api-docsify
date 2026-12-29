@@ -2051,7 +2051,7 @@ Obtains the unique ID of a UI instance object. In multi-instance scenarios, you 
 
 | Type | Description |
 | --- | --- |
-| number | Unique ID of the backend instance. The value range is [-1, +∞). @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 22 dynamic |
+| number | Unique ID of the backend instance. The value range is [-1, +∞). |
 
 **Examples**
 

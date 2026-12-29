@@ -104,7 +104,7 @@ cachedCount(value: number)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | number | 是 | 预加载子组件个数。<br>默认值：1<br>取值范围：[0, +∞)，设置小于0的值时，按照默认值处理。 @returns { SwiperAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform<br>**适用版本：** 10 |
+| value | number | 是 | 预加载子组件个数。<br>默认值：1<br>取值范围：[0, +∞)，设置小于0的值时，按照默认值处理。 |
 
 ## cachedCount
 
@@ -134,8 +134,8 @@ cachedCount(count: number, isShown: boolean)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| count | number | 是 | 预加载子组件个数。<br>默认值：1<br>取值范围：[0, +∞)，设置小于0的值时，按照默认值处理。 @param { boolean } isShown - 预加载范围内的节点是否进行绘制，不下渲染树。<br>true：预加载范围内的节点进行绘制；false：预加载范围内的节点不进行绘制。<br>传入非法值时，按false处理。 @returns { SwiperAttribute } the attribute of the swiper. @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @form @atomicservice @since 15 dynamic |
-| isShown | boolean | 是 |  |
+| count | number | 是 | 预加载子组件个数。<br>默认值：1<br>取值范围：[0, +∞)，设置小于0的值时，按照默认值处理。 |
+| isShown | boolean | 是 | 预加载范围内的节点是否进行绘制，不下渲染树。<br>true：预加载范围内的节点进行绘制；false：预加载范围内的节点不进行绘制。<br>传入非法值时，按false处理。 |
 
 ## cachedCount
 
@@ -169,8 +169,8 @@ cachedCount(count: number, options: CachedCountOptions)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| count | number | 是 | 预加载子组件个数。<br>。<br>取值范围：[0, +∞)。 @param { CachedCountOptions } options - 预加载子组件的配置选项。对象属性包括：isShown（预加载范围内的节点是否进行绘制）和independent（是否按实际子组件个数计算）。 @returns { SwiperAttribute } the attribute of the swiper. @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @form @atomicservice @since 24 dynamic |
-| options | [CachedCountOptions](arkts-arkui-swiper-comp-cachedcountoptions-i.md) | 是 |  |
+| count | number | 是 | 预加载子组件个数。<br>。<br>取值范围：[0, +∞)。 |
+| options | [CachedCountOptions](arkts-arkui-swiper-comp-cachedcountoptions-i.md) | 是 | 预加载子组件的配置选项。对象属性包括：isShown（预加载范围内的节点是否进行绘制）和independent（是否按实际子组件个数计算）。 |
 
 ## curve
 
@@ -427,7 +427,7 @@ curve默认曲线为[interpolatingSpring](../arkts-apis/arkts-arkui-curves-inter
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | number | 是 | 子组件切换的动画时长。<br>默认值：400<br>单位：毫秒<br>取值范围：[0, +∞)，设置小于0的值时，按照默认值处理。 @returns { SwiperAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform<br>**适用版本：** 10 |
+| value | number | 是 | 子组件切换的动画时长。<br>默认值：400<br>单位：毫秒<br>取值范围：[0, +∞)，设置小于0的值时，按照默认值处理。 |
 
 ## effectMode
 
@@ -580,7 +580,7 @@ interval(value: number)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | number | 是 | 自动播放时播放的时间间隔。当该值小于[duration](#duration)属性值时，翻页完成后会立即开始下一次轮播。<br>默认值：3000<br>单位：毫秒<br>取值范围：[0, +∞)，设置小于0的值时，按照默认值处理。 @returns { SwiperAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform<br>**适用版本：** 10 |
+| value | number | 是 | 自动播放时播放的时间间隔。当该值小于[duration](#duration)属性值时，翻页完成后会立即开始下一次轮播。<br>默认值：3000<br>单位：毫秒<br>取值范围：[0, +∞)，设置小于0的值时，按照默认值处理。 |
 
 ## itemSpace
 
@@ -606,7 +606,7 @@ itemSpace(value: number | string)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | number &#124; string | 是 | 子组件与子组件之间间隙。<br>默认值：0<br>取值范围：[0, +∞)，当设置数值小于0或超出Swiper组件宽度范围时，按照默认值处理。 @returns { SwiperAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform<br>**适用版本：** 10 |
+| value | number &#124; string | 是 | 子组件与子组件之间间隙。<br>默认值：0<br>取值范围：[0, +∞)，当设置数值小于0或超出Swiper组件宽度范围时，按照默认值处理。 |
 
 ## loop
 

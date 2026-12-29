@@ -1,12 +1,14 @@
 # OH_NativeImage
 
 ```c
-typedef struct OH_NativeImage OH_NativeImage
+struct OH_NativeImage
 ```
 
 ## Overview
 
-<!--Device-typedef struct OH_NativeImage OH_NativeImage--><!--Device-typedef struct OH_NativeImage OH_NativeImage-End-->
+Provides the OH_NativeImage structure declaration.
+
+<!--Device-struct OH_NativeImage--><!--Device-struct OH_NativeImage-End-->
 
 **System capability**: SystemCapability.Graphic.Graphic2D.NativeImage
 

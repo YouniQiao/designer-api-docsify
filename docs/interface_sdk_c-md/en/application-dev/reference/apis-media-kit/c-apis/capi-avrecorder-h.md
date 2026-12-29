@@ -132,7 +132,7 @@ Obtains an input surface. This function must be called after [OH_AVRecorder_Prep
 | Parameter | Description |
 | -- | -- |
 | [OH_AVRecorder](capi-avrecorder-oh-avrecorder.md) \*recorder | [in] Pointer to the OH_AVRecorder instance. |
-| [OHNativeWindow](../../apis-arkgraphics2d/c-apis/capi-nativewindow-nativewindow.md) \*\*window | [out] Pointer to the pointer to the **OHNativeWindow** instance, which is used to obtain the input surface. **window** must be set to **nullptr**. The framework layer allocates and releases the memory in a unified manner to avoid leaks or double freeing. After the call is successful, **window** points to the **OHNativeWindow** instance allocated by the framework layer. The caller can obtain the surface from this instance and fill in video data. If **window** is not **nullptr**, the error **AV_ERR_INVALID_VAL** is returned. |
+| OHNativeWindow \*\*window | [out] Pointer to the pointer to the **OHNativeWindow** instance, which is used to obtain the input surface. **window** must be set to **nullptr**. The framework layer allocates and releases the memory in a unified manner to avoid leaks or double freeing. After the call is successful, **window** points to the **OHNativeWindow** instance allocated by the framework layer. The caller can obtain the surface from this instance and fill in video data. If **window** is not **nullptr**, the error **AV_ERR_INVALID_VAL** is returned. |
 
 **Returns**:
 

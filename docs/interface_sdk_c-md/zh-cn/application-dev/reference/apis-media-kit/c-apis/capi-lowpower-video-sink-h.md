@@ -188,7 +188,7 @@ OH_AVErrCode OH_LowPowerVideoSink_SetVideoSurface(OH_LowPowerVideoSink* sink, co
 | 参数项 | 描述 |
 | -- | -- |
 | [OH_LowPowerVideoSink](capi-lowpowervideosink-oh-lowpowervideosink.md)\* sink | 指向OH_LowPowerVideoSink实例的指针。 |
-| [const OHNativeWindow](../../apis-arkgraphics2d/c-apis/capi-nativewindow-nativewindow.md)\* surface | 指向OHNativeWindow实例的指针。请参考[OHNativeWindow](../../apis-arkgraphics2d/c-apis/capi-nativewindow-nativewindow.md) |
+| const OHNativeWindow\* surface | 指向OHNativeWindow实例的指针。请参考[OHNativeWindow](../../apis-arkgraphics2d/c-apis/capi-oh-nativebuffer-nativewindow.md) |
 
 **返回值：**
 

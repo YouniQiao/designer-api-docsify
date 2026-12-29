@@ -39,7 +39,7 @@ Provides the enum variables, structures, and macros used in the SCSI Peripheral 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
 | [ScsiPeripheral_DdkErrCode](#scsiperipheral_ddkerrcode) | ScsiPeripheral_DdkErrCode | Enumerates the SCSI Peripheral DDK error codes. |
-| [ScsiPeripheral_Status](#scsiperipheral_status) | ScsiPeripheral_Status | Enumerates the SCSI status codes used for the response. |
+| [ScsiPeripheral_Status](#scsiperipheral_status) | ScsiPeripheral_Status | Enumerates the SCSI statuses used for the response. |
 
 ### Macros
 
@@ -92,7 +92,7 @@ enum ScsiPeripheral_Status
 
 **Description**
 
-Enumerates the SCSI status codes used for the response.
+Enumerates the SCSI statuses used for the response.
 
 <!--Device-enum ScsiPeripheral_Status--><!--Device-enum ScsiPeripheral_Status-End-->
 

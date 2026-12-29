@@ -4,7 +4,7 @@
 type OnMicrophoneCaptureStateChangeCallback = (event: MicrophoneCaptureStateChangeInfo) => void
 ```
 
-当页面麦克风状态发生改变时触发此回调。
+当网页麦克风状态发生改变时触发此回调。
 
 **起始版本：** 23
 

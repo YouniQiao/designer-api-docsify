@@ -64,7 +64,7 @@ For curves not controlled by animationDuration, see the [Interpolation calculati
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | number | Yes | Animation duration for page switching of **Tabs**.<br>Default value:<br>API version 10 and earlier, when this attribute is not set or is set to null, the default value is 0, that is, no animation is applied to page switching of **Tabs**. When it is set to a value less than 0 or undefined, the default value is 300.<br>Since API version 11, when this attribute is not set or is set to an abnormal value, and tab bar is set to the BottomTabBarStyle style, the default value is 0. When tab bar is set to another style, the default value is 300.<br>Unit: ms<br>Value range: [0, +∞) @returns { TabsAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @crossplatform<br>**Since:** 10 |
+| value | number | Yes | Animation duration for page switching of **Tabs**.<br>Default value:<br>API version 10 and earlier, when this attribute is not set or is set to null, the default value is 0, that is, no animation is applied to page switching of **Tabs**. When it is set to a value less than 0 or undefined, the default value is 300.<br>Since API version 11, when this attribute is not set or is set to an abnormal value, and tab bar is set to the BottomTabBarStyle style, the default value is 0. When tab bar is set to another style, the default value is 300.<br>Unit: ms<br>Value range: [0, +∞) |
 
 ## animationMode
 
@@ -535,8 +535,8 @@ Sets the maximum number of cached child components and the cache mode. If this a
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| count | number | Yes | Maximum number of cached child components.<br>Value range: [0, +∞). If the value is set to a number less than 0, the child components are not subject to cache management. When the number of cached child components exceeds this value, the child components that are no longer needed are automatically released. @param { TabsCacheMode } mode - Cache mode of the child components.<br>Default value: **TabsCacheMode.CACHE_BOTH_SIDE** @returns { TabsAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 19 dynamic |
-| mode | [TabsCacheMode](arkts-arkui-tabs-comp-tabscachemode-e.md) | Yes |  |
+| count | number | Yes | Maximum number of cached child components.<br>Value range: [0, +∞). If the value is set to a number less than 0, the child components are not subject to cache management. When the number of cached child components exceeds this value, the child components that are no longer needed are automatically released. |
+| mode | [TabsCacheMode](arkts-arkui-tabs-comp-tabscachemode-e.md) | Yes | Cache mode of the child components.<br>Default value: **TabsCacheMode.CACHE_BOTH_SIDE** |
 
 ## customContentTransition
 

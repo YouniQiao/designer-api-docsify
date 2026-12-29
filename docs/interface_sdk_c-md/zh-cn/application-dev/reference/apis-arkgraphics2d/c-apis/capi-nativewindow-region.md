@@ -28,6 +28,6 @@ typedef struct Region {...} Region
 | rects.y | <!--Device-rects.y--><!--Device-rects.y-End--> |
 | rects.w | <!--Device-rects.w--><!--Device-rects.w-End--> |
 | rects.h | <!--Device-rects.h--><!--Device-rects.h-End--> |
-| int32_t rectNumber | 如果rectNumber是0，默认Buffer大小为脏区<br><!--Device-int32_t rectNumber--><!--Device-int32_t rectNumber-End--> |
+| int32_t rectNumber | 如果rectNumber为0，默认Buffer大小为脏区。<br><!--Device-int32_t rectNumber--><!--Device-int32_t rectNumber-End--> |
 
 

@@ -1,6 +1,6 @@
 # @ohos.data.modelManager(模型管理)
 
-为系统应用提供模型管理能力，如管理系统AI模型。模型接入模型管理后可实现更新检查、下载、暂停、恢复、取消、状态信息查询、下载授权结果通知与模型状态订阅。
+为系统应用提供模型管理能力，如管理系统AI模型。模型接入模型管理后可实现更新检查、下载、暂停、恢复、取消、清理、信息查询、下载授权结果通知与模型状态订阅。
 
 **起始版本：** 26.1.0
 
@@ -25,9 +25,11 @@ import { modelManager } from '@kit.ModelManagerSystemKit';
 | --- | --- |
 | [cancelDownload](arkts-modelmanagersystem-modelmanager-canceldownload-f-sys.md#canceldownload-1) | 取消指定模型的下载。使用Promise异步回调。 |
 | [checkModelUpdate](arkts-modelmanagersystem-modelmanager-checkmodelupdate-f-sys.md#checkmodelupdate-1) | 检查指定模型是否有可用更新的版本。本接口仅检查更新，不触发下载。使用Promise异步回调。 |
+| [cleanModel](arkts-modelmanagersystem-modelmanager-cleanmodel-f-sys.md#cleanmodel-1) | 清理指定模型。使用Promise异步回调。 |
 | [downloadModel](arkts-modelmanagersystem-modelmanager-downloadmodel-f-sys.md#downloadmodel-1) | 下载指定模型。使用Promise异步回调。 |
 | [downloadWithAuthorization](arkts-modelmanagersystem-modelmanager-downloadwithauthorization-f-sys.md#downloadwithauthorization-1) | 系统应用自身获得用户明确授权后启动下载。使用Promise异步回调。 |
 | [getInstallModelInfo](arkts-modelmanagersystem-modelmanager-getinstallmodelinfo-f-sys.md#getinstallmodelinfo-1) | 查询指定模型的状态信息。使用Promise异步回调。 |
+| [getModelList](arkts-modelmanagersystem-modelmanager-getmodellist-f-sys.md#getmodellist-1) | 查询全量模型状态信息。使用Promise异步回调。 |
 | [offModelStatusChange](arkts-modelmanagersystem-modelmanager-offmodelstatuschange-f-sys.md#offmodelstatuschange-1) | 取消订阅指定模型的状态变化事件。 |
 | [onModelStatusChange](arkts-modelmanagersystem-modelmanager-onmodelstatuschange-f-sys.md#onmodelstatuschange-1) | 订阅指定模型的状态变化的监听事件。 |
 | [pauseDownload](arkts-modelmanagersystem-modelmanager-pausedownload-f-sys.md#pausedownload-1) | 暂停指定模型的下载。使用Promise异步回调。 |

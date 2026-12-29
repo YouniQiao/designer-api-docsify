@@ -182,7 +182,7 @@ enum OH_Drawing_CanvasShadowFlags
 | 枚举项 | 描述 |
 | -- | -- |
 | SHADOW_FLAGS_NONE | 无阴影标志。<br><!--Device-SHADOW_FLAGS_NONE--><!--Device-SHADOW_FLAGS_NONE-End--> |
-| SHADOW_FLAGS_TRANSPARENT_OCCLUDER | 遮挡物对象不透明标志。<br><!--Device-SHADOW_FLAGS_TRANSPARENT_OCCLUDER--><!--Device-SHADOW_FLAGS_TRANSPARENT_OCCLUDER-End--> |
+| SHADOW_FLAGS_TRANSPARENT_OCCLUDER | 遮挡物对象透明标志。<br><!--Device-SHADOW_FLAGS_TRANSPARENT_OCCLUDER--><!--Device-SHADOW_FLAGS_TRANSPARENT_OCCLUDER-End--> |
 | SHADOW_FLAGS_GEOMETRIC_ONLY | 不分析阴影标志。<br><!--Device-SHADOW_FLAGS_GEOMETRIC_ONLY--><!--Device-SHADOW_FLAGS_GEOMETRIC_ONLY-End--> |
 | SHADOW_FLAGS_ALL | 使能以上所有阴影标志。<br><!--Device-SHADOW_FLAGS_ALL--><!--Device-SHADOW_FLAGS_ALL-End--> |
 
@@ -1208,7 +1208,7 @@ OH_Drawing_ErrorCode OH_Drawing_CanvasDrawGlyphs(const OH_Drawing_Canvas* canvas
 
 | 类型 | 说明 |
 | -- | -- |
-| [OH_Drawing_ErrorCode](capi-drawing-error-code-h.md#oh_drawing_errorcode) | 返回OH_DRAWING_SUCCESS表示操作成功。<br>返回OH_DRAWING_ERROR_INCORRECT_PARAMETER，可能原因：canvas、glyphIds、positions和font中的任何一个为NULL。<br>返回OH_DRAWING_ERROR_PARAMETER_OUT_OF_RANGE，可能原因如下：<br>- glyphIdOffset或positionOffset小于0；<br>- glyphIdCount小于glyphIdOffset + glyphCount；<br>- positionCount小于positionOffset + glyphCount；<br>- glyphIdOffset小于0；<br>- positionOffset小于0；<br>- glyphCount小于或等于0。 |
+| [OH_Drawing_ErrorCode](capi-drawing-error-code-h.md#oh_drawing_errorcode) | 返回OH_DRAWING_SUCCESS表示操作成功。<br>返回OH_DRAWING_ERROR_INCORRECT_PARAMETER，可能原因：canvas、glyphIds、positions和font中的任何一个为NULL。<br>返回OH_DRAWING_ERROR_PARAMETER_OUT_OF_RANGE，可能原因如下：<br>- glyphIdOffset或positionOffset小于0；<br>- glyphIdCount小于glyphIdOffset + glyphCount；<br>- positionCount小于positionOffset + glyphCount；<br>- glyphCount小于或等于0。 |
 
 ### OH_Drawing_CanvasClipRect()
 

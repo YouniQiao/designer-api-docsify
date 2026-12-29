@@ -28,7 +28,7 @@ import { modelManager } from '@kit.ModelManagerSystemKit';
 errorCode?: number
 ```
 
-Error code delivered with the status. This parameter is valid only in event callback. When the user is waiting for authorization, the value is 37004001. When the user rejects the authorization, the value is 37004002. When the user agrees to the authorization, the value is 37004003. If the disk space of the device is insufficient during the decompression of the model file, the value is 37003005. 37001002 if the model download, copy, or installation fails for some other reason. The value must be an integer. Default value: undefined.
+Error code delivered with the status. This parameter is valid only in event callback. When the user is waiting for authorization, the value is 37004001. When the user rejects the authorization, the value is 37004002. When the user agrees to the authorization, the value is 37004003. If the disk space of the device is insufficient during the decompression of the model file, the value is 37003005. If the download is suspended due to network problems, the value is 37003004. If the model fails to be downloaded, copied, or installed due to other reasons, the value is 37001002. If an internal service error occurs during model download, the value is 37001001. The value must be an integer. Default value: undefined.
 
 **Type:** number
 

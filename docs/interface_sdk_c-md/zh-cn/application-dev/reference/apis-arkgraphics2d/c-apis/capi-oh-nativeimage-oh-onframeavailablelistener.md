@@ -6,7 +6,7 @@ typedef struct OH_OnFrameAvailableListener {...} OH_OnFrameAvailableListener
 
 ## 概述
 
-一个OH_NativeImage的监听者，通过OH_NativeImage_SetOnFrameAvailableListener接口注册该监听结构体，当有buffer可获取时，将触发回调给用户。
+一个OH_NativeImage的监听者，通过[OH_NativeImage_SetOnFrameAvailableListener()](capi-native-image-h.md#oh_nativeimage_setonframeavailablelistener)接口注册该监听结构体， 当有buffer可获取时，将触发回调给用户。
 
 <!--Device-struct OH_OnFrameAvailableListener {...}--><!--Device-struct OH_OnFrameAvailableListener {...}-End-->
 
@@ -24,7 +24,7 @@ typedef struct OH_OnFrameAvailableListener {...} OH_OnFrameAvailableListener
 
 | 名称 | 描述 |
 | -- | -- |
-| void \*context | 用户自定义的上下文信息，会在回调触发时返回给用户<br><!--Device-void *context--><!--Device-void *context-End--> |
-| [OH_OnFrameAvailable](capi-native-image-h.md#oh_onframeavailable) onFrameAvailable | 有buffer可获取时触发的回调函数<br><!--Device-OH_OnFrameAvailable onFrameAvailable--><!--Device-OH_OnFrameAvailable onFrameAvailable-End--> |
+| void \*context | 用户自定义的上下文信息，会在回调触发时返回给用户。<br><!--Device-void *context--><!--Device-void *context-End--> |
+| [OH_OnFrameAvailable](capi-native-image-h.md#oh_onframeavailable) onFrameAvailable | 有buffer可获取时触发的回调函数。<br><!--Device-OH_OnFrameAvailable onFrameAvailable--><!--Device-OH_OnFrameAvailable onFrameAvailable-End--> |
 
 

@@ -6,7 +6,7 @@ typedef struct OH_NativeBuffer_ColorXY {...} OH_NativeBuffer_ColorXY
 
 ## Overview
 
-Indicates the color x and y.
+Represents the X and Y coordinates of the primary color.
 
 <!--Device-struct OH_NativeBuffer_ColorXY {...}--><!--Device-struct OH_NativeBuffer_ColorXY {...}-End-->
 
@@ -24,7 +24,7 @@ Indicates the color x and y.
 
 | Name | Description |
 | -- | -- |
-| float x | color X<br><!--Device-float x--><!--Device-float x-End--> |
-| float y | color Y<br><!--Device-float y--><!--Device-float y-End--> |
+| float x | X coordinate of the primary color.<br>**Since**: 12<br><!--Device-float x--><!--Device-float x-End--> |
+| float y | Y coordinate of the primary color.<br>**Since**: 12<br><!--Device-float y--><!--Device-float y-End--> |
 
 

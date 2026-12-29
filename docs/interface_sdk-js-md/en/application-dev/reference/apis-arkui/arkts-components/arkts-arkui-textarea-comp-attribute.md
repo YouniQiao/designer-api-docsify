@@ -1007,7 +1007,7 @@ Sets the maximum font scale factor of the text.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| scale | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;number &#124; [Resource](../arkts-apis/arkts-arkui-resource-t.md)&gt; | Yes | Maximum font scale factor of the text. The undefined type is supported. <br>Value range: [1, +∞) <br>**Note:** <br>If the value is less than 1, it is processed as 1. Abnormal values do not take effect by default. <br>Before using this API, configure the configuration.json file and app.json5 file in the project. For details, see [Example 17: Setting the Minimum and Maximum Font Scale Factors](../../../reference/apis-arkui/arkui-ts/ts-basic-components-textarea.md#example-17-setting-the-minimum-and-maximum-font-scale-factors). @returns { TextAreaAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform<br>**Since:** 20 |
+| scale | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;number &#124; [Resource](../arkts-apis/arkts-arkui-resource-t.md)&gt; | Yes | Maximum font scale factor of the text. The undefined type is supported. <br>Value range: [1, +∞) <br>**Note:** <br>If the value is less than 1, it is processed as 1. Abnormal values do not take effect by default. <br>Before using this API, configure the configuration.json file and app.json5 file in the project. For details, see [Example 17: Setting the Minimum and Maximum Font Scale Factors](../../../reference/apis-arkui/arkui-ts/ts-basic-components-textarea.md#example-17-setting-the-minimum-and-maximum-font-scale-factors). |
 
 ## maxFontSize
 

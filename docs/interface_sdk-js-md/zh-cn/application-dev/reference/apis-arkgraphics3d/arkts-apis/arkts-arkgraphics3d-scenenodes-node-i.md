@@ -185,7 +185,7 @@ position: Position3
 rotation: Quaternion
 ```
 
-节点旋转角度。
+节点旋转，使用归一化后的四元数表示，默认值为(0, 0, 0, 1)，表示无旋转。
 
 **类型：** [Quaternion](arkts-arkgraphics3d-scenetypes-quaternion-i.md)
 

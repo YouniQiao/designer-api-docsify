@@ -1749,6 +1749,8 @@ createTransaction(options?: TransactionOptions): Promise<Transaction>
 
 create a transaction instance and begin.
 
+<br>A maximum of four concurrent transaction connections (each transaction object occupies one connection) can exist simultaneously in one RdbStore. If the limit is exceeded, error 14800015 is returned. In this case, check whether transaction objects are held for too long or too many concurrent transactions exist. If the problem persists, wait for existing transactions to be released and try again.
+
 **Since:** 14
 
 <!--Device-RdbStore-createTransaction(options?: TransactionOptions): Promise<Transaction>--><!--Device-RdbStore-createTransaction(options?: TransactionOptions): Promise<Transaction>-End-->
@@ -4077,7 +4079,9 @@ try {
 on(event: 'autoSyncProgress', progress: Callback<ProgressDetails>): void
 ```
 
-Register an automatic synchronization callback to the database.
+Registers a callback for automatic sync progress.
+
+<br>The callback is invoked during automatic sync when device-cloud sync is enabled and the network is available. The callback may be invoked multiple times during one sync. The [schedule](arkts-arkdata-relationalstore-progressdetails-i.md#schedule) field indicates whether the sync is beginning, in progress, or finished.
 
 **Since:** 11
 
@@ -4090,7 +4094,7 @@ Register an automatic synchronization callback to the database.
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | event | 'autoSyncProgress' | Yes | Indicates the event must be string 'autoSyncProgress'. |
-| progress | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[ProgressDetails](arkts-arkdata-relationalstore-progressdetails-i.md)&gt; | Yes | Callback used to return the [ProgressDetails](arkts-arkdata-relationalstore-progressdetails-i.md) result. |
+| progress | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;[ProgressDetails](arkts-arkdata-relationalstore-progressdetails-i.md)&gt; | Yes | Callback used to return the [ProgressDetails](arkts-arkdata-relationalstore-progressdetails-i.md) result. It is invoked when the automatic sync progress changes. |
 
 **Error codes:**
 

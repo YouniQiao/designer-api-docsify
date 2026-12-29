@@ -46,6 +46,8 @@ Obtains an RDB store. This API uses a promise to return the result. You can set 
 
 **Deprecated since:** 9
 
+**Substitutes:** [getRdbStore](arkts-arkdata-relationalstore-getrdbstore-f.md#getrdbstore-2)(context: Context, config: StoreConfig)
+
 <!--Device-rdb-function getRdbStore(context: Context, config: StoreConfig, version: number): Promise<RdbStore>--><!--Device-rdb-function getRdbStore(context: Context, config: StoreConfig, version: number): Promise<RdbStore>-End-->
 
 **System capability:** SystemCapability.DistributedDataManager.RelationalStore.Core

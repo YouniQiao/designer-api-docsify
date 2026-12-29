@@ -40,6 +40,26 @@ extParam?: string
 
 **系统接口：** 此接口为系统接口。
 
+## modelId
+
+```TypeScript
+modelId?: string
+```
+
+模型ID。仅用于查询结果返回，作为接口入参时服务端不解析其含义。最大长度为256字节。默认值：""。
+
+**类型：** string
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-ModelInfo-modelId?: string--><!--Device-ModelInfo-modelId?: string-End-->
+
+**系统能力：** SystemCapability.DistributedDataManager.ModelManager
+
+**系统接口：** 此接口为系统接口。
+
 ## modelName
 
 ```TypeScript

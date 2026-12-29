@@ -4,7 +4,7 @@
 type OnCameraCaptureStateChangeCallback = (event: CameraCaptureStateChangeInfo) => void
 ```
 
-当页面摄像设备状态发生改变时触发此回调。
+当网页摄像头状态发生改变时触发此回调。
 
 **起始版本：** 23
 

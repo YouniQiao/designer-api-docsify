@@ -16,7 +16,7 @@ export function resumeDownload(modelInfo: ModelInfo): Promise<void>
 
 **起始版本：** 26.1.0
 
-**需要权限：** [ohos.permission.DCAS_OTA_PERMISSION](../../../security/AccessToken/permissions-for-all.md#ohospermissiondcas_ota_permission)
+**需要权限：** [ohos.permission.AUTH_MODEL_DOWNLOAD](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionauth_model_download)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -50,3 +50,5 @@ export function resumeDownload(modelInfo: ModelInfo): Promise<void>
 | [37002003](../errorcode-modelManager.md#37002003-模型不支持) | Model not supported. |
 | [37003001](../errorcode-modelManager.md#37003001-当前模型状态不允许操作) | Operation not allowed in current state. |
 | [37003002](../errorcode-modelManager.md#37003002-下载任务不存在) | Download task not found. |
+| [37003004](../errorcode-modelManager.md#37003004-网络不可用) | Network unavailable. |
+| [37003006](../errorcode-modelManager.md#37003006-wlan不可用) | WLAN unavailable. |

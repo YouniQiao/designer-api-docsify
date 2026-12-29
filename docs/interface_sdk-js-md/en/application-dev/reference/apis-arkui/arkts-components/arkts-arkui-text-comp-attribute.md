@@ -1051,7 +1051,7 @@ The line height equals the input parameter **value** multiplied by **fontHeight*
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | number &#124; undefined | Yes | Line height multiple. <br>Value range: [0, +∞) <br>**NOTE:** <br>- Values less than 0 does not take effect. <br>- Value **0** functions the same as **1**, leaving line height unchanged. <br>- Decimal values are supported. <br>- If the value is **undefined**, the default line height is used. @returns { TextAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @form @atomicservice @since 22 dynamic |
+| value | number &#124; undefined | Yes | Line height multiple. <br>Value range: [0, +∞) <br>**NOTE:** <br>- Values less than 0 does not take effect. <br>- Value **0** functions the same as **1**, leaving line height unchanged. <br>- Decimal values are supported. <br>- If the value is **undefined**, the default line height is used. |
 
 ## lineSpacing
 
@@ -1077,7 +1077,7 @@ If this parameter and [lineHeightMultiple](#lineheightmultiple) are set at the s
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | [LengthMetrics](../arkts-apis/arkts-arkui-graphics-lengthmetrics-c.md) | Yes | Line spacing. <br>The value range is [0, +∞). If the value is less than 0, the default value **0** is used. @returns { TextAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 12 dynamic |
+| value | [LengthMetrics](../arkts-apis/arkts-arkui-graphics-lengthmetrics-c.md) | Yes | Line spacing. <br>The value range is [0, +∞). If the value is less than 0, the default value **0** is used. |
 
 ## lineSpacing
 
@@ -1154,7 +1154,7 @@ Sets the maximum font scale factor for text.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| scale | number &#124; [Resource](../arkts-apis/arkts-arkui-resource-t.md) | Yes | Maximum font scale factor for text. <br>Value range: [1, +∞) <br>**NOTE:** <br>Values less than 1 are treated as **1**. Other invalid values are ineffective by default. @returns { TextAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform<br>**Since:** 20 |
+| scale | number &#124; [Resource](../arkts-apis/arkts-arkui-resource-t.md) | Yes | Maximum font scale factor for text. <br>Value range: [1, +∞) <br>**NOTE:** <br>Values less than 1 are treated as **1**. Other invalid values are ineffective by default. |
 
 ## maxFontSize
 

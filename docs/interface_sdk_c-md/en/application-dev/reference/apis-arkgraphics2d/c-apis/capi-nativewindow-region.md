@@ -6,7 +6,7 @@ typedef struct Region {...} Region
 
 ## Overview
 
-indicates a dirty region where content is updated.
+Indicates the rectangular area(dirty area) where the contents of the local window OHNativeWindow need to be updated.
 
 <!--Device-struct Region {...}--><!--Device-struct Region {...}-End-->
 
@@ -28,6 +28,6 @@ indicates a dirty region where content is updated.
 | rects.y | <!--Device-rects.y--><!--Device-rects.y-End--> |
 | rects.w | <!--Device-rects.w--><!--Device-rects.w-End--> |
 | rects.h | <!--Device-rects.h--><!--Device-rects.h-End--> |
-| int32_t rectNumber | if rectNumber is 0, fill the Buffer dirty size by default<br><!--Device-int32_t rectNumber--><!--Device-int32_t rectNumber-End--> |
+| int32_t rectNumber | If rectNumber is 0, the default buffer size is dirty.<br><!--Device-int32_t rectNumber--><!--Device-int32_t rectNumber-End--> |
 
 

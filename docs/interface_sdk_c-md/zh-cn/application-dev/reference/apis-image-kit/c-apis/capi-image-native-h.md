@@ -120,7 +120,7 @@ Image_ErrorCode OH_ImageNative_GetByteBuffer(OH_ImageNative *image, uint32_t com
 | -- | -- |
 | [OH_ImageNative](capi-image-nativemodule-oh-imagenative.md) \*image | 表示OH_ImageNative native对象的指针。 |
 | uint32_t componentType | 表示组件的类型。通过[OH_ImageNative_GetComponentTypes()](capi-image-native-h.md#oh_imagenative_getcomponenttypes)接口获取。 |
-| [OH_NativeBuffer](../../apis-arkgraphics2d/c-apis/capi-oh-nativebuffer-oh-nativebuffer.md) \*\*nativeBuffer | 表示作为获取结果的OH_NativeBuffer缓冲区对象的指针。 |
+| OH_NativeBuffer \*\*nativeBuffer | 表示作为获取结果的OH_NativeBuffer缓冲区对象的指针。 |
 
 **返回值：**
 

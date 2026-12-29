@@ -32,7 +32,7 @@ AUTO_CLEANUP
 ENTER_BACK_FORWARD_CACHE = 0
 ```
 
-页面进入BFCache。
+页面进入BFCache（Back/Forward Cache，前进/后退缓存）。
 
 **起始版本：** 12
 

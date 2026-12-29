@@ -40,6 +40,26 @@ Model extended parameter, which is defined by developers and has no fixed format
 
 **System API:** This is a system API.
 
+## modelId
+
+```TypeScript
+modelId?: string
+```
+
+Model ID, which is used only for query result return. When this parameter is used as an interface input parameter, the server does not parse its meaning. The maximum length is 256 bytes. Default value: ""
+
+**Type:** string
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-ModelInfo-modelId?: string--><!--Device-ModelInfo-modelId?: string-End-->
+
+**System capability:** SystemCapability.DistributedDataManager.ModelManager
+
+**System API:** This is a system API.
+
 ## modelName
 
 ```TypeScript

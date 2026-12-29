@@ -169,8 +169,47 @@ emboss(outlineWidth: number, embossParam: EmbossParam): Filter
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| outlineWidth | number | 是 | 描边宽度，单位为px。主体向外扩展出宽度为outlineWidth的透明描边，超过作用图像范围自动截断。取值范围为[0.0, +∞)。 @param { EmbossParam } embossParam - 浮雕多重光效参数，包括折射、边缘光照、压暗、点光源和方向光等。 @returns { Filter } 返回已添加效果的Filter实例，用于继续添加效果或获取处理后的图像。 @syscap SystemCapability.Multimedia.Image.Core @systemapi @stagemodelonly @since 26.1.0 dynamic&static |
-| embossParam | [EmbossParam](arkts-arkgraphics2d-effectkit-embossparam-i-sys.md) | 是 |  |
+| outlineWidth | number | 是 | 描边宽度，单位为px。主体向外扩展出宽度为outlineWidth的透明描边，超过作用图像范围自动截断。取值范围为[0.0, +∞)。 |
+| embossParam | [EmbossParam](arkts-arkgraphics2d-effectkit-embossparam-i-sys.md) | 是 | 浮雕多重光效参数，包括折射、边缘光照、压暗、点光源和方向光等。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| [Filter](arkts-arkgraphics2d-effectkit-filter-i.md) | 返回已添加效果的Filter实例，用于继续添加效果或获取处理后的图像。 |
+
+## getGpuMemoryStatistics
+
+```TypeScript
+getGpuMemoryStatistics(): string
+```
+
+获取上一次图像渲染的GPU内存统计信息，以格式化字符串返回。统计信息在当前Filter实例渲染期间计算并缓存到实例内，应用自行决定如何输出返回的字符串（如打印到hilog或写入文件）。
+
+> **说明：** 
+> 
+> 当应用未调用[setGpuResourceTag()](#setgpuresourcetag)时，
+> customTagId默认为0，使用调用过的滤镜类型生成默认标签名称（如"blur"、"blur+brightness"）；当调用
+> [setGpuResourceTag()](#setgpuresourcetag)但传入的
+> customTagName为空字符串时，同样使用默认标签名称。
+> 
+> 本接口仅适用于维测。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-Filter-getGpuMemoryStatistics(): string--><!--Device-Filter-getGpuMemoryStatistics(): string-End-->
+
+**系统能力：** SystemCapability.Multimedia.Image.Core
+
+**系统接口：** 此接口为系统接口。
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| string | 上一次图像渲染对GPU内存占用的统计信息。当无统计信息（如使用了CPU渲染或尚未渲染）时返回空字符串。 |
 
 ## halftone
 
@@ -201,8 +240,14 @@ halftone(halftoneParam: HalftoneParam, outlineWidth?: number, shadowOptions?: Sh
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | halftoneParam | [HalftoneParam](arkts-arkgraphics2d-effectkit-halftoneparam-i-sys.md) | 是 | 网点的配置参数。 |
-| outlineWidth | number | 否 | 可选参数，描边宽度，单位为px。主体向外扩展出宽度为outlineWidth的白色边缘，超过作用的图像范围时自动截断。取值范围为[0, +∞)，超出取值范围时按边界值截断。默认值为0.0。 @param { ShadowOptions } [shadowOptions] - 可选参数，阴影的配置参数，不传时使用默认阴影配置。 @returns { Filter } 返回已添加效果的Filter实例，用于继续添加效果或获取处理后的图像。 @syscap SystemCapability.Multimedia.Image.Core @systemapi @stagemodelonly @since 26.1.0 dynamic&static |
-| shadowOptions | [ShadowOptions](arkts-arkgraphics2d-effectkit-shadowoptions-i-sys.md) | 否 |  |
+| outlineWidth | number | 否 | 可选参数，描边宽度，单位为px。主体向外扩展出宽度为outlineWidth的白色边缘，超过作用的图像范围时自动截断。取值范围为[0, +∞)，超出取值范围时按边界值截断。默认值为0.0。 |
+| shadowOptions | [ShadowOptions](arkts-arkgraphics2d-effectkit-shadowoptions-i-sys.md) | 否 | 可选参数，阴影的配置参数，不传时使用默认阴影配置。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| [Filter](arkts-arkgraphics2d-effectkit-filter-i.md) | 返回已添加效果的Filter实例，用于继续添加效果或获取处理后的图像。 |
 
 ## iridescence
 
@@ -235,8 +280,14 @@ iridescence(iridescenceParam: IridescenceParam, outlineWidth?: number, shadowOpt
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | iridescenceParam | [IridescenceParam](arkts-arkgraphics2d-effectkit-iridescenceparam-i-sys.md) | 是 | 光谱相关的参数，用于设置光谱条纹密度、光谱方向和进度。 |
-| outlineWidth | number | 否 | 可选参数，描边宽度，单位为px。主体向外扩展出宽度为outlineWidth的白色边缘，超过作用图像范围自动截断。取值范围为[0.0, +∞)，默认值为0.0。 @param { ShadowOptions } [shadowOptions] - 可选参数，阴影配置参数，不传时使用默认阴影配置。 @returns { Filter } 返回已添加效果的Filter实例，用于继续添加效果或获取处理后的图像。 @syscap SystemCapability.Multimedia.Image.Core @systemapi @stagemodelonly @since 26.1.0 dynamic&static |
-| shadowOptions | [ShadowOptions](arkts-arkgraphics2d-effectkit-shadowoptions-i-sys.md) | 否 |  |
+| outlineWidth | number | 否 | 可选参数，描边宽度，单位为px。主体向外扩展出宽度为outlineWidth的白色边缘，超过作用图像范围自动截断。取值范围为[0.0, +∞)，默认值为0.0。 |
+| shadowOptions | [ShadowOptions](arkts-arkgraphics2d-effectkit-shadowoptions-i-sys.md) | 否 | 可选参数，阴影配置参数，不传时使用默认阴影配置。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| [Filter](arkts-arkgraphics2d-effectkit-filter-i.md) | 返回已添加效果的Filter实例，用于继续添加效果或获取处理后的图像。 |
 
 ## outline
 
@@ -266,5 +317,46 @@ outline(outlineWidth: number, shadowOptions?: ShadowOptions): Filter
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| outlineWidth | number | 是 | 描边宽度，单位为px。主体向外扩展出宽度为outlineWidth的白色边缘，超过作用的图像范围时自动截断。取值范围为[0, +∞)，超出取值范围时按边界值截断。 @param { ShadowOptions } [shadowOptions] - 可选参数，阴影的配置参数，不传时使用默认阴影配置。 @returns { Filter } 返回已添加效果的Filter实例，用于继续添加效果或获取处理后的图像。 @syscap SystemCapability.Multimedia.Image.Core @systemapi @stagemodelonly @since 26.1.0 dynamic&static |
-| shadowOptions | [ShadowOptions](arkts-arkgraphics2d-effectkit-shadowoptions-i-sys.md) | 否 |  |
+| outlineWidth | number | 是 | 描边宽度，单位为px。主体向外扩展出宽度为outlineWidth的白色边缘，超过作用的图像范围时自动截断。取值范围为[0, +∞)，超出取值范围时按边界值截断。 |
+| shadowOptions | [ShadowOptions](arkts-arkgraphics2d-effectkit-shadowoptions-i-sys.md) | 否 | 可选参数，阴影的配置参数，不传时使用默认阴影配置。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| [Filter](arkts-arkgraphics2d-effectkit-filter-i.md) | 返回已添加效果的Filter实例，用于继续添加效果或获取处理后的图像。 |
+
+## setGpuResourceTag
+
+```TypeScript
+setGpuResourceTag(customTagId: number, customTagName: string): Filter
+```
+
+为滤镜设置自定义的GPU资源标签，用于GPU内存追踪。该标签对当前Filter实例执行的渲染生效。
+
+> **说明：** 
+> 
+> 本接口仅适用于维测。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+<!--Device-Filter-setGpuResourceTag(customTagId: int, customTagName: string): Filter--><!--Device-Filter-setGpuResourceTag(customTagId: int, customTagName: string): Filter-End-->
+
+**系统能力：** SystemCapability.Multimedia.Image.Core
+
+**系统接口：** 此接口为系统接口。
+
+**参数：**
+
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| customTagId | number | 是 | 应用设置的自定义标签ID。 |
+| customTagName | string | 是 | 应用设置的自定义标签名称，最长64字符，超出部分自动截断。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| [Filter](arkts-arkgraphics2d-effectkit-filter-i.md) | 返回Filter实例，支持链式调用。 |

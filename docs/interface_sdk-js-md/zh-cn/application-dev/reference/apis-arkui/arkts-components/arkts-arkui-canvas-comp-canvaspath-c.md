@@ -308,11 +308,11 @@ roundRect(x: number, y: number, w: number, h: number, radii?: number | Array<num
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| x | number | 是 | 指定矩形的左上角x坐标值。<br> null按0处理，undefined按无效值处理，不进行绘制。<br>如需绘制完整矩形，取值范围：[0, Canvas宽度)。<br>默认单位：vp @param { number } y - 指定矩形的左上角y坐标值。<br> null按0处理，undefined按无效值处理，不进行绘制。<br>如需绘制完整矩形，取值范围：[0, Canvas高度)。<br>默认单位：vp @param { number } w - 指定矩形的宽度，设置负值为向左绘制。<br> null按0处理，undefined按无效值处理，不进行绘制。<br>如需绘制完整矩形，取值范围：[-x, Canvas宽度 - x]。<br>默认单位：vp @param { number } h - 指定矩形的高度，设置负值为向上绘制。<br> null按0处理，undefined按无效值处理，不进行绘制。<br>如需绘制完整矩形，取值范围：[-y, Canvas高度 - y]。<br>默认单位：vp @param { number &#124; Array<number> } [radii] - 指定用于矩形角的圆弧半径的数字或列表。<br>参数类型为number时，所有矩形角的圆弧半径按该数字执行。<br>参数类型为Array\<number>时，数目为1-4个按下面执行：<br>  1. [所有矩形角的圆弧半径]<br>  2. [左上及右下矩形角的圆弧半径, 右上及左下矩形角的圆弧半径]<br>  3. [左上矩形角的圆弧半径, 右上及左下矩形角的圆弧半径, 右下矩形角的圆弧半径]<br>  4. [左上矩形角的圆弧半径, 右上矩形角的圆弧半径, 右下矩形角的圆弧半径, 左下矩形角的圆弧半径]<br> radii存在负数或列表的数目不在[1,4]内时抛出异常，错误码：103701。<br>默认值：0，null和undefined按默认值处理。<br>圆弧半径超过矩形宽高时会等比例缩放到宽高的长度。<br>默认单位：vp |
-| y | number | 是 |  |
-| w | number | 是 |  |
-| h | number | 是 |  |
-| radii | number &#124; Array&lt;number&gt; | 否 |  |
+| x | number | 是 | 指定矩形的左上角x坐标值。<br> null按0处理，undefined按无效值处理，不进行绘制。<br>如需绘制完整矩形，取值范围：[0, Canvas宽度)。<br>默认单位：vp |
+| y | number | 是 | 指定矩形的左上角y坐标值。<br> null按0处理，undefined按无效值处理，不进行绘制。<br>如需绘制完整矩形，取值范围：[0, Canvas高度)。<br>默认单位：vp |
+| w | number | 是 | 指定矩形的宽度，设置负值为向左绘制。<br> null按0处理，undefined按无效值处理，不进行绘制。<br>如需绘制完整矩形，取值范围：[-x, Canvas宽度 - x]。<br>默认单位：vp |
+| h | number | 是 | 指定矩形的高度，设置负值为向上绘制。<br> null按0处理，undefined按无效值处理，不进行绘制。<br>如需绘制完整矩形，取值范围：[-y, Canvas高度 - y]。<br>默认单位：vp |
+| radii | number &#124; Array&lt;number&gt; | 否 | 指定用于矩形角的圆弧半径的数字或列表。<br>参数类型为number时，所有矩形角的圆弧半径按该数字执行。<br>参数类型为Array\<number>时，数目为1-4个按下面执行：<br>  1. [所有矩形角的圆弧半径]<br>  2. [左上及右下矩形角的圆弧半径, 右上及左下矩形角的圆弧半径]<br>  3. [左上矩形角的圆弧半径, 右上及左下矩形角的圆弧半径, 右下矩形角的圆弧半径]<br>  4. [左上矩形角的圆弧半径, 右上矩形角的圆弧半径, 右下矩形角的圆弧半径, 左下矩形角的圆弧半径]<br> radii存在负数或列表的数目不在[1,4]内时抛出异常，错误码：103701。<br>默认值：0，null和undefined按默认值处理。<br>圆弧半径超过矩形宽高时会等比例缩放到宽高的长度。<br>默认单位：vp |
 
 **错误码：**
 

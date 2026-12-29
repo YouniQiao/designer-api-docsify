@@ -16,7 +16,7 @@ Restores the download of the specified model. Use Promise asynchronous callbacks
 
 **Since:** 26.1.0
 
-**Required permissions:** [ohos.permission.DCAS_OTA_PERMISSION](../../../security/AccessToken/permissions-for-all.md#ohospermissiondcas_ota_permission)
+**Required permissions:** [ohos.permission.AUTH_MODEL_DOWNLOAD](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionauth_model_download)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -50,3 +50,5 @@ Restores the download of the specified model. Use Promise asynchronous callbacks
 | [37002003](../errorcode-modelManager.md#37002003-model-not-supported) | Model not supported. |
 | [37003001](../errorcode-modelManager.md#37003001-operation-not-allowed-in-current-model-state) | Operation not allowed in current state. |
 | [37003002](../errorcode-modelManager.md#37003002-download-task-does-not-exist) | Download task not found. |
+| [37003004](../errorcode-modelManager.md#37003004-network-unavailable) | Network unavailable. |
+| [37003006](../errorcode-modelManager.md#37003006-wlan-unavailable) | WLAN unavailable. |

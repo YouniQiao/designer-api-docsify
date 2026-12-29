@@ -40,7 +40,7 @@ This attribute takes effect only in [LazyForEach](../../../ui/rendering-control/
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | number | Yes | Number of water flow items to be preloaded (cached). <br>Default value: number of nodes visible on the screen, with the maximum value of 16 <br>Value range: [0, +∞). <br>Values less than 0 are treated as **1**. @returns { WaterFlowAttribute } the attribute of the water flow. @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice<br>**Since:** 12 |
+| value | number | Yes | Number of water flow items to be preloaded (cached). <br>Default value: number of nodes visible on the screen, with the maximum value of 16 <br>Value range: [0, +∞). <br>Values less than 0 are treated as **1**. |
 
 ## cachedCount
 
@@ -68,8 +68,8 @@ This parameter takes effect only when used with [LazyForEach](../../../ui/render
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| count | number | Yes | Number of water flow items to be preloaded (cached). <br>Default value: number of nodes visible on the screen, with the maximum value of 16 <br>Value range: [0, +∞). <br>Values less than 0 are treated as **1**. @param { boolean } show - Whether to display the cached water flow items. If this parameter is set to **true**, the preloaded flow items are displayed. If this parameter is set to **false**, the preloaded flow items are not displayed. <br> Default value: **false**. @returns { WaterFlowAttribute } the attribute of the water flow. @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 14 dynamic |
-| show | boolean | Yes |  |
+| count | number | Yes | Number of water flow items to be preloaded (cached). <br>Default value: number of nodes visible on the screen, with the maximum value of 16 <br>Value range: [0, +∞). <br>Values less than 0 are treated as **1**. |
+| show | boolean | Yes | Whether to display the cached water flow items. If this parameter is set to **true**, the preloaded flow items are displayed. If this parameter is set to **false**, the preloaded flow items are not displayed. <br> Default value: **false**. |
 
 ## columnsGap
 
@@ -93,7 +93,7 @@ Sets the gap between columns. When group layout is used, each group can set the 
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | Yes | Gap between columns. <br>Default value: **0**<br>Unit: vp<br>Value range: [0, +∞). Values less than 0 are treated as 0. @returns { WaterFlowAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @FaAndStageModel @crossplatform<br>**Since:** 10 |
+| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | Yes | Gap between columns. <br>Default value: **0**<br>Unit: vp<br>Value range: [0, +∞). Values less than 0 are treated as 0. |
 
 ## columnsTemplate
 
@@ -485,7 +485,7 @@ Sets the gap between rows. When group layout is used, each group can set the row
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | Yes | Gap between rows. <br>Default value: 0<br>Unit: vp<br>Value range: [0, +∞). Values less than 0 are treated as 0. @returns { WaterFlowAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @FaAndStageModel @crossplatform<br>**Since:** 10 |
+| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | Yes | Gap between rows. <br>Default value: 0<br>Unit: vp<br>Value range: [0, +∞). Values less than 0 are treated as 0. |
 
 ## rowsTemplate
 

@@ -20,6 +20,8 @@ AUDIO_CAPTURE = "TYPE_AUDIO_CAPTURE"
 
 音频捕获资源，例如麦克风。
 
+需要权限： ohos.permission.MICROPHONE。
+
 **起始版本：** 10
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
@@ -54,6 +56,8 @@ SENSOR = 'TYPE_SENSOR'
 
 传感器资源，例如加速度传感器。
 
+需要权限： ohos.permission.ACCELEROMETER、ohos.permission.GYROSCOPE。
+
 **起始版本：** 12
 
 **原子化服务API：** 从API版本12开始，该接口支持在原子化服务中使用。
@@ -69,6 +73,8 @@ VIDEO_CAPTURE = "TYPE_VIDEO_CAPTURE"
 ```
 
 视频捕获资源，例如相机。
+
+需要权限： ohos.permission.CAMERA。
 
 **起始版本：** 10
 

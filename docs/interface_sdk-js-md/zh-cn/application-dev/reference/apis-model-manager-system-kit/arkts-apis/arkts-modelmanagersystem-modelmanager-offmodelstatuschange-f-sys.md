@@ -16,7 +16,7 @@ export function offModelStatusChange(modelName?: string, callback?: Callback<Mod
 
 **起始版本：** 26.1.0
 
-**需要权限：** [ohos.permission.DCAS_OTA_PERMISSION](../../../security/AccessToken/permissions-for-all.md#ohospermissiondcas_ota_permission)
+**需要权限：** [ohos.permission.AUTH_MODEL_DOWNLOAD](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionauth_model_download)
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
@@ -41,3 +41,4 @@ export function offModelStatusChange(modelName?: string, callback?: Callback<Mod
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: <br>1. The hardware does not support the capability. <br>2. The chip does not support the capability. <br>3. A dependent service feature is not supported. |
 | [37001001](../errorcode-modelManager.md#37001001-内部服务错误) | Internal service error. |
+| [37002001](../errorcode-modelManager.md#37002001-模型不存在) | Model not found. |

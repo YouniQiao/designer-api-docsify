@@ -60,15 +60,15 @@ Defines the distance between the customDialog and system keyboard.<br>
 
 | Parameter | Description |
 | -- | -- |
-| [ArkUI_NativeDialogHandle](capi-arkui-nativemodule-arkui-nativedialog8h.md) handle | Indicates the pointer to the custom dialog box controller. |
-| float distance | distance, in vp. |
-| [ArkUI_LengthMetricUnit](capi-native-type-h.md#arkui_lengthmetricunit) unit |  Indicates the unit, which is an enumerated value of [ArkUI_LengthMetricUnit](capi-native-type-h.md#arkui_lengthmetricunit) |
+| [ArkUI_NativeDialogHandle](capi-arkui-nativemodule-arkui-nativedialog8h.md) handle | [in] Indicates the pointer to the custom dialog box controller. |
+| float distance | [in] The distance, expressed in the unit specified by the unit parameter. |
+| [ArkUI_LengthMetricUnit](capi-native-type-h.md#arkui_lengthmetricunit) unit | [in] Indicates the unit, which is an enumerated value of [ArkUI_LengthMetricUnit](capi-native-type-h.md#arkui_lengthmetricunit) |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| int32_t | Returns the result code. Returns ARKUI_ERROR_CODE_NO_ERROR if the operation is successful. Returns ARKUI_ERROR_CODE_CAPI_INIT_ERROR if the CAPI init error. Returns ARKUI_ERROR_CODE_PARAM_INVALID if a parameter error occurs. |
+| int32_t | Returns the result code. ARKUI_ERROR_CODE_NO_ERROR if the operation is successful.<br> ARKUI_ERROR_CODE_CAPI_INIT_ERROR if the CAPI init error.<br> ARKUI_ERROR_CODE_PARAM_INVALID if a parameter error occurs. |
 
 ### setLevelMode()
 

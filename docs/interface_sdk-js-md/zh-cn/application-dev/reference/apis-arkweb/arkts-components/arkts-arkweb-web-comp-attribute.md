@@ -696,13 +696,15 @@ enableFollowSystemFontWeight(follow: boolean)
 enableFullscreenVideoOverlay(enabled: boolean)
 ```
 
-设置 Web 组件是否开启覆盖式全屏播放功能。当属性没有显式调用时，默认不开启该能力。
+设置Web组件是否开启覆盖式全屏播放功能。当属性没有显式调用时，默认不开启该能力。
 
 > **说明：** 
 > 
 > - 当前只支持H264、H265解码格式的视频。
 > 
-> - 只有视频元素发出的全屏请求才会响应。26.0.0
+> - 只有视频元素发出的全屏请求才会响应。
+> 
+> - 该接口在PC/2in1设备中无效果，在其他设备中可正常调用。
 
 **起始版本：** 26.0.0
 
@@ -716,7 +718,7 @@ enableFullscreenVideoOverlay(enabled: boolean)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| enabled | boolean | 是 | 设置 Web 组件是否开启覆盖式全屏播放功能。<br>true 表示开启该功能。<br>false 表示不开启。<br>传入 undefined 或 null 时为 false。 |
+| enabled | boolean | 是 | 设置Web组件是否开启覆盖式全屏播放功能。<br>true 表示开启该功能。<br>false 表示不开启。<br>传入 undefined 或 null 时为 false。 |
 
 ## enableHapticFeedback
 
@@ -776,7 +778,7 @@ enableMediaNetworkProxy(enabled: boolean)
 
 > **说明：** 
 > 
-> - 当前只支持HLS流媒体视频。26.0.0
+> - 当前只支持HLS流媒体视频。
 
 **起始版本：** 26.0.0
 
@@ -899,6 +901,10 @@ enableWebAVSession(enabled: boolean)
 ```
 
 设置是否支持应用对接到播控中心。当属性没有显式设置时，默认支持应用对接到播控中心。
+
+> **说明：** 
+> 
+> - 当enabled为false时，Web音视频不接入播控中心。若应用退至后台后，网页音频继续播放，Web组件代理申请AUDIO_PLAYBACK类型长时任务。API版本26.0.0及以上，系统会在通知栏显示对应的[长时任务](../../../task-management/continuous-task.md)通知；删除该通知会停止对应的长时任务。
 
 **起始版本：** 18
 
@@ -1729,7 +1735,7 @@ onCameraCaptureStateChange(callback: OnCameraCaptureStateChangeCallback)
 
 通知应用当前网页的摄像头状态，摄像头有三个状态：无状态、捕获中、暂停中。使用callback异步回调。
 
-可以通过startCamera，stopCamera，closeCamera这三个接口来切换摄像头的状态。这三个接口分别对应开启，暂停，停止摄像头功能。示例使用场景详见[startCamera](../arkts-apis/arkts-arkweb-webview-webviewcontroller-c.md#startcamera)。
+可以通过startCamera，stopCamera，closeCamera这三个接口来切换摄像头的状态。这三个接口分别对应开启、暂停、停止摄像头功能。示例使用场景详见[startCamera](../arkts-apis/arkts-arkweb-webview-webviewcontroller-c.md#startcamera)。
 
 > **说明：** 
 > 
@@ -2895,7 +2901,9 @@ onPdfScrollAtBottom(callback: Callback<OnPdfScrollEvent>)
 onPermissionRequest(callback: Callback<OnPermissionRequestEvent>)
 ```
 
-通知收到获取权限请求，需配置"ohos.permission.CAMERA"、"ohos.permission.MICROPHONE"权限。用于自定义权限申请弹窗样式、实现细粒度的权限控制、在特定条件下拒绝或授予权限请求，提供更好的权限管理体验。
+通知收到获取权限请求。用于自定义权限申请弹窗样式、实现细粒度的权限控制、在特定条件下拒绝或授予权限请求，提供更好的权限管理体验。
+
+需要权限： ohos.permission.CAMERA 和 ohos.permission.MICROPHONE
 
 **起始版本：** 9
 

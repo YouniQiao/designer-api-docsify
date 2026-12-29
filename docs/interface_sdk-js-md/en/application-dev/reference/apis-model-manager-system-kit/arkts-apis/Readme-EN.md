@@ -7,11 +7,15 @@
   <!--Del-->
   - [checkModelUpdate(system api)](arkts-modelmanagersystem-modelmanager-checkmodelupdate-f-sys.md)<!--DelEnd-->
   <!--Del-->
+  - [cleanModel(system api)](arkts-modelmanagersystem-modelmanager-cleanmodel-f-sys.md)<!--DelEnd-->
+  <!--Del-->
   - [downloadModel(system api)](arkts-modelmanagersystem-modelmanager-downloadmodel-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [downloadWithAuthorization(system api)](arkts-modelmanagersystem-modelmanager-downloadwithauthorization-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [getInstallModelInfo(system api)](arkts-modelmanagersystem-modelmanager-getinstallmodelinfo-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [getModelList(system api)](arkts-modelmanagersystem-modelmanager-getmodellist-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [offModelStatusChange(system api)](arkts-modelmanagersystem-modelmanager-offmodelstatuschange-f-sys.md)<!--DelEnd-->
   <!--Del-->

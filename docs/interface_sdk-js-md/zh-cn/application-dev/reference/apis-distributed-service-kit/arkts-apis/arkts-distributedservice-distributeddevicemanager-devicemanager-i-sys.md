@@ -55,6 +55,7 @@ getDeviceIconInfo(filterOptions: DeviceIconInfoFilterOptions): Promise<DeviceIco
 | [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed; |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
+| [11600101](../errorcode-device-manager.md#11600101-服务调用异常) | Failed to execute the function. |
 | [11600102](../errorcode-device-manager.md#11600102-获取服务失败) | Failed to obtain service. |
 | [11600106](../errorcode-device-manager.md#11600106-从云端获取数据失败) | Get data from cloud fail. |
 
@@ -842,6 +843,7 @@ setRemoteDeviceName(deviceId: string, deviceName: string): Promise<number>
 | [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Mandatory parameters are left unspecified;  2. Incorrect parameter type;  3. Parameter verification failed; |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
+| [11600101](../errorcode-device-manager.md#11600101-服务调用异常) | Failed to execute the function. |
 | [11600102](../errorcode-device-manager.md#11600102-获取服务失败) | Failed to obtain service. |
 | [11600106](../errorcode-device-manager.md#11600106-从云端获取数据失败) | Failed to get data from the cloud. |
 | [11600107](../errorcode-device-manager.md#11600107-需要登录账号) | A login account is required. |

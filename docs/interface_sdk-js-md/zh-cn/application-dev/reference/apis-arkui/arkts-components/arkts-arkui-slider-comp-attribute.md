@@ -614,7 +614,7 @@ stepSize(value: Length)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | 是 | 刻度大小（直径）。 <br>默认值：'4vp'<br>取值范围：[0, [trackThickness](#trackthickness)) @returns { SliderAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice<br>**适用版本：** 11 |
+| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | 是 | 刻度大小（直径）。 <br>默认值：'4vp'<br>取值范围：[0, [trackThickness](#trackthickness)) |
 
 ## suffix
 

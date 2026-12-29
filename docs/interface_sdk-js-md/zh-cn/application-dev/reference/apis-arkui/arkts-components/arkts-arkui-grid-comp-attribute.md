@@ -66,7 +66,7 @@ cachedCount(value: number)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | number | 是 | 预加载的GridItem的数量。<br>默认值：垂直滚动时为一个屏幕内可显示的行数，水平滚动时为一个屏幕内可显示的列数，最大值为16。<br>取值范围：[0, +∞)，设置为小于0的值时，按1处理。<br>通过状态变量单独更新value值时，Grid组件不会触发布局更新，缓存节点数量仅会在下次布局时更新。 @returns { GridAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @FaAndStageModel @crossplatform<br>**适用版本：** 10 |
+| value | number | 是 | 预加载的GridItem的数量。<br>默认值：垂直滚动时为一个屏幕内可显示的行数，水平滚动时为一个屏幕内可显示的列数，最大值为16。<br>取值范围：[0, +∞)，设置为小于0的值时，按1处理。<br>通过状态变量单独更新value值时，Grid组件不会触发布局更新，缓存节点数量仅会在下次布局时更新。 |
 
 ## cachedCount
 
@@ -92,8 +92,8 @@ cachedCount(count: number, show: boolean)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| count | number | 是 | 预加载的GridItem的数量。<br>默认值：垂直滚动时为一个屏幕内可显示的行数，水平滚动时为一个屏幕内可显示的列数，最大值为16。<br>取值范围：[0, +∞)，设置为小于0的值时，按1处理。<br>通过状态变量单独更新count值时，Grid组件不会触发布局更新，缓存节点数量仅会在下次布局时更新。 @param { boolean } show - 被预加载的GridItem是否需要显示。设置为true时显示预加载的GridItem，设置为false时不显示预加载的GridItem。 <br> 默认值：false @returns { GridAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 14 dynamic |
-| show | boolean | 是 |  |
+| count | number | 是 | 预加载的GridItem的数量。<br>默认值：垂直滚动时为一个屏幕内可显示的行数，水平滚动时为一个屏幕内可显示的列数，最大值为16。<br>取值范围：[0, +∞)，设置为小于0的值时，按1处理。<br>通过状态变量单独更新count值时，Grid组件不会触发布局更新，缓存节点数量仅会在下次布局时更新。 |
+| show | boolean | 是 | 被预加载的GridItem是否需要显示。设置为true时显示预加载的GridItem，设置为false时不显示预加载的GridItem。 <br> 默认值：false |
 
 ## cellLength
 
@@ -148,7 +148,7 @@ columnsGap(value: Length)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | 是 | 列与列的间距。<br>默认值：0 <br>取值范围：[0, +∞)，设置为小于0的值时，按默认值0显示。 @returns { GridAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @FaAndStageModel @crossplatform<br>**适用版本：** 10 |
+| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | 是 | 列与列的间距。<br>默认值：0 <br>取值范围：[0, +∞)，设置为小于0的值时，按默认值0显示。 |
 
 ## columnsTemplate
 
@@ -454,7 +454,7 @@ maxCount(value: number)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | number | 是 | 可显示的最大行数或列数。<br>默认值：Infinity<br>取值范围：[1, +∞)，设置为小于1的值时，按默认值Infinity处理。 @returns { GridAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @FaAndStageModel @crossplatform<br>**适用版本：** 10 |
+| value | number | 是 | 可显示的最大行数或列数。<br>默认值：Infinity<br>取值范围：[1, +∞)，设置为小于1的值时，按默认值Infinity处理。 |
 
 ## minCount
 
@@ -487,7 +487,7 @@ minCount(value: number)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | number | 是 | 可显示的最小行数或列数。<br>默认值：1<br>取值范围：[1, +∞)，设置为小于1的值时，按默认值1处理。 @returns { GridAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @FaAndStageModel @crossplatform<br>**适用版本：** 10 |
+| value | number | 是 | 可显示的最小行数或列数。<br>默认值：1<br>取值范围：[1, +∞)，设置为小于1的值时，按默认值1处理。 |
 
 ## multiSelectable
 
@@ -903,7 +903,7 @@ rowsGap(value: Length)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | 是 | 行与行的间距。<br>默认值：0 <br>取值范围：[0, +∞)，设置为小于0的值时，按默认值0显示。 @returns { GridAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @FaAndStageModel @crossplatform<br>**适用版本：** 10 |
+| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | 是 | 行与行的间距。<br>默认值：0 <br>取值范围：[0, +∞)，设置为小于0的值时，按默认值0显示。 |
 
 ## rowsTemplate
 
@@ -1039,7 +1039,7 @@ scrollBarWidth(value: number | string)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | number &#124; string | 是 | 滚动条的宽度。<br>默认值：4<br>单位：vp<br>取值范围：[0, +∞)，设置为小于0的值时，按默认值处理。设置为0时，不显示滚动条。 @returns { GridAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @FaAndStageModel @crossplatform<br>**适用版本：** 10 |
+| value | number &#124; string | 是 | 滚动条的宽度。<br>默认值：4<br>单位：vp<br>取值范围：[0, +∞)，设置为小于0的值时，按默认值处理。设置为0时，不显示滚动条。 |
 
 ## scrollBarWidth
 
@@ -1065,7 +1065,7 @@ scrollBarWidth(value: number | string | Resource)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | number &#124; string &#124; [Resource](../arkts-apis/arkts-arkui-resource-t.md) | 是 | 滚动条的宽度。<br>单位：vp<br>取值范围：[0, +∞)。设置为小于0的值时，按4vp处理。设置为0时，不显示滚动条。 @returns { GridAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 26.0.0 dynamic |
+| value | number &#124; string &#124; [Resource](../arkts-apis/arkts-arkui-resource-t.md) | 是 | 滚动条的宽度。<br>单位：vp<br>取值范围：[0, +∞)。设置为小于0的值时，按4vp处理。设置为0时，不显示滚动条。 |
 
 ## scrollPlaceholder
 

@@ -2,7 +2,7 @@
 
 ## 概述
 
-定义获取和使用NativeWindow的相关函数。
+定义获取和使用NativeWindow的相关函数。NativeWindow基于生产者-消费者模型，通过Buffer队列管理图形缓冲区的申请、写入和消费。 开发者通过OHNativeWindow申请OHNativeWindowBuffer，向缓冲区写入内容后送回Buffer队列供消费者使用，完成内容渲染流程。 使用方法可参考[NativeWindow开发指导（C/C++）](../../../../graphics/native-window-guidelines.md)。
 
 **库：** libnative_window.so
 
@@ -19,65 +19,61 @@
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
 | [Region](capi-nativewindow-region.md) | Region | 表示本地窗口OHNativeWindow需要更新内容的矩形区域（脏区）。 |
-| [OH_NativeWindow_ScreenInfoRect](capi-nativewindow-oh-nativewindow-screeninforect.md) | OH_NativeWindow_ScreenInfoRect | 定义一个包含坐标和尺寸信息的矩形描述屏幕信息<br> 该结构体用于 [OH_NativeWindow_NativeWindowHandleOpt()](capi-external-window-h.md#oh_nativewindow_nativewindowhandleopt) 接口的 SET_SCREEN_INFO 和 GET_SCREEN_INFO 操作码， 用来承载当前帧的偏移/尺寸以及 原始内容在屏幕中的偏移/尺寸 |
+| [OH_NativeWindow_ScreenInfoRect](capi-nativewindow-oh-nativewindow-screeninforect.md) | OH_NativeWindow_ScreenInfoRect | 屏幕坐标系下的矩形区域，由左上角坐标和宽高描述，单位为像素（px）。 |
 | [OHHDRMetaData](capi-nativewindow-ohhdrmetadata.md) | OHHDRMetaData | HDR元数据结构体定义。 |
 | [OHExtDataHandle](capi-nativewindow-ohextdatahandle.md) | OHExtDataHandle | 扩展数据句柄结构体定义。 |
-| [OH_NativeBuffer](capi-nativewindow-oh-nativebuffer.md) | OH_NativeBuffer | 提供对OH_NativeBuffer的访问功能。 |
-| [OHIPCParcel](capi-nativewindow-ohipcparcel.md) | OHIPCParcel | 提供对IPC序列化对象的访问功能。 |
-| [NativeWindow](capi-nativewindow-nativewindow.md) | - | 提供对OHNativeWindow的访问功能。 |
-| [NativeWindowBuffer](capi-nativewindow-nativewindowbuffer.md) | - | 提供对OHNativeWindowBuffer的访问功能。 |
 
 ### 枚举
 
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
 | [NativeWindowOperation](#nativewindowoperation) | NativeWindowOperation | OH_NativeWindow_NativeWindowHandleOpt函数中的操作码。 |
-| [OHScalingMode](#ohscalingmode) | OHScalingMode | 表示缩放模式。(已废弃) |
-| [OHScalingModeV2](#ohscalingmodev2) | OHScalingModeV2 | 表示缩放模式。 |
-| [OHHDRMetadataKey](#ohhdrmetadatakey) | OHHDRMetadataKey | 枚举HDR元数据键。(已废弃) |
+| [OHScalingMode](#ohscalingmode) | OHScalingMode | 缩放模式。(已废弃) |
+| [OHScalingModeV2](#ohscalingmodev2) | OHScalingModeV2 | 渲染缩放模式枚举。 下表各枚举项的显示效果均基于[ArkUI_RenderFit](../../apis-arkui/c-apis/capi-native-type-h.md#arkui_renderfit)的[ARKUI_RENDER_FIT_RESIZE_FILL](../../apis-arkui/c-apis/capi-native-type-h.md#arkui_renderfit)枚举值实现。 若设置为ArkUI_RenderFit的其他枚举值，缓冲区的实际显示效果可能与下表描述存在差异。 |
+| [OHHDRMetadataKey](#ohhdrmetadatakey) | OHHDRMetadataKey | 枚举HDR元数据关键字。(已废弃) |
 | [OHSurfaceSource](#ohsurfacesource) | OHSurfaceSource | 本地窗口内容来源类型枚举。 |
 
 ### 函数
 
 | 名称 | 描述 |
 | -- | -- |
-| [OHNativeWindow\* OH_NativeWindow_CreateNativeWindow(void\* pSurface)](#oh_nativewindow_createnativewindow) | 创建OHNativeWindow实例，每次调用都会产生一个新的OHNativeWindow实例。 说明：此接口不可用，可通过OH_NativeImage_AcquireNativeWindow创建，或通过XComponent创建。(已废弃) |
+| [OHNativeWindow\* OH_NativeWindow_CreateNativeWindow(void\* pSurface)](#oh_nativewindow_createnativewindow) | 创建OHNativeWindow实例，每次调用都会产生一个新的OHNativeWindow实例。 说明：此接口不可用，可通过[OH_NativeImage_AcquireNativeWindow()](capi-native-image-h.md#oh_nativeimage_acquirenativewindow)创建，或通过XComponent创建。(已废弃) |
 | [void OH_NativeWindow_DestroyNativeWindow(OHNativeWindow\* window)](#oh_nativewindow_destroynativewindow) | 将OHNativeWindow对象的引用计数减1，当引用计数为0的时候，该OHNativeWindow对象会被析构掉。 本接口为非线程安全类型接口。 |
-| [OHNativeWindowBuffer\* OH_NativeWindow_CreateNativeWindowBufferFromSurfaceBuffer(void\* pSurfaceBuffer)](#oh_nativewindow_createnativewindowbufferfromsurfacebuffer) | 创建OHNativeWindowBuffer实例，每次调用都会产生一个新的OHNativeWindowBuffer实例。 说明：此接口不可用，使用OH_NativeWindow_CreateNativeWindowBufferFromNativeBuffer替代。(已废弃) |
-| [OHNativeWindowBuffer\* OH_NativeWindow_CreateNativeWindowBufferFromNativeBuffer(OH_NativeBuffer\* nativeBuffer)](#oh_nativewindow_createnativewindowbufferfromnativebuffer) | 创建OHNativeWindowBuffer实例，每次调用都会产生一个新的OHNativeWindowBuffer实例。 本接口需要与OH_NativeWindow_DestroyNativeWindowBuffer接口配合使用，否则会存在内存泄露。 本接口为非线程安全类型接口。 |
+| [OHNativeWindowBuffer\* OH_NativeWindow_CreateNativeWindowBufferFromSurfaceBuffer(void\* pSurfaceBuffer)](#oh_nativewindow_createnativewindowbufferfromsurfacebuffer) | 创建OHNativeWindowBuffer实例，每次调用都会产生一个新的OHNativeWindowBuffer实例。 说明：此接口不可用，使用[OH_NativeWindow_CreateNativeWindowBufferFromNativeBuffer()](capi-external-window-h.md#oh_nativewindow_createnativewindowbufferfromnativebuffer)替代。(已废弃) |
+| [OHNativeWindowBuffer\* OH_NativeWindow_CreateNativeWindowBufferFromNativeBuffer(OH_NativeBuffer\* nativeBuffer)](#oh_nativewindow_createnativewindowbufferfromnativebuffer) | 创建OHNativeWindowBuffer实例，每次调用都会产生一个新的OHNativeWindowBuffer实例。 本接口需要与[OH_NativeWindow_DestroyNativeWindowBuffer()](capi-external-window-h.md#oh_nativewindow_destroynativewindowbuffer)接口配合使用，否则会存在内存泄漏。 本接口为非线程安全类型接口。 |
 | [void OH_NativeWindow_DestroyNativeWindowBuffer(OHNativeWindowBuffer\* buffer)](#oh_nativewindow_destroynativewindowbuffer) | 将OHNativeWindowBuffer对象的引用计数减1，当引用计数为0的时候，该OHNativeWindowBuffer对象会被析构掉。 本接口为非线程安全类型接口。 |
-| [int32_t OH_NativeWindow_NativeWindowRequestBuffer(OHNativeWindow \*window, OHNativeWindowBuffer \*\*buffer, int \*fenceFd)](#oh_nativewindow_nativewindowrequestbuffer) | 通过OHNativeWindow对象申请一块OHNativeWindowBuffer，用以内容生产。 在调用本接口前，需要通过SET_BUFFER_GEOMETRY对OHNativeWindow设置宽高。 本接口需要与OH_NativeWindow_NativeWindowFlushBuffer接口配合使用，否则内存会耗尽。 当fenceFd使用完，用户需要将其close。 本接口为非线程安全类型接口。 |
+| [int32_t OH_NativeWindow_NativeWindowRequestBuffer(OHNativeWindow \*window, OHNativeWindowBuffer \*\*buffer, int \*fenceFd)](#oh_nativewindow_nativewindowrequestbuffer) | 通过OHNativeWindow对象申请一块OHNativeWindowBuffer，用以内容生产。 在调用本接口前，需要通过[SET_BUFFER_GEOMETRY](capi-external-window-h.md#nativewindowoperation)对OHNativeWindow设置宽高。 未设置宽高将使用消费端设置的默认宽高。 本接口需要与[OH_NativeWindow_NativeWindowFlushBuffer()](capi-external-window-h.md#oh_nativewindow_nativewindowflushbuffer)接口配合使用，否则内存会耗尽。 当fenceFd使用完，用户需要将其close。 本接口为非线程安全类型接口。 |
 | [int32_t OH_NativeWindow_NativeWindowFlushBuffer(OHNativeWindow \*window, OHNativeWindowBuffer \*buffer, int fenceFd, Region region)](#oh_nativewindow_nativewindowflushbuffer) | 通过OHNativeWindow将生产好内容的OHNativeWindowBuffer放回到Buffer队列中，用以内容消费。 系统会将fenceFd关闭，无需用户close。 本接口为非线程安全类型接口。 |
 | [int32_t OH_NativeWindow_GetLastFlushedBuffer(OHNativeWindow \*window, OHNativeWindowBuffer \*\*buffer, int \*fenceFd, float matrix[16])](#oh_nativewindow_getlastflushedbuffer) | 从OHNativeWindow获取上次送回到buffer队列中的OHNativeWindowBuffer。(已废弃) |
 | [int32_t OH_NativeWindow_NativeWindowAbortBuffer(OHNativeWindow \*window, OHNativeWindowBuffer \*buffer)](#oh_nativewindow_nativewindowabortbuffer) | 通过OHNativeWindow将之前申请出来的OHNativeWindowBuffer返还到Buffer队列中，供下次再申请。 本接口为非线程安全类型接口。 |
-| [int32_t OH_NativeWindow_NativeWindowHandleOpt(OHNativeWindow \*window, int code, ...)](#oh_nativewindow_nativewindowhandleopt) | 设置/获取OHNativeWindow的属性，包括设置/获取宽高、内容格式等。 本接口为非线程安全类型接口。 |
+| [int32_t OH_NativeWindow_NativeWindowHandleOpt(OHNativeWindow \*window, int code, ...)](#oh_nativewindow_nativewindowhandleopt) | 设置/获取OHNativeWindow的属性，包括设置/获取宽高、内容格式等。 本接口为非线程安全类型接口。<br> <p><strong>API说明</strong><br> <strong>性能说明</strong> <p>默认情况下，当前操作系统中的窗口缓冲区通过CPU访问。如果应用不需要使用CPU访问窗口缓冲区数据，可以主动关闭CPU访问， 以提升能效并降低功耗。 </p> <p>关于如何优化数据缓冲区读写操作的功耗，请参见 [如何主动关闭CPU访问窗口缓冲区数据降低功耗](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-arkgraphics-2d-14)。</p> </p> |
 | [BufferHandle \*OH_NativeWindow_GetBufferHandleFromNative(OHNativeWindowBuffer \*buffer)](#oh_nativewindow_getbufferhandlefromnative) | 通过OHNativeWindowBuffer获取该buffer的BufferHandle指针。 本接口为非线程安全类型接口。 |
-| [int32_t OH_NativeWindow_NativeObjectReference(void \*obj)](#oh_nativewindow_nativeobjectreference) | 增加一个NativeObject的引用计数。 本接口需要与OH_NativeWindow_NativeObjectUnreference接口配合使用，否则会存在内存泄露。 本接口为非线程安全类型接口。 |
+| [int32_t OH_NativeWindow_NativeObjectReference(void \*obj)](#oh_nativewindow_nativeobjectreference) | 增加一个NativeObject的引用计数。 本接口需要与[OH_NativeWindow_NativeObjectUnreference()](capi-external-window-h.md#oh_nativewindow_nativeobjectunreference)接口配合使用，否则会存在内存泄漏。 本接口为非线程安全类型接口。 |
 | [int32_t OH_NativeWindow_NativeObjectUnreference(void \*obj)](#oh_nativewindow_nativeobjectunreference) | 减少一个NativeObject的引用计数，当引用计数减少为0时，该NativeObject将被析构掉。 本接口为非线程安全类型接口。 |
 | [int32_t OH_NativeWindow_GetNativeObjectMagic(void \*obj)](#oh_nativewindow_getnativeobjectmagic) | 获取NativeObject的MagicId。 本接口为非线程安全类型接口。 |
 | [int32_t OH_NativeWindow_NativeWindowSetScalingMode(OHNativeWindow \*window, uint32_t sequence, OHScalingMode scalingMode)](#oh_nativewindow_nativewindowsetscalingmode) | 设置OHNativeWindow的ScalingMode。(已废弃) |
 | [int32_t OH_NativeWindow_NativeWindowSetMetaData(OHNativeWindow \*window, uint32_t sequence, int32_t size, const OHHDRMetaData \*metaData)](#oh_nativewindow_nativewindowsetmetadata) | 设置OHNativeWindow的元数据。(已废弃) |
 | [int32_t OH_NativeWindow_NativeWindowSetMetaDataSet(OHNativeWindow \*window, uint32_t sequence, OHHDRMetadataKey key, int32_t size, const uint8_t \*metaData)](#oh_nativewindow_nativewindowsetmetadataset) | 设置OHNativeWindow的元数据集。(已废弃) |
-| [int32_t OH_NativeWindow_NativeWindowSetTunnelHandle(OHNativeWindow \*window, const OHExtDataHandle \*handle)](#oh_nativewindow_nativewindowsettunnelhandle) | 设置OHNativeWindow的TunnelHandle。(已废弃) |
-| [int32_t OH_NativeWindow_NativeWindowAttachBuffer(OHNativeWindow \*window, OHNativeWindowBuffer \*buffer)](#oh_nativewindow_nativewindowattachbuffer) | 将OHNativeWindowBuffer添加进OHNativeWindow中。 本接口需要与OH_NativeWindow_NativeWindowDetachBuffer接口配合使用，否则会存在内存管理混乱问题。 本接口为非线程安全类型接口。 |
+| [int32_t OH_NativeWindow_NativeWindowSetTunnelHandle(OHNativeWindow \*window, const OHExtDataHandle \*handle)](#oh_nativewindow_nativewindowsettunnelhandle) | 设置OHNativeWindow的TunnelHandle。 说明：从API version 10开始废弃，不再提供替代接口。(已废弃) |
+| [int32_t OH_NativeWindow_NativeWindowAttachBuffer(OHNativeWindow \*window, OHNativeWindowBuffer \*buffer)](#oh_nativewindow_nativewindowattachbuffer) | 将OHNativeWindowBuffer添加进OHNativeWindow中，buffer的数量受设置的缓冲区队列大小限制。 本接口需要与[OH_NativeWindow_NativeWindowDetachBuffer()](capi-external-window-h.md#oh_nativewindow_nativewindowdetachbuffer)接口配合使用，否则会存在内存管理混乱问题。 本接口为非线程安全类型接口。 |
 | [int32_t OH_NativeWindow_NativeWindowDetachBuffer(OHNativeWindow \*window, OHNativeWindowBuffer \*buffer)](#oh_nativewindow_nativewindowdetachbuffer) | 将OHNativeWindowBuffer从OHNativeWindow中分离。 本接口为非线程安全类型接口。 |
 | [int32_t OH_NativeWindow_GetSurfaceId(OHNativeWindow \*window, uint64_t \*surfaceId)](#oh_nativewindow_getsurfaceid) | 通过OHNativeWindow获取对应的surfaceId。 本接口为非线程安全类型接口。 |
-| [int32_t OH_NativeWindow_CreateNativeWindowFromSurfaceId(uint64_t surfaceId, OHNativeWindow \*\*window)](#oh_nativewindow_createnativewindowfromsurfaceid) | 通过surfaceId创建对应的OHNativeWindow。 本接口需要与OH_NativeWindow_DestroyNativeWindow接口配合使用，否则会存在内存泄露。 如果存在并发释放OHNativeWindow的情况，需要通过OH_NativeWindow_NativeObjectReference和 OH_NativeWindow_NativeObjectUnreference对OHNativeWindow进行引用计数加一和减一。 通过surfaceId获取的surface需要是在本进程中创建的，不能跨进程获取surface。 本接口为非线程安全类型接口。 |
+| [int32_t OH_NativeWindow_CreateNativeWindowFromSurfaceId(uint64_t surfaceId, OHNativeWindow \*\*window)](#oh_nativewindow_createnativewindowfromsurfaceid) | 通过surfaceId创建对应的OHNativeWindow。 本接口需要与[OH_NativeWindow_DestroyNativeWindow()](capi-external-window-h.md#oh_nativewindow_destroynativewindow)接口配合使用，否则会存在内存泄漏。 如果存在并发释放OHNativeWindow的情况，需要通过[OH_NativeWindow_NativeObjectReference()](capi-external-window-h.md#oh_nativewindow_nativeobjectreference)和 OH_NativeWindow_NativeObjectUnreference()对OHNativeWindow进行引用计数加一和减一。 通过surfaceId获取的surface需要是在本进程中创建的，不能跨进程获取surface。 本接口为非线程安全类型接口。 |
 | [int32_t OH_NativeWindow_NativeWindowSetScalingModeV2(OHNativeWindow \*window, OHScalingModeV2 scalingMode)](#oh_nativewindow_nativewindowsetscalingmodev2) | 设置OHNativeWindow的渲染缩放模式。 本接口为非线程安全类型接口。 |
-| [void OH_NativeWindow_SetBufferHold(OHNativeWindow \*window)](#oh_nativewindow_setbufferhold) | 启用单帧缓存机制，通过提前缓存一帧buffer并延迟显示，用于平滑帧率波动。 启用后，系统会预留一帧buffer作为缓冲，该帧会延迟一个显示周期才上屏。当后续渲染出现超长帧或帧间不均匀时，可使用该缓存帧填补空白，减少画面卡顿。 建议在预知即将出现渲染高峰前提前调用，以建立缓冲保护；缓存仅生效一次，被消费后自动失效，如需持续保护需重新调用本接口。 适用于游戏、动画、复杂UI渲染等对帧率稳定性要求较高的场景，但会引入一帧显示延迟（比如，在60hz的刷新率下，会延迟16.6ms上屏显示），不建议在高交互实时场景中使用。 本接口为非线程安全类型接口。 |
+| [void OH_NativeWindow_SetBufferHold(OHNativeWindow \*window)](#oh_nativewindow_setbufferhold) | 启用单帧缓存机制，通过提前缓存一帧buffer并延迟显示，用于平滑帧率波动。 启用后，系统会预留一帧buffer作为缓冲，该帧会延迟一个显示周期才上屏。 当后续渲染出现超长帧或帧间不均匀时，可使用该缓存帧填补空白，减少画面卡顿。 建议在预知即将出现渲染高峰前提前调用，以建立缓冲保护；缓存仅生效一次，被消费后自动失效，如需持续保护需重新调用本接口。 适用于游戏、动画、复杂UI渲染等对帧率稳定性要求较高的场景，但会引入一帧显示延迟 （比如，在60hz的刷新率下，会延迟16.6ms上屏显示），不建议在高交互实时场景中使用。 本接口为非线程安全类型接口。 |
 | [int32_t OH_NativeWindow_WriteToParcel(OHNativeWindow \*window, OHIPCParcel \*parcel)](#oh_nativewindow_writetoparcel) | 将窗口对象写入IPC序列化对象中。 本接口为非线程安全类型接口。 |
-| [int32_t OH_NativeWindow_ReadFromParcel(OHIPCParcel \*parcel, OHNativeWindow \*\*window)](#oh_nativewindow_readfromparcel) | 从IPC序列化对象中读取窗口对象。 本接口将会创建一个OHNativeWindow，当窗口对象使用完，开发者需要与OH_NativeWindow_DestroyNativeWindow接口配合使用，否则会存在内存泄漏。 本接口为非线程安全类型接口。 |
-| [int32_t OH_NativeWindow_GetLastFlushedBufferV2(OHNativeWindow \*window, OHNativeWindowBuffer \*\*buffer, int \*fenceFd, float matrix[16])](#oh_nativewindow_getlastflushedbufferv2) | 从OHNativeWindow获取上次送回到buffer队列中的OHNativeWindowBuffer，与OH_NativeWindow_GetLastFlushedBuffer的差异在于matrix不同。 本接口需要与OH_NativeWindow_NativeObjectUnreference接口配合使用，否则会存在内存泄露。 本接口为非线程安全类型接口。 |
+| [int32_t OH_NativeWindow_ReadFromParcel(OHIPCParcel \*parcel, OHNativeWindow \*\*window)](#oh_nativewindow_readfromparcel) | 从IPC序列化对象中读取窗口对象。 本接口将会创建一个OHNativeWindow，当窗口对象使用完，开发者需要与[OH_NativeWindow_DestroyNativeWindow()](capi-external-window-h.md#oh_nativewindow_destroynativewindow)接口配合使用， 否则会存在内存泄漏。 本接口为非线程安全类型接口。 |
+| [int32_t OH_NativeWindow_GetLastFlushedBufferV2(OHNativeWindow \*window, OHNativeWindowBuffer \*\*buffer, int \*fenceFd, float matrix[16])](#oh_nativewindow_getlastflushedbufferv2) | 从OHNativeWindow获取上次送回到buffer队列中的OHNativeWindowBuffer， 与OH_NativeWindow_GetLastFlushedBuffer()的差异在于matrix不同。 本接口需要与[OH_NativeWindow_NativeObjectUnreference()](capi-external-window-h.md#oh_nativewindow_nativeobjectunreference)接口配合使用，否则会存在内存泄漏。 本接口为非线程安全类型接口。 |
 | [int32_t OH_NativeWindow_SetColorSpace(OHNativeWindow \*window, OH_NativeBuffer_ColorSpace colorSpace)](#oh_nativewindow_setcolorspace) | 为OHNativeWindow设置颜色空间属性。 本接口为非线程安全类型接口。 |
 | [int32_t OH_NativeWindow_GetColorSpace(OHNativeWindow \*window, OH_NativeBuffer_ColorSpace \*colorSpace)](#oh_nativewindow_getcolorspace) | 获取OHNativeWindow颜色空间属性。 本接口为非线程安全类型接口。 |
 | [int32_t OH_NativeWindow_SetMetadataValue(OHNativeWindow \*window, OH_NativeBuffer_MetadataKey metadataKey, int32_t size, uint8_t \*metadata)](#oh_nativewindow_setmetadatavalue) | 为OHNativeWindow设置元数据属性值。 本接口为非线程安全类型接口。 |
 | [int32_t OH_NativeWindow_GetMetadataValue(OHNativeWindow \*window, OH_NativeBuffer_MetadataKey metadataKey, int32_t \*size, uint8_t \*\*metadata)](#oh_nativewindow_getmetadatavalue) | 获取OHNativeWindow元数据属性值。 本接口为非线程安全类型接口。 |
-| [int32_t OH_NativeWindow_CleanCache(OHNativeWindow \*window)](#oh_nativewindow_cleancache) | 清理OHNativeWindow中的OHNativeWindowBuffer缓存。 使用该接口清理缓存前，需确保已通过OH_NativeWindow_NativeWindowRequestBuffer接口成功申请OHNativeWindowBuffer。 本接口为非线程安全类型接口。 |
-| [int32_t OH_NativeWindow_PreAllocBuffers(OHNativeWindow \*window, uint32_t allocBufferCnt)](#oh_nativewindow_preallocbuffers) | 通过OHNativeWindow对象提前申请多块OHNativeWindowBuffer，用以内容生产。 在调用本接口前，需要通过OH_NativeWindow_NativeWindowHandleOpt对OHNativeWindow设置宽高。 本接口为非线程安全类型接口。 |
-| [int32_t OH_NativeWindow_LockBuffer(OHNativeWindow\* window, Region region, OHNativeWindowBuffer\*\* buffer)](#oh_nativewindow_lockbuffer) | 通过OHNativeWindow对象申请一块OHNativeWindowBuffer，用以内容生产，并对该OHNativeWindowBuffer加锁。 本接口需要和OH_NativeWindow_UnlockAndFlushBuffer接口配合使用。 本接口对OHNativeWindowBuffer加锁后，需要调OH_NativeWindow_UnlockAndFlushBuffer接口解锁后才能重新对OHNativeWindowBuffer加锁。 若用本接口重复对OHNativeWindowBuffer加锁，会返回操作非法错误码。 本接口支持通过CPU上的内存读写直接渲染图像。 本接口为非线程安全类型接口。 |
-| [int32_t OH_NativeWindow_UnlockAndFlushBuffer(OHNativeWindow\* window)](#oh_nativewindow_unlockandflushbuffer) | 通过OHNativeWindow将生产好内容的OHNativeWindowBuffer放回到Buffer队列中，用以内容消费，并对OHNativeWindowBuffer解锁。 本接口需要和OH_NativeWindow_LockBuffer接口配合使用。 若用本接口重复对OHNativeWindowBuffer解锁，会返回操作非法错误码。 本接口为非线程安全类型接口。 |
-| [int32_t OH_NativeWindow_Set3DMetadataValue(OHNativeWindow \*window, OH_NativeBuffer_3D_MetadataKey metadataKey, int32_t size, uint8_t \*metadata)](#oh_nativewindow_set3dmetadatavalue) | 设置OHNativeWindow的3D元数据。 本接口为非线程安全类型接口。 |
-| [int32_t OH_NativeWindow_Get3DMetadataValue(OHNativeWindow \*window, OH_NativeBuffer_3D_MetadataKey metadataKey, int32_t \*size, uint8_t \*\*metadata)](#oh_nativewindow_get3dmetadatavalue) | 获取OHNativeWindow的3D元数据。 本接口为非线程安全类型接口。 |
+| [int32_t OH_NativeWindow_CleanCache(OHNativeWindow \*window)](#oh_nativewindow_cleancache) | 清理OHNativeWindow中的OHNativeWindowBuffer缓存。 使用该接口清理缓存前，需确保已通过[OH_NativeWindow_NativeWindowRequestBuffer()](capi-external-window-h.md#oh_nativewindow_nativewindowrequestbuffer)接口成功申请OHNativeWindowBuffer。 本接口为非线程安全类型接口。 |
+| [int32_t OH_NativeWindow_PreAllocBuffers(OHNativeWindow \*window, uint32_t allocBufferCnt)](#oh_nativewindow_preallocbuffers) | 通过OHNativeWindow对象提前申请多块OHNativeWindowBuffer，用以内容生产。 在调用本接口前，需要通过[OH_NativeWindow_NativeWindowHandleOpt()](capi-external-window-h.md#oh_nativewindow_nativewindowhandleopt)对OHNativeWindow设置宽高。 本接口为非线程安全类型接口。 |
+| [int32_t OH_NativeWindow_LockBuffer(OHNativeWindow\* window, Region region, OHNativeWindowBuffer\*\* buffer)](#oh_nativewindow_lockbuffer) | 通过OHNativeWindow对象申请一块OHNativeWindowBuffer，用以内容生产，并对该OHNativeWindowBuffer加锁。 本接口需要和[OH_NativeWindow_UnlockAndFlushBuffer()](capi-external-window-h.md#oh_nativewindow_unlockandflushbuffer)接口配合使用。 本接口对OHNativeWindowBuffer加锁后，需要调OH_NativeWindow_UnlockAndFlushBuffer()接口解锁后才能重新对OHNativeWindowBuffer加锁。 若用本接口重复对OHNativeWindowBuffer加锁，会返回操作非法错误码。 本接口支持通过CPU上的内存读写直接渲染图像。 本接口为非线程安全类型接口。 |
+| [int32_t OH_NativeWindow_UnlockAndFlushBuffer(OHNativeWindow\* window)](#oh_nativewindow_unlockandflushbuffer) | 通过OHNativeWindow将生产好内容的OHNativeWindowBuffer放回到Buffer队列中，用以内容消费，并对OHNativeWindowBuffer解锁。 本接口需要和[OH_NativeWindow_LockBuffer()](capi-external-window-h.md#oh_nativewindow_lockbuffer)接口配合使用。 若用本接口重复对OHNativeWindowBuffer解锁，会返回操作非法错误码。 本接口为非线程安全类型接口。 |
+| [int32_t OH_NativeWindow_Set3DMetadataValue(OHNativeWindow \*window, OH_NativeBuffer_3D_MetadataKey metadataKey, int32_t size, uint8_t \*metadata)](#oh_nativewindow_set3dmetadatavalue) | 为OHNativeWindow设置3D元数据属性值。 本接口为非线程安全类型接口。 |
+| [int32_t OH_NativeWindow_Get3DMetadataValue(OHNativeWindow \*window, OH_NativeBuffer_3D_MetadataKey metadataKey, int32_t \*size, uint8_t \*\*metadata)](#oh_nativewindow_get3dmetadatavalue) | 获取OHNativeWindow的3D元数据属性值。 本接口为非线程安全类型接口。 |
 
 ## 枚举类型说明
 
@@ -136,7 +132,7 @@ enum OHScalingMode
 
 **描述：**
 
-表示缩放模式。
+缩放模式。
 
 <!--Device-enum OHScalingMode--><!--Device-enum OHScalingMode-End-->
 
@@ -150,10 +146,10 @@ enum OHScalingMode
 
 | 枚举项 | 描述 |
 | -- | -- |
-| OH_SCALING_MODE_FREEZE = 0 | 在收到窗口大小的缓冲区之前，窗口内容不会更新<br><!--Device-OH_SCALING_MODE_FREEZE = 0--><!--Device-OH_SCALING_MODE_FREEZE = 0-End--> |
-| OH_SCALING_MODE_SCALE_TO_WINDOW | 缓冲区按两个维度进行缩放以匹配窗口大小<br><!--Device-OH_SCALING_MODE_SCALE_TO_WINDOW--><!--Device-OH_SCALING_MODE_SCALE_TO_WINDOW-End--> |
-| OH_SCALING_MODE_SCALE_CROP | 缓冲区等比缩放，使缓冲区较小的边与窗口大小匹配<br><!--Device-OH_SCALING_MODE_SCALE_CROP--><!--Device-OH_SCALING_MODE_SCALE_CROP-End--> |
-| OH_SCALING_MODE_NO_SCALE_CROP | 窗口被裁剪为缓冲区裁剪矩形的大小， 裁剪矩形之外的像素被视为完全透明。<br><!--Device-OH_SCALING_MODE_NO_SCALE_CROP--><!--Device-OH_SCALING_MODE_NO_SCALE_CROP-End--> |
+| OH_SCALING_MODE_FREEZE = 0 | 在接收到窗口大小的缓冲区之前，不可以更新窗口内容。<br><!--Device-OH_SCALING_MODE_FREEZE = 0--><!--Device-OH_SCALING_MODE_FREEZE = 0-End--> |
+| OH_SCALING_MODE_SCALE_TO_WINDOW | 缓冲区在二维中缩放以匹配窗口大小。<br><!--Device-OH_SCALING_MODE_SCALE_TO_WINDOW--><!--Device-OH_SCALING_MODE_SCALE_TO_WINDOW-End--> |
+| OH_SCALING_MODE_SCALE_CROP | 缓冲区被统一缩放，使得缓冲区的较小尺寸与窗口大小匹配。<br><!--Device-OH_SCALING_MODE_SCALE_CROP--><!--Device-OH_SCALING_MODE_SCALE_CROP-End--> |
+| OH_SCALING_MODE_NO_SCALE_CROP | 窗口被裁剪为缓冲区裁剪矩形的大小，裁剪矩形之外的像素被视为完全透明。<br><!--Device-OH_SCALING_MODE_NO_SCALE_CROP--><!--Device-OH_SCALING_MODE_NO_SCALE_CROP-End--> |
 
 ### OHScalingModeV2
 
@@ -163,7 +159,7 @@ enum OHScalingModeV2
 
 **描述：**
 
-表示缩放模式。
+渲染缩放模式枚举。 下表各枚举项的显示效果均基于[ArkUI_RenderFit](../../apis-arkui/c-apis/capi-native-type-h.md#arkui_renderfit)的[ARKUI_RENDER_FIT_RESIZE_FILL](../../apis-arkui/c-apis/capi-native-type-h.md#arkui_renderfit)枚举值实现。 若设置为ArkUI_RenderFit的其他枚举值，缓冲区的实际显示效果可能与下表描述存在差异。
 
 <!--Device-enum OHScalingModeV2--><!--Device-enum OHScalingModeV2-End-->
 
@@ -173,11 +169,11 @@ enum OHScalingModeV2
 
 | 枚举项 | 描述 |
 | -- | -- |
-| OH_SCALING_MODE_FREEZE_V2 = 0 | 在收到窗口大小的缓冲区之前，窗口内容不会更新<br><!--Device-OH_SCALING_MODE_FREEZE_V2 = 0--><!--Device-OH_SCALING_MODE_FREEZE_V2 = 0-End--> |
-| OH_SCALING_MODE_SCALE_TO_WINDOW_V2 | 缓冲区按两个维度进行缩放以匹配窗口大小<br><!--Device-OH_SCALING_MODE_SCALE_TO_WINDOW_V2--><!--Device-OH_SCALING_MODE_SCALE_TO_WINDOW_V2-End--> |
-| OH_SCALING_MODE_SCALE_CROP_V2 | 缓冲区等比缩放，使缓冲区较小的边与窗口大小匹配<br><!--Device-OH_SCALING_MODE_SCALE_CROP_V2--><!--Device-OH_SCALING_MODE_SCALE_CROP_V2-End--> |
-| OH_SCALING_MODE_NO_SCALE_CROP_V2 | 窗口被裁剪为缓冲区裁剪矩形的大小， 裁剪矩形之外的像素被视为完全透明。<br><!--Device-OH_SCALING_MODE_NO_SCALE_CROP_V2--><!--Device-OH_SCALING_MODE_NO_SCALE_CROP_V2-End--> |
-| OH_SCALING_MODE_SCALE_FIT_V2 | 适配缓冲区，并按照缓冲区大小等比缩放。优先显示所有缓冲区内容。 如果缓冲区大小与窗口大小不一致，则使用背景色填充窗口中未填充的区域。<br><!--Device-OH_SCALING_MODE_SCALE_FIT_V2--><!--Device-OH_SCALING_MODE_SCALE_FIT_V2-End--> |
+| OH_SCALING_MODE_FREEZE_V2 = 0 | 冻结窗口，在接收到和窗口大小相等的缓冲区之前，窗口内容不进行更新。<br><!--Device-OH_SCALING_MODE_FREEZE_V2 = 0--><!--Device-OH_SCALING_MODE_FREEZE_V2 = 0-End--> |
+| OH_SCALING_MODE_SCALE_TO_WINDOW_V2 | 缓冲区进行拉伸缩放以匹配窗口大小。<br><!--Device-OH_SCALING_MODE_SCALE_TO_WINDOW_V2--><!--Device-OH_SCALING_MODE_SCALE_TO_WINDOW_V2-End--> |
+| OH_SCALING_MODE_SCALE_CROP_V2 | 缓冲区按原比例缩放，使得缓冲区的较小边与窗口匹配，较长边超出窗口部分被视为透明。<br><!--Device-OH_SCALING_MODE_SCALE_CROP_V2--><!--Device-OH_SCALING_MODE_SCALE_CROP_V2-End--> |
+| OH_SCALING_MODE_NO_SCALE_CROP_V2 | 按窗口大小将缓冲区裁剪，裁剪矩形之外的像素被视为完全透明。<br><!--Device-OH_SCALING_MODE_NO_SCALE_CROP_V2--><!--Device-OH_SCALING_MODE_NO_SCALE_CROP_V2-End--> |
+| OH_SCALING_MODE_SCALE_FIT_V2 | 缓冲区按原比例缩放。优先显示所有缓冲区内容。如果比例与窗口比例不同，用背景颜色填充窗口的未填充区域。 <!--RP1-->开发板<!--RP1End-->不支持该模式。<br><!--Device-OH_SCALING_MODE_SCALE_FIT_V2--><!--Device-OH_SCALING_MODE_SCALE_FIT_V2-End--> |
 
 ### OHHDRMetadataKey
 
@@ -187,7 +183,7 @@ enum OHHDRMetadataKey
 
 **描述：**
 
-枚举HDR元数据键。
+枚举HDR元数据关键字。
 
 <!--Device-enum OHHDRMetadataKey--><!--Device-enum OHHDRMetadataKey-End-->
 
@@ -199,20 +195,20 @@ enum OHHDRMetadataKey
 
 | 枚举项 | 描述 |
 | -- | -- |
-| OH_METAKEY_RED_PRIMARY_X = 0 | <!--Device-OH_METAKEY_RED_PRIMARY_X = 0--><!--Device-OH_METAKEY_RED_PRIMARY_X = 0-End--> |
-| OH_METAKEY_RED_PRIMARY_Y = 1 | <!--Device-OH_METAKEY_RED_PRIMARY_Y = 1--><!--Device-OH_METAKEY_RED_PRIMARY_Y = 1-End--> |
-| OH_METAKEY_GREEN_PRIMARY_X = 2 | <!--Device-OH_METAKEY_GREEN_PRIMARY_X = 2--><!--Device-OH_METAKEY_GREEN_PRIMARY_X = 2-End--> |
-| OH_METAKEY_GREEN_PRIMARY_Y = 3 | <!--Device-OH_METAKEY_GREEN_PRIMARY_Y = 3--><!--Device-OH_METAKEY_GREEN_PRIMARY_Y = 3-End--> |
-| OH_METAKEY_BLUE_PRIMARY_X = 4 | <!--Device-OH_METAKEY_BLUE_PRIMARY_X = 4--><!--Device-OH_METAKEY_BLUE_PRIMARY_X = 4-End--> |
-| OH_METAKEY_BLUE_PRIMARY_Y = 5 | <!--Device-OH_METAKEY_BLUE_PRIMARY_Y = 5--><!--Device-OH_METAKEY_BLUE_PRIMARY_Y = 5-End--> |
-| OH_METAKEY_WHITE_PRIMARY_X = 6 | <!--Device-OH_METAKEY_WHITE_PRIMARY_X = 6--><!--Device-OH_METAKEY_WHITE_PRIMARY_X = 6-End--> |
-| OH_METAKEY_WHITE_PRIMARY_Y = 7 | <!--Device-OH_METAKEY_WHITE_PRIMARY_Y = 7--><!--Device-OH_METAKEY_WHITE_PRIMARY_Y = 7-End--> |
-| OH_METAKEY_MAX_LUMINANCE = 8 | <!--Device-OH_METAKEY_MAX_LUMINANCE = 8--><!--Device-OH_METAKEY_MAX_LUMINANCE = 8-End--> |
-| OH_METAKEY_MIN_LUMINANCE = 9 | <!--Device-OH_METAKEY_MIN_LUMINANCE = 9--><!--Device-OH_METAKEY_MIN_LUMINANCE = 9-End--> |
-| OH_METAKEY_MAX_CONTENT_LIGHT_LEVEL = 10 | <!--Device-OH_METAKEY_MAX_CONTENT_LIGHT_LEVEL = 10--><!--Device-OH_METAKEY_MAX_CONTENT_LIGHT_LEVEL = 10-End--> |
-| OH_METAKEY_MAX_FRAME_AVERAGE_LIGHT_LEVEL = 11 | <!--Device-OH_METAKEY_MAX_FRAME_AVERAGE_LIGHT_LEVEL = 11--><!--Device-OH_METAKEY_MAX_FRAME_AVERAGE_LIGHT_LEVEL = 11-End--> |
-| OH_METAKEY_HDR10_PLUS = 12 | <!--Device-OH_METAKEY_HDR10_PLUS = 12--><!--Device-OH_METAKEY_HDR10_PLUS = 12-End--> |
-| OH_METAKEY_HDR_VIVID = 13 | <!--Device-OH_METAKEY_HDR_VIVID = 13--><!--Device-OH_METAKEY_HDR_VIVID = 13-End--> |
+| OH_METAKEY_RED_PRIMARY_X = 0 | 红基色X坐标。<br><!--Device-OH_METAKEY_RED_PRIMARY_X = 0--><!--Device-OH_METAKEY_RED_PRIMARY_X = 0-End--> |
+| OH_METAKEY_RED_PRIMARY_Y = 1 | 红基色Y坐标。<br><!--Device-OH_METAKEY_RED_PRIMARY_Y = 1--><!--Device-OH_METAKEY_RED_PRIMARY_Y = 1-End--> |
+| OH_METAKEY_GREEN_PRIMARY_X = 2 | 绿基色X坐标。<br><!--Device-OH_METAKEY_GREEN_PRIMARY_X = 2--><!--Device-OH_METAKEY_GREEN_PRIMARY_X = 2-End--> |
+| OH_METAKEY_GREEN_PRIMARY_Y = 3 | 绿基色Y坐标。<br><!--Device-OH_METAKEY_GREEN_PRIMARY_Y = 3--><!--Device-OH_METAKEY_GREEN_PRIMARY_Y = 3-End--> |
+| OH_METAKEY_BLUE_PRIMARY_X = 4 | 蓝基色X坐标。<br><!--Device-OH_METAKEY_BLUE_PRIMARY_X = 4--><!--Device-OH_METAKEY_BLUE_PRIMARY_X = 4-End--> |
+| OH_METAKEY_BLUE_PRIMARY_Y = 5 | 蓝基色Y坐标。<br><!--Device-OH_METAKEY_BLUE_PRIMARY_Y = 5--><!--Device-OH_METAKEY_BLUE_PRIMARY_Y = 5-End--> |
+| OH_METAKEY_WHITE_PRIMARY_X = 6 | 白点X坐标。<br><!--Device-OH_METAKEY_WHITE_PRIMARY_X = 6--><!--Device-OH_METAKEY_WHITE_PRIMARY_X = 6-End--> |
+| OH_METAKEY_WHITE_PRIMARY_Y = 7 | 白点Y坐标。<br><!--Device-OH_METAKEY_WHITE_PRIMARY_Y = 7--><!--Device-OH_METAKEY_WHITE_PRIMARY_Y = 7-End--> |
+| OH_METAKEY_MAX_LUMINANCE = 8 | 最大的光亮度。<br><!--Device-OH_METAKEY_MAX_LUMINANCE = 8--><!--Device-OH_METAKEY_MAX_LUMINANCE = 8-End--> |
+| OH_METAKEY_MIN_LUMINANCE = 9 | 最小的光亮度。<br><!--Device-OH_METAKEY_MIN_LUMINANCE = 9--><!--Device-OH_METAKEY_MIN_LUMINANCE = 9-End--> |
+| OH_METAKEY_MAX_CONTENT_LIGHT_LEVEL = 10 | 最大的内容亮度水平。<br><!--Device-OH_METAKEY_MAX_CONTENT_LIGHT_LEVEL = 10--><!--Device-OH_METAKEY_MAX_CONTENT_LIGHT_LEVEL = 10-End--> |
+| OH_METAKEY_MAX_FRAME_AVERAGE_LIGHT_LEVEL = 11 | 最大的帧平均亮度水平。<br><!--Device-OH_METAKEY_MAX_FRAME_AVERAGE_LIGHT_LEVEL = 11--><!--Device-OH_METAKEY_MAX_FRAME_AVERAGE_LIGHT_LEVEL = 11-End--> |
+| OH_METAKEY_HDR10_PLUS = 12 | HDR10 Plus。<br><!--Device-OH_METAKEY_HDR10_PLUS = 12--><!--Device-OH_METAKEY_HDR10_PLUS = 12-End--> |
+| OH_METAKEY_HDR_VIVID = 13 | Vivid。<br><!--Device-OH_METAKEY_HDR_VIVID = 13--><!--Device-OH_METAKEY_HDR_VIVID = 13-End--> |
 
 ### OHSurfaceSource
 
@@ -249,7 +245,7 @@ OHNativeWindow* OH_NativeWindow_CreateNativeWindow(void* pSurface)
 
 **描述：**
 
-创建OHNativeWindow实例，每次调用都会产生一个新的OHNativeWindow实例。 说明：此接口不可用，可通过OH_NativeImage_AcquireNativeWindow创建，或通过XComponent创建。
+创建OHNativeWindow实例，每次调用都会产生一个新的OHNativeWindow实例。 说明：此接口不可用，可通过[OH_NativeImage_AcquireNativeWindow()](capi-native-image-h.md#oh_nativeimage_acquirenativewindow)创建，或通过XComponent创建。
 
 <!--Device-OHNativeWindow* OH_NativeWindow_CreateNativeWindow(void* pSurface)--><!--Device-OHNativeWindow* OH_NativeWindow_CreateNativeWindow(void* pSurface)-End-->
 
@@ -263,13 +259,13 @@ OHNativeWindow* OH_NativeWindow_CreateNativeWindow(void* pSurface)
 
 | 参数项 | 描述 |
 | -- | -- |
-| void\* pSurface | 一个指向生产者ProduceSurface的指针，类型为sptr<OHOS::Surface>。 |
+| void\* pSurface | [in] 一个指向生产者ProducerSurface的指针，类型为sptr<OHOS::Surface>。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| [OHNativeWindow\*](capi-nativewindow-nativewindow.md) | 返回一个指针，指向OHNativeWindow的结构体实例。 |
+| [OHNativeWindow\*](capi-oh-nativebuffer-nativewindow.md) | 返回一个指针，指向[OHNativeWindow](capi-oh-nativebuffer-nativewindow.md)的结构体实例。 |
 
 ### OH_NativeWindow_DestroyNativeWindow()
 
@@ -291,7 +287,7 @@ void OH_NativeWindow_DestroyNativeWindow(OHNativeWindow* window)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OHNativeWindow](capi-nativewindow-nativewindow.md)\* window | 一个OHNativeWindow的结构体实例的指针。 |
+| [OHNativeWindow](capi-oh-nativebuffer-nativewindow.md)\* window | [in] 一个OHNativeWindow的结构体实例的指针。 |
 
 ### OH_NativeWindow_CreateNativeWindowBufferFromSurfaceBuffer()
 
@@ -301,7 +297,7 @@ OHNativeWindowBuffer* OH_NativeWindow_CreateNativeWindowBufferFromSurfaceBuffer(
 
 **描述：**
 
-创建OHNativeWindowBuffer实例，每次调用都会产生一个新的OHNativeWindowBuffer实例。 说明：此接口不可用，使用OH_NativeWindow_CreateNativeWindowBufferFromNativeBuffer替代。
+创建OHNativeWindowBuffer实例，每次调用都会产生一个新的OHNativeWindowBuffer实例。 说明：此接口不可用，使用[OH_NativeWindow_CreateNativeWindowBufferFromNativeBuffer()](capi-external-window-h.md#oh_nativewindow_createnativewindowbufferfromnativebuffer)替代。
 
 <!--Device-OHNativeWindowBuffer* OH_NativeWindow_CreateNativeWindowBufferFromSurfaceBuffer(void* pSurfaceBuffer)--><!--Device-OHNativeWindowBuffer* OH_NativeWindow_CreateNativeWindowBufferFromSurfaceBuffer(void* pSurfaceBuffer)-End-->
 
@@ -317,13 +313,13 @@ OHNativeWindowBuffer* OH_NativeWindow_CreateNativeWindowBufferFromSurfaceBuffer(
 
 | 参数项 | 描述 |
 | -- | -- |
-| void\* pSurfaceBuffer | 一个指向生产者buffer的指针，类型为sptr<OHOS::SurfaceBuffer>。 |
+| void\* pSurfaceBuffer | [in] 一个指向生产者buffer的指针，类型为sptr<OHOS::SurfaceBuffer>。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| [OHNativeWindowBuffer\*](capi-nativewindow-nativewindowbuffer.md) | 返回一个指针，指向OHNativeWindowBuffer的结构体实例。 |
+| [OHNativeWindowBuffer\*](capi-oh-nativebuffer-nativewindowbuffer.md) | 返回一个指针，指向[OHNativeWindowBuffer](capi-oh-nativebuffer-nativewindowbuffer.md)的结构体实例。 |
 
 ### OH_NativeWindow_CreateNativeWindowBufferFromNativeBuffer()
 
@@ -333,7 +329,7 @@ OHNativeWindowBuffer* OH_NativeWindow_CreateNativeWindowBufferFromNativeBuffer(O
 
 **描述：**
 
-创建OHNativeWindowBuffer实例，每次调用都会产生一个新的OHNativeWindowBuffer实例。 本接口需要与OH_NativeWindow_DestroyNativeWindowBuffer接口配合使用，否则会存在内存泄露。 本接口为非线程安全类型接口。
+创建OHNativeWindowBuffer实例，每次调用都会产生一个新的OHNativeWindowBuffer实例。 本接口需要与[OH_NativeWindow_DestroyNativeWindowBuffer()](capi-external-window-h.md#oh_nativewindow_destroynativewindowbuffer)接口配合使用，否则会存在内存泄漏。 本接口为非线程安全类型接口。
 
 <!--Device-OHNativeWindowBuffer* OH_NativeWindow_CreateNativeWindowBufferFromNativeBuffer(OH_NativeBuffer* nativeBuffer)--><!--Device-OHNativeWindowBuffer* OH_NativeWindow_CreateNativeWindowBufferFromNativeBuffer(OH_NativeBuffer* nativeBuffer)-End-->
 
@@ -345,13 +341,13 @@ OHNativeWindowBuffer* OH_NativeWindow_CreateNativeWindowBufferFromNativeBuffer(O
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_NativeBuffer](capi-nativewindow-oh-nativebuffer.md)\* nativeBuffer | 一个指向OH_NativeBuffer的指针。 |
+| [OH_NativeBuffer](capi-oh-nativebuffer-oh-nativebuffer.md)\* nativeBuffer | [in] 一个指向[OH_NativeBuffer](capi-oh-nativebuffer-oh-nativebuffer.md)的指针。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| [OHNativeWindowBuffer\*](capi-nativewindow-nativewindowbuffer.md) | 返回一个指针，指向OHNativeWindowBuffer的结构体实例。 |
+| [OHNativeWindowBuffer\*](capi-oh-nativebuffer-nativewindowbuffer.md) | 返回一个指针，指向[OHNativeWindowBuffer](capi-oh-nativebuffer-nativewindowbuffer.md)的结构体实例。 |
 
 ### OH_NativeWindow_DestroyNativeWindowBuffer()
 
@@ -373,7 +369,7 @@ void OH_NativeWindow_DestroyNativeWindowBuffer(OHNativeWindowBuffer* buffer)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OHNativeWindowBuffer](capi-nativewindow-nativewindowbuffer.md)\* buffer | 一个OHNativeWindowBuffer的结构体实例的指针。 |
+| [OHNativeWindowBuffer](capi-oh-nativebuffer-nativewindowbuffer.md)\* buffer | [in] 一个OHNativeWindowBuffer的结构体实例的指针。 |
 
 ### OH_NativeWindow_NativeWindowRequestBuffer()
 
@@ -383,7 +379,7 @@ int32_t OH_NativeWindow_NativeWindowRequestBuffer(OHNativeWindow *window, OHNati
 
 **描述：**
 
-通过OHNativeWindow对象申请一块OHNativeWindowBuffer，用以内容生产。 在调用本接口前，需要通过SET_BUFFER_GEOMETRY对OHNativeWindow设置宽高。 本接口需要与OH_NativeWindow_NativeWindowFlushBuffer接口配合使用，否则内存会耗尽。 当fenceFd使用完，用户需要将其close。 本接口为非线程安全类型接口。
+通过OHNativeWindow对象申请一块OHNativeWindowBuffer，用以内容生产。 在调用本接口前，需要通过[SET_BUFFER_GEOMETRY](capi-external-window-h.md#nativewindowoperation)对OHNativeWindow设置宽高。 未设置宽高将使用消费端设置的默认宽高。 本接口需要与[OH_NativeWindow_NativeWindowFlushBuffer()](capi-external-window-h.md#oh_nativewindow_nativewindowflushbuffer)接口配合使用，否则内存会耗尽。 当fenceFd使用完，用户需要将其close。 本接口为非线程安全类型接口。
 
 <!--Device-int32_t OH_NativeWindow_NativeWindowRequestBuffer(OHNativeWindow *window, OHNativeWindowBuffer **buffer, int *fenceFd)--><!--Device-int32_t OH_NativeWindow_NativeWindowRequestBuffer(OHNativeWindow *window, OHNativeWindowBuffer **buffer, int *fenceFd)-End-->
 
@@ -395,15 +391,15 @@ int32_t OH_NativeWindow_NativeWindowRequestBuffer(OHNativeWindow *window, OHNati
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OHNativeWindow](capi-nativewindow-nativewindow.md) \*window | 一个OHNativeWindow的结构体实例的指针。 |
-| [OHNativeWindowBuffer](capi-nativewindow-nativewindowbuffer.md) \*\*buffer | 一个指向OHNativeWindowBuffer指针的指针（二级指针）。 通过OH_NativeWindow_GetBufferHandleFromNative可获取BufferHandle结构体，访问缓冲区内存。 |
-| int \*fenceFd | 一个文件描述符句柄，用于GPU/CPU同步：不同取值及含义如下：<br>- 返回≥0：缓冲区正被GPU使用，需要等待文件描述符fenceFd就绪。<br>- 返回-1：缓冲区可直接使用。 |
+| [OHNativeWindow](capi-oh-nativebuffer-nativewindow.md) \*window | [in] 一个OHNativeWindow的结构体实例的指针。 |
+| [OHNativeWindowBuffer](capi-oh-nativebuffer-nativewindowbuffer.md) \*\*buffer | [out] 一个指向[OHNativeWindowBuffer](capi-oh-nativebuffer-nativewindowbuffer.md)指针的指针（二级指针）。 通过OH_NativeWindow_GetBufferHandleFromNative()可获取BufferHandle结构体，访问缓冲区内存。 |
+| int \*fenceFd | [out] 一个文件描述符句柄，用于GPU/CPU同步：不同取值及含义如下： 返回≥0：缓冲区正被GPU使用，需要等待文件描述符fenceFd就绪。 返回-1：缓冲区可直接使用。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | 返回值为0表示执行成功，其他返回值可参考OHNativeErrorCode。 |
+| int32_t | <ul> <li>当接口执行成功，返回[NATIVE_ERROR_OK](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当window、buffer或fenceFd为空指针，或window对象无效，返回[NATIVE_ERROR_INVALID_ARGUMENTS](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当buffer队列中没有可用的buffer，返回[NATIVE_ERROR_NO_BUFFER](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当消费端不存在，返回[NATIVE_ERROR_NO_CONSUMER](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当跨进程通信失败，返回[NATIVE_ERROR_BINDER_ERROR](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当消费端未注册监听器，返回[NATIVE_ERROR_CONSUMER_NO_LISTENER_REGISTERED](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当消费端已经被连接，返回{@NATIVE_ERROR_CONSUMER_CONNECTED}。</li> <li>当和消费端断开连接，返回{@NATIVE_ERROR_CONSUMER_DISCONNECTED}。</li> <li>当window的surface为空指针，或者未知原因请求buffer失败。返回[NATIVE_ERROR_UNKNOWN](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> </ul> |
 
 ### OH_NativeWindow_NativeWindowFlushBuffer()
 
@@ -425,16 +421,16 @@ int32_t OH_NativeWindow_NativeWindowFlushBuffer(OHNativeWindow *window, OHNative
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OHNativeWindow](capi-nativewindow-nativewindow.md) \*window | 一个OHNativeWindow的结构体实例的指针。 |
-| [OHNativeWindowBuffer](capi-nativewindow-nativewindowbuffer.md) \*buffer | 一个OHNativeWindowBuffer的结构体实例的指针。 |
-| int fenceFd | 一个文件描述符句柄，用以同步时序。不同取值及含义如下：<br>- -1：CPU渲染完成，无需同步时序。<br>- ≥0：从GPU同步对象转换 （如EGL的eglDupNativeFenceFDANDROID），对端需要通过此fenceFd同步时序。 |
-| [Region](capi-nativewindow-region.md) region | 一个Region结构体，表示一块脏区域，该区域有内容更新。<br>Region.rectNumber限制最大数量为1000， 当rectNumber≤0或者rectNumber>1000时，使用整个buffer作为脏区。<br>Region.rect以buffer左下角为坐标原点。 |
+| [OHNativeWindow](capi-oh-nativebuffer-nativewindow.md) \*window | [in] 一个OHNativeWindow的结构体实例的指针。 |
+| [OHNativeWindowBuffer](capi-oh-nativebuffer-nativewindowbuffer.md) \*buffer | [in] 一个OHNativeWindowBuffer的结构体实例的指针。 |
+| int fenceFd | [in] 一个文件描述符句柄，用以同步时序。不同取值及含义如下： 返回-1：CPU渲染完成，无需同步时序。 返回≥0：从GPU同步对象转换（如EGL的eglDupNativeFenceFDANDROID），对端需要通过此fenceFd同步时序。 |
+| [Region](capi-nativewindow-region.md) region | [in] 一个Region结构体，表示一块脏区域，该区域有内容更新。 Region.rectNumber限制最大数量为1000，当rectNumber≤0或者rectNumber>1000时，使用整个buffer作为脏区。 Region.rect以buffer左下角为坐标原点。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | 返回值为0表示执行成功，其他返回值可参考OHNativeErrorCode。 |
+| int32_t | <ul> <li>当接口执行成功，返回[NATIVE_ERROR_OK](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当window或buffer为空指针，window对象无效，或window的surface为空指针，返回[NATIVE_ERROR_INVALID_ARGUMENTS](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当buffer状态不是REQUESTED或ATTACHED，返回[NATIVE_ERROR_BUFFER_STATE_INVALID](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当buffer不在该队列的缓存中，返回[NATIVE_ERROR_BUFFER_NOT_IN_CACHE](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当buffer或同步栅栏无效，返回[NATIVE_ERROR_INVALID_OPERATION](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当消费端未注册监听器，返回[NATIVE_ERROR_CONSUMER_NO_LISTENER_REGISTERED](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当消费端不存在，返回[NATIVE_ERROR_NO_CONSUMER](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当跨进程通信失败，返回[NATIVE_ERROR_BINDER_ERROR](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当和消费端断开连接，返回[NATIVE_ERROR_CONSUMER_DISCONNECTED](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当底层HDI接口调用失败，返回[NATIVE_ERROR_HDI_ERROR](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当送显buffer失败，返回[NATIVE_ERROR_UNKNOWN](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> </ul> |
 
 ### OH_NativeWindow_GetLastFlushedBuffer()
 
@@ -460,16 +456,16 @@ int32_t OH_NativeWindow_GetLastFlushedBuffer(OHNativeWindow *window, OHNativeWin
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OHNativeWindow](capi-nativewindow-nativewindow.md) \*window | 一个OHNativeWindow的结构体实例的指针。 |
-| [OHNativeWindowBuffer](capi-nativewindow-nativewindowbuffer.md) \*\*buffer | 一个OHNativeWindowBuffer结构体指针的指针。 |
-| int \*fenceFd | 一个文件描述符的指针。 |
-| float matrix[16] | 表示检索到的4*4变换矩阵。 |
+| [OHNativeWindow](capi-oh-nativebuffer-nativewindow.md) \*window | [in] 一个OHNativeWindow的结构体实例的指针。 |
+| [OHNativeWindowBuffer](capi-oh-nativebuffer-nativewindowbuffer.md) \*\*buffer | [out] 一个OHNativeWindowBuffer结构体指针的指针。 |
+| int \*fenceFd | [out] 一个文件描述符的指针。 |
+| float matrix[16] | [out] 表示检索到的4*4变换矩阵。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | 返回值为0表示执行成功，其他返回值可参考OHNativeErrorCode。 |
+| int32_t | <ul> <li>当接口执行成功，返回[NATIVE_ERROR_OK](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当window、buffer或fenceFd为空指针，或window对象无效，返回[NATIVE_ERROR_INVALID_ARGUMENTS](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当没有上次送显的buffer，返回[NATIVE_ERROR_INVALID_ARGUMENTS](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当跨进程通信失败，返回[NATIVE_ERROR_BINDER_ERROR](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当读取buffer或变换矩阵失败，返回[NATIVE_ERROR_UNKNOWN](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> </ul> |
 
 ### OH_NativeWindow_NativeWindowAbortBuffer()
 
@@ -491,14 +487,14 @@ int32_t OH_NativeWindow_NativeWindowAbortBuffer(OHNativeWindow *window, OHNative
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OHNativeWindow](capi-nativewindow-nativewindow.md) \*window | 一个OHNativeWindow的结构体实例的指针。 |
-| [OHNativeWindowBuffer](capi-nativewindow-nativewindowbuffer.md) \*buffer | 一个OHNativeWindowBuffer的结构体实例的指针。 |
+| [OHNativeWindow](capi-oh-nativebuffer-nativewindow.md) \*window | [in] 一个OHNativeWindow的结构体实例的指针。 |
+| [OHNativeWindowBuffer](capi-oh-nativebuffer-nativewindowbuffer.md) \*buffer | [in] 一个OHNativeWindowBuffer的结构体实例的指针。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | 返回值为0表示执行成功，其他返回值可参考OHNativeErrorCode。 |
+| int32_t | <ul> <li>当接口执行成功，返回[NATIVE_ERROR_OK](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当window或buffer为空指针，window对象无效，或window的surface为空指针，返回[NATIVE_ERROR_INVALID_ARGUMENTS](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> </ul> |
 
 ### OH_NativeWindow_NativeWindowHandleOpt()
 
@@ -508,7 +504,7 @@ int32_t OH_NativeWindow_NativeWindowHandleOpt(OHNativeWindow *window, int code, 
 
 **描述：**
 
-设置/获取OHNativeWindow的属性，包括设置/获取宽高、内容格式等。 本接口为非线程安全类型接口。
+设置/获取OHNativeWindow的属性，包括设置/获取宽高、内容格式等。 本接口为非线程安全类型接口。<br> <p><strong>API说明</strong><br> <strong>性能说明</strong> <p>默认情况下，当前操作系统中的窗口缓冲区通过CPU访问。如果应用不需要使用CPU访问窗口缓冲区数据，可以主动关闭CPU访问， 以提升能效并降低功耗。 </p> <p>关于如何优化数据缓冲区读写操作的功耗，请参见 [如何主动关闭CPU访问窗口缓冲区数据降低功耗](https://developer.huawei.com/consumer/cn/doc/doccenter-dev-faq/faqs-arkgraphics-2d-14)。</p> </p>
 
 <!--Device-int32_t OH_NativeWindow_NativeWindowHandleOpt(OHNativeWindow *window, int code, ...)--><!--Device-int32_t OH_NativeWindow_NativeWindowHandleOpt(OHNativeWindow *window, int code, ...)-End-->
 
@@ -520,15 +516,15 @@ int32_t OH_NativeWindow_NativeWindowHandleOpt(OHNativeWindow *window, int code, 
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OHNativeWindow](capi-nativewindow-nativewindow.md) \*window | 一个OHNativeWindow的结构体实例的指针。 |
-| int code | 表示操作码，详见NativeWindowOperation。 |
-| [](capi-nativewindow-nativewindow.md).[](capi-nativewindow-nativewindow.md).[](capi-nativewindow-nativewindow.md).[](capi-nativewindow-nativewindow.md) | 可变参数，必须与操作码对应的数据类型保持一致，且入参数量严格按照操作码提示传入，否则会存在未定义行为。 |
+| [OHNativeWindow](capi-oh-nativebuffer-nativewindow.md) \*window | [in] 一个OHNativeWindow的结构体实例的指针。 |
+| int code | [in] 表示操作码，详见[NativeWindowOperation](capi-external-window-h.md#nativewindowoperation)，否则会出现非预期的行为。 |
+| [](capi-external-window-h.md#).[](capi-external-window-h.md#).[](capi-external-window-h.md#).[](capi-external-window-h.md#) | [in] Variable parameter, which must be the same as the data type corresponding to the operation code. The number of input parameters must be transferred strictly according to the operation code prompt. Otherwise, undefined behavior may occur. |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | 返回值为0表示执行成功，其他返回值可参考OHNativeErrorCode。 |
+| int32_t | <ul> <li>当接口执行成功或操作码未在枚举范围内，返回[NATIVE_ERROR_OK](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当window为空指针、window对象无效或window的surface为空指针，返回[NATIVE_ERROR_INVALID_ARGUMENTS](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> </ul> |
 
 ### OH_NativeWindow_GetBufferHandleFromNative()
 
@@ -550,13 +546,13 @@ BufferHandle *OH_NativeWindow_GetBufferHandleFromNative(OHNativeWindowBuffer *bu
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OHNativeWindowBuffer](capi-nativewindow-nativewindowbuffer.md) \*buffer | 一个OHNativeWindowBuffer的结构体实例的指针。 |
+| [OHNativeWindowBuffer](capi-oh-nativebuffer-nativewindowbuffer.md) \*buffer | [in] 一个OHNativeWindowBuffer的结构体实例的指针。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| [BufferHandle \*](capi-nativewindow-bufferhandle.md) | 返回一个指针，指向BufferHandle的结构体实例。 |
+| [BufferHandle \*](capi-nativewindow-bufferhandle.md) | 返回一个指针，指向[BufferHandle](capi-nativewindow-bufferhandle.md)的结构体实例。 |
 
 ### OH_NativeWindow_NativeObjectReference()
 
@@ -566,7 +562,7 @@ int32_t OH_NativeWindow_NativeObjectReference(void *obj)
 
 **描述：**
 
-增加一个NativeObject的引用计数。 本接口需要与OH_NativeWindow_NativeObjectUnreference接口配合使用，否则会存在内存泄露。 本接口为非线程安全类型接口。
+增加一个NativeObject的引用计数。 本接口需要与[OH_NativeWindow_NativeObjectUnreference()](capi-external-window-h.md#oh_nativewindow_nativeobjectunreference)接口配合使用，否则会存在内存泄漏。 本接口为非线程安全类型接口。
 
 <!--Device-int32_t OH_NativeWindow_NativeObjectReference(void *obj)--><!--Device-int32_t OH_NativeWindow_NativeObjectReference(void *obj)-End-->
 
@@ -578,13 +574,13 @@ int32_t OH_NativeWindow_NativeObjectReference(void *obj)
 
 | 参数项 | 描述 |
 | -- | -- |
-| void \*obj | 一个OHNativeWindow或者OHNativeWindowBuffer的结构体实例的指针。 |
+| void \*obj | [in] 一个OHNativeWindow或者OHNativeWindowBuffer的结构体实例的指针。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | 返回值为0表示执行成功，其他返回值可参考OHNativeErrorCode。 |
+| int32_t | <ul> <li>当接口执行成功，返回[NATIVE_ERROR_OK](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当obj为空指针或obj不是有效的NativeObject，返回[NATIVE_ERROR_INVALID_ARGUMENTS](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> </ul> |
 
 ### OH_NativeWindow_NativeObjectUnreference()
 
@@ -606,13 +602,13 @@ int32_t OH_NativeWindow_NativeObjectUnreference(void *obj)
 
 | 参数项 | 描述 |
 | -- | -- |
-| void \*obj | 一个OHNativeWindow或者OHNativeWindowBuffer的结构体实例的指针。 |
+| void \*obj | [in] 一个OHNativeWindow或者OHNativeWindowBuffer的结构体实例的指针。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | 返回值为0表示执行成功，其他返回值可参考OHNativeErrorCode。 |
+| int32_t | <ul> <li>当接口执行成功，返回[NATIVE_ERROR_OK](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当obj为空指针或obj不是有效的NativeObject，返回[NATIVE_ERROR_INVALID_ARGUMENTS](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> </ul> |
 
 ### OH_NativeWindow_GetNativeObjectMagic()
 
@@ -634,13 +630,13 @@ int32_t OH_NativeWindow_GetNativeObjectMagic(void *obj)
 
 | 参数项 | 描述 |
 | -- | -- |
-| void \*obj | 一个OHNativeWindow或者OHNativeWindowBuffer的结构体实例的指针。 |
+| void \*obj | [in] 一个OHNativeWindow或者OHNativeWindowBuffer的结构体实例的指针。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | 返回值为魔鬼数字，每个NativeObject唯一。 |
+| int32_t | MagicId 返回值为魔鬼数字，每个NativeObject唯一。 |
 
 ### OH_NativeWindow_NativeWindowSetScalingMode()
 
@@ -666,15 +662,15 @@ int32_t OH_NativeWindow_NativeWindowSetScalingMode(OHNativeWindow *window, uint3
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OHNativeWindow](capi-nativewindow-nativewindow.md) \*window | 一个OHNativeWindow的结构体实例的指针。 |
-| uint32_t sequence | 生产缓冲区的序列。 |
-| [OHScalingMode](capi-external-window-h.md#ohscalingmode) scalingMode | 枚举值OHScalingMode。 |
+| [OHNativeWindow](capi-oh-nativebuffer-nativewindow.md) \*window | [in] 一个OHNativeWindow的结构体实例的指针。 |
+| uint32_t sequence | [in] 生产缓冲区的序列。 |
+| [OHScalingMode](capi-external-window-h.md#ohscalingmode) scalingMode | [in] 枚举值OHScalingMode。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | 返回值为0表示执行成功，其他返回值可参考OHNativeErrorCode。 |
+| int32_t | <ul> <li>当接口执行成功，返回[NATIVE_ERROR_OK](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当window为空指针、window对象无效、window的surface为空指针，或scalingMode超出有效范围，返回[NATIVE_ERROR_INVALID_ARGUMENTS](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当跨进程通信失败，返回[NATIVE_ERROR_BINDER_ERROR](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当设置缩放模式失败，返回[NATIVE_ERROR_UNKNOWN](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> </ul> |
 
 ### OH_NativeWindow_NativeWindowSetMetaData()
 
@@ -694,20 +690,22 @@ int32_t OH_NativeWindow_NativeWindowSetMetaData(OHNativeWindow *window, uint32_t
 
 **废弃版本：** 10
 
+**替代接口：** OH_NativeBuffer_SetMetadataValue
+
 **参数：**
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OHNativeWindow](capi-nativewindow-nativewindow.md) \*window | 一个OHNativeWindow的结构体实例的指针。 |
-| uint32_t sequence | 生产缓冲区的序列。 |
-| int32_t size | OHHDRMetaData数组的大小，最大支持为3000，超出会返回NATIVE_ERROR_INVALID_ARGUMENTS。 |
-| [const OHHDRMetaData](capi-nativewindow-ohhdrmetadata.md) \*metaData | 指向OHHDRMetaData数组的指针。 |
+| [OHNativeWindow](capi-oh-nativebuffer-nativewindow.md) \*window | [in] 一个OHNativeWindow的结构体实例的指针。 |
+| uint32_t sequence | [in] 生产缓冲区的序列。 |
+| int32_t size | [in] OHHDRMetaData数组的大小，最大支持为3000，超出会返回NATIVE_ERROR_INVALID_ARGUMENTS。 |
+| [const OHHDRMetaData](capi-nativewindow-ohhdrmetadata.md) \*metaData | [in] 指向OHHDRMetaData数组的指针。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | 返回值为0表示执行成功，其他返回值可参考OHNativeErrorCode。 |
+| int32_t | <ul> <li>当接口执行成功，返回[NATIVE_ERROR_OK](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当window为空指针、window对象无效、window的surface为空指针、size小于等于0或大于3000、metaData为空指针，返回[NATIVE_ERROR_INVALID_ARGUMENTS](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当跨进程通信失败，返回[NATIVE_ERROR_BINDER_ERROR](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当设置元数据失败，返回[NATIVE_ERROR_UNKNOWN](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> </ul> |
 
 ### OH_NativeWindow_NativeWindowSetMetaDataSet()
 
@@ -727,21 +725,23 @@ int32_t OH_NativeWindow_NativeWindowSetMetaDataSet(OHNativeWindow *window, uint3
 
 **废弃版本：** 10
 
+**替代接口：** OH_NativeBuffer_SetMetadataValue
+
 **参数：**
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OHNativeWindow](capi-nativewindow-nativewindow.md) \*window | 一个OHNativeWindow的结构体实例的指针。 |
-| uint32_t sequence | 生产缓冲区的序列。 |
-| [OHHDRMetadataKey](capi-external-window-h.md#ohhdrmetadatakey) key | 枚举值OHHDRMetadataKey。 |
-| int32_t size | uint8_t向量的大小，最大支持为3000，超出会返回NATIVE_ERROR_INVALID_ARGUMENTS。 |
-| const uint8_t \*metaData | 指向uint8_t向量的指针。 |
+| [OHNativeWindow](capi-oh-nativebuffer-nativewindow.md) \*window | [in] 一个OHNativeWindow的结构体实例的指针。 |
+| uint32_t sequence | [in] 生产缓冲区的序列。 |
+| [OHHDRMetadataKey](capi-external-window-h.md#ohhdrmetadatakey) key | [in] 枚举值OHHDRMetadataKey。 |
+| int32_t size | [in] uint8_t向量的大小，最大支持为3000，超出会返回NATIVE_ERROR_INVALID_ARGUMENTS。 |
+| metaDate | [in] 指向uint8_t向量的指针。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | 返回值为0表示执行成功，其他返回值可参考OHNativeErrorCode。 |
+| int32_t | <ul> <li>当接口执行成功，返回[NATIVE_ERROR_OK](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当window为空指针、window对象无效、window的surface为空指针、key超出有效范围、size小于等于0或大于3000、metaData为空指针，返回[NATIVE_ERROR_INVALID_ARGUMENTS](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当跨进程通信失败，返回[NATIVE_ERROR_BINDER_ERROR](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当设置元数据集失败，返回[NATIVE_ERROR_UNKNOWN](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> </ul> |
 
 ### OH_NativeWindow_NativeWindowSetTunnelHandle()
 
@@ -751,7 +751,7 @@ int32_t OH_NativeWindow_NativeWindowSetTunnelHandle(OHNativeWindow *window, cons
 
 **描述：**
 
-设置OHNativeWindow的TunnelHandle。
+设置OHNativeWindow的TunnelHandle。 说明：从API version 10开始废弃，不再提供替代接口。
 
 <!--Device-int32_t OH_NativeWindow_NativeWindowSetTunnelHandle(OHNativeWindow *window, const OHExtDataHandle *handle)--><!--Device-int32_t OH_NativeWindow_NativeWindowSetTunnelHandle(OHNativeWindow *window, const OHExtDataHandle *handle)-End-->
 
@@ -765,14 +765,14 @@ int32_t OH_NativeWindow_NativeWindowSetTunnelHandle(OHNativeWindow *window, cons
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OHNativeWindow](capi-nativewindow-nativewindow.md) \*window | 一个OHNativeWindow的结构体实例的指针。 |
-| [const OHExtDataHandle](capi-nativewindow-ohextdatahandle.md) \*handle | 指向OHExtDataHandle的指针。 |
+| [OHNativeWindow](capi-oh-nativebuffer-nativewindow.md) \*window | [in] 一个OHNativeWindow的结构体实例的指针。 |
+| [const OHExtDataHandle](capi-nativewindow-ohextdatahandle.md) \*handle | [in] 指向OHExtDataHandle的指针。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | 返回值为0表示执行成功，其他返回值可参考OHNativeErrorCode。 |
+| int32_t | <ul> <li>当接口执行成功，返回[NATIVE_ERROR_OK](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当window为空指针、window对象无效、window的surface为空指针或handle为空指针，返回[NATIVE_ERROR_INVALID_ARGUMENTS](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当跨进程通信失败，返回[NATIVE_ERROR_BINDER_ERROR](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当设置TunnelHandle失败，返回[NATIVE_ERROR_UNKNOWN](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> </ul> |
 
 ### OH_NativeWindow_NativeWindowAttachBuffer()
 
@@ -782,7 +782,7 @@ int32_t OH_NativeWindow_NativeWindowAttachBuffer(OHNativeWindow *window, OHNativ
 
 **描述：**
 
-将OHNativeWindowBuffer添加进OHNativeWindow中。 本接口需要与OH_NativeWindow_NativeWindowDetachBuffer接口配合使用，否则会存在内存管理混乱问题。 本接口为非线程安全类型接口。
+将OHNativeWindowBuffer添加进OHNativeWindow中，buffer的数量受设置的缓冲区队列大小限制。 本接口需要与[OH_NativeWindow_NativeWindowDetachBuffer()](capi-external-window-h.md#oh_nativewindow_nativewindowdetachbuffer)接口配合使用，否则会存在内存管理混乱问题。 本接口为非线程安全类型接口。
 
 <!--Device-int32_t OH_NativeWindow_NativeWindowAttachBuffer(OHNativeWindow *window, OHNativeWindowBuffer *buffer)--><!--Device-int32_t OH_NativeWindow_NativeWindowAttachBuffer(OHNativeWindow *window, OHNativeWindowBuffer *buffer)-End-->
 
@@ -794,14 +794,14 @@ int32_t OH_NativeWindow_NativeWindowAttachBuffer(OHNativeWindow *window, OHNativ
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OHNativeWindow](capi-nativewindow-nativewindow.md) \*window | 一个OHNativeWindow的结构体实例的指针。 |
-| [OHNativeWindowBuffer](capi-nativewindow-nativewindowbuffer.md) \*buffer | 一个OHNativeWindowBuffer的结构体实例的指针。 |
+| [OHNativeWindow](capi-oh-nativebuffer-nativewindow.md) \*window | [in] 一个OHNativeWindow的结构体实例的指针。 |
+| [OHNativeWindowBuffer](capi-oh-nativebuffer-nativewindowbuffer.md) \*buffer | [in] 一个OHNativeWindowBuffer的结构体实例的指针。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | 返回值为0表示执行成功，其他返回值可参考OHNativeErrorCode。 |
+| int32_t | <ul> <li>当接口执行成功，返回[NATIVE_ERROR_OK](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当window或buffer为空指针，window对象无效，或window的surface为空指针，返回[NATIVE_ERROR_INVALID_ARGUMENTS](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当buffer已在缓存中，返回[NATIVE_ERROR_BUFFER_IN_CACHE](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当跨进程通信失败，返回[NATIVE_ERROR_BINDER_ERROR](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当附加buffer失败，返回[NATIVE_ERROR_UNKNOWN](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当缓冲区队列已满，返回[NATIVE_ERROR_BUFFER_QUEUE_FULL](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当buffer句柄为空（本地路径映射失败），或跨进程传输的buffer句柄字段被篡改，返回[NATIVE_ERROR_INVALID_OPERATION](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当buffer句柄未初始化，返回[NATIVE_ERROR_NOT_INIT](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当buffer映射底层内存失败，[NATIVE_ERROR_HDI_ERROR](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当调用底层接口失败，[NATIVE_ERROR_API_FAILED](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> </ul> |
 
 ### OH_NativeWindow_NativeWindowDetachBuffer()
 
@@ -823,14 +823,14 @@ int32_t OH_NativeWindow_NativeWindowDetachBuffer(OHNativeWindow *window, OHNativ
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OHNativeWindow](capi-nativewindow-nativewindow.md) \*window | 一个OHNativeWindow的结构体实例的指针。 |
-| [OHNativeWindowBuffer](capi-nativewindow-nativewindowbuffer.md) \*buffer | 一个OHNativeWindowBuffer的结构体实例的指针。 |
+| [OHNativeWindow](capi-oh-nativebuffer-nativewindow.md) \*window | [in] 一个OHNativeWindow的结构体实例的指针。 |
+| [OHNativeWindowBuffer](capi-oh-nativebuffer-nativewindowbuffer.md) \*buffer | [in] 一个OHNativeWindowBuffer的结构体实例的指针。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | 返回值为0表示执行成功，其他返回值可参考OHNativeErrorCode。 |
+| int32_t | <ul> <li>当接口执行成功，返回[NATIVE_ERROR_OK](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当window或buffer为空指针，window对象无效，或window的surface为空指针，返回[NATIVE_ERROR_INVALID_ARGUMENTS](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当buffer的状态异常时，返回[NATIVE_ERROR_BUFFER_STATE_INVALID](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当buffer不在缓存中，返回[NATIVE_ERROR_BUFFER_NOT_IN_CACHE](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当跨进程通信失败，返回[NATIVE_ERROR_BINDER_ERROR](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当分离buffer失败，返回[NATIVE_ERROR_UNKNOWN](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当buffer句柄未初始化，返回[NATIVE_ERROR_NOT_INIT](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当调用底层接口失败，[NATIVE_ERROR_API_FAILED](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> </ul> |
 
 ### OH_NativeWindow_GetSurfaceId()
 
@@ -852,14 +852,14 @@ int32_t OH_NativeWindow_GetSurfaceId(OHNativeWindow *window, uint64_t *surfaceId
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OHNativeWindow](capi-nativewindow-nativewindow.md) \*window | 一个OHNativeWindow的结构体实例的指针。 |
-| uint64_t \*surfaceId | 一个surface对应ID的指针。 |
+| [OHNativeWindow](capi-oh-nativebuffer-nativewindow.md) \*window | [in] 一个OHNativeWindow的结构体实例的指针。 |
+| uint64_t \*surfaceId | [out] 一个surface对应ID的指针。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | 返回值为0表示执行成功，其他返回值可参考OHNativeErrorCode。 |
+| int32_t | <ul> <li>当接口执行成功，返回[NATIVE_ERROR_OK](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当window为空指针、window对象无效、window的surface为空指针或surfaceId为空指针，返回[NATIVE_ERROR_INVALID_ARGUMENTS](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> </ul> |
 
 ### OH_NativeWindow_CreateNativeWindowFromSurfaceId()
 
@@ -869,7 +869,7 @@ int32_t OH_NativeWindow_CreateNativeWindowFromSurfaceId(uint64_t surfaceId, OHNa
 
 **描述：**
 
-通过surfaceId创建对应的OHNativeWindow。 本接口需要与OH_NativeWindow_DestroyNativeWindow接口配合使用，否则会存在内存泄露。 如果存在并发释放OHNativeWindow的情况，需要通过OH_NativeWindow_NativeObjectReference和 OH_NativeWindow_NativeObjectUnreference对OHNativeWindow进行引用计数加一和减一。 通过surfaceId获取的surface需要是在本进程中创建的，不能跨进程获取surface。 本接口为非线程安全类型接口。
+通过surfaceId创建对应的OHNativeWindow。 本接口需要与[OH_NativeWindow_DestroyNativeWindow()](capi-external-window-h.md#oh_nativewindow_destroynativewindow)接口配合使用，否则会存在内存泄漏。 如果存在并发释放OHNativeWindow的情况，需要通过[OH_NativeWindow_NativeObjectReference()](capi-external-window-h.md#oh_nativewindow_nativeobjectreference)和 OH_NativeWindow_NativeObjectUnreference()对OHNativeWindow进行引用计数加一和减一。 通过surfaceId获取的surface需要是在本进程中创建的，不能跨进程获取surface。 本接口为非线程安全类型接口。
 
 <!--Device-int32_t OH_NativeWindow_CreateNativeWindowFromSurfaceId(uint64_t surfaceId, OHNativeWindow **window)--><!--Device-int32_t OH_NativeWindow_CreateNativeWindowFromSurfaceId(uint64_t surfaceId, OHNativeWindow **window)-End-->
 
@@ -881,14 +881,14 @@ int32_t OH_NativeWindow_CreateNativeWindowFromSurfaceId(uint64_t surfaceId, OHNa
 
 | 参数项 | 描述 |
 | -- | -- |
-| uint64_t surfaceId | 一个surface对应的ID。 |
-| [OHNativeWindow](capi-nativewindow-nativewindow.md) \*\*window | 一个OHNativeWindow的结构体实例的二级指针。 |
+| uint64_t surfaceId | [in] 一个surface对应的ID。 |
+| [OHNativeWindow](capi-oh-nativebuffer-nativewindow.md) \*\*window | [out] 一个OHNativeWindow的结构体实例的二级指针。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | 返回值为0表示执行成功，其他返回值可参考OHNativeErrorCode。 |
+| int32_t | <ul> <li>当接口执行成功，返回[NATIVE_ERROR_OK](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当window为空指针，或surfaceId对应的surface不存在，返回[NATIVE_ERROR_INVALID_ARGUMENTS](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> </ul> |
 
 ### OH_NativeWindow_NativeWindowSetScalingModeV2()
 
@@ -910,14 +910,14 @@ int32_t OH_NativeWindow_NativeWindowSetScalingModeV2(OHNativeWindow *window, OHS
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OHNativeWindow](capi-nativewindow-nativewindow.md) \*window | 一个OHNativeWindow的结构体实例的指针。 |
-| [OHScalingModeV2](capi-external-window-h.md#ohscalingmodev2) scalingMode | 一个OHScalingModeV2类型的枚举值。 |
+| [OHNativeWindow](capi-oh-nativebuffer-nativewindow.md) \*window | [in] 一个OHNativeWindow的结构体实例的指针。 |
+| [OHScalingModeV2](capi-external-window-h.md#ohscalingmodev2) scalingMode | [in] 一个OHScalingModeV2类型的枚举值。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | 返回值为0表示执行成功，其他返回值可参考OHNativeErrorCode。 |
+| int32_t | <ul> <li>当接口执行成功，返回[NATIVE_ERROR_OK](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当window为空指针、window对象无效、window的surface为空指针，或scalingMode超出有效范围，返回[NATIVE_ERROR_INVALID_ARGUMENTS](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当跨进程通信失败，返回[NATIVE_ERROR_BINDER_ERROR](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> </ul> |
 
 ### OH_NativeWindow_SetBufferHold()
 
@@ -927,7 +927,7 @@ void OH_NativeWindow_SetBufferHold(OHNativeWindow *window)
 
 **描述：**
 
-启用单帧缓存机制，通过提前缓存一帧buffer并延迟显示，用于平滑帧率波动。 启用后，系统会预留一帧buffer作为缓冲，该帧会延迟一个显示周期才上屏。当后续渲染出现超长帧或帧间不均匀时，可使用该缓存帧填补空白，减少画面卡顿。 建议在预知即将出现渲染高峰前提前调用，以建立缓冲保护；缓存仅生效一次，被消费后自动失效，如需持续保护需重新调用本接口。 适用于游戏、动画、复杂UI渲染等对帧率稳定性要求较高的场景，但会引入一帧显示延迟（比如，在60hz的刷新率下，会延迟16.6ms上屏显示），不建议在高交互实时场景中使用。 本接口为非线程安全类型接口。
+启用单帧缓存机制，通过提前缓存一帧buffer并延迟显示，用于平滑帧率波动。 启用后，系统会预留一帧buffer作为缓冲，该帧会延迟一个显示周期才上屏。 当后续渲染出现超长帧或帧间不均匀时，可使用该缓存帧填补空白，减少画面卡顿。 建议在预知即将出现渲染高峰前提前调用，以建立缓冲保护；缓存仅生效一次，被消费后自动失效，如需持续保护需重新调用本接口。 适用于游戏、动画、复杂UI渲染等对帧率稳定性要求较高的场景，但会引入一帧显示延迟 （比如，在60hz的刷新率下，会延迟16.6ms上屏显示），不建议在高交互实时场景中使用。 本接口为非线程安全类型接口。
 
 <!--Device-void OH_NativeWindow_SetBufferHold(OHNativeWindow *window)--><!--Device-void OH_NativeWindow_SetBufferHold(OHNativeWindow *window)-End-->
 
@@ -939,7 +939,7 @@ void OH_NativeWindow_SetBufferHold(OHNativeWindow *window)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OHNativeWindow](capi-nativewindow-nativewindow.md) \*window | 一个OHNativeWindow的结构体实例的指针。 |
+| [OHNativeWindow](capi-oh-nativebuffer-nativewindow.md) \*window | [in] 一个OHNativeWindow的结构体实例的指针。 |
 
 ### OH_NativeWindow_WriteToParcel()
 
@@ -961,14 +961,14 @@ int32_t OH_NativeWindow_WriteToParcel(OHNativeWindow *window, OHIPCParcel *parce
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OHNativeWindow](capi-nativewindow-nativewindow.md) \*window | 一个指向OHNativeWindow的结构体实例的指针。 |
-| [OHIPCParcel](capi-nativewindow-ohipcparcel.md) \*parcel | 一个指向OHIPCParcel的结构体实例的指针。 |
+| [OHNativeWindow](capi-oh-nativebuffer-nativewindow.md) \*window | [in] 一个指向[OHNativeWindow](capi-oh-nativebuffer-nativewindow.md)的结构体实例的指针。 |
+| [OHIPCParcel](../../apis-ipc-kit/c-apis/capi-ohipcparcel-ohipcparcel.md) \*parcel | [out] 一个指向[OHIPCParcel](../../apis-ipc-kit/c-apis/capi-ohipcparcel-ohipcparcel.md)的结构体实例的指针。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | NATIVE_ERROR_OK 0 - 成功。\n NATIVE_ERROR_INVALID_ARGUMENTS 40001000 - parcel为空或window为空。 |
+| int32_t | <ul> <li>当接口执行成功，返回[NATIVE_ERROR_OK](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当window为空指针、window对象无效、parcel为空指针或parcel无效、window的surface为空指针、producer为空指针，或写入序列化对象失败，返回[NATIVE_ERROR_INVALID_ARGUMENTS](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> </ul> |
 
 ### OH_NativeWindow_ReadFromParcel()
 
@@ -978,7 +978,7 @@ int32_t OH_NativeWindow_ReadFromParcel(OHIPCParcel *parcel, OHNativeWindow **win
 
 **描述：**
 
-从IPC序列化对象中读取窗口对象。 本接口将会创建一个OHNativeWindow，当窗口对象使用完，开发者需要与OH_NativeWindow_DestroyNativeWindow接口配合使用，否则会存在内存泄漏。 本接口为非线程安全类型接口。
+从IPC序列化对象中读取窗口对象。 本接口将会创建一个OHNativeWindow，当窗口对象使用完，开发者需要与[OH_NativeWindow_DestroyNativeWindow()](capi-external-window-h.md#oh_nativewindow_destroynativewindow)接口配合使用， 否则会存在内存泄漏。 本接口为非线程安全类型接口。
 
 <!--Device-int32_t OH_NativeWindow_ReadFromParcel(OHIPCParcel *parcel, OHNativeWindow **window)--><!--Device-int32_t OH_NativeWindow_ReadFromParcel(OHIPCParcel *parcel, OHNativeWindow **window)-End-->
 
@@ -990,14 +990,14 @@ int32_t OH_NativeWindow_ReadFromParcel(OHIPCParcel *parcel, OHNativeWindow **win
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OHIPCParcel](capi-nativewindow-ohipcparcel.md) \*parcel | 一个指向OHIPCParcel的结构体实例的指针。 |
-| [OHNativeWindow](capi-nativewindow-nativewindow.md) \*\*window | 一个指向OHNativeWindow的结构体实例的二级指针。 |
+| [OHIPCParcel](../../apis-ipc-kit/c-apis/capi-ohipcparcel-ohipcparcel.md) \*parcel | [in] 一个指向[OHIPCParcel](../../apis-ipc-kit/c-apis/capi-ohipcparcel-ohipcparcel.md)的结构体实例的指针。 |
+| [OHNativeWindow](capi-oh-nativebuffer-nativewindow.md) \*\*window | [out] 一个指向[OHNativeWindow](capi-oh-nativebuffer-nativewindow.md)的结构体实例的二级指针。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | NATIVE_ERROR_OK 0 - 成功。\n NATIVE_ERROR_INVALID_ARGUMENTS 40001000 - parcel为空或parcel不包含window。 |
+| int32_t | <ul> <li>当接口执行成功，返回[NATIVE_ERROR_OK](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当parcel为空指针、parcel无效或window为空指针，返回[NATIVE_ERROR_INVALID_ARGUMENTS](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当读取远程对象失败或创建surface失败，返回[NATIVE_ERROR_INVALID_ARGUMENTS](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> </ul> |
 
 ### OH_NativeWindow_GetLastFlushedBufferV2()
 
@@ -1007,7 +1007,7 @@ int32_t OH_NativeWindow_GetLastFlushedBufferV2(OHNativeWindow *window, OHNativeW
 
 **描述：**
 
-从OHNativeWindow获取上次送回到buffer队列中的OHNativeWindowBuffer，与OH_NativeWindow_GetLastFlushedBuffer的差异在于matrix不同。 本接口需要与OH_NativeWindow_NativeObjectUnreference接口配合使用，否则会存在内存泄露。 本接口为非线程安全类型接口。
+从OHNativeWindow获取上次送回到buffer队列中的OHNativeWindowBuffer， 与OH_NativeWindow_GetLastFlushedBuffer()的差异在于matrix不同。 本接口需要与[OH_NativeWindow_NativeObjectUnreference()](capi-external-window-h.md#oh_nativewindow_nativeobjectunreference)接口配合使用，否则会存在内存泄漏。 本接口为非线程安全类型接口。
 
 <!--Device-int32_t OH_NativeWindow_GetLastFlushedBufferV2(OHNativeWindow *window, OHNativeWindowBuffer **buffer, int *fenceFd, float matrix[16])--><!--Device-int32_t OH_NativeWindow_GetLastFlushedBufferV2(OHNativeWindow *window, OHNativeWindowBuffer **buffer, int *fenceFd, float matrix[16])-End-->
 
@@ -1019,16 +1019,16 @@ int32_t OH_NativeWindow_GetLastFlushedBufferV2(OHNativeWindow *window, OHNativeW
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OHNativeWindow](capi-nativewindow-nativewindow.md) \*window | 一个OHNativeWindow的结构体实例的指针。 |
-| [OHNativeWindowBuffer](capi-nativewindow-nativewindowbuffer.md) \*\*buffer | 一个OHNativeWindowBuffer结构体指针的指针。 |
-| int \*fenceFd | 一个文件描述符的指针。 |
-| float matrix[16] | 表示检索到的4*4变换矩阵。 |
+| [OHNativeWindow](capi-oh-nativebuffer-nativewindow.md) \*window | [in] 一个OHNativeWindow的结构体实例的指针。 |
+| [OHNativeWindowBuffer](capi-oh-nativebuffer-nativewindowbuffer.md) \*\*buffer | [out] 一个OHNativeWindowBuffer结构体指针的指针。 |
+| int \*fenceFd | [out] 一个文件描述符的指针。 |
+| float matrix[16] | [out] 表示检索到的4*4变换矩阵。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | NATIVE_ERROR_OK 0 - 成功。\n NATIVE_ERROR_INVALID_ARGUMENTS 40001000 - window为空或buffer为空或fenceFd为空。\n NATIVE_ERROR_BUFFER_STATE_INVALID 41207000 - buffer状态错误。 |
+| int32_t | <ul> <li>当接口执行成功，返回[NATIVE_ERROR_OK](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当window、buffer或fenceFd为空指针，或window对象无效，返回[NATIVE_ERROR_INVALID_ARGUMENTS](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当没有上次送显的buffer，返回[NATIVE_ERROR_INVALID_ARGUMENTS](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当跨进程通信失败，返回[NATIVE_ERROR_BINDER_ERROR](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当读取buffer或变换矩阵失败，返回[NATIVE_ERROR_UNKNOWN](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当上一次通过该接口获取的buffer还未flush时再次调用该接口，返回[NATIVE_ERROR_BUFFER_STATE_INVALID](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当上次送显的buffer状态异常时，返回[NATIVE_ERROR_UNSUPPORTED](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> </ul> |
 
 ### OH_NativeWindow_SetColorSpace()
 
@@ -1050,14 +1050,14 @@ int32_t OH_NativeWindow_SetColorSpace(OHNativeWindow *window, OH_NativeBuffer_Co
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OHNativeWindow](capi-nativewindow-nativewindow.md) \*window | 一个指向OHNativeWindow的结构体实例的指针。 |
-| [OH_NativeBuffer_ColorSpace](capi-buffer-common-h.md#oh_nativebuffer_colorspace) colorSpace | 为OHNativeWindow设置的颜色空间，其值从OH_NativeBuffer_ColorSpace获取。 |
+| [OHNativeWindow](capi-oh-nativebuffer-nativewindow.md) \*window | [in] 一个指向[OHNativeWindow](capi-oh-nativebuffer-nativewindow.md)的结构体实例的指针。 |
+| [OH_NativeBuffer_ColorSpace](capi-buffer-common-h.md#oh_nativebuffer_colorspace) colorSpace | [in] 为OHNativeWindow设置的颜色空间，其值从[OH_NativeBuffer_ColorSpace](capi-buffer-common-h.md#oh_nativebuffer_colorspace)获取。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | NATIVE_ERROR_OK 0 - 成功。\n NATIVE_ERROR_INVALID_ARGUMENTS 40001000 - window为空。\n NATIVE_ERROR_BUFFER_STATE_INVALID 41207000 - colorSpace状态错误。 |
+| int32_t | <ul> <li>当接口执行成功，返回[NATIVE_ERROR_OK](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当window为空指针、window对象无效，或colorSpace不在支持范围内，返回[NATIVE_ERROR_INVALID_ARGUMENTS](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当设置颜色空间失败，返回[NATIVE_ERROR_UNKNOWN](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> </ul> |
 
 ### OH_NativeWindow_GetColorSpace()
 
@@ -1079,14 +1079,14 @@ int32_t OH_NativeWindow_GetColorSpace(OHNativeWindow *window, OH_NativeBuffer_Co
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OHNativeWindow](capi-nativewindow-nativewindow.md) \*window | 一个指向OHNativeWindow的结构体实例的指针。 |
-| [OH_NativeBuffer_ColorSpace](capi-buffer-common-h.md#oh_nativebuffer_colorspace) \*colorSpace | OHNativeWindow的颜色空间，值从OH_NativeBuffer_ColorSpace获取。 |
+| [OHNativeWindow](capi-oh-nativebuffer-nativewindow.md) \*window | [in] 一个指向[OHNativeWindow](capi-oh-nativebuffer-nativewindow.md)的结构体实例的指针。 |
+| [OH_NativeBuffer_ColorSpace](capi-buffer-common-h.md#oh_nativebuffer_colorspace) \*colorSpace | [out] 为OHNativeWindow设置的颜色空间，其值从[OH_NativeBuffer_ColorSpace](capi-buffer-common-h.md#oh_nativebuffer_colorspace)获取。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | NATIVE_ERROR_OK 0 - 成功。\n NATIVE_ERROR_INVALID_ARGUMENTS 40001000 - window为空。\n NATIVE_ERROR_BUFFER_STATE_INVALID 41207000 - colorSpace状态错误。 |
+| int32_t | <ul> <li>当接口执行成功，返回[NATIVE_ERROR_OK](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当window为空指针、window对象无效或colorSpace为空指针，返回[NATIVE_ERROR_INVALID_ARGUMENTS](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当未设置颜色空间或颜色空间无法识别，返回[NATIVE_ERROR_UNKNOWN](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> </ul> |
 
 ### OH_NativeWindow_SetMetadataValue()
 
@@ -1108,16 +1108,16 @@ int32_t OH_NativeWindow_SetMetadataValue(OHNativeWindow *window, OH_NativeBuffer
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OHNativeWindow](capi-nativewindow-nativewindow.md) \*window | 一个指向OHNativeWindow的结构体实例的指针。 |
-| [OH_NativeBuffer_MetadataKey](capi-buffer-common-h.md#oh_nativebuffer_metadatakey) metadataKey | Window的元数据类型，其值从OH_NativeBuffer_MetadataKey获取。 |
-| int32_t size | uint8_t向量的大小，其取值范围见OH_NativeBuffer_MetadataKey。 |
-| uint8_t \*metadata | 指向uint8_t向量的指针。 |
+| [OHNativeWindow](capi-oh-nativebuffer-nativewindow.md) \*window | [in] 一个指向[OHNativeWindow](capi-oh-nativebuffer-nativewindow.md)的结构体实例的指针。 |
+| [OH_NativeBuffer_MetadataKey](capi-buffer-common-h.md#oh_nativebuffer_metadatakey) metadataKey | [in] OHNativeWindow的元数据类型，其值从[OH_NativeBuffer_MetadataKey](capi-buffer-common-h.md#oh_nativebuffer_metadatakey)获取。 |
+| int32_t size | [in] uint8_t向量的大小，其取值范围见[OH_NativeBuffer_MetadataKey](capi-buffer-common-h.md#oh_nativebuffer_metadatakey)。 |
+| uint8_t \*metadata | [in] 指向uint8_t向量的指针。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | NATIVE_ERROR_OK 0 - 成功。\n NATIVE_ERROR_INVALID_ARGUMENTS 40001000 - window或metadata为空。\n NATIVE_ERROR_BUFFER_STATE_INVALID 41207000 - metadata状态错误。\n NATIVE_ERROR_UNSUPPORTED 50102000 - 不支持的metadata key。 |
+| int32_t | <ul> <li>当接口执行成功，返回[NATIVE_ERROR_OK](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当window为空指针、window对象无效、window的surface为空指针、metadata为空指针、size小于等于0或大于3000，返回[NATIVE_ERROR_INVALID_ARGUMENTS](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当metadataKey不支持，返回[NATIVE_ERROR_UNSUPPORTED](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当设置元数据失败，返回[NATIVE_ERROR_UNKNOWN](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> </ul> |
 
 ### OH_NativeWindow_GetMetadataValue()
 
@@ -1139,16 +1139,16 @@ int32_t OH_NativeWindow_GetMetadataValue(OHNativeWindow *window, OH_NativeBuffer
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OHNativeWindow](capi-nativewindow-nativewindow.md) \*window | 一个指向OHNativeWindow的结构体实例的指针。 |
-| [OH_NativeBuffer_MetadataKey](capi-buffer-common-h.md#oh_nativebuffer_metadatakey) metadataKey | Window的元数据类型，其值从OH_NativeBuffer_MetadataKey获取。 |
-| int32_t \*size | uint8_t向量的大小，其取值范围见OH_NativeBuffer_MetadataKey。 |
-| uint8_t \*\*metadata | 指向uint8_t向量的二级指针。 |
+| [OHNativeWindow](capi-oh-nativebuffer-nativewindow.md) \*window | [in] 一个指向[OHNativeWindow](capi-oh-nativebuffer-nativewindow.md)的结构体实例的指针。 |
+| [OH_NativeBuffer_MetadataKey](capi-buffer-common-h.md#oh_nativebuffer_metadatakey) metadataKey | [in] Window的元数据类型，其值从[OH_NativeBuffer_MetadataKey](capi-buffer-common-h.md#oh_nativebuffer_metadatakey)获取。 |
+| int32_t \*size | [out] uint8_t向量的大小，其取值范围见[OH_NativeBuffer_MetadataKey](capi-buffer-common-h.md#oh_nativebuffer_metadatakey)。 |
+| uint8_t \*\*metadata | [out] 指向uint8_t向量的二级指针，当接口调用成功时，调用方使用完毕后必须通过delete[]释放。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | NATIVE_ERROR_OK 0 - 成功。\n NATIVE_ERROR_INVALID_ARGUMENTS 40001000 - window、metadata或size为空。\n NATIVE_ERROR_BUFFER_STATE_INVALID 41207000 - metadata状态错误。\n NATIVE_ERROR_UNSUPPORTED 50102000 - 不支持的metadata key。 |
+| int32_t | <ul> <li>当接口执行成功，返回[NATIVE_ERROR_OK](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当window为空指针、window对象无效、window的surface为空指针、metadata或size为空指针，返回[NATIVE_ERROR_INVALID_ARGUMENTS](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当metadataKey不支持，返回[NATIVE_ERROR_UNKNOWN](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当元数据类型不支持，返回[NATIVE_ERROR_UNSUPPORTED](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当元数据为空或内存拷贝失败，返回[NATIVE_ERROR_UNKNOWN](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> </ul> |
 
 ### OH_NativeWindow_CleanCache()
 
@@ -1158,7 +1158,7 @@ int32_t OH_NativeWindow_CleanCache(OHNativeWindow *window)
 
 **描述：**
 
-清理OHNativeWindow中的OHNativeWindowBuffer缓存。 使用该接口清理缓存前，需确保已通过OH_NativeWindow_NativeWindowRequestBuffer接口成功申请OHNativeWindowBuffer。 本接口为非线程安全类型接口。
+清理OHNativeWindow中的OHNativeWindowBuffer缓存。 使用该接口清理缓存前，需确保已通过[OH_NativeWindow_NativeWindowRequestBuffer()](capi-external-window-h.md#oh_nativewindow_nativewindowrequestbuffer)接口成功申请OHNativeWindowBuffer。 本接口为非线程安全类型接口。
 
 <!--Device-int32_t OH_NativeWindow_CleanCache(OHNativeWindow *window)--><!--Device-int32_t OH_NativeWindow_CleanCache(OHNativeWindow *window)-End-->
 
@@ -1170,13 +1170,13 @@ int32_t OH_NativeWindow_CleanCache(OHNativeWindow *window)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OHNativeWindow](capi-nativewindow-nativewindow.md) \*window | 一个指向OHNativeWindow的结构体实例的指针。 |
+| [OHNativeWindow](capi-oh-nativebuffer-nativewindow.md) \*window | [in] 一个指向[OHNativeWindow](capi-oh-nativebuffer-nativewindow.md)的结构体实例的指针。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | NATIVE_ERROR_OK 0 - 成功。\n NATIVE_ERROR_INVALID_ARGUMENTS 40001000 - window为空。\n NATIVE_ERROR_CONSUMER_DISCONNECTED 41211000 - consumer断开连接。\n NATIVE_ERROR_BINDER_ERROR 50401000 - ipc发送失败。 |
+| int32_t | <ul> <li>当接口执行成功，返回[NATIVE_ERROR_OK](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当window为空指针、window对象无效或window的surface为空指针，返回[NATIVE_ERROR_INVALID_ARGUMENTS](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当跨进程通信失败，返回[NATIVE_ERROR_BINDER_ERROR](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当消费端已被连接，返回[NATIVE_ERROR_CONSUMER_CONNECTED](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当消费端不存在，返回[NATIVE_ERROR_CONSUMER_DISCONNECTED](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> </ul> |
 
 ### OH_NativeWindow_PreAllocBuffers()
 
@@ -1186,7 +1186,7 @@ int32_t OH_NativeWindow_PreAllocBuffers(OHNativeWindow *window, uint32_t allocBu
 
 **描述：**
 
-通过OHNativeWindow对象提前申请多块OHNativeWindowBuffer，用以内容生产。 在调用本接口前，需要通过OH_NativeWindow_NativeWindowHandleOpt对OHNativeWindow设置宽高。 本接口为非线程安全类型接口。
+通过OHNativeWindow对象提前申请多块OHNativeWindowBuffer，用以内容生产。 在调用本接口前，需要通过[OH_NativeWindow_NativeWindowHandleOpt()](capi-external-window-h.md#oh_nativewindow_nativewindowhandleopt)对OHNativeWindow设置宽高。 本接口为非线程安全类型接口。
 
 <!--Device-int32_t OH_NativeWindow_PreAllocBuffers(OHNativeWindow *window, uint32_t allocBufferCnt)--><!--Device-int32_t OH_NativeWindow_PreAllocBuffers(OHNativeWindow *window, uint32_t allocBufferCnt)-End-->
 
@@ -1198,14 +1198,14 @@ int32_t OH_NativeWindow_PreAllocBuffers(OHNativeWindow *window, uint32_t allocBu
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OHNativeWindow](capi-nativewindow-nativewindow.md) \*window | 一个指向OHNativeWindow的结构体实例的指针。 |
-| uint32_t allocBufferCnt | 提前申请buffer的数量。当allocBufferCnt大于bufferQueueSize时，只能提前申请bufferQueueSize数量的buffer。 bufferQueueSize可以通过OH_NativeWindow_NativeWindowHandleOpt获取。 |
+| [OHNativeWindow](capi-oh-nativebuffer-nativewindow.md) \*window | [in] 一个指向[OHNativeWindow](capi-oh-nativebuffer-nativewindow.md)的结构体实例的指针。 |
+| uint32_t allocBufferCnt | [in] 提前申请buffer的数量。当allocBufferCnt大于bufferQueueSize时， 只能提前申请bufferQueueSize数量的buffer。 bufferQueueSize可以通过[OH_NativeWindow_NativeWindowHandleOpt()](capi-external-window-h.md#oh_nativewindow_nativewindowhandleopt)获取。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | 返回值为0表示执行成功，其他返回值可参考OHNativeErrorCode。 |
+| int32_t | <ul> <li>当接口执行成功，返回[NATIVE_ERROR_OK](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当window为空指针、window对象无效、window的surface为空指针或allocBufferCnt为0，返回[NATIVE_ERROR_INVALID_ARGUMENTS](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当跨进程通信失败，返回[NATIVE_ERROR_BINDER_ERROR](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当缓冲区队列已满，返回[NATIVE_ERROR_BUFFER_QUEUE_FULL](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> </ul> |
 
 ### OH_NativeWindow_LockBuffer()
 
@@ -1215,7 +1215,7 @@ int32_t OH_NativeWindow_LockBuffer(OHNativeWindow* window, Region region, OHNati
 
 **描述：**
 
-通过OHNativeWindow对象申请一块OHNativeWindowBuffer，用以内容生产，并对该OHNativeWindowBuffer加锁。 本接口需要和OH_NativeWindow_UnlockAndFlushBuffer接口配合使用。 本接口对OHNativeWindowBuffer加锁后，需要调OH_NativeWindow_UnlockAndFlushBuffer接口解锁后才能重新对OHNativeWindowBuffer加锁。 若用本接口重复对OHNativeWindowBuffer加锁，会返回操作非法错误码。 本接口支持通过CPU上的内存读写直接渲染图像。 本接口为非线程安全类型接口。
+通过OHNativeWindow对象申请一块OHNativeWindowBuffer，用以内容生产，并对该OHNativeWindowBuffer加锁。 本接口需要和[OH_NativeWindow_UnlockAndFlushBuffer()](capi-external-window-h.md#oh_nativewindow_unlockandflushbuffer)接口配合使用。 本接口对OHNativeWindowBuffer加锁后，需要调OH_NativeWindow_UnlockAndFlushBuffer()接口解锁后才能重新对OHNativeWindowBuffer加锁。 若用本接口重复对OHNativeWindowBuffer加锁，会返回操作非法错误码。 本接口支持通过CPU上的内存读写直接渲染图像。 本接口为非线程安全类型接口。
 
 <!--Device-int32_t OH_NativeWindow_LockBuffer(OHNativeWindow* window, Region region, OHNativeWindowBuffer** buffer)--><!--Device-int32_t OH_NativeWindow_LockBuffer(OHNativeWindow* window, Region region, OHNativeWindowBuffer** buffer)-End-->
 
@@ -1227,15 +1227,15 @@ int32_t OH_NativeWindow_LockBuffer(OHNativeWindow* window, Region region, OHNati
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OHNativeWindow](capi-nativewindow-nativewindow.md)\* window | 一个指向OHNativeWindow的结构体实例的指针。 |
-| [Region](capi-nativewindow-region.md) region | 一个Region结构体，表示一块脏区域，该区域有内容更新。<br>Region.rectNumber限制最大数量为1000， 当rectNumber≤0或者rectNumber>1000时，使用整个buffer作为脏区。<br>Region.rect以buffer左下角为坐标原点。 |
-| [OHNativeWindowBuffer](capi-nativewindow-nativewindowbuffer.md)\*\* buffer | 一个指向OHNativeWindowBuffer的二级指针。 |
+| [OHNativeWindow](capi-oh-nativebuffer-nativewindow.md)\* window | [in] 一个指向[OHNativeWindow](capi-oh-nativebuffer-nativewindow.md)的结构体实例的指针。 |
+| [Region](capi-nativewindow-region.md) region | [in] 一个Region结构体，表示一块脏区域，该区域有内容更新。 Region.rectNumber限制最大数量为1000，当rectNumber≤0或者rectNumber>1000时，使用整个buffer作为脏区。 Region.rect以buffer左下角为坐标原点。 |
+| [OHNativeWindowBuffer](capi-oh-nativebuffer-nativewindowbuffer.md)\*\* buffer | [out] 一个指向[OHNativeWindowBuffer](capi-oh-nativebuffer-nativewindowbuffer.md)的二级指针。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | NATIVE_ERROR_OK 0 - 成功。\n NATIVE_ERROR_INVALID_ARGUMENTS 40001000 - window或buffer为空。\n NATIVE_ERROR_UNKNOWN 50002000 - window的surface成员为空。 |
+| int32_t | <ul> <li>当接口执行成功，返回[NATIVE_ERROR_OK](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当window或buffer为空指针，或window对象无效，返回[NATIVE_ERROR_INVALID_ARGUMENTS](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当window的surface为空指针或锁定buffer失败，返回[NATIVE_ERROR_UNKNOWN](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当buffer队列中没有可用的buffer，返回[NATIVE_ERROR_NO_BUFFER](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当消费端不存在，返回[NATIVE_ERROR_NO_CONSUMER](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当和消费端断开连接，返回[NATIVE_ERROR_CONSUMER_DISCONNECTED](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当消费端已被连接，返回[NATIVE_ERROR_CONSUMER_CONNECTED](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当消费端未注册监听器，返回[NATIVE_ERROR_CONSUMER_NO_LISTENER_REGISTERED](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当buffer句柄异常，返回[NATIVE_ERROR_INVALID_OPERATION](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当跨进程通信失败，返回[NATIVE_ERROR_BINDER_ERROR](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当调用底层HDI接口失败，返回[NATIVE_ERROR_HDI_ERROR](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> </ul> |
 
 ### OH_NativeWindow_UnlockAndFlushBuffer()
 
@@ -1245,7 +1245,7 @@ int32_t OH_NativeWindow_UnlockAndFlushBuffer(OHNativeWindow* window)
 
 **描述：**
 
-通过OHNativeWindow将生产好内容的OHNativeWindowBuffer放回到Buffer队列中，用以内容消费，并对OHNativeWindowBuffer解锁。 本接口需要和OH_NativeWindow_LockBuffer接口配合使用。 若用本接口重复对OHNativeWindowBuffer解锁，会返回操作非法错误码。 本接口为非线程安全类型接口。
+通过OHNativeWindow将生产好内容的OHNativeWindowBuffer放回到Buffer队列中，用以内容消费，并对OHNativeWindowBuffer解锁。 本接口需要和[OH_NativeWindow_LockBuffer()](capi-external-window-h.md#oh_nativewindow_lockbuffer)接口配合使用。 若用本接口重复对OHNativeWindowBuffer解锁，会返回操作非法错误码。 本接口为非线程安全类型接口。
 
 <!--Device-int32_t OH_NativeWindow_UnlockAndFlushBuffer(OHNativeWindow* window)--><!--Device-int32_t OH_NativeWindow_UnlockAndFlushBuffer(OHNativeWindow* window)-End-->
 
@@ -1257,13 +1257,13 @@ int32_t OH_NativeWindow_UnlockAndFlushBuffer(OHNativeWindow* window)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OHNativeWindow](capi-nativewindow-nativewindow.md)\* window | 一个指向OHNativeWindow的结构体实例的指针。 |
+| [OHNativeWindow](capi-oh-nativebuffer-nativewindow.md)\* window | [in] 一个指向[OHNativeWindow](capi-oh-nativebuffer-nativewindow.md)的结构体实例的指针。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | NATIVE_ERROR_OK 0 - 成功。\n NATIVE_ERROR_INVALID_ARGUMENTS 40001000 - window为空。\n NATIVE_ERROR_UNKNOWN 50002000 - window的surface成员为空。 |
+| int32_t | <ul> <li>当接口执行成功，返回[NATIVE_ERROR_OK](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当window为空指针或window对象无效，返回[NATIVE_ERROR_INVALID_ARGUMENTS](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当消费端不存在，返回[NATIVE_ERROR_NO_CONSUMER](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当buffer状态不允许flush，返回[NATIVE_ERROR_BUFFER_STATE_INVALID](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当buffer不在缓冲区队列缓存中，返回[NATIVE_ERROR_BUFFER_NOT_IN_CACHE](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当消费端未注册监听器，返回[NATIVE_ERROR_CONSUMER_NO_LISTENER_REGISTERED](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当跨进程通信失败，返回[NATIVE_ERROR_BINDER_ERROR](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当window的surface为空指针，或者未知原因失败时, 返回[NATIVE_ERROR_UNKNOWN](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当buffer句柄异常，返回[NATIVE_ERROR_INVALID_OPERATION](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当消费端未连接，返回[NATIVE_ERROR_CONSUMER_DISCONNECTED](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当调用底层HDI接口失败，返回[NATIVE_ERROR_HDI_ERROR](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> </ul> |
 
 ### OH_NativeWindow_Set3DMetadataValue()
 
@@ -1273,7 +1273,7 @@ int32_t OH_NativeWindow_Set3DMetadataValue(OHNativeWindow *window, OH_NativeBuff
 
 **描述：**
 
-设置OHNativeWindow的3D元数据。 本接口为非线程安全类型接口。
+为OHNativeWindow设置3D元数据属性值。 本接口为非线程安全类型接口。
 
 <!--Device-int32_t OH_NativeWindow_Set3DMetadataValue(OHNativeWindow *window, OH_NativeBuffer_3D_MetadataKey metadataKey, int32_t size, uint8_t *metadata)--><!--Device-int32_t OH_NativeWindow_Set3DMetadataValue(OHNativeWindow *window, OH_NativeBuffer_3D_MetadataKey metadataKey, int32_t size, uint8_t *metadata)-End-->
 
@@ -1285,16 +1285,16 @@ int32_t OH_NativeWindow_Set3DMetadataValue(OHNativeWindow *window, OH_NativeBuff
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OHNativeWindow](capi-nativewindow-nativewindow.md) \*window | 一个指向OHNativeWindow的结构体实例的指针。 |
-| [OH_NativeBuffer_3D_MetadataKey](capi-buffer-common-h.md#oh_nativebuffer_3d_metadatakey) metadataKey | window的3D元数据类型，其值从OH_NativeBuffer_3D_MetadataKey获取。 |
-| int32_t size | uint8_t向量的大小。 |
-| uint8_t \*metadata | 指向uint8_t向量的指针。 |
+| [OHNativeWindow](capi-oh-nativebuffer-nativewindow.md) \*window | [in] 一个指向[OHNativeWindow](capi-oh-nativebuffer-nativewindow.md)的结构体实例的指针。 |
+| [OH_NativeBuffer_3D_MetadataKey](capi-buffer-common-h.md#oh_nativebuffer_3d_metadatakey) metadataKey | [in] OHNativeWindow的3D元数据类型。 |
+| int32_t size | [in] uint8_t向量的大小。 |
+| uint8_t \*metadata | [in] 指向uint8_t向量的指针。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | NATIVE_ERROR_OK 0 - 成功。\n NATIVE_ERROR_INVALID_ARGUMENTS 40001000 - window或metadata为空。\n NATIVE_ERROR_UNKNOWN 50002000 - 设置3D元数据失败。\n NATIVE_ERROR_UNSUPPORTED 50102000 - 不支持的metadata key。 |
+| int32_t | <ul> <li>当接口执行成功，返回[NATIVE_ERROR_OK](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当window为空指针、window对象无效、window的surface为空指针、metadata为空指针、size小于等于0或大于3000，返回[NATIVE_ERROR_INVALID_ARGUMENTS](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当size与VideoDimType大小不匹配，返回[NATIVE_ERROR_INVALID_ARGUMENTS](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当metadataKey不支持，返回[NATIVE_ERROR_UNSUPPORTED](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当内存拷贝失败或设置3D元数据失败，返回[NATIVE_ERROR_UNKNOWN](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> </ul> |
 
 ### OH_NativeWindow_Get3DMetadataValue()
 
@@ -1304,7 +1304,7 @@ int32_t OH_NativeWindow_Get3DMetadataValue(OHNativeWindow *window, OH_NativeBuff
 
 **描述：**
 
-获取OHNativeWindow的3D元数据。 本接口为非线程安全类型接口。
+获取OHNativeWindow的3D元数据属性值。 本接口为非线程安全类型接口。
 
 <!--Device-int32_t OH_NativeWindow_Get3DMetadataValue(OHNativeWindow *window, OH_NativeBuffer_3D_MetadataKey metadataKey, int32_t *size, uint8_t **metadata)--><!--Device-int32_t OH_NativeWindow_Get3DMetadataValue(OHNativeWindow *window, OH_NativeBuffer_3D_MetadataKey metadataKey, int32_t *size, uint8_t **metadata)-End-->
 
@@ -1316,15 +1316,15 @@ int32_t OH_NativeWindow_Get3DMetadataValue(OHNativeWindow *window, OH_NativeBuff
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OHNativeWindow](capi-nativewindow-nativewindow.md) \*window | 一个指向OHNativeWindow的结构体实例的指针。 |
-| [OH_NativeBuffer_3D_MetadataKey](capi-buffer-common-h.md#oh_nativebuffer_3d_metadatakey) metadataKey | window的3D元数据类型，其值从OH_NativeBuffer_3D_MetadataKey获取。 |
-| int32_t \*size | uint8_t向量的大小。 |
-| uint8_t \*\*metadata | 指向uint8_t向量的二级指针。 |
+| [OHNativeWindow](capi-oh-nativebuffer-nativewindow.md) \*window | [in] 一个指向[OHNativeWindow](capi-oh-nativebuffer-nativewindow.md)的结构体实例的指针。 |
+| [OH_NativeBuffer_3D_MetadataKey](capi-buffer-common-h.md#oh_nativebuffer_3d_metadatakey) metadataKey | [in] OHNativeWindow的3D元数据类型。 |
+| int32_t \*size | [out] uint8_t向量的大小。 |
+| uint8_t \*\*metadata | [out] 指向uint8_t向量的二级指针，作为出参使用，当接口调用成功时，调用方使用完毕后必须通过delete[]释放。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | -- | -- |
-| int32_t | NATIVE_ERROR_OK 0 - 成功。\n NATIVE_ERROR_INVALID_ARGUMENTS 40001000 - window、metadata或size为空。\n NATIVE_ERROR_UNKNOWN 50002000 - 内存拷贝或分配失败，或者获取3D元数据失败。\n NATIVE_ERROR_UNSUPPORTED 50102000 - 不支持的metadata key。 |
+| int32_t | <ul> <li>当接口执行成功，返回[NATIVE_ERROR_OK](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当window为空指针、window对象无效、window的surface为空指针、metadata或size为空指针，返回[NATIVE_ERROR_INVALID_ARGUMENTS](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当metadataKey不支持，返回[NATIVE_ERROR_UNSUPPORTED](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> <li>当内存拷贝失败或获取3D元数据失败，返回[NATIVE_ERROR_UNKNOWN](capi-graphic-error-code-h.md#ohnativeerrorcode)。</li> </ul> |
 
 

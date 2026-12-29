@@ -47,3 +47,7 @@ export function downloadWithAuthorization(modelInfo: ModelInfo, authResult: Down
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 | [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: <br>1. The hardware does not support the capability. <br>2. The chip does not support the capability. <br>3. A dependent service feature is not supported. |
 | [37001001](../errorcode-modelManager.md#37001001-内部服务错误) | Internal service error. |
+| [37002003](../errorcode-modelManager.md#37002003-模型不支持) | Model not supported. |
+| [37003004](../errorcode-modelManager.md#37003004-网络不可用) | Network unavailable. |
+| [37003005](../errorcode-modelManager.md#37003005-磁盘空间不足) | Insufficient disk space. |
+| [37003006](../errorcode-modelManager.md#37003006-wlan不可用) | WLAN unavailable. |

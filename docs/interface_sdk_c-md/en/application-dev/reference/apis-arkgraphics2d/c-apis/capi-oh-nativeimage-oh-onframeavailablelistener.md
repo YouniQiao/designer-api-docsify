@@ -6,7 +6,7 @@ typedef struct OH_OnFrameAvailableListener {...} OH_OnFrameAvailableListener
 
 ## Overview
 
-A listener for native image, use <b>OH_NativeImage_SetOnFrameAvailableListener</b> to register the listener object to <b>OH_NativeImage</b>, the callback will be triggered when there is available frame
+An OH_NativeImage listener. The listening structure is registered through the [OH_NativeImage_SetOnFrameAvailableListener()](capi-native-image-h.md#oh_nativeimage_setonframeavailablelistener) interface. When a buffer can be obtained, the callback is triggered to the user.
 
 <!--Device-struct OH_OnFrameAvailableListener {...}--><!--Device-struct OH_OnFrameAvailableListener {...}-End-->
 
@@ -24,7 +24,7 @@ A listener for native image, use <b>OH_NativeImage_SetOnFrameAvailableListener</
 
 | Name | Description |
 | -- | -- |
-| void \*context | User defined context, returned to the user in the callback function<br><!--Device-void *context--><!--Device-void *context-End--> |
-| [OH_OnFrameAvailable](capi-native-image-h.md#oh_onframeavailable) onFrameAvailable | The callback function of frame available.<br><!--Device-OH_OnFrameAvailable onFrameAvailable--><!--Device-OH_OnFrameAvailable onFrameAvailable-End--> |
+| void \*context | User-defined context information, which is returned to the user when the callback is triggered.<br><!--Device-void *context--><!--Device-void *context-End--> |
+| [OH_OnFrameAvailable](capi-native-image-h.md#oh_onframeavailable) onFrameAvailable | Callback function triggered when a buffer is available.<br><!--Device-OH_OnFrameAvailable onFrameAvailable--><!--Device-OH_OnFrameAvailable onFrameAvailable-End--> |
 
 

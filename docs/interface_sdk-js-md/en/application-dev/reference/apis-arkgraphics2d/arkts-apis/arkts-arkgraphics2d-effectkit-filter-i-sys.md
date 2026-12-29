@@ -158,8 +158,48 @@ Adds the emboss effect to the effect chain and returns the head node of the chai
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| outlineWidth | number | Yes | Outline width, in px. The subject extends outward with a transparent outline of the width specified by outlineWidth, which is automatically truncated beyond the image range. Value range: [0.0, +∞). @param { EmbossParam } embossParam - Parameters of the multiple light effects of the emboss effect, including refraction, edge lighting, darkening, spot light, and directional light. @returns { Filter } Returns the Filter instance with the added effects, for further adding effects or obtaining the processed image. @syscap SystemCapability.Multimedia.Image.Core @systemapi @stagemodelonly @since 26.1.0 dynamic&static |
-| embossParam | [EmbossParam](arkts-arkgraphics2d-effectkit-embossparam-i-sys.md) | Yes |  |
+| outlineWidth | number | Yes | Outline width, in px. The subject extends outward with a transparent outline of the width specified by outlineWidth, which is automatically truncated beyond the image range. Value range: [0.0, +∞). |
+| embossParam | [EmbossParam](arkts-arkgraphics2d-effectkit-embossparam-i-sys.md) | Yes | Parameters of the multiple light effects of the emboss effect, including refraction, edge lighting, darkening, spot light, and directional light. |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| [Filter](arkts-arkgraphics2d-effectkit-filter-i.md) | Returns the Filter instance with the added effects, for further adding effects or obtaining the processed image. |
+
+## getGpuMemoryStatistics
+
+```TypeScript
+getGpuMemoryStatistics(): string
+```
+
+Obtains the GPU memory statistics of the last image rendering as a formatted string. The statistics are computed during rendering on the current Filter instance and cached in it. The application decides how to output the returned string, for example, printing it to hilog or writing it to a file.
+
+> **NOTE:** 
+> 
+> When [setGpuResourceTag()](#setgpuresourcetag)
+> is not called, customTagId defaults to 0 and a default tag name is generated from the
+> filter types that have been used (such as "blur" and "blur+brightness"); when
+> [setGpuResourceTag()](#setgpuresourcetag) is called
+> but the passed customTagName is an empty string, the default tag name is also used.
+> 
+> This interface is for DFX purposes only.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-Filter-getGpuMemoryStatistics(): string--><!--Device-Filter-getGpuMemoryStatistics(): string-End-->
+
+**System capability:** SystemCapability.Multimedia.Image.Core
+
+**System API:** This is a system API.
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| string | GPU memory usage statistics of the last image rendering. An empty string is returned when there are no statistics (such as when CPU rendering is used or no rendering has been performed). |
 
 ## halftone
 
@@ -192,8 +232,14 @@ Adds the halftone, outline, and shadow effects to the effect chain and returns t
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | halftoneParam | [HalftoneParam](arkts-arkgraphics2d-effectkit-halftoneparam-i-sys.md) | Yes | Halftone configuration parameters. |
-| outlineWidth | number | No | Optional. Outline width, in px. The subject extends outward with a white edge of the width specified by outlineWidth, which is automatically truncated beyond the image range. Value range: [0, +∞). Values outside the value range are clamped to the boundary value. Default value: 0.0. @param { ShadowOptions } [shadowOptions] - Optional. Shadow configuration parameters. When not specified, the default shadow configuration is used. @returns { Filter } Returns the Filter instance with the added effects, for further adding effects or obtaining the processed image. @syscap SystemCapability.Multimedia.Image.Core @systemapi @stagemodelonly @since 26.1.0 dynamic&static |
-| shadowOptions | [ShadowOptions](arkts-arkgraphics2d-effectkit-shadowoptions-i-sys.md) | No |  |
+| outlineWidth | number | No | Optional. Outline width, in px. The subject extends outward with a white edge of the width specified by outlineWidth, which is automatically truncated beyond the image range. Value range: [0, +∞). Values outside the value range are clamped to the boundary value. Default value: 0.0. |
+| shadowOptions | [ShadowOptions](arkts-arkgraphics2d-effectkit-shadowoptions-i-sys.md) | No | Optional. Shadow configuration parameters. When not specified, the default shadow configuration is used. |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| [Filter](arkts-arkgraphics2d-effectkit-filter-i.md) | Returns the Filter instance with the added effects, for further adding effects or obtaining the processed image. |
 
 ## iridescence
 
@@ -227,8 +273,14 @@ Adds the iridescence and shadow effects to the effect chain and returns the head
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | iridescenceParam | [IridescenceParam](arkts-arkgraphics2d-effectkit-iridescenceparam-i-sys.md) | Yes | Spectrum-related parameters, used to set the spectrum stripe density, spectrum direction, and progress. |
-| outlineWidth | number | No | Optional. Outline width, in px. The subject extends outward with a white edge of the width specified by outlineWidth, which is automatically truncated beyond the image range. Value range: [0.0, +∞). Default value: 0.0. @param { ShadowOptions } [shadowOptions] - Optional. Shadow configuration parameters. When not specified, the default shadow configuration is used. @returns { Filter } Returns the Filter instance with the added effects, for further adding effects or obtaining the processed image. @syscap SystemCapability.Multimedia.Image.Core @systemapi @stagemodelonly @since 26.1.0 dynamic&static |
-| shadowOptions | [ShadowOptions](arkts-arkgraphics2d-effectkit-shadowoptions-i-sys.md) | No |  |
+| outlineWidth | number | No | Optional. Outline width, in px. The subject extends outward with a white edge of the width specified by outlineWidth, which is automatically truncated beyond the image range. Value range: [0.0, +∞). Default value: 0.0. |
+| shadowOptions | [ShadowOptions](arkts-arkgraphics2d-effectkit-shadowoptions-i-sys.md) | No | Optional. Shadow configuration parameters. When not specified, the default shadow configuration is used. |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| [Filter](arkts-arkgraphics2d-effectkit-filter-i.md) | Returns the Filter instance with the added effects, for further adding effects or obtaining the processed image. |
 
 ## outline
 
@@ -260,5 +312,46 @@ Adds the outline and shadow effects to the effect chain and returns the head nod
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| outlineWidth | number | Yes | Outline width, in px. The subject extends outward with a white edge of the width specified by outlineWidth, which is automatically truncated beyond the image range. Value range: [0, +∞). Values outside the value range are clamped to the boundary value. @param { ShadowOptions } [shadowOptions] - Optional. Shadow configuration parameters. When not specified, the default shadow configuration is used. @returns { Filter } Returns the Filter instance with the added effects, for further adding effects or obtaining the processed image. @syscap SystemCapability.Multimedia.Image.Core @systemapi @stagemodelonly @since 26.1.0 dynamic&static |
-| shadowOptions | [ShadowOptions](arkts-arkgraphics2d-effectkit-shadowoptions-i-sys.md) | No |  |
+| outlineWidth | number | Yes | Outline width, in px. The subject extends outward with a white edge of the width specified by outlineWidth, which is automatically truncated beyond the image range. Value range: [0, +∞). Values outside the value range are clamped to the boundary value. |
+| shadowOptions | [ShadowOptions](arkts-arkgraphics2d-effectkit-shadowoptions-i-sys.md) | No | Optional. Shadow configuration parameters. When not specified, the default shadow configuration is used. |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| [Filter](arkts-arkgraphics2d-effectkit-filter-i.md) | Returns the Filter instance with the added effects, for further adding effects or obtaining the processed image. |
+
+## setGpuResourceTag
+
+```TypeScript
+setGpuResourceTag(customTagId: number, customTagName: string): Filter
+```
+
+Sets a custom GPU resource tag on the filter for GPU memory tracking. The tag takes effect for rendering performed on the current Filter instance.
+
+> **NOTE:** 
+> 
+> This interface is for DFX purposes only.
+
+**Since:** 26.1.0
+
+**Model restriction:** This API can be used only in the stage model.
+
+<!--Device-Filter-setGpuResourceTag(customTagId: int, customTagName: string): Filter--><!--Device-Filter-setGpuResourceTag(customTagId: int, customTagName: string): Filter-End-->
+
+**System capability:** SystemCapability.Multimedia.Image.Core
+
+**System API:** This is a system API.
+
+**Parameters:**
+
+| Name | Type | Mandatory | Description |
+| --- | --- | --- | --- |
+| customTagId | number | Yes | Custom tag ID set by the application. |
+| customTagName | string | Yes | Custom tag name set by the application, with a maximum of 64 characters. The excess part is automatically truncated. |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| [Filter](arkts-arkgraphics2d-effectkit-filter-i.md) | The Filter instance, supporting chained calls. |

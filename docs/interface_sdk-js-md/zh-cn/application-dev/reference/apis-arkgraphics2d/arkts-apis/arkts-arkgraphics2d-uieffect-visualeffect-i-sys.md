@@ -439,8 +439,14 @@ iridescence(picture: image.PixelMap, iridescenceParam: IridescenceParam, outline
 | --- | --- | --- | --- |
 | picture | [image.PixelMap](../../apis-image-kit/arkts-apis/arkts-image-image-pixelmap-i.md) | 是 | 用于确定效果施加范围的图片，图片中主体区域不透明，其余区域透明。 |
 | iridescenceParam | [IridescenceParam](arkts-arkgraphics2d-uieffect-iridescenceparam-i-sys.md) | 是 | 光谱相关的参数，用于设置光谱条纹密度、光谱方向和进度。 |
-| outlineWidth | number | 否 | 可选参数，描边宽度，单位为px。主体向外扩展出宽度为outlineWidth的白色边缘，超过作用图像范围自动截断。取值范围为[0.0, +∞)，默认值为0.0。 @param { ShadowOptions } [shadowOptions] - 可选参数，阴影配置参数，不传时使用默认阴影配置。 @returns { VisualEffect } - 返回挂载了镭射效果的VisualEffect。 @syscap SystemCapability.Graphics.Drawing @systemapi @stagemodelonly @since 26.1.0 dynamic&static |
-| shadowOptions | [ShadowOptions](arkts-arkgraphics2d-uieffect-shadowoptions-i-sys.md) | 否 |  |
+| outlineWidth | number | 否 | 可选参数，描边宽度，单位为px。主体向外扩展出宽度为outlineWidth的白色边缘，超过作用图像范围自动截断。取值范围为[0.0, +∞)，默认值为0.0。 |
+| shadowOptions | [ShadowOptions](arkts-arkgraphics2d-uieffect-shadowoptions-i-sys.md) | 否 | 可选参数，阴影配置参数，不传时使用默认阴影配置。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| [VisualEffect](arkts-arkgraphics2d-uieffect-visualeffect-i-sys.md) | 返回挂载了镭射效果的VisualEffect。 |
 
 ## liquidMaterial
 

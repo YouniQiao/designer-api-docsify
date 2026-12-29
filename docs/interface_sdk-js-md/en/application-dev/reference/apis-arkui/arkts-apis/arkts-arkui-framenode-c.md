@@ -934,7 +934,13 @@ Obtains the child node in the specified position of this node.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| index | number | Yes | Index of the child node to obtain. <br>The value range of index is [0, +∞). If the current node has n child nodes, the valid value range of index is [0, n-1]. @returns { FrameNode &#124; null } Child node obtained. If the FrameNode does not contain the specified child node, null is returned. @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 12 dynamic |
+| index | number | Yes | Index of the child node to obtain. <br>The value range of index is [0, +∞). If the current node has n child nodes, the valid value range of index is [0, n-1]. |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| [FrameNode](arkts-arkui-framenode-c.md) &#124; null | Child node obtained. If the FrameNode does not contain the specified child node, null is returned. |
 
 **Examples**
 
@@ -962,8 +968,14 @@ Obtains a child node at a specified index from this FrameNode, with optional sup
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| index | number | Yes | Index of the child node to obtain. <br>The value range of index is [0, +∞). If the current node has n child nodes, the valid value range of index is [0, n-1]. @param { ExpandMode } expandMode - Expansion mode of the child node. <br>Default value: **ExpandMode.EXPAND**. @returns { FrameNode &#124; null } Child node obtained. If the FrameNode does not contain the specified child node, null is returned. @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 15 dynamic |
-| expandMode | [ExpandMode](arkts-arkui-framenode-expandmode-e.md) | No |  |
+| index | number | Yes | Index of the child node to obtain. <br>The value range of index is [0, +∞). If the current node has n child nodes, the valid value range of index is [0, n-1]. |
+| expandMode | [ExpandMode](arkts-arkui-framenode-expandmode-e.md) | No | Expansion mode of the child node. <br>Default value: **ExpandMode.EXPAND**. |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| [FrameNode](arkts-arkui-framenode-c.md) &#124; null | Child node obtained. If the FrameNode does not contain the specified child node, null is returned. |
 
 **Examples**
 

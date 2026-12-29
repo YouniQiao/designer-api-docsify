@@ -2,7 +2,7 @@
 
 ## 概述
 
-提供NativeBuffer模块的公共类型定义。
+提供NativeBuffer模块的公共类型定义，包括颜色空间、元数据类型、像素格式、转换类型等枚举定义，用于图形处理中的缓冲区配置和管理。支持多种颜色空间标准（如BT601、BT709、BT2020、P3等）和像素格式（如RGB、YUV、RGBA等），适用于视频编解码、图像处理、相机预览等需要灵活配置缓冲区属性的图形场景，帮助开发者实现不同格式间的兼容转换和高效处理。
 
 **库：** libnative_buffer.so
 
@@ -19,21 +19,25 @@
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
 | [OH_NativeBuffer_ColorXY](capi-oh-nativebuffer-oh-nativebuffer-colorxy.md) | OH_NativeBuffer_ColorXY | 表示基色的X和Y坐标。 |
-| [OH_NativeBuffer_Smpte2086](capi-oh-nativebuffer-oh-nativebuffer-smpte2086.md) | OH_NativeBuffer_Smpte2086 | 表示smpte2086静态元数据。 |
+| [OH_NativeBuffer_Smpte2086](capi-oh-nativebuffer-oh-nativebuffer-smpte2086.md) | OH_NativeBuffer_Smpte2086 | 表示SMPTE 2086静态元数据。 |
 | [OH_NativeBuffer_Cta861](capi-oh-nativebuffer-oh-nativebuffer-cta861.md) | OH_NativeBuffer_Cta861 | 表示CTA-861.3静态元数据。 |
 | [OH_NativeBuffer_StaticMetadata](capi-oh-nativebuffer-oh-nativebuffer-staticmetadata.md) | OH_NativeBuffer_StaticMetadata | 表示HDR静态元数据。 |
+| [OH_NativeBuffer_ScreenInfoRect](capi-oh-nativebuffer-oh-nativebuffer-screeninforect.md) | OH_NativeBuffer_ScreenInfoRect | 屏幕坐标系下的矩形区域，由左上角坐标和宽高描述，单位为像素（px）。 |
+| [OH_NativeBuffer](capi-oh-nativebuffer-oh-nativebuffer.md) | OH_NativeBuffer | 提供OH_NativeBuffer结构体声明。<br> 从API版本26.1.0开始，此结构体由native_buffer.h移至此头文件。 API版本26.1.0之前，使用该结构体请引用native_buffer.h头文件； 从API版本26.1.0开始，引用native_buffer.h或buffer_common.h均可正常使用该结构体。 |
+| [NativeWindow](capi-oh-nativebuffer-nativewindow.md) | - | 提供对NativeWindow的访问功能。<br> 从API版本26.1.0开始，此结构体由external_window.h移至此头文件。 API版本26.1.0之前，使用该结构体请引用external_window.h头文件； 从API版本26.1.0开始，引用external_window.h或buffer_common.h均可正常使用该结构体。 |
+| [NativeWindowBuffer](capi-oh-nativebuffer-nativewindowbuffer.md) | - | 提供对NativeWindowBuffer的访问功能。<br> 从API版本26.1.0开始，此结构体由external_window.h移至此头文件。 API版本26.1.0之前，使用该结构体请引用external_window.h头文件； 从API版本26.1.0开始，引用external_window.h或buffer_common.h均可正常使用该结构体。 |
 
 ### 枚举
 
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
-| [OH_NativeBuffer_ColorSpace](#oh_nativebuffer_colorspace) | OH_NativeBuffer_ColorSpace | OH_NativeBuffer的颜色空间。 Move from native_buffer.h to native_common.h |
+| [OH_NativeBuffer_ColorSpace](#oh_nativebuffer_colorspace) | OH_NativeBuffer_ColorSpace | OH_NativeBuffer的颜色空间。<br> 从API版本12开始，此枚举由native_buffer.h移动至此头文件。 API版本12之前，使用该枚举请引用native_buffer.h头文件；从API版本12开始，引用native_buffer.h或buffer_common.h均可正常使用该枚举。 |
 | [OH_NativeBuffer_MetadataType](#oh_nativebuffer_metadatatype) | OH_NativeBuffer_MetadataType | OH_NativeBuffer的图像标准。 |
 | [OH_NativeBuffer_MetadataKey](#oh_nativebuffer_metadatakey) | OH_NativeBuffer_MetadataKey | 表示OH_NativeBuffer的描述信息的键值，如HDR元数据，ROI元数据等。 |
-| [OH_NativeBuffer_Format](#oh_nativebuffer_format) | OH_NativeBuffer_Format | OH_NativeBuffer格式的枚举。 |
-| [OH_NativeBuffer_TransformType](#oh_nativebuffer_transformtype) | OH_NativeBuffer_TransformType | OH_NativeBuffer转换类型的枚举。 |
+| [OH_NativeBuffer_Format](#oh_nativebuffer_format) | OH_NativeBuffer_Format | OH_NativeBuffer格式的枚举。<br> 从API version 22开始，此枚举由native_buffer.h移动至此头文件。 API version 22之前，使用该枚举请引用native_buffer.h头文件；从API version 22开始，引用native_buffer.h或buffer_common.h均可正常使用该枚举。 |
+| [OH_NativeBuffer_TransformType](#oh_nativebuffer_transformtype) | OH_NativeBuffer_TransformType | OH_NativeBuffer转换类型的枚举。<br> 从API version 22开始，此枚举由native_buffer.h移动至此头文件。 API version 22之前，使用该枚举请引用native_buffer.h头文件；从API version 22开始，引用native_buffer.h或buffer_common.h均可正常使用该枚举。 |
 | [OH_NativeBuffer_VideoDimensionType](#oh_nativebuffer_videodimensiontype) | OH_NativeBuffer_VideoDimensionType | 视频维度类型枚举。 |
-| [OH_NativeBuffer_3D_MetadataKey](#oh_nativebuffer_3d_metadatakey) | OH_NativeBuffer_3D_MetadataKey | 表示NativeBuffer的3D元数据枚举属性。 |
+| [OH_NativeBuffer_3D_MetadataKey](#oh_nativebuffer_3d_metadatakey) | OH_NativeBuffer_3D_MetadataKey | NativeBuffer的3D元数据属性枚举。 |
 
 ## 枚举类型说明
 
@@ -45,13 +49,13 @@ enum OH_NativeBuffer_ColorSpace
 
 **描述：**
 
-OH_NativeBuffer的颜色空间。 Move from native_buffer.h to native_common.h
+OH_NativeBuffer的颜色空间。<br> 从API版本12开始，此枚举由native_buffer.h移动至此头文件。 API版本12之前，使用该枚举请引用native_buffer.h头文件；从API版本12开始，引用native_buffer.h或buffer_common.h均可正常使用该枚举。
 
 <!--Device-enum OH_NativeBuffer_ColorSpace--><!--Device-enum OH_NativeBuffer_ColorSpace-End-->
 
 **系统能力：** SystemCapability.Graphic.Graphic2D.NativeBuffer
 
-**起始版本：** 12
+**起始版本：** 11
 
 | 枚举项 | 描述 |
 | -- | -- |
@@ -77,7 +81,7 @@ OH_NativeBuffer的颜色空间。 Move from native_buffer.h to native_common.h
 | OH_COLORSPACE_P3_PQ_LIMIT | 色域范围为P3_D65，传递函数为PQ，转换矩阵为P3，数据范围为RANGE_LIMITED。<br><!--Device-OH_COLORSPACE_P3_PQ_LIMIT--><!--Device-OH_COLORSPACE_P3_PQ_LIMIT-End--> |
 | OH_COLORSPACE_ADOBERGB_LIMIT | 色域范围为ADOBERGB，传递函数为ADOBERGB，转换矩阵为ADOBERGB，数据范围为RANGE_LIMITED。<br><!--Device-OH_COLORSPACE_ADOBERGB_LIMIT--><!--Device-OH_COLORSPACE_ADOBERGB_LIMIT-End--> |
 | OH_COLORSPACE_LINEAR_SRGB | 色域范围为SRGB，传递函数为LINEAR。<br><!--Device-OH_COLORSPACE_LINEAR_SRGB--><!--Device-OH_COLORSPACE_LINEAR_SRGB-End--> |
-| OH_COLORSPACE_LINEAR_BT709 | 等同于 OH_COLORSPACE_LINEAR_SRGB。<br><!--Device-OH_COLORSPACE_LINEAR_BT709--><!--Device-OH_COLORSPACE_LINEAR_BT709-End--> |
+| OH_COLORSPACE_LINEAR_BT709 | 等同于OH_COLORSPACE_LINEAR_SRGB。<br><!--Device-OH_COLORSPACE_LINEAR_BT709--><!--Device-OH_COLORSPACE_LINEAR_BT709-End--> |
 | OH_COLORSPACE_LINEAR_P3 | 色域范围为P3_D65，传递函数为LINEAR。<br><!--Device-OH_COLORSPACE_LINEAR_P3--><!--Device-OH_COLORSPACE_LINEAR_P3-End--> |
 | OH_COLORSPACE_LINEAR_BT2020 | 色域范围为BT2020，传递函数为LINEAR。<br><!--Device-OH_COLORSPACE_LINEAR_BT2020--><!--Device-OH_COLORSPACE_LINEAR_BT2020-End--> |
 | OH_COLORSPACE_DISPLAY_SRGB | 等同于OH_COLORSPACE_SRGB_FULL。<br><!--Device-OH_COLORSPACE_DISPLAY_SRGB--><!--Device-OH_COLORSPACE_DISPLAY_SRGB-End--> |
@@ -85,10 +89,10 @@ OH_NativeBuffer的颜色空间。 Move from native_buffer.h to native_common.h
 | OH_COLORSPACE_DISPLAY_P3_HLG | 等同于OH_COLORSPACE_P3_HLG_FULL。<br><!--Device-OH_COLORSPACE_DISPLAY_P3_HLG--><!--Device-OH_COLORSPACE_DISPLAY_P3_HLG-End--> |
 | OH_COLORSPACE_DISPLAY_P3_PQ | 等同于OH_COLORSPACE_P3_PQ_FULL。<br><!--Device-OH_COLORSPACE_DISPLAY_P3_PQ--><!--Device-OH_COLORSPACE_DISPLAY_P3_PQ-End--> |
 | OH_COLORSPACE_DISPLAY_BT2020_SRGB | 色域范围为BT2020，传递函数为SRGB，转换矩阵为BT2020，数据范围为RANGE_FULL。<br><!--Device-OH_COLORSPACE_DISPLAY_BT2020_SRGB--><!--Device-OH_COLORSPACE_DISPLAY_BT2020_SRGB-End--> |
-| OH_COLORSPACE_DISPLAY_BT2020_HLG | 等同于 OH_COLORSPACE_BT2020_HLG_FULL。<br><!--Device-OH_COLORSPACE_DISPLAY_BT2020_HLG--><!--Device-OH_COLORSPACE_DISPLAY_BT2020_HLG-End--> |
+| OH_COLORSPACE_DISPLAY_BT2020_HLG | 等同于OH_COLORSPACE_BT2020_HLG_FULL。<br><!--Device-OH_COLORSPACE_DISPLAY_BT2020_HLG--><!--Device-OH_COLORSPACE_DISPLAY_BT2020_HLG-End--> |
 | OH_COLORSPACE_DISPLAY_BT2020_PQ | 等同于OH_COLORSPACE_BT2020_PQ_FULL。<br><!--Device-OH_COLORSPACE_DISPLAY_BT2020_PQ--><!--Device-OH_COLORSPACE_DISPLAY_BT2020_PQ-End--> |
-| OH_COLORSPACE_BT2020_LOG_FULL | COLORPRIMARIES_BT2020 \\| (TRANSFUNC_PRIV_LOG << 8) \\| (MATRIX_BT2020 << 16) \\| (RANGE_FULL << 21)<br>**起始版本：** 26.0.0<br><!--Device-OH_COLORSPACE_BT2020_LOG_FULL--><!--Device-OH_COLORSPACE_BT2020_LOG_FULL-End--> |
-| OH_COLORSPACE_BT2020_LOG_LIMIT | COLORPRIMARIES_BT2020 \\| (TRANSFUNC_PRIV_LOG << 8) \\| (MATRIX_BT2020 << 16) \\| (RANGE_LIMITED << 21)<br>**起始版本：** 26.0.0<br><!--Device-OH_COLORSPACE_BT2020_LOG_LIMIT--><!--Device-OH_COLORSPACE_BT2020_LOG_LIMIT-End--> |
+| OH_COLORSPACE_BT2020_LOG_FULL | 色域范围为BT2020，传递函数为PRIV_LOG，转换矩阵为BT2020，数据范围为RANGE_FULL。<br>**起始版本：** 26.0.0<br><!--Device-OH_COLORSPACE_BT2020_LOG_FULL--><!--Device-OH_COLORSPACE_BT2020_LOG_FULL-End--> |
+| OH_COLORSPACE_BT2020_LOG_LIMIT | 色域范围为BT2020，传递函数为PRIV_LOG，转换矩阵为BT2020，数据范围为RANGE_LIMITED。<br>**起始版本：** 26.0.0<br><!--Device-OH_COLORSPACE_BT2020_LOG_LIMIT--><!--Device-OH_COLORSPACE_BT2020_LOG_LIMIT-End--> |
 
 ### OH_NativeBuffer_MetadataType
 
@@ -135,10 +139,10 @@ enum OH_NativeBuffer_MetadataKey
 
 | 枚举项 | 描述 |
 | -- | -- |
-| OH_HDR_METADATA_TYPE | value：OH_NativeBuffer_MetadataType类型。<br><!--Device-OH_HDR_METADATA_TYPE--><!--Device-OH_HDR_METADATA_TYPE-End--> |
-| OH_HDR_STATIC_METADATA | value：OH_NativeBuffer_StaticMetadata类型。<br><!--Device-OH_HDR_STATIC_METADATA--><!--Device-OH_HDR_STATIC_METADATA-End--> |
-| OH_HDR_DYNAMIC_METADATA | 视频流中SEI的字节流。<br><!--Device-OH_HDR_DYNAMIC_METADATA--><!--Device-OH_HDR_DYNAMIC_METADATA-End--> |
-| OH_REGION_OF_INTEREST_METADATA | 感兴趣区域（ROI）元数据用于在视频编码中配置ROI功能。值类型为字符串， 格式为"Top1,Left1-Bottom1,Right1[=Params1];Top2,Left2-Bottom2,Right2[=Params2];"。 每个"Top,Left-Bottom,Right"表示一个ROI的坐标信息。 "[=Params]"为可选内容。 "[=Params]"的格式因版本而异： 1. 26.0.0版本之前：仅支持一个表示量化参数偏移的int32_t值（例如"=QpOffset"）。 2. 26.0.0版本及之后：额外支持并推荐使用键值对格式， 使用逗号分隔的键值对（例如"=dqp:-6,slb:1"）。 支持的键： - "dqp"：量化参数偏移。 - "slb"：语义标签。取值必须与[OH_VideoMetadataRoiSemanticLabel](../../apis-avcodec-kit/c-apis/capi-native-avcodec-videobase-h.md#oh_videometadataroisemanticlabel)对应。 如果完全省略"=Params"，如"Top1,Left1-Bottom1,Right1;Top2,Left2-Bottom2,Right2=dqp:-6;"， 编码器将对第一个ROI使用默认参数进行ROI编码，并对第二个ROI使用指定参数。 请注意，可同时应用的ROI数量不得超过六个，且总面积不得超过图像总面积的五分之一。<br>**起始版本：** 22<br><!--Device-OH_REGION_OF_INTEREST_METADATA--><!--Device-OH_REGION_OF_INTEREST_METADATA-End--> |
+| OH_HDR_METADATA_TYPE | 元数据类型，其值见[OH_NativeBuffer_MetadataType](capi-buffer-common-h.md#oh_nativebuffer_metadatatype)，size为OH_NativeBuffer_MetadataType大小。<br><!--Device-OH_HDR_METADATA_TYPE--><!--Device-OH_HDR_METADATA_TYPE-End--> |
+| OH_HDR_STATIC_METADATA | 静态元数据，其值见[OH_NativeBuffer_StaticMetadata](capi-oh-nativebuffer-oh-nativebuffer-staticmetadata.md)，size为OH_NativeBuffer_StaticMetadata大小。<br><!--Device-OH_HDR_STATIC_METADATA--><!--Device-OH_HDR_STATIC_METADATA-End--> |
+| OH_HDR_DYNAMIC_METADATA | 动态元数据，其值见视频流中SEI的字节流，size的取值范围为1-3000。<br><!--Device-OH_HDR_DYNAMIC_METADATA--><!--Device-OH_HDR_DYNAMIC_METADATA-End--> |
+| OH_REGION_OF_INTEREST_METADATA | 感兴趣区域（ROI）元数据，用于配置视频编码的ROI特性，也包含从相机预览中获取相机系统识别的ROI信息。 值类型为字符串，格式为"Top1,Left1-Bottom1,Right1[=Params1];Top2,Left2-Bottom2,Right2[=Params2];"。 每个"Top,Left-Bottom,Right"代表一个ROI的坐标信息。 "[=Params]"是可选的。"[=Params]"的格式随版本变化： - 在API版本26.0.0之前：仅支持单个代表量化参数偏移量的int32_t值（例如"=QpOffset"）。 - 从API版本26.0.0开始：额外支持并推荐使用键值对（Key-Value）格式。 参数使用逗号分隔键值对（例如，"=dqp:-6,slb:1"）。支持的键包括： - "dqp"：量化参数偏移量。 - "slb"：语义标签。该值必须与[OH_VideoMetadataRoiSemanticLabel](../../apis-avcodec-kit/c-apis/capi-native-avcodec-videobase-h.md#oh_videometadataroisemanticlabel)对应。<br> 如果完全省略"=Params"，例如"Top1,Left1-Bottom1,Right1;Top2,Left2-Bottom2,Right2=dqp:-6;"， 编码器对第一个ROI使用默认参数进行编码，对第二个ROI使用指定参数进行编码。 请注意，可同时应用的ROI数量不得超过6个，且总面积不得超过图像面积的1/5，详情请参考ROI视频编码的 [参数要求说明](../../../../media/avcodec/video-encoding-ROI.md)。<br>**起始版本：** 22<br><!--Device-OH_REGION_OF_INTEREST_METADATA--><!--Device-OH_REGION_OF_INTEREST_METADATA-End--> |
 
 ### OH_NativeBuffer_Format
 
@@ -148,7 +152,7 @@ enum OH_NativeBuffer_Format
 
 **描述：**
 
-OH_NativeBuffer格式的枚举。
+OH_NativeBuffer格式的枚举。<br> 从API version 22开始，此枚举由native_buffer.h移动至此头文件。 API version 22之前，使用该枚举请引用native_buffer.h头文件；从API version 22开始，引用native_buffer.h或buffer_common.h均可正常使用该枚举。
 
 <!--Device-enum OH_NativeBuffer_Format--><!--Device-enum OH_NativeBuffer_Format-End-->
 
@@ -201,7 +205,7 @@ OH_NativeBuffer格式的枚举。
 | NATIVEBUFFER_PIXEL_FMT_Y8 = 40 | Y8格式。<br>**起始版本：** 20<br><!--Device-NATIVEBUFFER_PIXEL_FMT_Y8 = 40--><!--Device-NATIVEBUFFER_PIXEL_FMT_Y8 = 40-End--> |
 | NATIVEBUFFER_PIXEL_FMT_Y16 = 41 | Y16格式。<br>**起始版本：** 20<br><!--Device-NATIVEBUFFER_PIXEL_FMT_Y16 = 41--><!--Device-NATIVEBUFFER_PIXEL_FMT_Y16 = 41-End--> |
 | NATIVEBUFFER_PIXEL_FMT_VENDER_MASK = 0X7FFF0000 | vender mask 格式。<br>**起始版本：** 12<br><!--Device-NATIVEBUFFER_PIXEL_FMT_VENDER_MASK = 0X7FFF0000--><!--Device-NATIVEBUFFER_PIXEL_FMT_VENDER_MASK = 0X7FFF0000-End--> |
-| NATIVEBUFFER_PIXEL_FMT_BUTT = 0X7FFFFFFF | <!--Device-NATIVEBUFFER_PIXEL_FMT_BUTT = 0X7FFFFFFF--><!--Device-NATIVEBUFFER_PIXEL_FMT_BUTT = 0X7FFFFFFF-End--> |
+| NATIVEBUFFER_PIXEL_FMT_BUTT = 0X7FFFFFFF | 无效格式。<br><!--Device-NATIVEBUFFER_PIXEL_FMT_BUTT = 0X7FFFFFFF--><!--Device-NATIVEBUFFER_PIXEL_FMT_BUTT = 0X7FFFFFFF-End--> |
 
 ### OH_NativeBuffer_TransformType
 
@@ -211,7 +215,7 @@ enum OH_NativeBuffer_TransformType
 
 **描述：**
 
-OH_NativeBuffer转换类型的枚举。
+OH_NativeBuffer转换类型的枚举。<br> 从API version 22开始，此枚举由native_buffer.h移动至此头文件。 API version 22之前，使用该枚举请引用native_buffer.h头文件；从API version 22开始，引用native_buffer.h或buffer_common.h均可正常使用该枚举。
 
 <!--Device-enum OH_NativeBuffer_TransformType--><!--Device-enum OH_NativeBuffer_TransformType-End-->
 
@@ -221,18 +225,18 @@ OH_NativeBuffer转换类型的枚举。
 
 | 枚举项 | 描述 |
 | -- | -- |
-| NATIVEBUFFER_ROTATE_NONE = 0 | 不旋转<br><!--Device-NATIVEBUFFER_ROTATE_NONE = 0--><!--Device-NATIVEBUFFER_ROTATE_NONE = 0-End--> |
-| NATIVEBUFFER_ROTATE_90 | 旋转90度<br><!--Device-NATIVEBUFFER_ROTATE_90--><!--Device-NATIVEBUFFER_ROTATE_90-End--> |
-| NATIVEBUFFER_ROTATE_180 | 旋转180度<br><!--Device-NATIVEBUFFER_ROTATE_180--><!--Device-NATIVEBUFFER_ROTATE_180-End--> |
-| NATIVEBUFFER_ROTATE_270 | 旋转270度<br><!--Device-NATIVEBUFFER_ROTATE_270--><!--Device-NATIVEBUFFER_ROTATE_270-End--> |
-| NATIVEBUFFER_FLIP_H | 水平翻转<br><!--Device-NATIVEBUFFER_FLIP_H--><!--Device-NATIVEBUFFER_FLIP_H-End--> |
-| NATIVEBUFFER_FLIP_V | 垂直翻转<br><!--Device-NATIVEBUFFER_FLIP_V--><!--Device-NATIVEBUFFER_FLIP_V-End--> |
-| NATIVEBUFFER_FLIP_H_ROT90 | 水平翻转并旋转90度<br><!--Device-NATIVEBUFFER_FLIP_H_ROT90--><!--Device-NATIVEBUFFER_FLIP_H_ROT90-End--> |
-| NATIVEBUFFER_FLIP_V_ROT90 | 垂直翻转并旋转90度<br><!--Device-NATIVEBUFFER_FLIP_V_ROT90--><!--Device-NATIVEBUFFER_FLIP_V_ROT90-End--> |
-| NATIVEBUFFER_FLIP_H_ROT180 | 水平翻转并旋转180度<br><!--Device-NATIVEBUFFER_FLIP_H_ROT180--><!--Device-NATIVEBUFFER_FLIP_H_ROT180-End--> |
-| NATIVEBUFFER_FLIP_V_ROT180 | 垂直翻转并旋转180度<br><!--Device-NATIVEBUFFER_FLIP_V_ROT180--><!--Device-NATIVEBUFFER_FLIP_V_ROT180-End--> |
-| NATIVEBUFFER_FLIP_H_ROT270 | 水平翻转并旋转270度<br><!--Device-NATIVEBUFFER_FLIP_H_ROT270--><!--Device-NATIVEBUFFER_FLIP_H_ROT270-End--> |
-| NATIVEBUFFER_FLIP_V_ROT270 | 垂直翻转并旋转270度<br><!--Device-NATIVEBUFFER_FLIP_V_ROT270--><!--Device-NATIVEBUFFER_FLIP_V_ROT270-End--> |
+| NATIVEBUFFER_ROTATE_NONE = 0 | 不旋转。<br><!--Device-NATIVEBUFFER_ROTATE_NONE = 0--><!--Device-NATIVEBUFFER_ROTATE_NONE = 0-End--> |
+| NATIVEBUFFER_ROTATE_90 | 旋转90度。<br><!--Device-NATIVEBUFFER_ROTATE_90--><!--Device-NATIVEBUFFER_ROTATE_90-End--> |
+| NATIVEBUFFER_ROTATE_180 | 旋转180度。<br><!--Device-NATIVEBUFFER_ROTATE_180--><!--Device-NATIVEBUFFER_ROTATE_180-End--> |
+| NATIVEBUFFER_ROTATE_270 | 旋转270度。<br><!--Device-NATIVEBUFFER_ROTATE_270--><!--Device-NATIVEBUFFER_ROTATE_270-End--> |
+| NATIVEBUFFER_FLIP_H | 水平翻转。<br><!--Device-NATIVEBUFFER_FLIP_H--><!--Device-NATIVEBUFFER_FLIP_H-End--> |
+| NATIVEBUFFER_FLIP_V | 垂直翻转。<br><!--Device-NATIVEBUFFER_FLIP_V--><!--Device-NATIVEBUFFER_FLIP_V-End--> |
+| NATIVEBUFFER_FLIP_H_ROT90 | 水平翻转并旋转90度。<br><!--Device-NATIVEBUFFER_FLIP_H_ROT90--><!--Device-NATIVEBUFFER_FLIP_H_ROT90-End--> |
+| NATIVEBUFFER_FLIP_V_ROT90 | 垂直翻转并旋转90度。<br><!--Device-NATIVEBUFFER_FLIP_V_ROT90--><!--Device-NATIVEBUFFER_FLIP_V_ROT90-End--> |
+| NATIVEBUFFER_FLIP_H_ROT180 | 水平翻转并旋转180度。<br><!--Device-NATIVEBUFFER_FLIP_H_ROT180--><!--Device-NATIVEBUFFER_FLIP_H_ROT180-End--> |
+| NATIVEBUFFER_FLIP_V_ROT180 | 垂直翻转并旋转180度。<br><!--Device-NATIVEBUFFER_FLIP_V_ROT180--><!--Device-NATIVEBUFFER_FLIP_V_ROT180-End--> |
+| NATIVEBUFFER_FLIP_H_ROT270 | 水平翻转并旋转270度。<br><!--Device-NATIVEBUFFER_FLIP_H_ROT270--><!--Device-NATIVEBUFFER_FLIP_H_ROT270-End--> |
+| NATIVEBUFFER_FLIP_V_ROT270 | 垂直翻转并旋转270度。<br><!--Device-NATIVEBUFFER_FLIP_V_ROT270--><!--Device-NATIVEBUFFER_FLIP_V_ROT270-End--> |
 
 ### OH_NativeBuffer_VideoDimensionType
 
@@ -252,10 +256,10 @@ enum OH_NativeBuffer_VideoDimensionType
 
 | 枚举项 | 描述 |
 | -- | -- |
-| OH_VIDEO_DIM_TYPE_2D = 0 | 二维视频<br><!--Device-OH_VIDEO_DIM_TYPE_2D = 0--><!--Device-OH_VIDEO_DIM_TYPE_2D = 0-End--> |
-| OH_VIDEO_DIM_TYPE_3D_SBS | 三维视频，格式：左右排列<br><!--Device-OH_VIDEO_DIM_TYPE_3D_SBS--><!--Device-OH_VIDEO_DIM_TYPE_3D_SBS-End--> |
-| OH_VIDEO_DIM_TYPE_3D_TAB | 三维视频，格式：上下排列<br><!--Device-OH_VIDEO_DIM_TYPE_3D_TAB--><!--Device-OH_VIDEO_DIM_TYPE_3D_TAB-End--> |
-| OH_VIDEO_DIM_TYPE_BUTT | 无效的视频维度类型<br><!--Device-OH_VIDEO_DIM_TYPE_BUTT--><!--Device-OH_VIDEO_DIM_TYPE_BUTT-End--> |
+| OH_VIDEO_DIM_TYPE_2D = 0 | 二维视频。<br><!--Device-OH_VIDEO_DIM_TYPE_2D = 0--><!--Device-OH_VIDEO_DIM_TYPE_2D = 0-End--> |
+| OH_VIDEO_DIM_TYPE_3D_SBS | 三维视频，格式：左右排列。<br><!--Device-OH_VIDEO_DIM_TYPE_3D_SBS--><!--Device-OH_VIDEO_DIM_TYPE_3D_SBS-End--> |
+| OH_VIDEO_DIM_TYPE_3D_TAB | 三维视频，格式：上下排列。<br><!--Device-OH_VIDEO_DIM_TYPE_3D_TAB--><!--Device-OH_VIDEO_DIM_TYPE_3D_TAB-End--> |
+| OH_VIDEO_DIM_TYPE_BUTT | 无效视频维度类型。<br><!--Device-OH_VIDEO_DIM_TYPE_BUTT--><!--Device-OH_VIDEO_DIM_TYPE_BUTT-End--> |
 
 ### OH_NativeBuffer_3D_MetadataKey
 
@@ -265,7 +269,7 @@ enum OH_NativeBuffer_3D_MetadataKey
 
 **描述：**
 
-表示NativeBuffer的3D元数据枚举属性。
+NativeBuffer的3D元数据属性枚举。
 
 <!--Device-enum OH_NativeBuffer_3D_MetadataKey--><!--Device-enum OH_NativeBuffer_3D_MetadataKey-End-->
 
@@ -275,6 +279,6 @@ enum OH_NativeBuffer_3D_MetadataKey
 
 | 枚举项 | 描述 |
 | -- | -- |
-| OH_VIDEO_DIM_TYPE | value: NativeBuffer的视频维度类型<br><!--Device-OH_VIDEO_DIM_TYPE--><!--Device-OH_VIDEO_DIM_TYPE-End--> |
+| OH_VIDEO_DIM_TYPE | NativeBuffer视频维度类型，具体取值范围可见OH_NativeBuffer_VideoDimensionType。<br><!--Device-OH_VIDEO_DIM_TYPE--><!--Device-OH_VIDEO_DIM_TYPE-End--> |
 
 

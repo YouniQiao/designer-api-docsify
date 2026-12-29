@@ -16,7 +16,7 @@ Queries the status of a specified model. Use Promise asynchronous callbacks.
 
 **Since:** 26.1.0
 
-**Required permissions:** [ohos.permission.DCAS_OTA_PERMISSION](../../../security/AccessToken/permissions-for-all.md#ohospermissiondcas_ota_permission)
+**Required permissions:** [ohos.permission.AUTH_MODEL_DOWNLOAD](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionauth_model_download)
 
 **Model restriction:** This API can be used only in the stage model.
 

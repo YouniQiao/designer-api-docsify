@@ -173,7 +173,7 @@ Web(value: WebOptions)
 | [MouseInfoCallback](arkts-arkweb-web-comp-mouseinfocallback-t.md) | 当鼠标/触摸板单击到同层标签时触发此回调。 |
 | [OnAdsBlockedCallback](arkts-arkweb-web-comp-onadsblockedcallback-t.md) | 当页面发生广告过滤时触发此回调。 |
 | [OnAISessionCallback](arkts-arkweb-web-comp-onaisessioncallback-t.md) | AI会话操作结果回调函数类型。用于报告会话创建或执行的结果。 |
-| [OnCameraCaptureStateChangeCallback](arkts-arkweb-web-comp-oncameracapturestatechangecallback-t.md) | 当页面摄像设备状态发生改变时触发此回调。 |
+| [OnCameraCaptureStateChangeCallback](arkts-arkweb-web-comp-oncameracapturestatechangecallback-t.md) | 当网页摄像头状态发生改变时触发此回调。 |
 | [OnContextMenuHideCallback](arkts-arkweb-web-comp-oncontextmenuhidecallback-t.md) | 上下文菜单自定义隐藏的回调。 |
 | [OnContextMenuUpdateCallback](arkts-arkweb-web-comp-oncontextmenuupdatecallback-t.md) | 上下文菜单项状态更新的回调类型。 |
 | [OnCreateAISession](arkts-arkweb-web-comp-oncreateaisession-t.md) | AI会话创建回调函数类型。允许自定义模型初始化和结果处理。 |
@@ -186,7 +186,7 @@ Web(value: WebOptions)
 | [OnInputmethodAttachedCallback](arkts-arkweb-web-comp-oninputmethodattachedcallback-t.md) | 当检测到输入法绑定成功时，会触发此回调。 |
 | [OnIntelligentTrackingPreventionCallback](arkts-arkweb-web-comp-onintelligenttrackingpreventioncallback-t.md) | 当跟踪者cookie被拦截时触发的回调。 |
 | [OnLargestContentfulPaintCallback](arkts-arkweb-web-comp-onlargestcontentfulpaintcallback-t.md) | 当网页绘制最大内容区域时触发的回调，用于获取最大内容绘制的性能度量信息。适用于需要监控网页加载性能、优化页面渲染速度等场景。与OnFirstMeaningfulPaintCallback关注主要内容加载完成、OnFirstScreenPaintCallback关注首屏可见内容渲染完成相比，本回调关注最大内容元素的绘制时间，适合评估页面渲染完成度和性能瓶颈。 |
-| [OnMicrophoneCaptureStateChangeCallback](arkts-arkweb-web-comp-onmicrophonecapturestatechangecallback-t.md) | 当页面麦克风状态发生改变时触发此回调。 |
+| [OnMicrophoneCaptureStateChangeCallback](arkts-arkweb-web-comp-onmicrophonecapturestatechangecallback-t.md) | 当网页麦克风状态发生改变时触发此回调。 |
 | [OnMonitorBlankScreenCallback](arkts-arkweb-web-comp-onmonitorblankscreencallback-t.md) | 监测到白屏并完成根因归因时触发此回调。 |
 | [OnNativeEmbedObjectParamChangeCallback](arkts-arkweb-web-comp-onnativeembedobjectparamchangecallback-t.md) | 增加、修改或删除同层渲染object标签内嵌param元素时触发此回调。 |
 | [OnNativeEmbedVisibilityChangeCallback](arkts-arkweb-web-comp-onnativeembedvisibilitychangecallback-t.md) | 当同层标签可见性变化时触发该回调。 |

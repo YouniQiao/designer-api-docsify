@@ -36,7 +36,7 @@ colors?: Color[]
 indices?: number[]
 ```
 
-顶点索引数组，数组中元素的取值范围大于等于0，默认值为undefined。
+顶点索引数组，数组中元素的取值范围为[0, vertices数组长度-1]。默认值为undefined。
 
 **类型：** number[]
 
@@ -54,7 +54,7 @@ indices?: number[]
 normals?: Vec3[]
 ```
 
-顶点数组对应的法向量数组，默认值为undefined。
+顶点数组对应的法向量数组，每个法向量需为归一化后的单位向量。默认值为undefined。
 
 **类型：** [Vec3](arkts-arkgraphics3d-scenetypes-vec3-i.md)[]
 
@@ -88,7 +88,7 @@ topology?: PrimitiveTopology
 uvs?: Vec2[]
 ```
 
-顶点数组对应的UV坐标数组，默认值为undefined。
+顶点数组对应的UV坐标数组，UV分量的取值范围大于等于0。(0, 0)表示纹理左上角，数组长度需与vertices数组长度一致，默认值为undefined。
 
 **类型：** [Vec2](arkts-arkgraphics3d-scenetypes-vec2-i.md)[]
 
@@ -104,7 +104,7 @@ uvs?: Vec2[]
 get vertices(): Vec3[]
 ```
 
-模型的顶点数组。
+模型的顶点数组，使用模型局部坐标系，单位为世界坐标系下的场景单位（比如cm、m、km等），数组长度需大于0。
 
 **类型：** [Vec3](arkts-arkgraphics3d-scenetypes-vec3-i.md)[]
 
@@ -118,7 +118,7 @@ get vertices(): Vec3[]
 set vertices(value: Vec3[])
 ```
 
-模型的顶点数组。
+模型的顶点数组，使用模型局部坐标系，单位为世界坐标系下的场景单位（比如cm、m、km等），数组长度需大于0。
 
 **类型：** [Vec3](arkts-arkgraphics3d-scenetypes-vec3-i.md)[]
 

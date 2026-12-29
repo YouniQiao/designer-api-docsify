@@ -373,8 +373,14 @@ Adds an iridescence effect to the component content. This effect generates spect
 | --- | --- | --- | --- |
 | picture | [image.PixelMap](../../apis-image-kit/arkts-apis/arkts-image-image-pixelmap-i.md) | Yes | The image used to determine the range where the effect is applied. In the image, the subject area is opaque and other areas are transparent. |
 | iridescenceParam | [IridescenceParam](arkts-arkgraphics2d-uieffect-iridescenceparam-i-sys.md) | Yes | Spectrum-related parameters, used to set the spectrum stripe density, spectrum direction, and progress. |
-| outlineWidth | number | No | Optional. Outline width, in px. The subject extends outward with a white edge of the width specified by outlineWidth, which is automatically truncated beyond the image range. Value range: [0.0, +∞). Default value: 0.0. @param { ShadowOptions } [shadowOptions] - Optional. Shadow configuration parameters. When not specified, the default shadow configuration is used. @returns { VisualEffect } - Returns the VisualEffect with the iridescence effect attached. @syscap SystemCapability.Graphics.Drawing @systemapi @stagemodelonly @since 26.1.0 dynamic&static |
-| shadowOptions | [ShadowOptions](arkts-arkgraphics2d-uieffect-shadowoptions-i-sys.md) | No |  |
+| outlineWidth | number | No | Optional. Outline width, in px. The subject extends outward with a white edge of the width specified by outlineWidth, which is automatically truncated beyond the image range. Value range: [0.0, +∞). Default value: 0.0. |
+| shadowOptions | [ShadowOptions](arkts-arkgraphics2d-uieffect-shadowoptions-i-sys.md) | No | Optional. Shadow configuration parameters. When not specified, the default shadow configuration is used. |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| [VisualEffect](arkts-arkgraphics2d-uieffect-visualeffect-i-sys.md) | Returns the VisualEffect with the iridescence effect attached. |
 
 ## liquidMaterial
 

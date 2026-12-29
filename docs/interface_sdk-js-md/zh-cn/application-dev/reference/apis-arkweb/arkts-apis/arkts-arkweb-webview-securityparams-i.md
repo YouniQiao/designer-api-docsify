@@ -72,7 +72,7 @@ MathML是内核中一个相对陈旧的渲染模块，往往缺乏足够的自�
 disableNonProxyUDP?: boolean
 ```
 
-是否禁用WebRTC非代理UDP。true表示禁用，false表示不禁用。默认值：false。
+是否禁用WebRTC（Web Real-Time Communications，网页实时通信）非代理UDP。true表示禁用，false表示不禁用。默认值：false。
 
 WebRTC开启时可能导致恶意流量绕过代理通道，暴露用户的真实物理IP地址，造成隐私泄露。禁用后强制所有流量走TCP代理会增加延迟，视频通话、实时对讲等功能可能无法建立连接。匿名社交、出海业务、强制代理等场景建议禁用。
 

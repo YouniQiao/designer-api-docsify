@@ -1,12 +1,14 @@
 # OH_NativeImage
 
 ```c
-typedef struct OH_NativeImage OH_NativeImage
+struct OH_NativeImage
 ```
 
 ## 概述
 
-<!--Device-typedef struct OH_NativeImage OH_NativeImage--><!--Device-typedef struct OH_NativeImage OH_NativeImage-End-->
+提供OH_NativeImage结构体声明。
+
+<!--Device-struct OH_NativeImage--><!--Device-struct OH_NativeImage-End-->
 
 **系统能力：** SystemCapability.Graphic.Graphic2D.NativeImage
 

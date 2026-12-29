@@ -46,6 +46,8 @@ function getRdbStore(context: Context, config: StoreConfig, version: number): Pr
 
 **废弃版本：** 9
 
+**替代接口：** [getRdbStore](arkts-arkdata-relationalstore-getrdbstore-f.md#getrdbstore-2)(context: Context, config: StoreConfig)
+
 <!--Device-rdb-function getRdbStore(context: Context, config: StoreConfig, version: number): Promise<RdbStore>--><!--Device-rdb-function getRdbStore(context: Context, config: StoreConfig, version: number): Promise<RdbStore>-End-->
 
 **系统能力：** SystemCapability.DistributedDataManager.RelationalStore.Core

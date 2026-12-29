@@ -940,7 +940,13 @@ getChild(index: number): FrameNode | null
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| index | number | 是 | 需要查询的子节点的序列号。<br>index取值范围为[0, +∞)，若当前节点有n个子节点，index取值有效范围为[0, n-1]。 @returns { FrameNode &#124; null } 子节点。若该FrameNode不包含所查询的子节点，则返回空对象null。 @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 12 dynamic |
+| index | number | 是 | 需要查询的子节点的序列号。<br>index取值范围为[0, +∞)，若当前节点有n个子节点，index取值有效范围为[0, n-1]。 |
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| [FrameNode](arkts-arkui-framenode-c.md) &#124; null | 子节点。若该FrameNode不包含所查询的子节点，则返回空对象null。 |
 
 **示例**
 
@@ -968,8 +974,14 @@ getChild(index: number, expandMode?: ExpandMode): FrameNode | null
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| index | number | 是 | 需要查询的子节点的序列号。<br>index取值范围为[0, +∞)，若当前节点有n个子节点，index取值有效范围为[0, n-1]。 @param { ExpandMode } expandMode - 指定子节点展开模式。<br>默认值：ExpandMode.EXPAND @returns { FrameNode &#124; null } 子节点。若该FrameNode不包含所查询的子节点，则返回空对象null。 @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 15 dynamic |
-| expandMode | [ExpandMode](arkts-arkui-framenode-expandmode-e.md) | 否 |  |
+| index | number | 是 | 需要查询的子节点的序列号。<br>index取值范围为[0, +∞)，若当前节点有n个子节点，index取值有效范围为[0, n-1]。 |
+| expandMode | [ExpandMode](arkts-arkui-framenode-expandmode-e.md) | 否 | 指定子节点展开模式。<br>默认值：ExpandMode.EXPAND |
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| [FrameNode](arkts-arkui-framenode-c.md) &#124; null | 子节点。若该FrameNode不包含所查询的子节点，则返回空对象null。 |
 
 **示例**
 

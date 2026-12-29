@@ -16,7 +16,7 @@ This API is used to unsubscribe from status change events of a specified model.
 
 **Since:** 26.1.0
 
-**Required permissions:** [ohos.permission.DCAS_OTA_PERMISSION](../../../security/AccessToken/permissions-for-all.md#ohospermissiondcas_ota_permission)
+**Required permissions:** [ohos.permission.AUTH_MODEL_DOWNLOAD](../../../security/AccessToken/permissions-for-system-apps.md#ohospermissionauth_model_download)
 
 **Model restriction:** This API can be used only in the stage model.
 
@@ -41,3 +41,4 @@ This API is used to unsubscribe from status change events of a specified model.
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Permission verification failed. A non-system application calls a system API. |
 | [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1. The hardware does not support the capability. <br>2. The chip does not support the capability. <br>3. A dependent service feature is not supported. |
 | [37001001](../errorcode-modelManager.md#37001001-internal-service-error) | Internal service error. |
+| [37002001](../errorcode-modelManager.md#37002001-model-does-not-exist) | Model not found. |

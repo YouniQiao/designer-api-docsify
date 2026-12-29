@@ -6,7 +6,7 @@ typedef struct OH_NativeBuffer_Planes {...} OH_NativeBuffer_Planes
 
 ## Overview
 
-Holds all image planes.
+Image plane format information of OH_NativeBuffer.
 
 <!--Device-typedef struct OH_NativeBuffer_Planes {...} OH_NativeBuffer_Planes--><!--Device-typedef struct OH_NativeBuffer_Planes {...} OH_NativeBuffer_Planes-End-->
 
@@ -24,7 +24,7 @@ Holds all image planes.
 
 | Name | Description |
 | -- | -- |
-| uint32_t planeCount | Number of distinct planes.<br><!--Device-uint32_t planeCount--><!--Device-uint32_t planeCount-End--> |
-| [OH_NativeBuffer_Plane](capi-oh-nativebuffer-oh-nativebuffer-plane.md) planes[4] | Array of image planes.<br><!--Device-OH_NativeBuffer_Plane planes[4]--><!--Device-OH_NativeBuffer_Plane planes[4]-End--> |
+| uint32_t planeCount | Number of different planes.<br><!--Device-uint32_t planeCount--><!--Device-uint32_t planeCount-End--> |
+| [OH_NativeBuffer_Plane](capi-oh-nativebuffer-oh-nativebuffer-plane.md) planes[4] | Image plane format information array.<br><!--Device-OH_NativeBuffer_Plane planes[4]--><!--Device-OH_NativeBuffer_Plane planes[4]-End--> |
 
 

@@ -159,8 +159,8 @@ Inserts a specified number of items starting from a specific index.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| start | number | Yes | Starting index of the items to insert. <br>Value range: 0, +∞). @param { number } count - Number of the items to insert. <br>Value range: [0, +∞). @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 12 dynamic |
-| count | number | Yes |  |
+| start | number | Yes | Starting index of the items to insert. <br>Value range: [0, +∞). |
+| count | number | Yes | Number of the items to insert. <br>Value range: [0, +∞). |
 
 ## isDisposed
 
@@ -188,7 +188,7 @@ Queries whether the current **NodeAdapter** object has been released from the re
 
 **Examples**
 
-See [NodeAdapter Validity Check Example.
+See NodeAdapter Validity Check Example.
 
 ## moveItem
 
@@ -212,8 +212,8 @@ Moves items from the starting index to the ending index.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| from | number | Yes | Original index from which the data will be moved. <br>Value range: [0, +∞). @param { number } to - Target index to which the data will be moved. <br>Value range: [0, +∞). @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 12 dynamic |
-| to | number | Yes |  |
+| from | number | Yes | Original index from which the data will be moved. <br>Value range: [0, +∞). |
+| to | number | Yes | Target index to which the data will be moved. <br>Value range: [0, +∞). |
 
 ## onAttachToNode
 
@@ -276,7 +276,13 @@ Called during node initialization or when new child nodes are detected. When add
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| index | number | Yes | Index of the loaded node. <br>Value range: [0, +∞). @returns { FrameNode } FrameNode node you created. @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 12 dynamic |
+| index | number | Yes | Index of the loaded node. <br>Value range: [0, +∞). |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| [FrameNode](arkts-arkui-framenode-c.md) | FrameNode node you created. |
 
 ## onDetachFromNode
 
@@ -343,7 +349,13 @@ Called during node initialization or when new child nodes are detected. The **in
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| index | number | Yes | Index of the loaded node. <br>Value range: [0, +∞). @returns { number } Custom ID. Make sure the ID is unique. @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 12 dynamic |
+| index | number | Yes | Index of the loaded node. <br>Value range: [0, +∞). |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| number | Custom ID. Make sure the ID is unique. |
 
 ## onUpdateChild
 
@@ -410,8 +422,8 @@ Reloads a specified number of items starting from a specific index.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| start | number | Yes | Starting index of the items to reload. <br>Value range: [0, +∞). @param { number } count - Number of the items to reload. <br>Value range: [0, +∞). @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 12 dynamic |
-| count | number | Yes |  |
+| start | number | Yes | Starting index of the items to reload. <br>Value range: [0, +∞). |
+| count | number | Yes | Number of the items to reload. <br>Value range: [0, +∞). |
 
 ## removeItem
 
@@ -435,8 +447,8 @@ Removes a specified number of items starting from a specific index.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| start | number | Yes | Starting index of the items to remove. <br>Value range: [0, +∞). @param { number } count - Number of the items to remove. <br>Value range: [0, +∞). @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 12 dynamic |
-| count | number | Yes |  |
+| start | number | Yes | Starting index of the items to remove. <br>Value range: [0, +∞). |
+| count | number | Yes | Number of the items to remove. <br>Value range: [0, +∞). |
 
 ## totalNodeCount
 

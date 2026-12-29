@@ -86,7 +86,7 @@ Sets the height of the picker items.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | number &#124; string | Yes | Height of the selected item. <br>Value range: <br>number type: [0, +∞), in vp. <br>string type: only the string form of a number type value is supported, for example, "56". <br>Default value: 56 vp for the selected item and 36 vp for the unselected item. <br>**Note:** <br>After this parameter is set, the height of both the selected item and the unselected item is the set value. <br>When the value of value is negative, the default value is used. @returns { TextPickerAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @FaAndStageModel @crossplatform<br>**Since:** 10 |
+| value | number &#124; string | Yes | Height of the selected item. <br>Value range: <br>number type: [0, +∞), in vp. <br>string type: only the string form of a number type value is supported, for example, "56". <br>Default value: 56 vp for the selected item and 36 vp for the unselected item. <br>**Note:** <br>After this parameter is set, the height of both the selected item and the unselected item is the set value. <br>When the value of value is negative, the default value is used. |
 
 ## defaultPickerItemHeight
 
@@ -110,7 +110,7 @@ Sets the height of the picker items. Compared with [defaultPickerItemHeight](#de
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| height | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;number &#124; string&gt; | Yes | Height of the selection item. <br>Value range: <br>number type: [0, +∞), in vp. <br>string type: only the string form of a number type value is supported, for example, "56". <br>Default value: 56 vp for the selected item and 36 vp for unselected items. <br>**Note:** <br>1. After this parameter is set, the height of both the selected item and unselected items is the set value. <br>2. When the value of height is undefined, the previous value is retained. @returns { TextPickerAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 18 dynamic |
+| height | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;number &#124; string&gt; | Yes | Height of the selection item. <br>Value range: <br>number type: [0, +∞), in vp. <br>string type: only the string form of a number type value is supported, for example, "56". <br>Default value: 56 vp for the selected item and 36 vp for unselected items. <br>**Note:** <br>1. After this parameter is set, the height of both the selected item and unselected items is the set value. <br>2. When the value of height is undefined, the previous value is retained. |
 
 ## defaultTextStyle
 
@@ -356,7 +356,7 @@ Sets the height of the fade effect applied to the top and bottom edges of the co
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | [Dimension](../arkts-apis/arkts-arkui-dimension-t.md) | Yes | Fade height of the upper and lower edges of the content area. <br>Default value: 36vp <br>Value range: [0, +∞), percentage supported. <br>**NOTE:** <br>1. When value is set to a percentage, 100% indicates half the height of TextPicker. <br>2. When value is set to 0, the fade effect is not displayed. <br>3. When value is set to a number that exceeds half the height of TextPicker, the default value is used. <br>4. When the value is negative, the default value is used. @returns { TextPickerAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 12 dynamic |
+| value | [Dimension](../arkts-apis/arkts-arkui-dimension-t.md) | Yes | Fade height of the upper and lower edges of the content area. <br>Default value: 36vp <br>Value range: [0, +∞), percentage supported. <br>**NOTE:** <br>1. When value is set to a percentage, 100% indicates half the height of TextPicker. <br>2. When value is set to 0, the fade effect is not displayed. <br>3. When value is set to a number that exceeds half the height of TextPicker, the default value is used. <br>4. When the value is negative, the default value is used. |
 
 ## gradientHeight
 
@@ -380,7 +380,7 @@ Sets the height of the fade effect applied to the top and bottom edges of the co
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| height | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[Dimension](../arkts-apis/arkts-arkui-dimension-t.md)&gt; | Yes | Fade height of the upper and lower edges of the content area. <br>Default value: 36vp <br>Value range: [0, +∞), percentage supported. <br>**Note:** <br>1. When height is set to a percentage, 100% means half the height of the TextPicker. <br>2. When height is set to 0, the fade effect is not displayed. <br>3. When height is set to a number that exceeds half the height of the TextPicker, the default value is used. <br>4. When the value of height is undefined or negative, the default value is used. @returns { TextPickerAttribute } @syscap SystemCapability.ArkUI.ArkUI.Full @stagemodelonly @crossplatform @atomicservice @since 18 dynamic |
+| height | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[Dimension](../arkts-apis/arkts-arkui-dimension-t.md)&gt; | Yes | Fade height of the upper and lower edges of the content area. <br>Default value: 36vp <br>Value range: [0, +∞), percentage supported. <br>**Note:** <br>1. When height is set to a percentage, 100% means half the height of the TextPicker. <br>2. When height is set to 0, the fade effect is not displayed. <br>3. When height is set to a number that exceeds half the height of the TextPicker, the default value is used. <br>4. When the value of height is undefined or negative, the default value is used. |
 
 ## onChange
 

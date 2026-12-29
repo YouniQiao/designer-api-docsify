@@ -35,10 +35,16 @@ Create ColorMetrics class using HDR color with default exposure. Create an HDR c
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | colorSpace | ColorSpace | Yes | Color space of color. Supports SRGB, DISPLAY_P3, and BT2020 color spaces. |
-| red | number | Yes | Red component value. Valid range: [0, +∞). Values greater than 1.0 enable HDR brightness. @param { double } green - Green component value. Valid range: [0, +∞). Values greater than 1.0 enable HDR brightness. @param { double } blue - Blue component value. Valid range: [0, +∞). Values greater than 1.0 enable HDR brightness. @param { double } [alpha] - Alpha (opacity) component value. Valid range: [0, 1]. The default value is 1.0 (fully opaque). @returns { ColorMetrics } ColorMetrics class instance with HDR color. @syscap SystemCapability.ArkUI.ArkUI.Full @systemapi @stagemodelonly @since 26.0.0 dynamic |
-| green | number | Yes |  |
-| blue | number | Yes |  |
-| alpha | number | No |  |
+| red | number | Yes | Red component value. Valid range: [0, +∞). Values greater than 1.0 enable HDR brightness. |
+| green | number | Yes | Green component value. Valid range: [0, +∞). Values greater than 1.0 enable HDR brightness. |
+| blue | number | Yes | Blue component value. Valid range: [0, +∞). Values greater than 1.0 enable HDR brightness. |
+| alpha | number | No | Alpha (opacity) component value. Valid range: [0, 1]. The default value is 1.0 (fully opaque). |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| [ColorMetrics](arkts-arkui-graphics-colormetrics-c.md) | ColorMetrics class instance with HDR color. |
 
 ## createHDRColorWithLinearExposure
 
@@ -63,12 +69,18 @@ Create ColorMetrics class using HDR color with linear exposure. Create an HDR co
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| linearExposure | number | Yes | Linear exposure value in exposure value. Valid range: [1, +∞). A value of 1.0 represents standard exposure. Values greater than 1.0 increase brightness linearly. @param { ColorSpace } colorSpace - Color space of color. Supports SRGB, DISPLAY_P3, and BT2020 color spaces. @param { double } red - Red component value. Valid range: [0, 1]. @param { double } green - Green component value. Valid range: [0, 1]. @param { double } blue - Blue component value. Valid range: [0, 1]. @param { double } [alpha] - Alpha (opacity) component value. Valid range: [0, 1]. The default value is 1.0 (fully opaque). @returns { ColorMetrics } ColorMetrics class instance with HDR color. @syscap SystemCapability.ArkUI.ArkUI.Full @systemapi @stagemodelonly @since 26.0.0 dynamic |
-| colorSpace | ColorSpace | Yes |  |
-| red | number | Yes |  |
-| green | number | Yes |  |
-| blue | number | Yes |  |
-| alpha | number | No |  |
+| linearExposure | number | Yes | Linear exposure value in exposure value. Valid range: [1, +∞). A value of 1.0 represents standard exposure. Values greater than 1.0 increase brightness linearly. |
+| colorSpace | ColorSpace | Yes | Color space of color. Supports SRGB, DISPLAY_P3, and BT2020 color spaces. |
+| red | number | Yes | Red component value. Valid range: [0, 1]. |
+| green | number | Yes | Green component value. Valid range: [0, 1]. |
+| blue | number | Yes | Blue component value. Valid range: [0, 1]. |
+| alpha | number | No | Alpha (opacity) component value. Valid range: [0, 1]. The default value is 1.0 (fully opaque). |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| [ColorMetrics](arkts-arkui-graphics-colormetrics-c.md) | ColorMetrics class instance with HDR color. |
 
 ## createHDRColorWithLogExposure
 
@@ -93,12 +105,18 @@ Create ColorMetrics class using HDR color with linear exposure. Create an HDR co
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| exposure | number | Yes | Logarithmic exposure value in stops. Valid range: [0, +∞). A value of 0.0 represents standard exposure. Each increment of 1.0 doubles the brightness (one stop). @param { ColorSpace } colorSpace - Color space of color. Supports SRGB, DISPLAY_P3, and BT2020 color spaces. @param { double } red - Red component value. Valid range: [0, 1]. @param { double } green - Green component value. Valid range: [0, 1]. @param { double } blue - Blue component value. Valid range: [0, 1]. @param { double } [alpha] - Alpha (opacity) component value. Valid range: [0, 1]. The default value is 1.0 (fully opaque). @returns { ColorMetrics } ColorMetrics class instance with HDR color. @syscap SystemCapability.ArkUI.ArkUI.Full @systemapi @stagemodelonly @since 26.0.0 dynamic |
-| colorSpace | ColorSpace | Yes |  |
-| red | number | Yes |  |
-| green | number | Yes |  |
-| blue | number | Yes |  |
-| alpha | number | No |  |
+| exposure | number | Yes | Logarithmic exposure value in stops. Valid range: [0, +∞). A value of 0.0 represents standard exposure. Each increment of 1.0 doubles the brightness (one stop). |
+| colorSpace | ColorSpace | Yes | Color space of color. Supports SRGB, DISPLAY_P3, and BT2020 color spaces. |
+| red | number | Yes | Red component value. Valid range: [0, 1]. |
+| green | number | Yes | Green component value. Valid range: [0, 1]. |
+| blue | number | Yes | Blue component value. Valid range: [0, 1]. |
+| alpha | number | No | Alpha (opacity) component value. Valid range: [0, 1]. The default value is 1.0 (fully opaque). |
+
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| [ColorMetrics](arkts-arkui-graphics-colormetrics-c.md) | ColorMetrics class instance with HDR color. |
 
 ## getBlueValue
 
@@ -122,7 +140,7 @@ Get blue value. Returns blue channel value as a floating-point number.
 
 | Type | Description |
 | --- | --- |
-| number | The blue value. Valid range: For SDR colors: [0.0, 1.0]. Fro HDR colors: [0.0, +∞), values &gt; 1.0 indicate HDR brightness. @syscap SystemCapability.ArkUI.ArkUI.Full @systemapi @stagemodelonly @since 26.0.0 dynamic |
+| number | The blue value. Valid range: For SDR colors: [0.0, 1.0]. Fro HDR colors: [0.0, +∞), values &gt; 1.0 indicate HDR brightness. |
 
 ## getColorSpace
 
@@ -170,7 +188,7 @@ Get green value. Returns green channel value as a floating-point number.
 
 | Type | Description |
 | --- | --- |
-| number | The green value. Valid range: For SDR colors: [0.0, 1.0]. Fro HDR colors: [0.0, +∞), values &gt; 1.0 indicate HDR brightness. @syscap SystemCapability.ArkUI.ArkUI.Full @systemapi @stagemodelonly @since 26.0.0 dynamic |
+| number | The green value. Valid range: For SDR colors: [0.0, 1.0]. Fro HDR colors: [0.0, +∞), values &gt; 1.0 indicate HDR brightness. |
 
 ## getRedValue
 
@@ -194,7 +212,7 @@ Get red value. Returns red channel value as a floating-point number.
 
 | Type | Description |
 | --- | --- |
-| number | The red value. Valid range: For SDR colors: [0.0, 1.0]. Fro HDR colors: [0.0, +∞), values &gt; 1.0 indicate HDR brightness. @syscap SystemCapability.ArkUI.ArkUI.Full @systemapi @stagemodelonly @since 26.0.0 dynamic |
+| number | The red value. Valid range: For SDR colors: [0.0, 1.0]. Fro HDR colors: [0.0, +∞), values &gt; 1.0 indicate HDR brightness. |
 
 ## isHDR
 

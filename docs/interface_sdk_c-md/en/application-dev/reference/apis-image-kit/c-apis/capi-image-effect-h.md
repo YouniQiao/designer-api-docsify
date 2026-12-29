@@ -428,7 +428,7 @@ Set the Surface to the image effect, this interface must be called before
 | Parameter | Description |
 | -- | -- |
 | [OH_ImageEffect](capi-imageeffect-oh-imageeffect.md) \*imageEffect | Encapsulate OH_ImageEffect structure instance pointer |
-| [OHNativeWindow](../../apis-arkgraphics2d/c-apis/capi-nativewindow-nativewindow.md) \*nativeWindow | A pointer to a OHNativeWindow instance, see [OHNativeWindow](../../apis-arkgraphics2d/c-apis/capi-nativewindow-nativewindow.md) |
+| OHNativeWindow \*nativeWindow | A pointer to a OHNativeWindow instance, see [OHNativeWindow](../../apis-arkgraphics2d/c-apis/capi-oh-nativebuffer-nativewindow.md) |
 
 **Returns**:
 
@@ -457,7 +457,7 @@ Get the input Surface from the image effect, this interface must be called after
 | Parameter | Description |
 | -- | -- |
 | [OH_ImageEffect](capi-imageeffect-oh-imageeffect.md) \*imageEffect | Encapsulate OH_ImageEffect structure instance pointer |
-| [OHNativeWindow](../../apis-arkgraphics2d/c-apis/capi-nativewindow-nativewindow.md) \*\*nativeWindow | A pointer to a OHNativeWindow instance, see [OHNativeWindow](../../apis-arkgraphics2d/c-apis/capi-nativewindow-nativewindow.md) |
+| OHNativeWindow \*\*nativeWindow | A pointer to a OHNativeWindow instance, see [OHNativeWindow](../../apis-arkgraphics2d/c-apis/capi-oh-nativebuffer-nativewindow.md) |
 
 **Returns**:
 
@@ -544,7 +544,7 @@ Set input NativeBuffer that contains the image information. It should be noted t
 | Parameter | Description |
 | -- | -- |
 | [OH_ImageEffect](capi-imageeffect-oh-imageeffect.md) \*imageEffect | Encapsulate OH_ImageEffect structure instance pointer |
-| [OH_NativeBuffer](../../apis-arkgraphics2d/c-apis/capi-nativewindow-oh-nativebuffer.md) \*nativeBuffer | Indicates the NativeBuffer that contains the image information |
+| OH_NativeBuffer \*nativeBuffer | Indicates the NativeBuffer that contains the image information |
 
 **Returns**:
 
@@ -573,7 +573,7 @@ Set output NativeBuffer that contains the image information
 | Parameter | Description |
 | -- | -- |
 | [OH_ImageEffect](capi-imageeffect-oh-imageeffect.md) \*imageEffect | Encapsulate OH_ImageEffect structure instance pointer |
-| [OH_NativeBuffer](../../apis-arkgraphics2d/c-apis/capi-nativewindow-oh-nativebuffer.md) \*nativeBuffer | Indicates the NativeBuffer that contains the image information |
+| OH_NativeBuffer \*nativeBuffer | Indicates the NativeBuffer that contains the image information |
 
 **Returns**:
 

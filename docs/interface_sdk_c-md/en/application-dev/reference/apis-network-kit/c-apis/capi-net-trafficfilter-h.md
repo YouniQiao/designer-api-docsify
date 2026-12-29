@@ -22,6 +22,8 @@ Declares the C APIs for network traffic filtering and redirection. This header f
 | [int32_t OH_TrafficFilter_DestroyRedirector(OH_TrafficFilter_Redirector\* redirector)](#oh_trafficfilter_destroyredirector) | Destroys the redirection instance and releases related resources (including rules). The handle becomes invalid after the function is called. |
 | [int32_t OH_TrafficFilter_AddRedirectRule(OH_TrafficFilter_Redirector\* redirector, const OH_TrafficFilter_RedirectRule\* rule)](#oh_trafficfilter_addredirectrule) | Adds a TCP traffic redirection rule to redirect matching traffic to the specified proxy server. To delete a redirection rule, call [OH_TrafficFilter_ClearRedirectRule()](capi-net-trafficfilter-h.md#oh_trafficfilter_clearredirectrule). |
 | [int32_t OH_TrafficFilter_ClearRedirectRule(OH_TrafficFilter_Redirector\* redirector)](#oh_trafficfilter_clearredirectrule) | Clears all redirection rules. |
+| [int32_t OH_TrafficFilter_AddUdpTproxyRule(OH_TrafficFilter_Redirector\* redirector, const OH_TrafficFilter_UdpTproxyRule\* rule)](#oh_trafficfilter_addudptproxyrule) | Add a UDP proxy redirection rule to transparently redirect matched UDP packets to the local listening socket of the redirection instance. After the rule is added successfully, [OH_TrafficFilter_GetTproxyFd()](capi-net-trafficfilter-h.md#oh_trafficfilter_gettproxyfd) can be used to obtain the file descriptor of the transparent listening socket and receive redirection packets. To delete a rule, call [OH_TrafficFilter_ClearRedirectRule()](capi-net-trafficfilter-h.md#oh_trafficfilter_clearredirectrule). |
+| [int32_t OH_TrafficFilter_GetTproxyFd(OH_TrafficFilter_Redirector\* redirector, int32_t\* fd)](#oh_trafficfilter_gettproxyfd) | Obtains the UDP transparent listening socket file descriptor of the redirected instance. The transparent listening socket is created after the first UDP redirection rule is added. The returned fd is a copy of the transparent socket of the redirect instance and is held by the caller. The caller must call close() to close the fd when it is no longer needed. When a redirection instance is destroyed, only the socket held by the instance is closed, but the FD copy returned by this API is not closed. The returned fd can be used to receive the redirected UDP packet through recvmsg(). The original destination address of the packet is obtained from the IP_ORIGDSTADDR or IPV6_ORIGDSTADDR auxiliary control message. |
 | [int32_t OH_TrafficFilter_QueryProcess(const OH_TrafficFilter_ConnectionInfo\* connection_info, OH_TrafficFilter_ProcessInfo\* process_info)](#oh_trafficfilter_queryprocess) | Queries the process information based on network connection. This function queries the process that starts the connection using the five-tuple connection information, including the source IP address, destination IP address, source port number, destination port number, and protocol type. |
 | [int32_t OH_TrafficFilter_AddPacketRule(OH_TrafficFilter_PacketController\* controller, const OH_TrafficFilter_FilterRule\* rule)](#oh_trafficfilter_addpacketrule) | Adds a packet filter rule. The conditions within a single [OH_TrafficFilter_FilterRule](capi-trafficfilter-oh-trafficfilter-filterrule.md) struct are in a logical AND relationship. Multiple rules added to the same [OH_TrafficFilter_PacketController](capi-trafficfilter-oh-trafficfilter-packetcontroller.md) are in a logical OR relationship. To clear the filter rules, call [OH_TrafficFilter_ClearPacketRule()](capi-net-trafficfilter-h.md#oh_trafficfilter_clearpacketrule). |
 | [int32_t OH_TrafficFilter_ClearPacketRule(OH_TrafficFilter_PacketController\* controller)](#oh_trafficfilter_clearpacketrule) | Clears packet filter rules (clears all packet filter rules added to the controller handle). |
@@ -156,6 +158,68 @@ Clears all redirection rules.
 | Type | Description |
 | -- | -- |
 | int32_t | <ul><li>[OH_TRAFFICFILTER_OK](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode): Success.</li> <li>[OH_TRAFFICFILTER_ERROR_PERMISSION_DENIED](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode): Permission denied.</li> <li>[OH_TRAFFICFILTER_ERROR_INVALID_PARAM](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode): The **redirector** value is NULL.</li></ul> |
+
+### OH_TrafficFilter_AddUdpTproxyRule()
+
+```c
+int32_t OH_TrafficFilter_AddUdpTproxyRule(OH_TrafficFilter_Redirector* redirector, const OH_TrafficFilter_UdpTproxyRule* rule)
+```
+
+**Description**
+
+Add a UDP proxy redirection rule to transparently redirect matched UDP packets to the local listening socket of the redirection instance. After the rule is added successfully, [OH_TrafficFilter_GetTproxyFd()](capi-net-trafficfilter-h.md#oh_trafficfilter_gettproxyfd) can be used to obtain the file descriptor of the transparent listening socket and receive redirection packets. To delete a rule, call [OH_TrafficFilter_ClearRedirectRule()](capi-net-trafficfilter-h.md#oh_trafficfilter_clearredirectrule).
+
+<!--Device-int32_t OH_TrafficFilter_AddUdpTproxyRule(OH_TrafficFilter_Redirector* redirector, const OH_TrafficFilter_UdpTproxyRule* rule)--><!--Device-int32_t OH_TrafficFilter_AddUdpTproxyRule(OH_TrafficFilter_Redirector* redirector, const OH_TrafficFilter_UdpTproxyRule* rule)-End-->
+
+**System capability**: SystemCapability.Communication.NetManager.NetFirewall
+
+**Required permission**: ohos.permission.kernel.TRAFFIC_FILTER
+
+**Since**: 26.1.0
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [OH_TrafficFilter_Redirector](capi-trafficfilter-oh-trafficfilter-redirector.md)\* redirector | [in] OH_TrafficFilter_Redirector handle. Cannot be null. |
+| [const OH_TrafficFilter_UdpTproxyRule](capi-trafficfilter-oh-trafficfilter-udptproxyrule.md)\* rule | [in] UDP TPROXY redirection rule, which is described by [OH_TrafficFilter_UdpTproxyRule](capi-trafficfilter-oh-trafficfilter-udptproxyrule.md). The value cannot be NULL. |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| int32_t | [OH_TRAFFICFILTER_OK](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - Success. <br>[OH_TRAFFICFILTER_ERROR_PERMISSION_DENIED](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - Missing permission. <br>[OH_TRAFFICFILTER_ERROR_INVALID_PARAM](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - The redirector or rule is NULL, or the rule parameter is invalid. <br>[OH_TRAFFICFILTER_ERROR_TOO_MANY_RULES](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - The number of rules exceeds the upper limit. <br>[OH_TRAFFICFILTER_ERROR_TPROXY_ERROR](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - The TPROXY resource allocation or rule delivery fails, or the service is unavailable. |
+
+### OH_TrafficFilter_GetTproxyFd()
+
+```c
+int32_t OH_TrafficFilter_GetTproxyFd(OH_TrafficFilter_Redirector* redirector, int32_t* fd)
+```
+
+**Description**
+
+Obtains the UDP transparent listening socket file descriptor of the redirected instance. The transparent listening socket is created after the first UDP redirection rule is added. The returned fd is a copy of the transparent socket of the redirect instance and is held by the caller. The caller must call close() to close the fd when it is no longer needed. When a redirection instance is destroyed, only the socket held by the instance is closed, but the FD copy returned by this API is not closed. The returned fd can be used to receive the redirected UDP packet through recvmsg(). The original destination address of the packet is obtained from the IP_ORIGDSTADDR or IPV6_ORIGDSTADDR auxiliary control message.
+
+<!--Device-int32_t OH_TrafficFilter_GetTproxyFd(OH_TrafficFilter_Redirector* redirector, int32_t* fd)--><!--Device-int32_t OH_TrafficFilter_GetTproxyFd(OH_TrafficFilter_Redirector* redirector, int32_t* fd)-End-->
+
+**System capability**: SystemCapability.Communication.NetManager.NetFirewall
+
+**Required permission**: ohos.permission.kernel.TRAFFIC_FILTER
+
+**Since**: 26.1.0
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [OH_TrafficFilter_Redirector](capi-trafficfilter-oh-trafficfilter-redirector.md)\* redirector | [in] OH_TrafficFilter_Redirector handle. Cannot be null. |
+| int32_t\* fd | [out] Output parameter. If the operation is successful, the UDP transparently listens to the socket file descriptor. If the operation fails, the value is – 1. The value cannot be NULL. |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| int32_t | [OH_TRAFFICFILTER_OK](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - Success. <br>[OH_TRAFFICFILTER_ERROR_PERMISSION_DENIED](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - The permission is missing, or the redirect instance does not belong to the caller. <br>[OH_TRAFFICFILTER_ERROR_INVALID_PARAM](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - The redirector or fd is NULL. <br>[OH_TRAFFICFILTER_ERROR_NOT_FOUND](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - No redirect instance handle found. <br>[OH_TRAFFICFILTER_ERROR_TPROXY_ERROR](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - No UDP redirection rule is added. Failed to copy the transparent socket file descriptor or the service is unavailable. |
 
 ### OH_TrafficFilter_QueryProcess()
 

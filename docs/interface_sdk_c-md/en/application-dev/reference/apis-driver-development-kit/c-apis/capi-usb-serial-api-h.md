@@ -22,7 +22,7 @@ Declares the USB Serial DDK APIs used by the host to access the serial port devi
 | -- | -- |
 | [int32_t OH_UsbSerial_Init(void)](#oh_usbserial_init) | Initializes the USB Serial DDK. This API must be called before any other USB Serial DDK APIs. It establishes communication with the DDK service and loads necessary driver resources. After using the DDK, call [OH_UsbSerial_Release()](capi-usb-serial-api-h.md#oh_usbserial_release) to release it to avoid resource leaks. |
 | [int32_t OH_UsbSerial_Release(void)](#oh_usbserial_release) | Releases the USB Serial DDK. This function must be used together with [OH_UsbSerial_Init()](capi-usb-serial-api-h.md#oh_usbserial_init). After the DDK is released, other USB Serial DDK methods cannot be called. |
-| [int32_t OH_UsbSerial_Open(uint64_t deviceId, uint8_t interfaceIndex, UsbSerial_Device \*\*dev)](#oh_usbserial_open) | Opens the USB serial port device based on the specified **deviceId** and **interfaceIndex**. This API establishes a connection with the specified USB serial port device and returns the device handle for follow-up procedures. After using the device, call [OH_UsbSerial_Close()](capi-usb-serial-api-h.md#oh_usbserial_close) to close the device. Otherwise, device resources may not be correctly released. |
+| [int32_t OH_UsbSerial_Open(uint64_t deviceId, uint8_t interfaceIndex, UsbSerial_Device \*\*dev)](#oh_usbserial_open) | Opens a USB serial port device specified by **deviceId** and **interfaceIndex**. This API establishes a connection with the specified USB serial port device and returns a device handle for subsequent operations. After use or if the API call fails and the **dev** output parameter has been assigned with a value, call [OH_UsbSerial_Close()](capi-usb-serial-api-h.md#oh_usbserial_close) to close the device. Otherwise, the device resources may not be released correctly. |
 | [int32_t OH_UsbSerial_Close(UsbSerial_Device \*\*dev)](#oh_usbserial_close) | Closes the USB serial port device. This API releases the resources occupied by the device and must be used together with [OH_UsbSerial_Open()](capi-usb-serial-api-h.md#oh_usbserial_open). |
 | [int32_t OH_UsbSerial_Read(UsbSerial_Device \*dev, uint8_t \*buff, uint32_t bufferSize, uint32_t \*bytesRead)](#oh_usbserial_read) | Reads data from the USB serial port device to the buffer. |
 | [int32_t OH_UsbSerial_Write(UsbSerial_Device \*dev, uint8_t \*buff, uint32_t bufferSize, uint32_t \*bytesWritten)](#oh_usbserial_write) | Writes the data in the buffer to the USB serial port device. |
@@ -92,7 +92,7 @@ int32_t OH_UsbSerial_Open(uint64_t deviceId, uint8_t interfaceIndex, UsbSerial_D
 
 **Description**
 
-Opens the USB serial port device based on the specified **deviceId** and **interfaceIndex**. This API establishes a connection with the specified USB serial port device and returns the device handle for follow-up procedures. After using the device, call [OH_UsbSerial_Close()](capi-usb-serial-api-h.md#oh_usbserial_close) to close the device. Otherwise, device resources may not be correctly released.
+Opens a USB serial port device specified by **deviceId** and **interfaceIndex**. This API establishes a connection with the specified USB serial port device and returns a device handle for subsequent operations. After use or if the API call fails and the **dev** output parameter has been assigned with a value, call [OH_UsbSerial_Close()](capi-usb-serial-api-h.md#oh_usbserial_close) to close the device. Otherwise, the device resources may not be released correctly.
 
 <!--Device-int32_t OH_UsbSerial_Open(uint64_t deviceId, uint8_t interfaceIndex, UsbSerial_Device **dev)--><!--Device-int32_t OH_UsbSerial_Open(uint64_t deviceId, uint8_t interfaceIndex, UsbSerial_Device **dev)-End-->
 
@@ -108,7 +108,7 @@ Opens the USB serial port device based on the specified **deviceId** and **inter
 | -- | -- |
 | uint64_t deviceId | ID of the device to be operated, which can be obtained by calling [OH_Usb_GetDevices()](capi-usb-ddk-api-h.md#oh_usb_getdevices). |
 | uint8_t interfaceIndex | Interface index, which corresponds to **bInterfaceNumber** in the USB protocol. |
-| [UsbSerial_Device](capi-usbserialddk-usbserial-device.md) \*\*dev | Device handle, which is an output parameter used to return the handle of the opened USB serial port device. After the handle is used, call [OH_UsbSerial_Close()](capi-usb-serial-api-h.md#oh_usbserial_close) to release it. |
+| [UsbSerial_Device](capi-usbserialddk-usbserial-device.md) \*\*dev | Device handle, which is an output parameter used to return the handle to the opened USB serial port device. After the handle is used, call [OH_UsbSerial_Close()](capi-usb-serial-api-h.md#oh_usbserial_close) to release it. |
 
 **Returns**:
 
@@ -235,7 +235,7 @@ Sets the baud rate for a USB serial port device. If the parameters of the USB se
 | Parameter | Description |
 | -- | -- |
 | [UsbSerial_Device](capi-usbserialddk-usbserial-device.md) \*dev | Device handle, which must be opened and obtained by calling [OH_UsbSerial_Open()](capi-usb-serial-api-h.md#oh_usbserial_open). |
-| uint32_t baudRate | Baud rate of the USB serial port device, in bit/s. |
+| uint32_t baudRate | Baud rate of the USB serial port device, in baud. |
 
 **Returns**:
 
@@ -297,7 +297,7 @@ Sets the timeout interval (ms) for reading data reported by a USB serial port de
 | Parameter | Description |
 | -- | -- |
 | [UsbSerial_Device](capi-usbserialddk-usbserial-device.md) \*dev | Device handle, which must be opened and obtained by calling [OH_UsbSerial_Open()](capi-usb-serial-api-h.md#oh_usbserial_open). |
-| int timeout | Timeout interval for reading data from a USB serial port device. If the value range is (0, 25500] in milliseconds, the value is rounded off to the nearest 100 milliseconds and used as the actual timeout interval. For example, if the input value is **12321**, the effective timeout interval is 12300 milliseconds. If the value is **0**, data is returned immediately without waiting. If the value is **-1**, data is read in blocking mode. That is, data is returned only after the data of the specified length is read. For details, see [OH_UsbSerial_Read()](capi-usb-serial-api-h.md#oh_usbserial_read). The value **0** is recommended in polling scenarios, the value range (0, 25500] is recommended when timeout control is required, and the value **-1** is recommended when all integer data must be read. |
+| int timeout | Timeout interval for reading data from a USB serial port device. If the value range is (0, 25500] in milliseconds, the value is rounded off to the nearest 100 milliseconds and used as the actual timeout interval. For example, if the input value is **12321**, the effective timeout interval is 12300 milliseconds. If the value is **0**, data is returned immediately without waiting. If the value is **-1**, data is read in blocking mode. That is, data is returned only after the data of the specified length is read. For details, see [OH_UsbSerial_Read()](capi-usb-serial-api-h.md#oh_usbserial_read). The value **0** is recommended in polling scenarios, the value range (0, 25500] is recommended when timeout control is required, and the value **-1** is recommended when all data must be read. |
 
 **Returns**:
 

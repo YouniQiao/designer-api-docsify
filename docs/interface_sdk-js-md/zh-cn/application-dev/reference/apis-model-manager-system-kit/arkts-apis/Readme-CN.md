@@ -7,11 +7,15 @@
   <!--Del-->
   - [checkModelUpdate（系统接口）](arkts-modelmanagersystem-modelmanager-checkmodelupdate-f-sys.md)<!--DelEnd-->
   <!--Del-->
+  - [cleanModel（系统接口）](arkts-modelmanagersystem-modelmanager-cleanmodel-f-sys.md)<!--DelEnd-->
+  <!--Del-->
   - [downloadModel（系统接口）](arkts-modelmanagersystem-modelmanager-downloadmodel-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [downloadWithAuthorization（系统接口）](arkts-modelmanagersystem-modelmanager-downloadwithauthorization-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [getInstallModelInfo（系统接口）](arkts-modelmanagersystem-modelmanager-getinstallmodelinfo-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [getModelList（系统接口）](arkts-modelmanagersystem-modelmanager-getmodellist-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [offModelStatusChange（系统接口）](arkts-modelmanagersystem-modelmanager-offmodelstatuschange-f-sys.md)<!--DelEnd-->
   <!--Del-->

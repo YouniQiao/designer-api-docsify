@@ -1,6 +1,6 @@
 # @ohos.data.modelManager(Model Management)
 
-Provides model management capabilities for system applications, such as managing AI models. After a model is connected to the model management module, you can check, download, suspend, resume, and cancel the model status, query the status information, notify the authorization result, and subscribe to the model status.
+Provides model management capabilities for system applications, for example, managing AI models. After a model is connected to the model management module, you can perform update check, download, pause, resume, cancel, clear, query information, download authorization result notification, and model status subscription.
 
 **Since:** 26.1.0
 
@@ -25,9 +25,11 @@ import { modelManager } from '@kit.ModelManagerSystemKit';
 | --- | --- |
 | [cancelDownload](arkts-modelmanagersystem-modelmanager-canceldownload-f-sys.md#canceldownload-1) | Cancels the download of a specified model. Use Promise asynchronous callbacks. |
 | [checkModelUpdate](arkts-modelmanagersystem-modelmanager-checkmodelupdate-f-sys.md#checkmodelupdate-1) | Checks whether an updated version of the specified model is available. This interface only checks for updates and does not trigger download. Use Promise asynchronous callback. |
+| [cleanModel](arkts-modelmanagersystem-modelmanager-cleanmodel-f-sys.md#cleanmodel-1) | Clear a specified model. Use Promise asynchronous callbacks. |
 | [downloadModel](arkts-modelmanagersystem-modelmanager-downloadmodel-f-sys.md#downloadmodel-1) | Download a specified model. Use Promise asynchronous callbacks. |
 | [downloadWithAuthorization](arkts-modelmanagersystem-modelmanager-downloadwithauthorization-f-sys.md#downloadwithauthorization-1) | The system application starts downloading after being authorized by the user. Use Promise asynchronous callbacks. |
 | [getInstallModelInfo](arkts-modelmanagersystem-modelmanager-getinstallmodelinfo-f-sys.md#getinstallmodelinfo-1) | Queries the status of a specified model. Use Promise asynchronous callbacks. |
+| [getModelList](arkts-modelmanagersystem-modelmanager-getmodellist-f-sys.md#getmodellist-1) | This API is used to query the status of a full model. Use Promise asynchronous callbacks. |
 | [offModelStatusChange](arkts-modelmanagersystem-modelmanager-offmodelstatuschange-f-sys.md#offmodelstatuschange-1) | This API is used to unsubscribe from status change events of a specified model. |
 | [onModelStatusChange](arkts-modelmanagersystem-modelmanager-onmodelstatuschange-f-sys.md#onmodelstatuschange-1) | Subscribes to the listening event of the status change of a specified model. |
 | [pauseDownload](arkts-modelmanagersystem-modelmanager-pausedownload-f-sys.md#pausedownload-1) | Pauses the download of a specified model. Use Promise asynchronous callbacks. |

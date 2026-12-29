@@ -186,7 +186,7 @@ Sets the rendering window for an OH_LowPowerVideoSink instance. This function mu
 | Parameter | Description |
 | -- | -- |
 | [OH_LowPowerVideoSink](capi-lowpowervideosink-oh-lowpowervideosink.md)\* sink | Pointer to an OH_LowPowerVideoSink instance |
-| [const OHNativeWindow](../../apis-arkgraphics2d/c-apis/capi-nativewindow-nativewindow.md)\* surface | A pointer to a OHNativeWindow instance, see [OHNativeWindow](../../apis-arkgraphics2d/c-apis/capi-nativewindow-nativewindow.md) |
+| const OHNativeWindow\* surface | A pointer to a OHNativeWindow instance, see [OHNativeWindow](../../apis-arkgraphics2d/c-apis/capi-oh-nativebuffer-nativewindow.md) |
 
 **Returns**:
 
