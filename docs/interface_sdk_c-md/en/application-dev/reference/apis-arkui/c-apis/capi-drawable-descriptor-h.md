@@ -392,9 +392,9 @@ Sets the duration for each frame in a DrawableDescriptor animation.
 
 | Parameter | Description |
 | -- | -- |
-| [ArkUI_DrawableDescriptor](capi-arkui-nativemodule-arkui-drawabledescriptor.md)\* drawableDescriptor | Pointer to a **DrawableDescriptor** object. |
-| uint32_t\* durations | Array of the playback durations for each frame in the animation, in ms. <br>If this parameter is not set, the playback follows the total duration. This parameter takes precedence over [OH_ArkUI_DrawableDescriptor_SetAnimationDuration()](capi-drawable-descriptor-h.md#oh_arkui_drawabledescriptor_setanimationduration). That is, if both **<br>OH_ArkUI_DrawableDescriptor_SetAnimationDuration** and **OH_ArkUI_DrawableDescriptor_SetAnimationFrameDurations**<br>are set, **OH_ArkUI_DrawableDescriptor_SetAnimationDuration** does not take effect. <br>The array size must match the number of frames in the PixelMap image array. <br>Valid range for each frame's playback duration: [0, +∞). Default value: evenly distributed total duration. |
-| size_t size | Array size. |
+| [ArkUI_DrawableDescriptor](capi-arkui-nativemodule-arkui-drawabledescriptor.md)\* drawableDescriptor | [in] Pointer to the DrawableDescriptor object. |
+| uint32_t\* durations | [in] Pointer to the single-frame playback time array. The unit is ms. The array size must be the same as the PixelMap image array size. Otherwise, the error code ARKUI_ERROR_CODE_PARAM_INVALID is returned. Play time of each frame. Value range:[0, + △). If this array is not set, the playback time of each frame is evenly distributed based on the total duration. The priority of this setting is higher than that of [OH_ArkUI_DrawableDescriptor_SetAnimationDuration()](capi-drawable-descriptor-h.md#oh_arkui_drawabledescriptor_setanimationduration). When both parameters are set, [OH_ArkUI_DrawableDescriptor_SetAnimationDuration()](capi-drawable-descriptor-h.md#oh_arkui_drawabledescriptor_setanimationduration) does not take effect. |
+| size_t size | [in] Number of array elements, which must be the same as the size of the PixelMap image array. Otherwise, the error code ARKUI_ERROR_CODE_PARAM_INVALID is returned. |
 
 **Returns**:
 
@@ -422,9 +422,9 @@ Obtains the duration of each frame in a DrawableDescriptor animation.
 
 | Parameter | Description |
 | -- | -- |
-| [ArkUI_DrawableDescriptor](capi-arkui-nativemodule-arkui-drawabledescriptor.md)\* drawableDescriptor | Pointer to a **DrawableDescriptor** object. |
-| uint32_t\* durations | Array of the playback durations for each frame in the animation. |
-| size_t\* size | Array size. |
+| [ArkUI_DrawableDescriptor](capi-arkui-nativemodule-arkui-drawabledescriptor.md)\* drawableDescriptor | [in] Pointer to the DrawableDescriptor object. |
+| uint32_t\* durations | [out] Point to the buffer for receiving the single-frame play time array of animations. The unit of the array element is ms. |
+| size_t\* size | [in] Variable that points to the number of elements in the array. Before calling this API, set this variable to the number of elements in the frame duration array to be obtained and allocate a buffer of the corresponding size for durations. If the number of elements does not match, ARKUI_ERROR_CODE_PARAM_INVALID is returned. |
 
 **Returns**:
 
@@ -481,8 +481,8 @@ Checks whether autoplay is enabled for a DrawableDescriptor animation.
 
 | Parameter | Description |
 | -- | -- |
-| [ArkUI_DrawableDescriptor](capi-arkui-nativemodule-arkui-drawabledescriptor.md)\* drawableDescriptor | Pointer to a **DrawableDescriptor** object. |
-| uint32_t\* autoPlay | Whether to enable autoplay. **1** to enable, **0** otherwise. |
+| [ArkUI_DrawableDescriptor](capi-arkui-nativemodule-arkui-drawabledescriptor.md)\* drawableDescriptor | [in] Pointer to the DrawableDescriptor object. |
+| uint32_t\* autoPlay | [out] A variable that points to the autoplay status. The value 1 indicates that the program is automatically played. The value 0 indicates that the program is not automatically played. |
 
 **Returns**:
 
@@ -732,8 +732,8 @@ Obtains the playback status of the DrawableDescriptor animation.
 
 | Parameter | Description |
 | -- | -- |
-| [ArkUI_DrawableDescriptor_AnimationController](capi-arkui-nativemodule-arkui-drawabledescriptor-animationcontroller.md)\* controller | Pointer to a **DrawableDescriptor** animation controller. |
-| [DrawableDescriptor_AnimationStatus](capi-drawable-descriptor-h.md#drawabledescriptor_animationstatus)\* status | Playback state of the DrawableDescriptor animation. |
+| [ArkUI_DrawableDescriptor_AnimationController](capi-arkui-nativemodule-arkui-drawabledescriptor-animationcontroller.md)\* controller | [in] DrawableDescriptor Pointer to the animation controller. |
+| [DrawableDescriptor_AnimationStatus](capi-drawable-descriptor-h.md#drawabledescriptor_animationstatus)\* status | [out] Point to the playback status variable of the DrawableDescriptor animation. |
 
 **Returns**:
 

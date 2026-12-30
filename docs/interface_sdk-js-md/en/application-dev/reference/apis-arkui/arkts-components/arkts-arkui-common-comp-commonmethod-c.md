@@ -914,6 +914,8 @@ allowForceDark(value: boolean): T
 
 Set whether the component enables the ability to invert colors. This interface needs to be set as the first attribute of the component.
 
+This setting takes effect only when color inversion is enabled. Setting it to **false** disables inversion for the component and its entire subtree, regardless of settings on ancestors or descendants.
+
 **Since:** 21
 
 **Model restriction:** This API can be used only in the stage model.
@@ -1043,6 +1045,8 @@ backdropBlur(value: number, options?: BlurOptions): T
 ```
 
 Applies a background blur effect to the component. You can customize the blur radius and grayscale parameters.
+
+Real-time blur effects such as **backgroundBlurStyle**, **blur**, and **backdropBlur** render every frame. To reduce rendering overhead, use static blur when both the content and the blur radius remain constant.
 
 **Since:** 7
 
@@ -1175,6 +1179,8 @@ backgroundBlurStyle(value: BlurStyle, options?: BackgroundBlurStyleOptions): T
 ```
 
 Defines the background material blur style. It encapsulates various blur radius, mask color, mask opacity, saturation, and brightness values through enum values.
+
+If you specify a background color using **inactiveColor**, avoid setting **backgroundColor** as well.
 
 **Since:** 9
 
@@ -7991,6 +7997,8 @@ renderFit(fitMode: RenderFit): T
 
 Sets how the final state of the component's content is rendered during its width and height animation process. If it is not set via this API, the content size at the end of the animation is maintained, and the content always remains top-left aligned with the component.
 
+For **XComponent** of type **TEXTURE** or **SURFACE**, the default is **RenderFit.RESIZE_FILL**. A **SURFACE** component has an opaque black background. Before API version 18, it always uses **RenderFit.RESIZE_FILL**. Since API version 18, it supports all **RenderFit** values. For an **XComponent** created with the ArkUI NDK, **getAttribute** cannot retrieve **renderFit**.
+
 **Since:** 10
 
 **Model restriction:** This API can be used only in the stage model.
@@ -8673,6 +8681,8 @@ shadowClipMode(mode: ShadowClipMode | undefined): T
 
 Sets the clip mode for the [shadow](#shadow-1) when it is not filled. This API takes effect only when [ShadowOptions#fill](arkts-arkui-common-comp-shadowoptions-i.md#fill) is set to **false**.
 
+The portion of the shadow inside the clipping shape is removed. This attribute has no effect on shadows of type **ShadowType.BLUR**.
+
 **Since:** 26.1.0
 
 **Model restriction:** This API can be used only in the stage model.
@@ -8687,7 +8697,7 @@ Sets the clip mode for the [shadow](#shadow-1) when it is not filled. This API t
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| mode | [ShadowClipMode](../arkts-apis/arkts-arkui-shadowclipmode-e.md) &#124; undefined | Yes | Clip mode of the shadow. |
+| mode | [ShadowClipMode](../arkts-apis/arkts-arkui-shadowclipmode-e.md) &#124; undefined | Yes | Clip mode of the shadow. <br>Set **mode** to **undefined** to restore **DEFAULT_SHAPE**. |
 
 **Return value:**
 
@@ -8704,6 +8714,8 @@ shadowShape(shape: CircleShape | EllipseShape | PathShape | RectShape | undefine
 Sets the shadow shape for the component. The shadow is rendered according to the specified shape.
 
 This API works with the [shadow](#shadow-1) attribute. The shadow shape is recalculated when the component size changes.
+
+Shape dimensions can be percentages. Setting **shape** to **undefined** restores the default shadow outline, which follows the size, position, and corner radii of the component. This attribute has no effect on shadows of type **ShadowType.BLUR**.
 
 **Since:** 26.1.0
 

@@ -1,6 +1,6 @@
 # ArcSwiper
 
-Defines the ArcSwiper Component that can provide the ability for sub components to swipe and display.
+**ArcSwiper** displays swipeable child components on circular screens such as watches. It supports arc-shaped dot indicators, custom transitions, and rotary crown input.
 
 ## ArcSwiper
 

@@ -34,7 +34,7 @@ getConfigInRouteMap(): RouteMapConfig | undefined
 
 | 类型 | 说明 |
 | --- | --- |
-| [RouteMapConfig](arkts-arkui-navdestination-comp-routemapconfig-i.md) &#124; undefined | Routing configuration of the current page. <br> **undefined** is returned when the page is not configured through the route table. |
+| [RouteMapConfig](arkts-arkui-navdestination-comp-routemapconfig-i.md) &#124; undefined | 当前页面路由配置信息。<br> 当该页面不是通过路由表配置时返回undefined。 |
 
 ## mode
 

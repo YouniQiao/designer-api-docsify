@@ -6,6 +6,12 @@ interface FloatingTabBarWidth
 
 提供了一个接口，用于设置不同断点处的tab宽度的浮动栏宽度。
 
+> **说明：** 
+
+> - barWidth生效优先级高于该接口，barWidth和该接口都没有生效时，TabBar宽度使用默认计算规则。
+
+> - TabBar宽度默认计算规则如下：子节点数量等于4个时，TabBar最大宽度为328vp；子节点数量大于等于5个时，TabBar最大宽度为360vp；Tabs宽度大于等于1140vp时，TabBar的宽高会放大到1.15倍。
+
 **起始版本：** 26.0.0
 
 <!--Device-unnamed-interface FloatingTabBarWidth--><!--Device-unnamed-interface FloatingTabBarWidth-End-->

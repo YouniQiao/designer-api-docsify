@@ -834,7 +834,7 @@ recover(bundleName: string, installParam: InstallParam, callback: AsyncCallback<
 | [17700004](../errorcode-bundle.md#17700004-指定的用户不存在) | The specified user ID is not found. |
 | [17700073](../errorcode-bundle.md#17700073-由于设备上存在具有相同包名称但不同签名信息的应用程序导致安装失败) | Failed to install the HAP because an application with the same <br>bundle name but different signature information exists on the device.<br>**适用版本：** 13+ |
 | [17700058](../errorcode-bundle.md#17700058-指定的应用禁止在本设备或指定用户下安装) | Failed to install the HAP because this application is prohibited <br>from being installed on this device or by specified users.<br>**适用版本：** 14+ |
-| 17700063 | Failed to recover the app <br>because a recovery disposal rule exists.<br>**适用版本：** 26.1.0+ |
+| [17700063](../errorcode-bundle.md#17700063-应用存在恢复处置规则不允许直接恢复应用) | Failed to recover the app <br>because a recovery disposal rule exists.<br>**适用版本：** 26.1.0+ |
 
 <!--Del-->
 **示例**
@@ -905,7 +905,7 @@ recover(bundleName: string, callback: AsyncCallback<void>): void
 | [17700001](../errorcode-bundle.md#17700001-指定的bundlename不存在) | The specified bundle name is not found. |
 | [17700073](../errorcode-bundle.md#17700073-由于设备上存在具有相同包名称但不同签名信息的应用程序导致安装失败) | Failed to install the HAP because an application with the same <br>bundle name but different signature information exists on the device.<br>**适用版本：** 13+ |
 | [17700058](../errorcode-bundle.md#17700058-指定的应用禁止在本设备或指定用户下安装) | Failed to install the HAP because this application is prohibited <br>from being installed on this device or by specified users.<br>**适用版本：** 14+ |
-| 17700063 | Failed to recover the app <br>because a recovery disposal rule exists.<br>**适用版本：** 26.1.0+ |
+| [17700063](../errorcode-bundle.md#17700063-应用存在恢复处置规则不允许直接恢复应用) | Failed to recover the app <br>because a recovery disposal rule exists.<br>**适用版本：** 26.1.0+ |
 
 <!--Del-->
 **示例**
@@ -978,7 +978,7 @@ recover(bundleName: string, installParam?: InstallParam): Promise<void>
 | [17700004](../errorcode-bundle.md#17700004-指定的用户不存在) | The specified user ID is not found. |
 | [17700073](../errorcode-bundle.md#17700073-由于设备上存在具有相同包名称但不同签名信息的应用程序导致安装失败) | Failed to install the HAP because an application with the same <br>bundle name but different signature information exists on the device.<br>**适用版本：** 13+ |
 | [17700058](../errorcode-bundle.md#17700058-指定的应用禁止在本设备或指定用户下安装) | Failed to install the HAP because this application is prohibited <br>from being installed on this device or by specified users.<br>**适用版本：** 14+ |
-| 17700063 | Failed to recover the app <br>because a recovery disposal rule exists.<br>**适用版本：** 26.1.0+ |
+| [17700063](../errorcode-bundle.md#17700063-应用存在恢复处置规则不允许直接恢复应用) | Failed to recover the app <br>because a recovery disposal rule exists.<br>**适用版本：** 26.1.0+ |
 
 <!--Del-->
 **示例**

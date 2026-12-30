@@ -106,6 +106,8 @@ onChange(event: Callback<number>)
 
 Triggered when the currently selected navigation index changes. The callback provides the new index.
 
+For animated changes, **onChange** fires when the animation ends. The **Swiper** event **onSelected** fires as soon as the selection changes. When using **Swiper** with **LazyForEach**, do not refresh child pages from **onChange**.
+
 **Since:** 15
 
 **Model restriction:** This API can be used only in the stage model.
@@ -148,7 +150,7 @@ Sets the indicator style.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| indicatorStyle | [DotIndicator](arkts-arkui-swiper-comp-dotindicator-c.md) &#124; [DigitIndicator](arkts-arkui-swiper-comp-digitindicator-c.md) | Yes | the style value |
+| indicatorStyle | [DotIndicator](arkts-arkui-swiper-comp-dotindicator-c.md) &#124; [DigitIndicator](arkts-arkui-swiper-comp-digitindicator-c.md) | Yes | Indicator style. **DotIndicator** (default) shows dots, and **DigitIndicator** shows the current position as a number. |
 
 ## vertical
 

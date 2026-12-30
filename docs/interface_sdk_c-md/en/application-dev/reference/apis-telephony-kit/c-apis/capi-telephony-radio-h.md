@@ -4,7 +4,7 @@
 
 Provides C interface for the telephony radio.
 
-**File to Include**: <telephony/core_service/telephony_radio_type.h>
+**File to Include**: <telephony/core_service/telephony_radio.h>
 
 **Library**: libtelephony_radio.so
 

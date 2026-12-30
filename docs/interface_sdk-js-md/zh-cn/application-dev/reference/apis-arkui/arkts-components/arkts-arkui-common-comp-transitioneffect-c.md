@@ -91,6 +91,13 @@ combine(transitionEffect: TransitionEffect): TransitionEffect
 
 对TransitionEffect进行链式组合，以形成包含多种转场效果的TransitionEffect。
 
+> **说明：** 
+
+> 1. 可以通过combine实现多个转场效果的组合，可以为每个效果分别指定animation参数，且前一效果的animation参数也可适用于后一效果。
+> 2. 动画参数的生效顺序为：本TransitionEffect指定的animation参数前面的TransitionEffect指定的animation参数触发该组件出现消失的animateTo中的动画参数。
+> 3. 如果未使用animateTo触发转场动画且TransitionEffect中也无animation参数，则该组件直接出现或者消失。
+> 4. TransitionEffect中指定的属性值如与默认值相同，则该属性不会产生转场动画。
+
 **起始版本：** 10
 
 **模型约束：** 此接口仅可在Stage模型下使用。

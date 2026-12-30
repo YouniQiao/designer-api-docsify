@@ -20,6 +20,10 @@ changeIndex(value: number): void
 
 控制Tabs切换到指定页签。在需要通过按钮、下拉菜单或其他控件实现页签跳转功能时使用，例如点击“上一页”/“下一页”按钮切换页签。
 
+> **说明：** 
+> 
+> - 当animationMode设置为AnimationMode.NO_ANIMATION时，调用此接口切换TabContent时默认动画不生效，可通过设置animationDuration为0实现不带动画切换。
+
 **起始版本：** 7
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。

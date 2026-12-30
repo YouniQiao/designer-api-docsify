@@ -245,7 +245,7 @@ inputMethodEngine.getKeyboardDelegate().on('keyDown', (keyEvent: inputMethodEngi
 on(type: 'keyEvent', callback: (event: InputKeyEvent) => boolean): void
 ```
 
-Enables listening for a keyboard event. This API uses an asynchronous callback to return the result.
+Subscribe to hard keyboard(physical keyboard) events. Use callback asynchronous callback. Compared with on('keyDown'|'keyUp'), on('keyEvent') provides more complete key event information(including the key combination Ctrl/Shift/Alt status, unicodeChar) applies to scenarios where composite keys need to be processed or rich key information needs to be obtained. <br> <br>Application scenario: The combination key(such as Ctrl+C and Shift+Enter) or more complete key information(such as unicodeChar and ctrlKey) needs to be processed. <br> <br>Effect after use: When a physical key event is triggered, the callback is invoked. If the key press event is consumed by the event subscriber, the value of callback is true. Otherwise, the value of callback is false.
 
 **Since:** 10
 

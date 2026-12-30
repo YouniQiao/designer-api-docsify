@@ -4,7 +4,7 @@
 declare type SubHeaderV2OperationItemType = ResourceStr | SymbolGlyphModifier
 ```
 
-SubHeaderV2OperationItemType
+操作区元素内容的联合类型。
 
 **起始版本：** 18
 

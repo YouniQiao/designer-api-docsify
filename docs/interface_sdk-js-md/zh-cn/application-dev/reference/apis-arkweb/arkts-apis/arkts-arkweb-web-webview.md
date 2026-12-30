@@ -90,7 +90,7 @@ import { webview } from '@kit.ArkWeb';
 | [NativeMediaPlayerHandler](arkts-arkweb-webview-nativemediaplayerhandler-i.md) | NativeMediaPlayerHandler 是[CreateNativeMediaPlayerCallback](arkts-arkweb-webview-createnativemediaplayercallback-t.md)回调函数的参数。当应用使用[NativeMediaPlayerBridge](arkts-arkweb-webview-nativemediaplayerbridge-i.md)接管网页媒体播放时，需要通过将播放器的各种状态变化实时同步给 ArkWeb 内核，确保网页JavaScript 能够获取正确的播放器状态，ArkWeb 内核会将这些状态转换为标准的 HTML5 Media Events，触发网页中注册的事件监听器，从而保证网页功能的正常运行。 |
 | [NavigationInfo](arkts-arkweb-webview-navigationinfo-i.md) | NavigationInfo定义[NavigationThrottle](arkts-arkweb-webview-navigationthrottle-i.md)回调收到的导航信息，仅包含导航元数据（URL、页面跳转值、帧信息、重定向状态、请求方法、HTTP头、错误信息）。各阶段赋值或更新部分字段，其余字段沿用之前阶段的取值，此前未赋值时取表中的默认值。 |
 | [NavigationThrottle](arkts-arkweb-webview-navigationthrottle-i.md) | NavigationThrottle是ArkWeb提供的导航拦截器接口。应用实现该接口并通过[setNavigationThrottle](arkts-arkweb-webview-webviewcontroller-c.md#setnavigationthrottle)方法注册后，Web组件的导航会在四个阶段回调应用，由应用决定放行、取消或挂起导航，可用于外跳管控、重定向检测、下载拦截、自定义错误页等场景。 |
-| [OfflineResourceMap](arkts-arkweb-webview-offlineresourcemap-i.md) | 本地离线资源配置对象，用于配置将被[injectOfflineResources](arkts-arkweb-webview-webviewcontroller-c.md#injectofflineresources)接口注入到内存缓存的本地离线资源的相关信息，内核会根据此信息生成资源缓存，并据此控制缓存的有效期。 |
+| [OfflineResourceMap](arkts-arkweb-webview-offlineresourcemap-i.md) | 本地离线资源配置对象，用于配置将被[injectOfflineResources](arkts-arkweb-webview-webviewcontroller-c.md#injectofflineresources)接口注入到内存缓存的本地离线资源的相关信息。内核会根据此信息生成资源缓存，并据此控制缓存的有效期。 |
 | [PdfConfiguration](arkts-arkweb-webview-pdfconfiguration-i.md) | [createPdf](arkts-arkweb-webview-webviewcontroller-c.md#createpdf-1)函数输入参数。 |
 | [RectEvent](arkts-arkweb-webview-rectevent-i.md) | 矩形定义。 |
 | [RequestInfo](arkts-arkweb-webview-requestinfo-i.md) | Web组件发送的资源请求信息。 |

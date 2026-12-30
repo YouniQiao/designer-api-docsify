@@ -106,7 +106,7 @@ readonly displayId?: number
 readonly enterKeyType: number
 ```
 
-编辑框的功能属性。
+编辑框的功能属性，详见[常量中的功能键定义](arkts-ime-inputmethodengine.md)。
 
 **类型：** number
 
@@ -170,7 +170,7 @@ readonly immersiveMode?: ImmersiveMode
 readonly inputPattern: number
 ```
 
-编辑框的文本属性。
+编辑框的文本属性，详见[常量中的编辑框定义](arkts-ime-inputmethodengine.md)。
 
 **类型：** number
 

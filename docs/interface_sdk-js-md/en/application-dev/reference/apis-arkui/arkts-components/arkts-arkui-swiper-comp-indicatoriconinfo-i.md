@@ -20,6 +20,8 @@ icon: ResourceStr | SymbolGlyphModifier
 
 Icon that needs to be set.
 
+For a **SymbolGlyphModifier** icon, change the color only through its **fontColor** attribute.
+
 **Type:** [ResourceStr](../arkts-apis/arkts-arkui-resourcestr-t.md) &#124; [SymbolGlyphModifier](arkts-arkui-common-comp-symbolglyphmodifier-t.md)
 
 **Since:** 26.0.0

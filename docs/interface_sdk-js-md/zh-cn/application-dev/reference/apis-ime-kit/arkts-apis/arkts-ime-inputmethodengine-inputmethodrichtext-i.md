@@ -46,7 +46,10 @@ getSpans(): Array<RichTextSpan>
 getString(): string
 ```
 
-从富文本中提取纯文本。
+从富文本中提取纯文本。<br> <br> 
+> **说明：** <br>
+> <br>
+> 提取规则因[SpanType](arkts-ime-inputmethodengine-spantype-e.md)类型而异：TEXT按原始文本内容正常提取；IMAGE和CUSTOM各替换为一个占位符；SYMBOL替换为两个占位符。
 
 **起始版本：** 26.1.0
 

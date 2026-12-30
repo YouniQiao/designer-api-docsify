@@ -884,6 +884,11 @@ allowForceDark(value: boolean): T
 
 设置组件是否使用反色能力。该接口需要设置为组件的第一个属性。
 
+> **说明：** 
+
+> 1. 当组件主动设置不使用反色能力时，该组件及其所有子组件均不启用反色能力，不受父组件、祖先组件以及自身子组件的反色配置影响。
+> 2. 该接口仅在开启反色能力时生效，未开启反色能力时调用该接口设置将不产生任何效果。
+
 **起始版本：** 21
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -898,7 +903,7 @@ allowForceDark(value: boolean): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | boolean | 是 | value表示组件是否使用反色能力。 |
+| value | boolean | 是 | 组件是否允许使用反色能力。true：组件允许使用反色能力；false：组件不允许使用反色能力。 |
 
 **返回值：**
 
@@ -1017,6 +1022,12 @@ backdropBlur(value: number, options?: BlurOptions): T
 ```
 
 为组件添加背景模糊效果，对组件背后的视觉内容进行采样和模糊处理，支持自定义设置模糊半径和灰阶参数。
+
+> **说明：** 
+> 
+> - backgroundBlurStyle、blur和backdropBlur为实时模糊接口，会每帧进行实时渲染，性能负载较高。当模糊内容和模糊半径都不需要变化时，建议使用静态模糊接口blur。
+> 
+> - backgroundBlurStyle、blur和backdropBlur为实时接口，每帧执行实时渲染，性能负载较大。当模糊内容与模糊半径均无需变动时，推荐采用静态模糊接口blur。最佳实践请参考对比动态模糊与静态模糊中的使用场景。
 
 **起始版本：** 7
 
@@ -1160,6 +1171,8 @@ backgroundBlurStyle(value: BlurStyle, options?: BackgroundBlurStyleOptions): T
 > [backgroundEffect](#backgroundeffect-1)均为背景模糊接口，提供不同级别的模糊自定义能力：
 > backgroundBlurStyle通过枚举值快速设置预定义模糊样式；backdropBlur支持自定义模糊半径和灰阶参数；backgroundEffect支持自定义模糊半径、亮度、饱和度和颜色等更多参数。同一组件上同时设置
 > 多个背景模糊接口时，仅最后一个设置的接口生效，之前的模糊效果会被覆盖。
+> 
+> - 当通过backgroundBlurStyle中的inactiveColor指定背景色时，不建议再通过backgroundColor设置背景色。
 
 **起始版本：** 9
 
@@ -5494,7 +5507,7 @@ motionBlur(motionBlur: Optional<MotionBlurOptions>): T
 > 
 > - 该属性需要在开始状态将motionBlur的参数radius设置为0，否则冷启动时会有非预期效果。
 > 
-> - 该属性需要与动画的[AnimateParam](arkts-arkui-common-comp-animateparam-i.md)对象说明)的onFinish参数配合使用，需要在运动模糊动画结束后将motionBlur的参数radius置为0，否则会产生非预期效果。
+> - 该属性需要与动画的[AnimateParam](arkts-arkui-common-comp-animateparam-i.md)的onFinish参数配合使用，需要在运动模糊动画结束后将motionBlur的参数radius置为0，否则会产生非预期效果。
 > 
 > - 使用该属性时，不要频繁更改同一个组件的模糊半径，否则会产生非预期效果。比如示例中的动画，频繁点击会出现模糊效果偶尔失效的情况。
 > 
@@ -7946,6 +7959,10 @@ renderFit(fitMode: RenderFit): T
 
 设置宽高动画过程中的组件内容填充方式。在宽高动画过程中，renderFit决定动画终态内容与动画中间尺寸组件的对齐和缩放方式。未设置时，保持动画终态的内容大小，并且内容始终与组件保持左上角对齐。
 
+> **说明：** 
+> 
+> - 对于TEXTURE和SURFACE类型的XComponent组件，当不设置renderFit属性时，取默认值为RenderFit.RESIZE_FILL。 对于SURFACE类型的XComponent组件，背景色设置为不透明的纯黑色，在API version 18之前，其renderFit通用属性仅支持设置为RenderFit.RESIZE_FILL，设置其他RenderFit枚举值时不生效，仍按RenderFit.RESIZE_FILL方式渲染；在API version 18及之后，支持所有的RenderFit枚举值。 对于使用ArkUI NDK接口创建的XComponent组件，不支持使用属性获取函数getAttribute获取其renderFit属性值。 以上说明同样适用于renderFit接口。
+
 **起始版本：** 10
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -8633,7 +8650,11 @@ shadow(options: Optional<ShadowOptions | ShadowStyle>): T
 shadowClipMode(mode: ShadowClipMode | undefined): T
 ```
 
-设置[阴影](#shadow-1)不填充时的裁切方式。仅在 [ShadowOptions#fill](arkts-arkui-common-comp-shadowoptions-i.md#fill) 设为 **false** 时生效。
+设置[shadow](#shadow-1)在不填充时的裁剪方式：按指定形状对绘制的阴影进行裁切，阴影与该形状相交的部分被裁去，不予绘制。仅在[ShadowOptions](arkts-arkui-common-comp-shadowoptions-i.md)的fill字段设为false（即阴影不内部填充）时生效。
+
+> **说明：** 
+> 
+> - 该接口对[ShadowOptions](arkts-arkui-common-comp-shadowoptions-i.md)中type取值为[ShadowType](arkts-arkui-common-comp-shadowtype-e.md).BLUR的阴影不生效。
 
 **起始版本：** 26.1.0
 
@@ -8649,7 +8670,7 @@ shadowClipMode(mode: ShadowClipMode | undefined): T
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| mode | [ShadowClipMode](../arkts-apis/arkts-arkui-shadowclipmode-e.md) &#124; undefined | 是 | 阴影裁切方式。 |
+| mode | [ShadowClipMode](../arkts-apis/arkts-arkui-shadowclipmode-e.md) &#124; undefined | 是 | 阴影裁切方式。<br>当mode的值为undefined时，恢复为默认裁切方式DEFAULT_SHAPE。 |
 
 **返回值：**
 
@@ -8663,9 +8684,11 @@ shadowClipMode(mode: ShadowClipMode | undefined): T
 shadowShape(shape: CircleShape | EllipseShape | PathShape | RectShape | undefined): T
 ```
 
-设置组件的阴影形状。阴影按指定形状渲染。
+设置组件阴影的渲染形状，阴影按指定形状渲染。该接口需与[shadow](#shadow-1)属性配合使用：当组件设置了阴影后，阴影默认按组件自身形状（即组件大小、位置和圆角形成的形状）渲染，使用本接口后阴影将按指定的形状渲染。指定的形状对象的属性参数支持百分比尺寸。
 
-此接口与 [shadow](#shadow-1) 属性配合使用。组件大小变化时阴影形状会重新计算。
+> **说明：** 
+> 
+> - 该接口对[ShadowOptions](arkts-arkui-common-comp-shadowoptions-i.md)中type取值为[ShadowType](arkts-arkui-common-comp-shadowtype-e.md).BLUR的阴影不生效。
 
 **起始版本：** 26.1.0
 
@@ -8681,7 +8704,7 @@ shadowShape(shape: CircleShape | EllipseShape | PathShape | RectShape | undefine
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| shape | [CircleShape](arkts-arkui-common-comp-circleshape-t.md) &#124; [EllipseShape](arkts-arkui-common-comp-ellipseshape-t.md) &#124; [PathShape](arkts-arkui-common-comp-pathshape-t.md) &#124; [RectShape](arkts-arkui-common-comp-rectshape-t.md) &#124; undefined | 是 | 阴影形状。当值类型为 [CircleShape](arkts-arkui-common-comp-circleshape-t.md)、[EllipseShape](arkts-arkui-common-comp-ellipseshape-t.md)、[PathShape](arkts-arkui-common-comp-pathshape-t.md) 或 [RectShape](arkts-arkui-common-comp-rectshape-t.md) 时，阴影渲染为对应形状。当值为 **undefined** 时，清除阴影形状。 |
+| shape | [CircleShape](arkts-arkui-common-comp-circleshape-t.md) &#124; [EllipseShape](arkts-arkui-common-comp-ellipseshape-t.md) &#124; [PathShape](arkts-arkui-common-comp-pathshape-t.md) &#124; [RectShape](arkts-arkui-common-comp-rectshape-t.md) &#124; undefined | 是 | 阴影形状。当值类型为 [CircleShape](arkts-arkui-common-comp-circleshape-t.md)、[EllipseShape](arkts-arkui-common-comp-ellipseshape-t.md)、[PathShape](arkts-arkui-common-comp-pathshape-t.md) 或 [RectShape](arkts-arkui-common-comp-rectshape-t.md) 时，阴影渲染为对应形状。当shape的值为 **undefined** 时，清除阴影形状属性，阴影恢复为按组件自身形状渲染。 |
 
 **返回值：**
 
@@ -8699,7 +8722,7 @@ sharedTransition(id: string, options?: sharedTransitionOptions): T
 
 > **说明：** 
 > 
-> - sharedTransition需与[PageTransitionEnter][PageTransitionEnter](arkts-arkui-pagetransitionenter-comp.md)和[PageTransitionExit](arkts-arkui-pagetransitionenter-comp-con.md#pagetransitionexit)配合使用，共同控制页面转场动画效果。
+> - sharedTransition需与[PageTransitionEnter](arkts-arkui-pagetransitionenter-comp.md)和[PageTransitionExit](arkts-arkui-pagetransitionenter-comp-con.md#pagetransitionexit)配合使用，共同控制页面转场动画效果。
 > 
 > - 当PageTransitionEnter/PageTransitionExit设置type为RouteType.None、duration为0时，页面整体无转场动画，仅显示共享元素转场动效。
 > 
@@ -9043,13 +9066,15 @@ systemMaterial(material: SystemUiMaterial | undefined): T
 > 
 > - [ImmersiveMaterial](../arkts-apis/arkts-arkui-uimaterial-immersivematerial-c.md)只有支持沉浸式材质的设备上设置才有效果，在不支持沉浸式材质的设备上可设置但无效果，可通过[isImmersiveMaterialSupported](../arkts-apis/arkts-arkui-uimaterial-isimmersivematerialsupported-f.md)判断设备是否支持沉浸式材质。在不支持沉浸式材质的设备上，设置ImmersiveMaterial后，组件的样式仍由已设置的通用属性决定，ImmersiveMaterial不会覆盖任何通用属性。
 > 
-> - 在同时设置了材质影响的通用属性发生冲突时，除阴影外，总体原则为后设置的生效，对于阴影属性取决于[ImmersiveMaterial](../arkts-apis/arkts-arkui-uimaterial-immersivematerial-c.md)的applyShadow参数。
+> - 当[systemMaterial](#systemmaterial)与其影响的通用属性（背景色[backgroundColor](#backgroundcolor-1)、边框颜色[borderColor](#bordercolor)、边框宽度[borderWidth](#borderwidth)、阴影[shadow](#shadow-1)、材质层滤镜[materialFilter](#materialfilter)）同时设置时，二者会发生冲突。除阴影外，总体原则为后设置的生效；对于阴影属性，哪个生效取决于[ImmersiveMaterial](../arkts-apis/arkts-arkui-uimaterial-immersivematerial-c.md)的applyShadow参数。
 > 
 > - 先设置[backgroundColor](#backgroundcolor-1)属性后设置[systemMaterial](#systemmaterial)属性：backgroundColor属性被覆盖。在支持沉浸式材质的高算力和中算力设备上，背景色属性被清空为透明色；在支持沉浸式材质的低算力设备上，材质自带的背景色效果覆盖了先设置的backgroundColor属性。开发者可通过[ImmersiveMaterial](../arkts-apis/arkts-arkui-uimaterial-immersivematerial-c.md)的接口判断当前设备的算力档位。
 > 
 > - 先设置[systemMaterial](#systemmaterial)属性后设置[backgroundColor](#backgroundcolor-1)属性：systemMaterial属性影响的背景色效果被覆盖，背景色属性生效为后设置的backgroundColor属性的颜色。
 > 
 > - 对于所有设备算力档位均需要材质颜色的场景，可以通过[ImmersiveMaterial](../arkts-apis/arkts-arkui-uimaterial-immersivematerial-c.md)的materialColor参数承载，不再设置[backgroundColor](#backgroundcolor-1)属性。
+> 
+> - 该样式仅限当前组件使用，不会影响或继承至子组件。
 
 **起始版本：** 26.0.0
 

@@ -34,7 +34,6 @@
 | [OH_AudioBuffer](capi-avscreencapture-oh-audiobuffer.md) | OH_AudioBuffer | 定义了音频缓冲区数据及其大小、类型、时间戳等属性信息。<br> 在屏幕录制过程中，该结构体由系统通过音频数据回调填充，开发者可从中读取录制的音频帧数据及其时间戳，用于后续音频处理或编码。 适用于需要获取屏幕录制音频帧数据的场景。 |
 | [OH_AVScreenCaptureHighlightConfig](capi-avscreencapture-oh-avscreencapturehighlightconfig.md) | OH_AVScreenCaptureHighlightConfig | 表示高亮边框的样式，用于在录屏场景中标记被录制区域的边界，包括高亮边框的模式、边框宽度和边框颜色。 通过配置高亮边框，可帮助用户清晰区分录屏区域与非录屏区域，提升录屏交互体验。 该配置通常用于屏幕录制场景中高亮显示特定区域，例如：录制操作教程时高亮标注操作区域、 录制应用演示时突出显示重点内容、录制游戏时标注关注区域等。 |
 | [OH_MultiDisplayCapability](capi-avscreencapture-oh-multidisplaycapability.md) | OH_MultiDisplayCapability | 多屏幕录制能力信息。多屏场景下，用户选择的多屏幕是否支持联合录制，以及联合录制的屏幕宽度和高度。 联合录制指将多个屏幕的内容同时录制到一个视频文件中。该结构体支持查询多屏设备的联合录制能力， 帮助开发者判断当前设备是否支持同时对多个屏幕进行录制，适用于会议演示、游戏录制、教学场景等需要跨屏录制的应用场景。 通过联合录制能力，用户可以一次性捕获多个屏幕的内容，提升录制效率和内容完整性。 |
-| [OH_NativeBuffer](capi-avscreencapture-oh-nativebuffer.md) | OH_NativeBuffer | 提供录屏的视频原始数据缓冲区结构体。OH_NativeBuffer提供录屏的视频原始数据处理能力，支持对录屏过程中产生的视频原始数据 进行封装、传输和管理。<br> 用于在AVScreenCapture录屏场景中承载获取的视频帧原始数据。可用于录屏数据的二次处理场景，如视频编辑应用中对录屏帧数据 进行像素级操作、直播推流场景中对原始码流进行编码推送等。 |
 | [OH_AVScreenCapture](capi-avscreencapture-oh-avscreencapture.md) | OH_AVScreenCapture | 通过OH_AVScreenCapture可以获取视频与音频的原始码流。<br> 开发者需通过相关接口创建实例并配置采集参数后进行屏幕录制以获取码流数据。详细的模块设计逻辑与实现机制请参见AVScreenCapture。 适用于屏幕录制、直播推流等需要捕获屏幕内容及系统/麦克风音频的场景，可帮助应用实现高质量的屏幕采集与音视频数据获取。 |
 | [OH_AVScreenCapture_ContentFilter](capi-avscreencapture-oh-avscreencapture-contentfilter.md) | OH_AVScreenCapture_ContentFilter | 通过OH_AVScreenCapture_ContentFilter过滤音视频内容。开发者可以配置过滤规则，实现对屏幕录制内容中音视频流的筛选和控制， 满足不同场景下的内容处理需求。<br> 适用于隐私保护（如过滤敏感界面）、指定应用音视频排除等场景，可有效提升录屏内容的可控性。 |
 | [OH_AVScreenCapture_CaptureStrategy](capi-avscreencapture-oh-avscreencapture-capturestrategy.md) | OH_AVScreenCapture_CaptureStrategy | 通过OH_AVScreenCapture_CaptureStrategy设置录屏策略。用于配置录屏行为，如录制内容范围、输出格式、性能参数等。 支持配置录屏参数、调整录制质量、管理录制资源等。<br> 录屏策略需在录屏启动之前通过OH_AVScreenCapture_SetCaptureStrategy接口设置，录屏启动后设置将不生效。<br> 支持开发者根据业务需求灵活配置录屏捕获行为，适用于需要定制录屏策略的场景，可提升录屏功能的适用性和可控性。 |
@@ -58,7 +57,7 @@
 | [OH_ScreenCaptureHighlightMode](#oh_screencapturehighlightmode) | OH_ScreenCaptureHighlightMode | 枚举，表示屏幕录制高亮边框的模式。 |
 | [OH_AVScreenCapture_FillMode](#oh_avscreencapture_fillmode) | OH_AVScreenCapture_FillMode | 枚举，图像填充模式。<br> OH_SCREENCAPTURE_FILLMODE_ASPECT_SCALE_FIT适用于需要保持图像原始宽高比、避免变形的场景；<br> OH_SCREENCAPTURE_FILLMODE_SCALE_TO_FILL适用于需要完全填充目标区域、可接受图像变形的场景。 |
 | [OH_CapturePickerMode](#oh_capturepickermode) | OH_CapturePickerMode | 枚举，表示Picker显示模式。<br> 根据应用需求选择合适的Picker模式：仅显示窗口模式适用于只允许用户选择窗口进行录制的场景； 仅显示屏幕模式适用于只允许用户选择整个屏幕的场景； 同时显示屏幕和窗口模式为默认模式，适用于需要灵活选择录制目标的场景； 仅显示应用模式适用于只允许录制单个应用的场景。 |
-| [OH_AVScreenCapture_AutoPauseCaptureSceneEnum](#oh_avscreencapture_autopausecapturesceneenum) | - | 屏幕录制自动暂停场景枚举。 |
+| [OH_AVScreenCapture_AutoPauseCaptureSceneEnum](#oh_avscreencapture_autopausecapturesceneenum) | OH_AVScreenCapture_AutoPauseCaptureSceneEnum | 自动暂停屏幕捕获的场景枚举。 |
 
 ### 函数
 
@@ -79,7 +78,9 @@
 
 | 名称 | 描述 |
 | -- | -- |
-| const char \*OH_SCREEN_CAPTURE_CONTENT_RECT | 获取录屏图像帧中有效内容区域信息的key。<br> 通过此key获取到的返回值是一个int32_t数组，单位为像素（px）。 数组长度为4。数组元素定义为[top, left, width, height]，其中top表示矩形窗口左上角纵坐标，left表示矩形窗口左上角横坐标， width表示矩形窗口的宽度，height表示矩形窗口的高度。数组元素可以从[OH_AVFormat_GetIntBuffer()](../../apis-avcodec-kit/c-apis/capi-native-avformat-h.md#oh_avformat_getintbuffer)中获取。<br>**起始版本：** 26.0.0<br>**系统能力：** SystemCapability.Multimedia.Media.AVScreenCapture<br><!--Device-const char *OH_SCREEN_CAPTURE_CONTENT_RECT--><!--Device-const char *OH_SCREEN_CAPTURE_CONTENT_RECT-End--> |
+| const char \*OH_SCREEN_CAPTURE_CONTENT_RECT | 获取录屏图像帧中有效内容区域信息的键。<br> 通过此键获取到的返回值是一个int32_t数组， 数组长度为4，单位为像素（px）。 数组元素定义为[left, top, width, height]，其中left表示矩形窗口左上角横坐标，top表示矩形窗口左上角纵坐标， width表示矩形窗口的宽度，height表示矩形窗口的高度。数组元素可以从[OH_AVFormat_GetIntBuffer()](../../apis-avcodec-kit/c-apis/capi-native-avformat-h.md#oh_avformat_getintbuffer)中获取。<br>**起始版本：** 26.0.0<br>**系统能力：** SystemCapability.Multimedia.Media.AVScreenCapture<br><!--Device-const char *OH_SCREEN_CAPTURE_CONTENT_RECT--><!--Device-const char *OH_SCREEN_CAPTURE_CONTENT_RECT-End--> |
+| const char \*OH_SCREEN_CAPTURE_SCREEN_RECT | 获取有效内容在原始屏幕中位置信息的键。<br> 通过此键获取到的返回值是一个int32_t数组， 数组长度为4，单位为像素（px）。 数组元素定义为[left, top, width, height]，其中left表示矩形窗口左上角横坐标，top表示矩形窗口左上角纵坐标， width表示矩形窗口的宽度，height表示矩形窗口的高度。数组元素可以从[OH_AVFormat_GetIntBuffer()](../../apis-avcodec-kit/c-apis/capi-native-avformat-h.md#oh_avformat_getintbuffer)中获取。<br>**起始版本：** 26.1.0<br>**系统能力：** SystemCapability.Multimedia.Media.AVScreenCapture<br><!--Device-const char *OH_SCREEN_CAPTURE_SCREEN_RECT--><!--Device-const char *OH_SCREEN_CAPTURE_SCREEN_RECT-End--> |
+| const char \*OH_SCREEN_CAPTURE_SCREEN_ORIENTATION | 获取当前帧捕获时的设备方向。 取值类型为int32_t。取值范围：{0, 90, 180, 270}。 使用[OH_AVFormat_GetIntValue()](../../apis-avcodec-kit/c-apis/capi-native-avformat-h.md#oh_avformat_getintvalue)与此键一起获取对应的值。<br>**起始版本：** 26.1.0<br>**系统能力：** SystemCapability.Multimedia.Media.AVScreenCapture<br><!--Device-const char *OH_SCREEN_CAPTURE_SCREEN_ORIENTATION--><!--Device-const char *OH_SCREEN_CAPTURE_SCREEN_ORIENTATION-End--> |
 | uint32_t OH_AVScreenCapture_AutoPauseSceneSet | 屏幕录制自动暂停场景条件集声明。<br>**起始版本：** 26.1.0<br>**系统能力：** SystemCapability.Multimedia.Media.AVScreenCapture<br><!--Device-uint32_t OH_AVScreenCapture_AutoPauseSceneSet--><!--Device-uint32_t OH_AVScreenCapture_AutoPauseSceneSet-End--> |
 | typedef uint32_t OH_AVScreenCapture_AutoPauseSceneSet | 屏幕录制自动暂停场景条件集声明。<br>**起始版本：** 26.1.0<br>**系统能力：** SystemCapability.Multimedia.Media.AVScreenCapture<br><!--Device-typedef uint32_t OH_AVScreenCapture_AutoPauseSceneSet--><!--Device-typedef uint32_t OH_AVScreenCapture_AutoPauseSceneSet-End--> |
 
@@ -423,9 +424,9 @@ enum OH_AVScreenCapture_AutoPauseCaptureSceneEnum
 
 **描述：**
 
-屏幕录制自动暂停场景枚举。
+自动暂停屏幕捕获的场景枚举。
 
-<!--Device-enum typedef OH_AVScreenCapture_AutoPauseCaptureSceneEnum--><!--Device-enum typedef OH_AVScreenCapture_AutoPauseCaptureSceneEnum-End-->
+<!--Device-enum OH_AVScreenCapture_AutoPauseCaptureSceneEnum--><!--Device-enum OH_AVScreenCapture_AutoPauseCaptureSceneEnum-End-->
 
 **系统能力：** SystemCapability.Multimedia.Media.AVScreenCapture
 

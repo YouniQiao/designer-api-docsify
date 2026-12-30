@@ -31,7 +31,7 @@ function startPerceptionAdv(type: PerceptionType, customData?: ArrayBuffer): Pro
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | type | [PerceptionType](arkts-distributedservice-softbusbase-perceptiontype-e-sys.md) | 是 | 感知业务类型。详细信息请参见[PerceptionType](arkts-distributedservice-softbusbase-perceptiontype-e-sys.md)。 |
-| customData | ArrayBuffer | 否 | 广播中携带的自定义负载。最多可以是5个字节一次携带。该数据结构由应用层协议定义。如果长度超过5字节，则抛出错误。默认为空的ArrayBuffer。<br>最大长度为5。默认值：默认为空的ArrayBuffer。 |
+| customData | ArrayBuffer | 否 | 广播中携带的自定义负载，最多为5个字节，一次携带。该数据结构由应用层协议定义。如果长度超过5个字节，则抛出错误。默认为空的ArrayBuffer。<br>最大长度为5。默认值：默认为空的ArrayBuffer。 |
 
 **返回值：**
 

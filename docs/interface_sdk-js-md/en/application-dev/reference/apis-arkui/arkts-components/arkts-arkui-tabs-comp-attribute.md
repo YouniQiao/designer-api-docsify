@@ -155,6 +155,8 @@ barBackgroundColor(value: ResourceColor)
 
 Sets the background color of the tab bar.
 
+This attribute can also set the background color of the sidebar. For details, see **sidebarBackgroundColor**.
+
 **Since:** 10
 
 **Model restriction:** This API can be used only in the stage model.
@@ -203,6 +205,8 @@ barDisplayModeBreakpoint(style: Optional<TabsBreakpointType<TabBarDisplayMode>>)
 
 Sets the display mode of the tab bar for different Tabs container sizes.
 
+This setting applies only when **barStyle** is **TabBarStyle.SIDEBAR_ADAPTABLE**. By default, **sm** and **md** use **TabBarDisplayMode.BOTTOM_TABBAR**, and **lg** uses **TabBarDisplayMode.SIDEBAR**.
+
 **Since:** 26.0.1
 
 **Model restriction:** This API can be used only in the stage model.
@@ -217,7 +221,7 @@ Sets the display mode of the tab bar for different Tabs container sizes.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| style | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[TabsBreakpointType](arkts-arkui-tabs-comp-tabsbreakpointtype-i.md)&lt;[TabBarDisplayMode](arkts-arkui-tabs-comp-tabbardisplaymode-e.md)&gt;&gt; | Yes | Display mode of the tab bar for different Tabs container sizes. |
+| style | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[TabsBreakpointType](arkts-arkui-tabs-comp-tabsbreakpointtype-i.md)&lt;[TabBarDisplayMode](arkts-arkui-tabs-comp-tabbardisplaymode-e.md)&gt;&gt; | Yes | Display mode of the tab bar for different Tabs container sizes. Set **style** to **undefined** to restore the default modes. |
 
 ## barFloatingStyle
 
@@ -828,7 +832,7 @@ Triggered after the TabBar display mode changes.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[Callback](arkts-arkui-common-comp-callback-i.md)&lt;[TabBarDisplayMode](arkts-arkui-tabs-comp-tabbardisplaymode-e.md)&gt;&gt; | Yes | Display mode change callback. |
+| callback | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[Callback](arkts-arkui-common-comp-callback-i.md)&lt;[TabBarDisplayMode](arkts-arkui-tabs-comp-tabbardisplaymode-e.md)&gt;&gt; | Yes | Asynchronous display mode change callback. |
 
 ## onChange
 
@@ -1371,7 +1375,7 @@ Sets the header content of the sidebar tab bar.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| header | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[ComponentContent](../arkts-apis/arkts-arkui-componentcontent-c.md)&gt; | Yes | Header content of the sidebar tab bar. |
+| header | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[ComponentContent](../arkts-apis/arkts-arkui-componentcontent-c.md)&gt; | Yes | Header content of the sidebar tab bar. <br>No custom header is displayed by default or when **header** is **undefined**. |
 
 ## sidebarPosition
 
@@ -1395,7 +1399,7 @@ Sets the position of the sidebar tab bar. The sidebar tab bar position is not af
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| position | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[BarPosition](arkts-arkui-tabs-comp-barposition-e.md)&gt; | Yes | Position of the sidebar tab bar.Start**. <br>Default value: **BarPosition. |
+| position | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[BarPosition](arkts-arkui-tabs-comp-barposition-e.md)&gt; | Yes | Position of the sidebar tab bar. <br>Set **position** to **undefined** to restore the default position, **BarPosition.Start**. |
 
 ## sidebarResizable
 
@@ -1443,7 +1447,7 @@ Sets the search options for the sidebar tab bar.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| searchOptions | [TabsSidebarSearchableOptions](arkts-arkui-tabs-comp-tabssidebarsearchableoptions-i.md) | No | Search options for the sidebar tab bar. |
+| searchOptions | [TabsSidebarSearchableOptions](arkts-arkui-tabs-comp-tabssidebarsearchableoptions-i.md) | No | Search options for the sidebar tab bar. <br>If omitted, the search box is hidden. |
 
 ## sidebarSelectedBoardColor
 
@@ -1467,7 +1471,7 @@ Sets the selected color of the tab board in sidebar mode.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md)&gt; | Yes | Selected color of the tab board in sidebar mode. |
+| value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md)&gt; | Yes | Selected color of the tab board in sidebar mode. <br>Set **value** to **undefined** to restore the system default color (**#19007DFF**). |
 
 ## sidebarSelectedIconColor
 
@@ -1476,6 +1480,8 @@ sidebarSelectedIconColor(value: Optional<ResourceColor>)
 ```
 
 Sets the selected color of the tab icon in sidebar mode.
+
+This setting applies only to Symbol and SVG icons. For **BottomTabBarStyle**, **iconStyle.selectedColor** takes precedence.
 
 **Since:** 26.0.1
 
@@ -1491,7 +1497,7 @@ Sets the selected color of the tab icon in sidebar mode.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md)&gt; | Yes | Selected color of the tab icon in sidebar mode. |
+| value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md)&gt; | Yes | Selected color of the tab icon in sidebar mode. <br>Set **value** to **undefined** to restore the system default color (**#ff182431**). |
 
 ## sidebarSelectedTextColor
 
@@ -1500,6 +1506,8 @@ sidebarSelectedTextColor(value: Optional<ResourceColor>)
 ```
 
 Sets the selected color of the tab text in sidebar mode.
+
+For **SubTabBarStyle** and **BottomTabBarStyle**, **labelStyle.selectedColor** takes precedence.
 
 **Since:** 26.0.1
 
@@ -1515,7 +1523,7 @@ Sets the selected color of the tab text in sidebar mode.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md)&gt; | Yes | Selected color of the tab text in sidebar mode. |
+| value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md)&gt; | Yes | Selected color of the tab text in sidebar mode. <br>Set **value** to **undefined** to restore the system default color (**#ff182431**). |
 
 ## sidebarTitleBar
 
@@ -1549,6 +1557,8 @@ sidebarUnselectedIconColor(value: Optional<ResourceColor>)
 
 Sets the unselected color of the tab icon in sidebar mode.
 
+This setting applies only to Symbol and SVG icons. For **BottomTabBarStyle**, **iconStyle.unselectedColor** takes precedence.
+
 **Since:** 26.0.1
 
 **Model restriction:** This API can be used only in the stage model.
@@ -1563,7 +1573,7 @@ Sets the unselected color of the tab icon in sidebar mode.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md)&gt; | Yes | Unselected color of the tab icon in sidebar mode. |
+| value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md)&gt; | Yes | Unselected color of the tab icon in sidebar mode. <br>Set **value** to **undefined** to restore the system default color (**#99182431**). |
 
 ## sidebarUnselectedTextColor
 
@@ -1572,6 +1582,8 @@ sidebarUnselectedTextColor(value: Optional<ResourceColor>)
 ```
 
 Sets the unselected color of the tab text in sidebar mode.
+
+For **SubTabBarStyle** and **BottomTabBarStyle**, **labelStyle.unselectedColor** takes precedence.
 
 **Since:** 26.0.1
 
@@ -1587,7 +1599,7 @@ Sets the unselected color of the tab text in sidebar mode.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md)&gt; | Yes | Unselected color of the tab text in sidebar mode. |
+| value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md)&gt; | Yes | Unselected color of the tab text in sidebar mode. <br>Set **value** to **undefined** to restore the system default color (**#99182431**). |
 
 ## sidebarWidth
 

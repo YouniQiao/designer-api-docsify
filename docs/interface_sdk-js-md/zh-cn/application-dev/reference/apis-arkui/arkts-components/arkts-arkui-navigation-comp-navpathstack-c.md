@@ -173,7 +173,7 @@ getParamByIndex(index: number): unknown | undefined
 
 | 类型 | 说明 |
 | --- | --- |
-| unknown &#124; undefined | **unknown**: parameter information of the corresponding navigation destination page. **unknown** can represent a user-defined type. <br>**undefined**: an invalid index is provided. |
+| unknown &#124; undefined | **unknown：返回对应NavDestination页面的参数信息，unknown可以是用户自定义的类型。<br>undefined: 传入index无效时返回undefined。 |
 
 ## getParamByName
 
@@ -229,7 +229,7 @@ getParent(): NavPathStack | null
 
 | 类型 | 说明 |
 | --- | --- |
-| [NavPathStack](arkts-arkui-navigation-comp-navpathstack-c.md) &#124; null | Navigation path stack of the outer **Navigation** component in which the current **Navigation** component is nested. If there is no outer **Navigation** component., **null** is returned. |
+| [NavPathStack](arkts-arkui-navigation-comp-navpathstack-c.md) &#124; null | 如果当前NavPathStack所属Navigation的外层有另外的一层Navigation，则能够获取到外层Navigation的NavPathStack。否则获取不到NavPathStack，返回null。 |
 
 ## getPathStack
 
@@ -532,7 +532,9 @@ popToName(name: string, result: Object, animated?: boolean): number
 preloadPath(info: NavPathInfo, options?: PreloadOptions): Promise<void>
 ```
 
-预加载**info**指定的导航目标页面。预加载的页面不会立即显示，而是会被缓存。稍后使用匹配的参数调用**pushPath**时，预加载的实例将用于快速显示。
+预加载info指定的NavDestination页面。预加载页面不会立即显示，而是被缓存。当未加载页面的页面参数和页面名称，与预加载info相同时，将使用预加载的页面实例进行快速显示。
+
+使用该接口会立刻创建目标NavDestination节点，并触发其所在自定义节点的aboutToAppear与onDidBuild生命周期。
 
 **起始版本：** 26.0.1
 
@@ -555,7 +557,7 @@ preloadPath(info: NavPathInfo, options?: PreloadOptions): Promise<void>
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | 函数返回的promise。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 
@@ -675,7 +677,7 @@ pushDestinationByName(name: string, param: Object, animated?: boolean): Promise<
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | 异常返回结果。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 
@@ -717,7 +719,7 @@ pushDestinationByName(name: string, param: Object, onPop: import('../api/@ohos.b
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | 异常返回结果。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 
@@ -950,7 +952,7 @@ replaceDestination(info: NavPathInfo, options?: NavigationOptions): Promise<void
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;void&gt; | 异常返回结果。 |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
 
 **错误码：**
 

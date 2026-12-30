@@ -6,6 +6,10 @@ declare interface BackgroundOptions
 
 background配置选项。
 
+> **说明：** 
+
+> Shape、RowSplit、ColumnSplit、SideBarContainer、Stepper、List、Grid、WaterFlow、Scroll、Refresh、Swiper、Tabs组件的clip属性默认值为true，子组件的背景扩展会被裁剪。
+
 **起始版本：** 20
 
 <!--Device-unnamed-declare interface BackgroundOptions--><!--Device-unnamed-declare interface BackgroundOptions-End-->

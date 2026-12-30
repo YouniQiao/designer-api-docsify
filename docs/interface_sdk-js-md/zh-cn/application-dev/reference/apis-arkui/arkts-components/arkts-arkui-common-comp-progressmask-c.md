@@ -70,6 +70,10 @@ updateColor(value: ResourceColor): void
 
 更新进度遮罩的颜色。
 
+使用说明： 
+- 需先通过mask()方法将ProgressMask对象应用到组件上，调用此方法后遮罩颜色会动态更新。 
+- 若ProgressMask尚未通过mask()方法应用到组件，调用此方法仅更新ProgressMask对象的内部状态，不会产生可见的遮罩效果变化。
+
 **起始版本：** 10
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -93,6 +97,10 @@ updateProgress(value: number): void
 ```
 
 更新进度遮罩的进度值。
+
+使用说明： 
+- 需先通过mask()方法将ProgressMask对象应用到组件上，调用此方法后遮罩的进度值会动态更新。 
+- 若ProgressMask尚未通过mask()方法应用到组件，调用此方法仅更新ProgressMask对象的内部状态，不会产生可见的遮罩效果变化。
 
 **起始版本：** 10
 

@@ -766,7 +766,7 @@ struct Index {
 createAnimator(options: AnimatorOptions): AnimatorResult
 ```
 
-定义Animator类。
+创建Animator动画结果对象。
 
 **起始版本：** 10
 

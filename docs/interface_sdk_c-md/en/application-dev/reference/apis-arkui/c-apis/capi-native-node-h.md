@@ -184,6 +184,7 @@ Provides type definitions for <b>NativeNode</b> APIs.
 | [int32_t OH_ArkUI_NativeModule_UnregisterInspectorTreeGetter(ArkUI_NodeHandle node, void (\*getInspectorTree)(void \*userData, char\*\* inspectorTree))](#oh_arkui_nativemodule_unregisterinspectortreegetter) | - | Unregister the inspector tree getter callback on the specified node.<br> After unregistration, the inspector will no longer invoke the callback when traversing this node. The <b>userData</b> previously passed to [OH_ArkUI_NativeModule_RegisterInspectorTreeGetter()](capi-native-node-h.md#oh_arkui_nativemodule_registerinspectortreegetter) is not released by this function; the caller is responsible for freeing it. |
 | [int32_t OH_ArkUI_NativeModule_AdoptChildWithPolicy(ArkUI_NodeHandle node, ArkUI_NodeHandle child, OH_ArkUI_AdoptPolicy policy)](#oh_arkui_nativemodule_adoptchildwithpolicy) | - | The current node accepts the target node as the auxiliary node. An admitted node cannot have a parent node. Calling this interface does not actually add it as a child node, Instead, it is only allowed to receive lifecycle callbacks for the corresponding child nodes. Configure the floating layer node rendering position of the admitted node through the policy. |
 | [int32_t OH_ArkUI_NativeModule_SetAdoptedChildOverlayPositionCompensation(ArkUI_NodeHandle adoptedChild, const ArkUI_PointF\* compensationOffset, const ArkUI_Matrix4\* compensationTransform)](#oh_arkui_nativemodule_setadoptedchildoverlaypositioncompensation) | - | Sets the position compensation from the accepted child node to the accepted parent node. This compensation represents the overall impact of the tree of pure render nodes between them. CompensationOffset is the accumulated offset compensation of pure rendering nodes, including only the offset of each node. The compensationTransform is the accumulative transformation compensation matrix of the pure render node, Contains transformations such as offset, rotation, and scaling for each node. Compensation takes effect only when the child node has been admitted through the following policies: [OH_ARKUI_NATIVE_MODULE_ADOPT_POLICY_OVERLAY_POSITION_FOLLOWS_ADOPT_PARENT_CHAIN](capi-native-node-h.md#oh_arkui_adoptpolicy). |
+| [int32_t OH_ArkUI_DisposeContext(ArkUI_ContextHandle context)](#oh_arkui_disposecontext) | - | Destroys the UI context object. |
 
 ## Enum type description
 
@@ -3954,8 +3955,8 @@ Sets the UI Dvsync switch.<br> When enabled, the system responds to Vsync reques
 
 | Parameter | Description |
 | -- | -- |
-| [ArkUI_ContextHandle](capi-arkui-nativemodule-arkui-context8h.md) context | [in] Pointer to an ArkUI_ContextHandle. |
-| bool enable | [in] Whether to enable Dvsync. The value true enables Dvsync, and false disables Dvsync. |
+| [ArkUI_ContextHandle](capi-arkui-nativemodule-arkui-context8h.md) context | [in] Pointer to ArkUI_ContextHandle. |
+| bool enable | [in] Whether to enable Dvsync. The value true indicates that Dvsync is enabled, and the value false indicates that Dvsync is disabled. |
 
 **Returns**:
 
@@ -4086,5 +4087,33 @@ Sets the position compensation from the accepted child node to the accepted pare
 | Type | Description |
 | -- | -- |
 | int32_t | Return value. <ul><li>If the operation is successful, [ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode) is returned.</li> <li>If C API initialization fails, [ARKUI_ERROR_CODE_CAPI_INIT_ERROR](capi-error-code-h.md#arkui_errorcode) is returned.</li> <li>If the parameter is abnormal, [ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode) is returned.</li> <li>If the node is not admitted according to the required policy, [ARKUI_ERROR_CODE_NODE_IS_NOT_IN_ADOPTED_CHILDREN](capi-error-code-h.md#arkui_errorcode) is returned.</li></ul> |
+
+### OH_ArkUI_DisposeContext()
+
+```c
+int32_t OH_ArkUI_DisposeContext(ArkUI_ContextHandle context)
+```
+
+**Description**
+
+Destroys the UI context object.
+
+<!--Device-int32_t OH_ArkUI_DisposeContext(ArkUI_ContextHandle context)--><!--Device-int32_t OH_ArkUI_DisposeContext(ArkUI_ContextHandle context)-End-->
+
+**System capability**: SystemCapability.ArkUI.ArkUI.Full
+
+**Since**: 26.1.0
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [ArkUI_ContextHandle](capi-arkui-nativemodule-arkui-context8h.md) context | [in] Pointer to the UI context object to be destroyed. |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| int32_t | Return value. <ul><li> If the operation is successful, [ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode) is returned. </li> <li>If context is a null pointer, [ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode) is returned. </li></ul> |
 
 

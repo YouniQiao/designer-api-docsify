@@ -4,7 +4,7 @@ This module provides the capability of apperceiving on-screen content, including
 
 > **NOTE:** 
 > 
-> 1.This module provides the capability of apperceiving on-screen content, including obtaining page content, links, screenshots, and other information, identifying application scenarios such as reading and short video, providing entity information such as article titles and body text, as well as interaction information such as clicks and scrolling.
+> 1.The initial APIs of this module are supported since API version 20. Newly added APIs will be marked with a superscript to indicate their earliest API version.
 
 **Since:** 20
 

@@ -18,7 +18,7 @@ Swiper容器组件的控制器，可以将此对象绑定至Swiper组件，实�
 changeIndex(index: number, useAnimation?: boolean)
 ```
 
-翻至指定页面。
+翻至指定页面。翻页带动效切换过程，时长通过Swiper的duration属性设置。
 
 **起始版本：** 12
 
@@ -121,7 +121,7 @@ fakeDragBy(offset: number): boolean
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| offset | number | 是 | 需要模拟拖拽的拖拽距离。<br>正数表示向布局起点拖拽；负数表示向布局终点方向拖拽。<br>单位为：vp。 |
+| offset | number | 是 | 需要模拟拖拽的拖拽距离。<br>正数表示向主轴起点方向拖拽（横向布局时向左，纵向布局时向上）；负数表示向主轴终点方向拖拽（横向布局时向右，纵向布局时向下）。<br>单位：vp<br>取值范围：(-∞, +∞) |
 
 **返回值：**
 

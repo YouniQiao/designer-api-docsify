@@ -12,7 +12,9 @@ import { inputMethod } from '@kit.IMEKit';
 function switchInputMethod(bundleName: string, subtypeId?: string): Promise<void>
 ```
 
-切换输入法，使用promise异步回调。
+切换输入法，使用promise异步回调。<br> <br> 
+> **注意** <br> <br>
+> 该接口在评估管理开启时无法切换到其他输入法应用。
 
 **起始版本：** 11
 

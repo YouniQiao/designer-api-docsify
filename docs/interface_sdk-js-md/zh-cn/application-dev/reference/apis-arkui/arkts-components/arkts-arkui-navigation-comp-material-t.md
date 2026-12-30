@@ -4,7 +4,7 @@
 declare type Material = import('../api/@ohos.arkui.uiMaterial').default.Material
 ```
 
-导入用于Navigation组件的材质类型。
+系统材质对象基类。
 
 **类型：** import('../api/@ohos.arkui.uiMaterial').default.Material
 

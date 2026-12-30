@@ -20,6 +20,8 @@ interpolate(fraction : number) : number
 
 Calculates the interpolated value along the curve at the specified normalized time point.
 
+Physical curves such as **springMotion**, **responsiveSpringMotion**, and **interpolatingSpring** do not use normalized time. This method cannot return a valid interpolated value for these curves.
+
 **Since:** 9
 
 **Atomic service API:** This API can be used in atomic services since API version 11.

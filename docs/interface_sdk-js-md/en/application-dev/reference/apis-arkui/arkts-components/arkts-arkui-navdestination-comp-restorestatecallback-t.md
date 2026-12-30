@@ -20,4 +20,4 @@ Custom page state restore callback.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| savedState | Record&lt;string, Object&gt; &#124; null | Yes | Custom page state saved by onSaveState. |
+| savedState | Record&lt;string, Object&gt; &#124; null | Yes | State from **onSaveState**, or **null** if none was saved. |

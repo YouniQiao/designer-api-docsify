@@ -277,7 +277,7 @@ symmetricExtensible(value: boolean): BottomTabBarStyle
 
 | 类型 | 说明 |
 | --- | --- |
-| [BottomTabBarStyle](arkts-arkui-tabcontent-comp-bottomtabbarstyle-c.md) | 返回BottomTabBarStyle对象本身。 |
+| [BottomTabBarStyle](arkts-arkui-tabcontent-comp-bottomtabbarstyle-c.md) | 返回BottomTabBarStyle对象本身，用于链式调用。 |
 
 ## verticalAlign
 

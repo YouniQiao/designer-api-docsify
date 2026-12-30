@@ -130,6 +130,22 @@ tabBar(options: string | Resource | CustomBuilder | TabBarOptions)
 
 设置的内容超出tabBar页签时进行裁切。
 
+> **说明：** 
+> 
+> - TabContent组件不支持设置通用宽度属性，其宽度默认为Tabs父组件的宽度。
+> 
+> - TabContent组件不支持设置通用高度属性，其高度由Tabs父组件高度与TabBar组件高度决定。
+> 
+> - vertical属性为false时，上述2个限制交换。
+> 
+> - TabContent组件不支持内容过长时页面的滑动，如需页面滑动，可嵌套List使用。
+> 
+> - 建议对Tabs组件的所有TabContent子组件的tabBar属性，采用统一的参数类型。
+> 
+> - 若TabContent内部有可获焦组件，Tabs组件内TabContent组件和TabBar组件之间的走焦，仅支持通过键盘的方向键控制。
+> 
+> - TabBar的属性动态修改后，会重新进行渲染，更新相关属性并重置所有页签位置。
+
 **起始版本：** 7
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
@@ -202,7 +218,7 @@ tabBar(content: ComponentContent | SubTabBarStyle | BottomTabBarStyle | string |
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| content | [ComponentContent](../arkts-apis/arkts-arkui-componentcontent-c.md) &#124; [SubTabBarStyle](arkts-arkui-tabcontent-comp-subtabbarstyle-c.md) &#124; [BottomTabBarStyle](arkts-arkui-tabcontent-comp-bottomtabbarstyle-c.md) &#124; string &#124; [Resource](../arkts-apis/arkts-arkui-resource-t.md) &#124; [CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md) &#124; [TabBarOptions](arkts-arkui-tabcontent-comp-tabbaroptions-i.md) | 是 | Content displayed on the tab bar.<br>**ComponentContent**: encapsulation of the component content, which can be customized.<br>**SubTabBarStyle**: subtab style.<br>**BottomTabBarStyle**: style of the bottom and side tabs. The bottom style does not have the underline effect.<br>**string**: string type.<br>**Resource**: resource reference for importing strings from system or application resources.<br>**CustomBuilder**: builder that can take components as arguments.<br>**TabBarOptions**: options for configuring images and text content on the tabs. |
+| content | [ComponentContent](../arkts-apis/arkts-arkui-componentcontent-c.md) &#124; [SubTabBarStyle](arkts-arkui-tabcontent-comp-subtabbarstyle-c.md) &#124; [BottomTabBarStyle](arkts-arkui-tabcontent-comp-bottomtabbarstyle-c.md) &#124; string &#124; [Resource](../arkts-apis/arkts-arkui-resource-t.md) &#124; [CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md) &#124; [TabBarOptions](arkts-arkui-tabcontent-comp-tabbaroptions-i.md) | 是 | TabBar上显示内容。<br>ComponentContent： 组件内容的实体封装，可以设置自定义内容。<br>**说明：** <br>1.自定义内容不支持labelStyle属性。<br>2.自定义内容超出页签范围，则不显示超出部分。<br>3.自定义内容小于页签范围，则会居中对齐。<br>4.自定义内容异常或无可用显示组件，则显示空白。<br>SubTabBarStyle： 子页签样式。<br>BottomTabBarStyle： 底部页签和侧边页签样式，底部样式没有下划线效果。<br>string： 字符串类型。<br>Resource： 资源引用类型，引入系统资源或者应用资源中的字符串。<br>CustomBuilder： 构造器，内部可以传入组件。<br>TabBarOptions： 设置页签内的图片和文字内容。 |
 
 ## tabBarVisibility
 
@@ -210,7 +226,7 @@ tabBar(content: ComponentContent | SubTabBarStyle | BottomTabBarStyle | string |
 tabBarVisibility(visibility: TabVisibility, displayMode?: TabBarDisplayMode)
 ```
 
-设置选项卡的默认可见性。
+设置选项卡的可见性。未通过该接口设置时，选项卡可见性默认为TabVisibility.VISIBLE。
 
 > **说明：** 
 > 

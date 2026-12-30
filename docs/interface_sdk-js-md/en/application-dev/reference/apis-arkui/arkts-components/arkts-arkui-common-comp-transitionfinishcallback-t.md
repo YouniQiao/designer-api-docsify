@@ -6,6 +6,8 @@ declare type TransitionFinishCallback = (transitionIn: boolean) => void
 
 Represents the type of callback for the end of a component's transition animation.
 
+When a subtree is removed, only the root component is guaranteed to receive the disappearance callback. If a child transition ends after the root transition, the child has already been destroyed and its callback is skipped. For a given component, the callback runs after the last transition of the same type (appearance or disappearance) ends.
+
 **Since:** 12
 
 **Model restriction:** This API can be used only in the stage model.

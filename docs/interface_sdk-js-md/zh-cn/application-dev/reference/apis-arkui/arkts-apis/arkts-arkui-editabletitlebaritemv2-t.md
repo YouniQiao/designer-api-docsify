@@ -4,7 +4,7 @@
 export type EditableTitleBarItemV2 = EditableTitleBarMenuItemV2
 ```
 
-左侧图像项类型别名。
+左侧头像项类型别名。左侧头像不支持配置无障碍属性。
 
 **类型：** [EditableTitleBarMenuItemV2](arkts-arkui-arkui-advanced-editabletitlebarv2-editabletitlebarmenuitemv2-c.md)
 

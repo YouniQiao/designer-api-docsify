@@ -175,7 +175,7 @@ changeFlag(flag: PanelFlag): void
 将输入法应用的面板状态改变为其他[PanelFlag](arkts-ime-inputmethodengine-panelflag-e.md)形态，仅对[SOFT_KEYBOARD](arkts-ime-inputmethodengine-paneltype-e.md)生效。<br> <br> 
 > **注意** <br>
 > <br>
-> 当目标flag为26.1.0版本新增的FLAG_DETACHED时，仅限SOFT_KEYBOARD类型面板调用，其他类型面板调用时将返回错误码12800027。
+> 当目标flag为26.1.0版本新增的FLAG_DETACHED时，仅限SOFT_KEYBOARD类型面板调用，其他类型面板调用时将返回错误码12800017。
 
 **起始版本：** 10
 

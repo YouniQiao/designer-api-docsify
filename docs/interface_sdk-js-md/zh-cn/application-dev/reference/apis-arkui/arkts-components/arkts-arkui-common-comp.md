@@ -28,7 +28,7 @@ Common()
 
 | 名称 | 说明 |
 | --- | --- |
-| [@AnimatableExtend](arkts-arkui-common-comp-animatableextend-d.md#animatableextend) | @AnimatableExtend装饰器用于自定义可动画的属性方法，该装饰器内定义的函数在动画过程中会被逐帧调用，直到动画结束。 |
+| [@AnimatableExtend](arkts-arkui-common-comp-animatableextend-d.md#animatableextend) | @AnimatableExtend装饰器用于自定义可动画的属性方法，该装饰器内定义的函数需要配合animation属性使用，且必须在animation属性前调用，改变该属性值时才能使animation属性的动画效果生效。在动画过程中该函数会被逐帧调用，直到动画结束。该装饰器的常见用途有： 1. 使不可动画属性变为可动画属性，自定义数据运算规则使得属性能进行插值运算（即在动画起始值与终止值之间，按一定规则计算每一帧的中间值），再由动画驱动属性从起点值逐渐过渡到终点值。 2. 使属性逐帧变化，实现逐帧布局的效果。 - 可动画属性：属性方法在animation属性前调用时，改变该属性的值可使animation属性的动画效果生效，产生动画过渡效果。例如height、width、backgroundColor、translate属性，以及Text组件的fontSize属性等。 - 不可动画属性：属性方法在animation属性前调用时，改变该属性的值不能使animation属性的动画效果生效，属性突变无动画过渡效果。例如Polyline组件的points属性等。 |
 | [@BuilderParam](arkts-arkui-common-comp-builderparam-d.md#builderparam) | \@BuilderParam用于装饰指向[@Builder](arkts-arkui-common-comp-con.md#builder)函数的变量，使自定义组件能够接收外部传入的\@Builder函数，实现UI内容的自定义渲染。适用于需要将父组件的UI构建逻辑传递给子组件、实现组件内容动态定制的场景。 |
 | [@Component](arkts-arkui-common-comp-component-d.md#component) | \@Component装饰器能装饰struct关键字声明的结构体。struct被\@Component装饰后具备组件化的能力，可实现UI的封装与复用，适用于构建可复用的自定义组件、拆分复杂界面等场景。使用时需要实现build方法描述UI，一个struct只能被一个\@Component装饰。 |
 | [@ComponentV2](arkts-arkui-common-comp-componentv2-d.md#componentv2) | @ComponentV2主要配合状态管理V2使用，相比[\@Component](../../../ui/state-management/arkts-create-custom-components.md#component)，@ComponentV2支持对象的深度观测和深度监听，装饰器易用性高、拓展性强，适用于需要深度观测嵌套对象状态的场景。除非特别说明，@ComponentV2装饰的自定义组件将与@Component装饰的自定义组件保持相同的行为。 |
@@ -296,7 +296,7 @@ Common()
 | [BorderRadiusType](arkts-arkui-common-comp-borderradiustype-t.md) | 圆角类型。 |
 | [BuilderCallback](arkts-arkui-common-comp-buildercallback-t.md) | `BuilderCallback`是全局`@Builder`函数的类型别名，作为`mutableBuilder`函数的入参类型，用于指定待封装的全局`@Builder`函数。 |
 | [BuilderMethodDecorator](arkts-arkui-common-comp-buildermethoddecorator-t.md) | 定义带配置的Builder装饰器类型。 |
-| [CircleShape](arkts-arkui-common-comp-circleshape-t.md) | 导入CircleShape类型对象。 |
+| [CircleShape](arkts-arkui-common-comp-circleshape-t.md) | 用于clipShape和maskShape接口的圆形形状。 继承自BaseShape。 |
 | [ComponentContent](arkts-arkui-common-comp-componentcontent-t.md) | 组件内容的实体封装。 |
 | [Context](arkts-arkui-common-comp-context-t.md) | 返回当前组件所在Ability的Context，Context的具体类型为当前Ability关联的Context对象。例如：在UIAbility窗口中的页面调用该接口，返回类型为UIAbilityContext。在ExtensionAbility窗口中的页面调用该接口，返回类型为ExtensionContext。 |
 | [CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md) | 组件属性方法参数可使用CustomBuilder类型来自定义UI描述。 |
@@ -305,7 +305,7 @@ Common()
 | [DataSyncOptions](arkts-arkui-common-comp-datasyncoptions-t.md) | 作为startDataLoading的入参对象。 |
 | [DragSpringLoadingConfiguration](arkts-arkui-common-comp-dragspringloadingconfiguration-t.md) | 定义拖拽的悬停检测配置参数的接口。 |
 | [DrawContext](arkts-arkui-common-comp-drawcontext-t.md) | DrawContext |
-| [EllipseShape](arkts-arkui-common-comp-ellipseshape-t.md) | 导入EllipseShape类型对象。 |
+| [EllipseShape](arkts-arkui-common-comp-ellipseshape-t.md) | 用于clipShape和maskShape接口的椭圆形状。 继承自BaseShape。 |
 | [EnvDecorator](arkts-arkui-common-comp-envdecorator-t.md) | 定义EnvDecorator属性装饰器类型。 |
 | [ExtendVersionDecorator](arkts-arkui-common-comp-extendversiondecorator-t.md) | 定义带版本控制的Extend装饰器类型。 |
 | [Filter](arkts-arkui-common-comp-filter-t.md) | 导入Filter类型对象。 |
@@ -317,7 +317,7 @@ Common()
 | [ImageModifier](arkts-arkui-common-comp-imagemodifier-t.md) | 图片组件modifier对象。 |
 | [InputEventListener](arkts-arkui-common-comp-inputeventlistener-t.md) | 输入事件监听器回调函数类型。 |
 | [IntentionCode](arkts-arkui-common-comp-intentioncode-t.md) | 按键对应的意图。 |
-| [Matrix4Transit](arkts-arkui-common-comp-matrix4transit-t.md) | 为普通方法导入Matrix4Transit类型对象。 @typedef { import('../api/@ohos.matrix4').default.Matrix4Transit } Matrix4Transit |
+| [Matrix4Transit](arkts-arkui-common-comp-matrix4transit-t.md) | 矩阵对象。支持通过链式调用translate、scale、rotate、skew等方法组合多种变换效果。 @typedef { import('../api/@ohos.matrix4').default.Matrix4Transit } Matrix4Transit |
 | [MonitorDecorator](arkts-arkui-common-comp-monitordecorator-t.md) | @Monitor装饰器的实际类型。 |
 | [NavDestinationInfo](arkts-arkui-common-comp-navdestinationinfo-t.md) | NavDestinationInfo实例对象。 |
 | [NavigationInfo](arkts-arkui-common-comp-navigationinfo-t.md) | NavigationInfo实例对象。 |
@@ -332,12 +332,12 @@ Common()
 | [OnWillScrollCallback](arkts-arkui-common-comp-onwillscrollcallback-t.md) | 滚动组件滑动前触发的回调。 |
 | [OnWillStopDraggingCallback](arkts-arkui-common-comp-onwillstopdraggingcallback-t.md) | 滚动组件划动离手时触发的回调。 |
 | [Optional](arkts-arkui-common-comp-optional-t.md) | 定义可选类型，其值可以是undefined。 |
-| [PathShape](arkts-arkui-common-comp-pathshape-t.md) | 导入PathShape类型对象。 |
+| [PathShape](arkts-arkui-common-comp-pathshape-t.md) | 用于clipShape和maskShape接口的路径形状，继承自CommonShapeMethod。 |
 | [PixelMap](arkts-arkui-common-comp-pixelmap-t.md) | 图像像素类，用于读取或写入图像数据以及获取图像信息。 |
 | [PointerStyle](arkts-arkui-common-comp-pointerstyle-t.md) | 光标样式。 |
 | [PopupStateChangeCallback](arkts-arkui-common-comp-popupstatechangecallback-t.md) | 气泡状态变化事件回调。 |
 | [PromptActionDialogController](arkts-arkui-common-comp-promptactiondialogcontroller-t.md) | 从promptAction导入弹出框控制器类型 |
-| [RectShape](arkts-arkui-common-comp-rectshape-t.md) | 导入RectShape类型对象。 |
+| [RectShape](arkts-arkui-common-comp-rectshape-t.md) | 用于clipShape和maskShape接口的矩形形状。 继承自BaseShape。 |
 | [ReuseIdCallback](arkts-arkui-common-comp-reuseidcallback-t.md) | 获取复用标识ID的回调方法。 |
 | [ReusePoolOwnership](arkts-arkui-common-comp-reusepoolownership-t.md) | 全局复用池的持有类型。 |
 | [RouterPageInfo](arkts-arkui-common-comp-routerpageinfo-t.md) | RouterPageInfo实例对象。 |

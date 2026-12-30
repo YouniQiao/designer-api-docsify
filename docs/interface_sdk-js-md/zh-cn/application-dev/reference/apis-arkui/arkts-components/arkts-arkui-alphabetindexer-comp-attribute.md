@@ -167,7 +167,7 @@ itemBorderRadius(value: number)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | number | 是 | 设置索引项背板圆角半径。<br>。<br>单位为：vp。 |
+| value | number | 是 | 设置索引项背板圆角半径。<br>默认值：8vp<br>不支持百分比，小于0时按照0设置。<br>索引条背板圆角自适应变化（索引项圆角半径+4vp）。 |
 
 ## itemSize
 
@@ -274,7 +274,7 @@ API version 11及以前版本，提示弹窗背景颜色默认为0xFFFFFFFF，�
 
 对于API version 12至API version 24版本，默认为#66808080，显示为半透明的灰色。
 
-从API版本26.0.0开始，如果[popupBackground](#popupbackground) [popupBackgroundBlurStyle](#popupbackgroundblurstyle)均未被主动调用或参数value传入undefined，高档、中档算力设备默认显示为沉浸式材质ImmersiveStyle的THIN样式，低档算力设备默认显示为白色背景。
+从API版本26.0.0开始，如果[popupBackground](#popupbackground) [popupBackgroundBlurStyle](#popupbackgroundblurstyle)均未被主动调用或参数value传入undefined，高档、中档算力设备默认显示为沉浸式材质ImmersiveStyle的THICK样式，低档算力设备默认显示为白色背景。
 
 **起始版本：** 7
 
@@ -296,7 +296,7 @@ API version 11及以前版本，提示弹窗背景颜色默认为0xFFFFFFFF，�
 popupBackgroundBlurStyle(value: BlurStyle)
 ```
 
-设置提示弹窗的背景模糊材质。API版本26.0.0之前版本，未通过该接口设置时，默认为组件普通材质模糊，对应取值为BlurStyle中的COMPONENT_REGULAR。从API版本26.0.0开始，[popupBackground](#popupbackground)和popupBackgroundBlurStyle均未被主动调用或者传入undefined时，在高档、中档算力设备默认显示为沉浸式材质ImmersiveStyle的THIN样式，低档算力设备默认显示为白色背景。
+设置提示弹窗的背景模糊材质。API版本26.0.0之前版本，未通过该接口设置时，默认为组件普通材质模糊，对应取值为BlurStyle中的COMPONENT_REGULAR。从API版本26.0.0开始，[popupBackground](#popupbackground)和popupBackgroundBlurStyle均未被主动调用或者传入undefined时，在高档、中档算力设备默认显示为沉浸式材质ImmersiveStyle的THICK样式，低档算力设备默认显示为白色背景。
 
 **起始版本：** 12
 
@@ -334,7 +334,7 @@ popupColor(value: ResourceColor)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md) | 是 | 提示弹窗一级索引项文本颜色。<br>默认值：0xFF007DFF，显示为蓝色。 |
+| value | [ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md) | 是 | 提示弹窗一级索引项文本颜色。<br>默认值：0xFF007DFF，显示为不透明的蓝色。 |
 
 ## popupFont
 

@@ -4,7 +4,7 @@
 export declare class TreeListenerManagerV2
 ```
 
-树视图组件的监听管理器，可以将此对象绑定至树视图组件，然后通过它管理树视图监听器的变化，同一个监听管理器不可以控制多个树视图组件。
+树视图组件的监听管理器，用于管理树视图监听器的变化。将此对象绑定至树视图组件后使用，同一个监听管理器不可以控制多个树视图组件。该管理器采用单例模式设计，通过getInstance获取全局唯一实例，再通过getTreeListener获取监听器实例。
 
 **起始版本：** 26.0.0
 
@@ -64,4 +64,4 @@ getTreeListener(): TreeListenerV2
 
 | 类型 | 说明 |
 | --- | --- |
-| [TreeListenerV2](arkts-arkui-arkui-advanced-treeviewv2-treelistenerv2-c.md) | 返回获取到的树视图监听器实例。 |
+| [TreeListenerV2](arkts-arkui-arkui-advanced-treeviewv2-treelistenerv2-c.md) | 树视图监听器实例，用于注册或取消树视图节点的点击、添加、删除、修改、移动等事件监听。 |

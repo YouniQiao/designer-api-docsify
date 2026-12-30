@@ -27,4 +27,4 @@ declare type TabsCustomContentTransitionCallback = (from: number, to: number) =>
 
 | 类型 | 说明 |
 | --- | --- |
-| [TabContentAnimatedTransition](arkts-arkui-tabs-comp-tabcontentanimatedtransition-i.md) &#124; undefined | Information about the custom tab switching animation. |
+| [TabContentAnimatedTransition](arkts-arkui-tabs-comp-tabcontentanimatedtransition-i.md) &#124; undefined | 自定义切换动画相关信息。 |

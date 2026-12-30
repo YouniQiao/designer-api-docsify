@@ -21,5 +21,5 @@ declare type OnTabsAnimationStartCallback = (index: number, targetIndex: number,
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | index | number | 是 | 当前显示元素的索引，索引从0开始。 |
-| targetIndex | number | 是 | 当前显示元素的索引，索引从0开始。 |
+| targetIndex | number | 是 | 切换动画目标元素的索引，索引从0开始。 |
 | extraInfo | [TabsAnimationEvent](arkts-arkui-tabs-comp-tabsanimationevent-i.md) | 是 | 动画相关信息，包括主轴方向上当前显示元素和目标元素相对Tabs起始位置的位移，以及离手速度。 |

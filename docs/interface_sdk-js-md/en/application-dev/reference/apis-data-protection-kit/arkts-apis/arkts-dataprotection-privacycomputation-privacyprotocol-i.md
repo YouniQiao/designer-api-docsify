@@ -4,7 +4,7 @@
 interface PrivacyProtocol
 ```
 
-Defines the privacy protocol configuration, including the data set size and protocol type used for privacy-preserving computation.
+Defines the privacy protocol configuration, including the data set size and protocol type.
 
 **Since:** 26.0.1
 
@@ -24,7 +24,7 @@ import { privacyComputation } from '@kit.DataProtectionKit';
 dataSetSize: DataSetSize
 ```
 
-The data set size for the privacy protocol. Determines the number of comparisons that a single result ciphertext can contain. The total number of result ciphertexts generated is determined by elements.size / dataSetSize. Choose an appropriate data set size based on the number of elements in privacySearch and the acceptable size of each result ciphertext.
+Data set size of the privacy protocol.
 
 **Type:** [DataSetSize](arkts-dataprotection-privacycomputation-datasetsize-e.md)
 
@@ -44,7 +44,7 @@ The data set size for the privacy protocol. Determines the number of comparisons
 protocolType: ProtocolType
 ```
 
-The protocol type for the privacy computation. Determines the privacy-preserving computation method (PSI or PIR).
+Protocol type of privacy computing.
 
 **Type:** [ProtocolType](arkts-dataprotection-privacycomputation-protocoltype-e.md)
 

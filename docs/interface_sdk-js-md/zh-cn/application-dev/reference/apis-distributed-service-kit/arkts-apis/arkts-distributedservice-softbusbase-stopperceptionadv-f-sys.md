@@ -12,7 +12,7 @@ import { softbusBase } from '@kit.DistributedServiceKit';
 function stopPerceptionAdv(type: PerceptionType): Promise<void>
 ```
 
-停止当前所有者的感知广播。停止广播后，周边设备无法通过扫描发现当前设备。
+停止当前所有者的感知广播。停止广播后，周边设备将无法通过扫描发现当前设备。
 
 **起始版本：** 26.0.1
 

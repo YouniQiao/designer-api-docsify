@@ -4,7 +4,7 @@
 enum ProtocolType
 ```
 
-Enumerates the privacy protocol types. The protocol type determines the privacy-preserving computation method used for the search operation.
+Enumeration of the privacy protocol type, which determines the privacy search algorithm.
 
 **Since:** 26.0.1
 
@@ -18,7 +18,7 @@ Enumerates the privacy protocol types. The protocol type determines the privacy-
 PIR_PROTOCOL = 1
 ```
 
-Private Information Retrieval (PIR) protocol. Used to retrieve the value associated with a matched key in the dataset without revealing the key or the retrieved value.
+PIR protocol(privacy information retrieval). Retrieves the additional value that matches the target key in the data set without divulging the key and the retrieved value.
 
 **Since:** 26.0.1
 
@@ -36,7 +36,7 @@ Private Information Retrieval (PIR) protocol. Used to retrieve the value associa
 PSI_PROTOCOL = 0
 ```
 
-Private Set Intersection (PSI) protocol. Used to check whether a target element exists in the dataset without revealing the element or the dataset contents.
+PSI protocol(privacy set intersection). Determine whether the target element exists in the data set without disclosing the element and data set content.
 
 **Since:** 26.0.1
 

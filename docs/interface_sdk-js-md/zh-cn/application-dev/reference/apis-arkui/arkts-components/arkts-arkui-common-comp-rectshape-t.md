@@ -4,7 +4,7 @@
 declare type RectShape = import('../api/@ohos.arkui.shape').RectShape
 ```
 
-导入RectShape类型对象。
+用于clipShape和maskShape接口的矩形形状。 继承自BaseShape。
 
 **类型：** import('../api/@ohos.arkui.shape').RectShape
 

@@ -4,7 +4,7 @@
 interface SearchResult
 ```
 
-Defines the final search result after decryption, indicating whether a match was found and the optional attached value associated with the matched element.
+Defines the final search result after decryption, indicating whether a matching element was found, and the optional additional value associated with the matching element.
 
 **Since:** 26.0.1
 
@@ -24,7 +24,7 @@ import { privacyComputation } from '@kit.DataProtectionKit';
 attachedValues?: Uint8Array[]
 ```
 
-The attached value associated with the matched element. This field is available only when using PIR protocol and a match is found; it is undefined otherwise.
+The additional value associated with the matching element. This parameter is returned only when the PIR protocol is used and the matching is successful. Otherwise, the value is undefined.
 
 **Type:** Uint8Array[]
 
@@ -44,7 +44,7 @@ The attached value associated with the matched element. This field is available 
 matchedResult: boolean
 ```
 
-Indicates whether the privacy target was found in the dataset. True means a match was found; false means no match.
+Indicates whether the privacy target is found in the dataset. true indicates that a matching element is found. false: no match.
 
 **Type:** boolean
 

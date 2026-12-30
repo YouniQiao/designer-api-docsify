@@ -312,6 +312,12 @@ displayCount(value: number | string | SwiperAutoFill, swipeByGroup?: boolean)
 > - displayCount设置为'auto'时，若设置swipeByGroup为true，则单个子元素按组翻页，一次只能翻一页。在此情况下，建议开发者不设置swipeByGroup或者设置swipeByGroup为false。
 > 
 > - 从API version 18开始，该接口支持在[attributeModifier](arkts-arkui-common-comp-commonmethod-c.md#attributemodifier)中调用。
+> 
+> - 当Swiper子组件个数小于等于Swiper组件内容区内显示的节点总个数(totalDisplayCount = DisplayCount + prevMargin? (1 : 0) + nextMargin? (1 : 0))时，一般按照非循环模式布局处理，此时，前后边距对应子组件不显示，但依然会在视窗内占位。Swiper组件按照totalDisplayCount个数判断测算规格。例外情况如下：
+> 
+> - 当Swiper子组件个数等于Swiper组件内容区内显示的节点总个数且prevMargin和nextMargin都生效时，设置loop为true支持循环。
+> 
+> - 当Swiper子组件个数等于Swiper组件DisplayCount数 + 1，且prevMargin和nextMargin至少一个生效时，在非按组翻页模式下设置loop为true，会生成截图占位组件(如果使用图片异步加载等显示耗时较长的组件可能不能正确生成截图，不建议在该场景开启循环)，支持循环。
 
 当导航点样式设定为圆形导航点，视窗内显示子元素数量大于1（多页场景）<!--RP1--><!--RP1End-->，显示导航点数量情况如下表：
 
@@ -721,7 +727,7 @@ nextMargin(value: Length, ignoreBlank?: boolean)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | 是 | 后边距。不支持设置百分比。<br>默认值：0 |
+| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | 是 | 后边距。不支持设置百分比。<br>默认值：0<br>单位参考Length类型的说明。 |
 | ignoreBlank | boolean | 否 | 非loop场景下尾页不显示nextMargin。在非loop场景下，设置为true时，尾页不显示空白的nextMargin，尾页的右边缘与Swiper视窗右边缘对齐；设置false时，尾页显示空白nextMargin，尾页的右边缘与Swiper视窗右边缘的距离为nextMargin。<br>默认值：false <br>**说明：** <br>尾页场景下，prevMargin和nextMargin的值相加作为左边边距显示前一个页面。<br>**适用版本：** 12 |
 
 ## onAnimationEnd
@@ -733,6 +739,10 @@ onAnimationEnd(event: OnSwiperAnimationEndCallback)
 切换动画结束时触发该回调。
 
 当Swiper切换动效结束时触发，包括动画过程中手势中断，通过SwiperController调用finishAnimation。
+
+> **说明：** 
+> 
+> - 当翻页动画时长为0时，只有以下场景会触发该回调：滑动翻页、自动轮播、调用SwiperController.showNext()和SwiperController.showPrevious()接口以及手指点击导航点翻页。
 
 **起始版本：** 9
 
@@ -845,7 +855,7 @@ onContentDidScroll(handler: ContentDidScrollCallback)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| handler | [ContentDidScrollCallback](arkts-arkui-swiper-comp-contentdidscrollcallback-t.md) | 是 | Swiper滑动时触发的回调，返回true表示允许滑动，false表示不允许滑动。 |
+| handler | [ContentDidScrollCallback](arkts-arkui-swiper-comp-contentdidscrollcallback-t.md) | 是 | Swiper滑动时触发的回调。 |
 
 ## onContentWillScroll
 
@@ -877,7 +887,7 @@ Swiper滑动行为拦截事件，在滑动前触发。Swiper会依据该事件�
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| handler | [ContentWillScrollCallback](arkts-arkui-swiper-comp-contentwillscrollcallback-t.md) | 是 | Swiper滑动时触发的回调。 |
+| handler | [ContentWillScrollCallback](arkts-arkui-swiper-comp-contentwillscrollcallback-t.md) | 是 | Swiper滑动时触发的回调，返回true表示允许滑动，false表示不允许滑动。 |
 
 ## onGestureSwipe
 
@@ -938,6 +948,12 @@ onSelected(event: Callback<number>)
 
 当选中元素改变时触发该回调，返回值为当前选中的元素的索引值。
 
+> **说明：** 
+> 
+> - onSelected回调中不可修改swiper的index属性，不可调用SwiperController.changeIndex()、SwiperController.showNext()和SwiperController.showPrevious()方法。
+> 
+> - 与onChange的区别：onSelected在选中状态改变时立即触发，onChange在动画结束后触发。
+
 **起始版本：** 18
 
 **模型约束：** 此接口仅可在Stage模型下使用。
@@ -963,6 +979,10 @@ onUnselected(event: Callback<number>)
 ```
 
 当选中元素改变时触发该回调，返回值为将要隐藏的元素的索引值。
+
+> **说明：** 
+
+> onUnselected回调中不可修改swiper的index属性，不可调用SwiperController.changeIndex()、SwiperController.showNext()和SwiperController.showPrevious()方法。
 
 **起始版本：** 18
 
@@ -1040,7 +1060,7 @@ prevMargin(value: Length, ignoreBlank?: boolean)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | 是 | 前边距。不支持设置百分比。<br>默认值：0 |
+| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | 是 | 前边距。不支持设置百分比。<br>默认值：0<br>单位参考Length类型的说明。 |
 | ignoreBlank | boolean | 否 | 非loop场景下首页不显示prevMargin。在非loop场景下，设置为true时，首页不显示空白的prevMargin，首页的左边缘与Swiper视窗左边缘对齐；设置false时，首页显示空白prevMargin，首页的左边缘与Swiper视窗左边缘的距离为prevMargin。<br>默认值：false <br>**说明：** <br>首页场景下，prevMargin和nextMargin的值相加作为右边边距显示后一个页面。<br>**适用版本：** 12 |
 
 ## vertical

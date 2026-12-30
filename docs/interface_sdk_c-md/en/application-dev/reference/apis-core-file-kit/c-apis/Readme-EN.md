@@ -3,6 +3,7 @@
 - Module<!--corefilekit-module-->
     - [fileShare](capi-core-file-kit-fileshare.md)
     - [fileUri](capi-core-file-kit-fileuri.md)
+    - [VolumeManager](capi-core-file-kit-volumemanager.md)
     - [Archive](capi-core-file-kit-archive.md)
     - [FileIO](capi-core-file-kit-fileio.md)
     - [CloudDisk](capi-core-file-kit-clouddisk.md)
@@ -11,6 +12,8 @@
 - Header file<!--corefilekit-headerfile-->
     - [oh_file_share.h](capi-oh-file-share-h.md)
     - [oh_file_uri.h](capi-oh-file-uri-h.md)
+    - [oh_volume_manager.h](capi-oh-volume-manager-h.md)
+    - [volume_manager_error_code.h](capi-volume-manager-error-code-h.md)
     - [oh_archive.h](capi-oh-archive-h.md)
     - [oh_archive_errcode.h](capi-oh-archive-errcode-h.md)
     - [oh_fileio.h](capi-oh-fileio-h.md)
@@ -25,6 +28,9 @@
 - Struct<!--corefilekit-struct-->
     - [FileShare_PolicyErrorResult](capi-fileshare-fileshare-policyerrorresult.md)
     - [FileShare_PolicyInfo](capi-fileshare-fileshare-policyinfo.md)
+    - [OH_VolumeManager_Disk](capi-volumemanager-oh-volumemanager-disk.md)
+    - [OH_VolumeManager_Volume](capi-volumemanager-oh-volumemanager-volume.md)
+    - [OH_VolumeManager_BurnOption](capi-volumemanager-oh-volumemanager-burnoption.md)
     - [OH_Archive_StreamInfo](capi-archive-oh-archive-streaminfo.md)
     - [OH_Archive_Stream_Config](capi-archive-oh-archive-stream-config.md)
     - [ArchiveWriteCtx](capi-archive-archivewritectx.md)

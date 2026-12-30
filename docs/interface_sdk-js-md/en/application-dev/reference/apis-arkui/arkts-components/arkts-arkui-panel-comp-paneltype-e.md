@@ -6,6 +6,8 @@ declare enum PanelType
 
 Sets the type of sliding panel.
 
+Use **SheetSize** instead.
+
 **Since:** 7
 
 **Deprecated since:** 12

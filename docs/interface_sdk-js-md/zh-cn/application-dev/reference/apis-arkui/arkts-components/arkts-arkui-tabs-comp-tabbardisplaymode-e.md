@@ -4,7 +4,7 @@
 declare enum TabBarDisplayMode
 ```
 
-枚举不同Tabs容器大小下标签栏的实际显示方式。此枚举用于[barDisplayModeBreakpoint](arkts-arkui-tabs-comp-attribute.md#bardisplaymodebreakpoint)中指定不同断点大小的显示模式。只有当**TabBarStyle**设置为**侧栏自适应表**或**侧栏**。
+不同Tabs容器断点下页签栏的实际显示模式枚举。该枚举用于[barDisplayModeBreakpoint](arkts-arkui-tabs-comp-attribute.md#bardisplaymodebreakpoint)接口指定不同断点下的显示模式。
 
 **起始版本：** 26.0.1
 

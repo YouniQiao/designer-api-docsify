@@ -206,7 +206,7 @@ onAnimationEnd(handler: Optional<AnimationEndHandler>)
 
 切换动画结束时触发该回调。
 
-当ArcSwiper切换动效结束时触发，包括动画过程中手势中断或通过[SwiperController](arkts-arkui-swiper-comp-swipercontroller-c.md)调用finishAnimation。参数为动画结束后的index值，多列ArcSwiper时，index为最左侧组件的索引。
+当ArcSwiper切换动效结束时触发，包括动画过程中手势中断或通过[ArcSwiperController](arkts-arkui-arcswiper-comp-arcswipercontroller-c.md)调用finishAnimation。参数为动画结束后的index值，多列ArcSwiper时，index为最左侧组件的索引。
 
 **起始版本：** 18
 

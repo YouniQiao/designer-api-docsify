@@ -12,7 +12,7 @@ import { softbusBase } from '@kit.DistributedServiceKit';
 function startPerceptionScan(type: PerceptionType, cycle: PerceptionCycle): Promise<void>
 ```
 
-开始对当前owner进行感知扫描。启动扫描后，周围的设备广播可以被发现。发现的设备可以通过调用[getPerceptionDeviceList](arkts-distributedservice-softbusbase-getperceptiondevicelist-f-sys.md).
+开始对当前owner进行感知扫描。启动扫描后，周围广播的设备可以被发现。发现的设备可以通过调用[getPerceptionDeviceList](arkts-distributedservice-softbusbase-getperceptiondevicelist-f-sys.md)获取。
 
 **起始版本：** 26.0.1
 

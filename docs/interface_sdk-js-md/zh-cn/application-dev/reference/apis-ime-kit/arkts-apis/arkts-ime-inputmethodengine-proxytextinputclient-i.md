@@ -408,7 +408,7 @@ sendKeyFunction(action: number): Promise<void>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| action | number | 是 | 功能键动作。<br>取值限定为整数。 |
+| action | number | 是 | 功能键键值，取值须为[常量](arkts-ime-inputmethodengine.md)中的ENTER_KEY_TYPE_*值，如ENTER_KEY_TYPE_UNSPECIFIED或ENTER_KEY_TYPE_DONE。 |
 
 **返回值：**
 

@@ -38,7 +38,7 @@ offInputStart(callback?: ProxyInputStartCallback): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [ProxyInputStartCallback](arkts-ime-inputmethodengine-proxyinputstartcallback-t.md) | 否 | 可选，当编辑框请求代理输入法。 |
+| callback | [ProxyInputStartCallback](arkts-ime-inputmethodengine-proxyinputstartcallback-t.md) | 否 | 需要取消订阅的inputStart事件回调函数。省略时取消该事件的全部回调。 |
 
 ## offKeyboardHide
 
@@ -60,7 +60,7 @@ offKeyboardHide(callback?: Callback<void>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;void&gt; | 否 | 可选，当代理键盘隐藏时调用的回调。 |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;void&gt; | 否 | 需要取消订阅的keyboardHide事件回调函数。省略时取消该事件的全部回调。 |
 
 ## offKeyboardShow
 
@@ -82,7 +82,7 @@ offKeyboardShow(callback?: Callback<void>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;void&gt; | 否 | 可选，当显示代理键盘时调用的回调。 |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;void&gt; | 否 | 需要取消订阅的keyboardShow事件回调函数。省略时取消该事件的全部回调。 |
 
 ## offUnregister
 
@@ -104,7 +104,7 @@ offUnregister(callback?: Callback<void>): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;void&gt; | 否 | 可选，代理输入法被动注销时调用的回调。 |
+| callback | [Callback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-callback-i.md)&lt;void&gt; | 否 | 需要取消订阅的unregister事件回调函数。省略时取消该事件的全部回调。 |
 
 ## onInputStart
 

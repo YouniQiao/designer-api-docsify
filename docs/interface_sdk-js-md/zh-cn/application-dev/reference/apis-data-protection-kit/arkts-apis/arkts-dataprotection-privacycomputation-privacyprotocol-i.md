@@ -4,7 +4,7 @@
 interface PrivacyProtocol
 ```
 
-定义隐私协议配置，包括数据集大小、协议类型等。用于隐私保护计算。
+定义隐私协议配置，包括数据集大小与协议类型。
 
 **起始版本：** 26.0.1
 
@@ -24,7 +24,7 @@ import { privacyComputation } from '@kit.DataProtectionKit';
 dataSetSize: DataSetSize
 ```
 
-隐私协议的数据集大小。确定比较次数单个结果密文可以包含。结果密文总数生成的是由element.size/dataSetSize决定的。选择合适的数据集大小基于隐私搜索中元素的数量和每个元素的可接受大小结果密文。
+隐私协议的数据集大小。
 
 **类型：** [DataSetSize](arkts-dataprotection-privacycomputation-datasetsize-e.md)
 
@@ -44,7 +44,7 @@ dataSetSize: DataSetSize
 protocolType: ProtocolType
 ```
 
-隐私计算的协议类型。决定隐私保护计算方法（PSI或PIR）。
+隐私计算的协议类型。
 
 **类型：** [ProtocolType](arkts-dataprotection-privacycomputation-protocoltype-e.md)
 

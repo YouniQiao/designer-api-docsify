@@ -69,4 +69,4 @@ onExit(event: PageTransitionCallback): PageTransitionExitInterface
 
 | 类型 | 说明 |
 | --- | --- |
-| [PageTransitionExitInterface](arkts-arkui-pagetransitionenter-comp-pagetransitionexitinterface-i.md) |  |
+| [PageTransitionExitInterface](arkts-arkui-pagetransitionenter-comp-pagetransitionexitinterface-i.md) | 返回当前退场转场对象，用于链式调用。 |

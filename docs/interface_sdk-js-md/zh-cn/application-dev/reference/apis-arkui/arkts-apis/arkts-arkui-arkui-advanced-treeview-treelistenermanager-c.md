@@ -64,4 +64,4 @@ getTreeListener(): TreeListener
 
 | 类型 | 说明 |
 | --- | --- |
-| [TreeListener](arkts-arkui-arkui-advanced-treeview-treelistener-c.md) | treeListener object |
+| [TreeListener](arkts-arkui-arkui-advanced-treeview-treelistener-c.md) | 返回获取到的监听器。 |

@@ -29,13 +29,13 @@ BASIC = 0
 ## FULL
 
 ```TypeScript
-FULL
+FULL = 1
 ```
 
 完全访问模式，不做限制，可以访问网络。
 
 **起始版本：** 11
 
-<!--Device-SecurityMode-FULL--><!--Device-SecurityMode-FULL-End-->
+<!--Device-SecurityMode-FULL = 1--><!--Device-SecurityMode-FULL = 1-End-->
 
 **系统能力：** SystemCapability.MiscServices.InputMethodFramework

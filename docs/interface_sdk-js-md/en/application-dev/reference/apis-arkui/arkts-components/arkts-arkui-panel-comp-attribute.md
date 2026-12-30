@@ -24,6 +24,8 @@ backgroundMask(color: ResourceColor)
 
 Called when the panel background mask is requested.
 
+Use **SheetOptions.maskColor** instead.
+
 **Since:** 9
 
 **Deprecated since:** 12
@@ -49,6 +51,8 @@ customHeight(value: Dimension | PanelHeight)
 ```
 
 Sets the height. It is valid only when PanelType is set to Custom.
+
+Use **SheetOptions.height** instead.
 
 **Since:** 10
 
@@ -76,6 +80,8 @@ dragBar(value: boolean)
 
 Called when determining whether dragbar exists.
 
+Use **SheetOptions.dragBar** instead.
+
 **Since:** 7
 
 **Deprecated since:** 12
@@ -101,6 +107,8 @@ fullHeight(value: number | string)
 ```
 
 Called when the height in the full state is specified.
+
+Use **SheetOptions.height** instead.
 
 **Since:** 7
 
@@ -128,6 +136,8 @@ halfHeight(value: number | string)
 
 Called when the height in the half state is specified.
 
+Use **SheetOptions.height** instead.
+
 **Since:** 7
 
 **Deprecated since:** 12
@@ -154,6 +164,8 @@ miniHeight(value: number | string)
 
 Called when the height in the mini state is specified.
 
+Use **SheetOptions.height** instead.
+
 **Since:** 7
 
 **Deprecated since:** 12
@@ -179,6 +191,8 @@ mode(value: PanelMode)
 ```
 
 Called when the initial state of the slidable panel is set.
+
+Use **SheetOptions.preferType** instead.
 
 **Since:** 7
 
@@ -267,6 +281,8 @@ onHeightChange(callback: (value: number) => void)
 
 Called when height of the panel is changed
 
+Use **SheetOptions.onHeightDidChange** instead.
+
 **Since:** 9
 
 **Deprecated since:** 12
@@ -292,6 +308,8 @@ show(value: boolean)
 ```
 
 Called when the panel slidable panel pops up.
+
+Use the **isShow** parameter of **bindSheet** instead.
 
 **Since:** 7
 
@@ -319,6 +337,8 @@ showCloseIcon(value: boolean)
 
 Called when the panel show close icon.
 
+Use **SheetOptions.showClose** instead.
+
 **Since:** 10
 
 **Deprecated since:** 12
@@ -344,6 +364,8 @@ type(value: PanelType)
 ```
 
 Called when the slidable panel type is set.
+
+Use **SheetOptions.preferType** instead.
 
 **Since:** 7
 

@@ -4,7 +4,7 @@
 enum DataSetSize
 ```
 
-Enumerates the data set sizes supported by the privacy protocol. The data set size defines the number of comparisons that a single result ciphertext can contain. The total number of result ciphertexts generated is determined by elements.size / dataSetSize. Choose an appropriate data set size based on the number of elements in privacySearch and the acceptable size of each result ciphertext.
+Enumerates the data set sizes supported by the privacy protocol. The dataset size defines the number of comparisons that can be contained in a single result ciphertext. The total number of generated result ciphertexts is determined by elements.size/dataSetSize. Select an appropriate value based on the number of elements in the privacy search and the acceptable size of each result ciphertext.
 
 **Since:** 26.0.1
 

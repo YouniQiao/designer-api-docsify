@@ -38,7 +38,7 @@
 
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
-| [typedef void (\*OH_ArkUI_NativeModule_UIInfoCollectionInteractionJsonCallback)(const OH_ArkUI_NativeModule_UIJsonWrapper \*json, void \*userData)](#oh_arkui_nativemodule_uiinfocollectioninteractionjsoncallback) | OH_ArkUI_NativeModule_UIInfoCollectionInteractionJsonCallback | 定义接收感知到的交互事件的回调类型。<br> 回调通过借用的[OH_ArkUI_NativeModule_UIJsonWrapper](capi-arkui-nativemodule-oh-arkui-nativemodule-uijsonwrapper.md)对象接收事件数据， 不取得该对象的所有权。对象仅在本次回调执行期间有效，回调不得保留或销毁该对象。 事件数据中的所有位置坐标均相对于屏幕（显示器），单位为物理像素（px）。 事件数据顶层始终包含schemaVersion字段。 顶层结构为{ "schemaVersion": 1, "type": "<event type>", ... }。<br> 各事件类型对应的字段见下方列表。 - 点击手势或点击事件：id、point、count、fingers。 - 长按手势：id、point、actualDuration（毫秒）、action（"end"）。 - 拖动手势：id、point、direction、action（"start" \| "end" \| "cancel"）。 - 捏合手势：id、point（由[x, y]组成的数组）、fingers、action（"start" \| "end" \| "cancel"）； 仅在"end"时包含scale字段。 - 旋转手势：id、point（由[x, y]组成的数组）、fingers、action（"start" \| "end" \| "cancel"）； 仅在"end"时包含angle字段，单位为度。 - 滑动手势：id、downPoint（由[x, y]组成的数组）、upPoint（由[x, y]组成的数组）、 direction、speed、actualSpeed。 - 拖拽事件：action（"start" \| "end"）；"start"时包含id、point、hostName、actualDuration； "end"时包含point、dropResult（"success" \| "fail"）、id（目标节点ID，仅在成功时包含）、hostName。 - 触摸事件：action（"down" \| "up"）、fingerId、point；"down"时还包含id（命中节点ID）。 |
+| [typedef void (\*OH_ArkUI_NativeModule_UIInfoCollectionInteractionJsonCallback)(const OH_ArkUI_NativeModule_UIJsonWrapper \*json, void \*userData)](#oh_arkui_nativemodule_uiinfocollectioninteractionjsoncallback) | OH_ArkUI_NativeModule_UIInfoCollectionInteractionJsonCallback | 定义接收感知到的交互事件的回调类型。<br> 回调通过借用的[OH_ArkUI_NativeModule_UIJsonWrapper](capi-arkui-nativemodule-oh-arkui-nativemodule-uijsonwrapper.md)对象接收事件数据， 不取得该对象的所有权。对象仅在本次回调执行期间有效，回调不得保留或销毁该对象。 事件数据中的所有位置坐标均相对于屏幕（显示器），单位为物理像素（px）。 事件数据顶层始终包含schemaVersion字段。 顶层结构为{ "schemaVersion": "<协议版本号>", "type": "<事件类型>", ... }。<br> 各事件类型对应的字段见下方列表。 - 点击手势或点击事件：id、point、count、fingers。 - 长按手势：id、point、actualDuration（毫秒）、action（"end"）。 - 拖动手势：id、point、direction、action（"start" \| "end" \| "cancel"）。 - 捏合手势：id、point（由[x, y]组成的数组）、fingers、action（"start" \| "end" \| "cancel"）； 仅在"end"时包含scale字段。 - 旋转手势：id、point（由[x, y]组成的数组）、fingers、action（"start" \| "end" \| "cancel"）； 仅在"end"时包含angle字段，单位为度。 - 滑动手势：id、downPoint（由[x, y]组成的数组）、upPoint（由[x, y]组成的数组）、 direction、speed、actualSpeed。 - 拖拽事件：action（"start" \| "end"）；"start"时包含id、point、hostName、actualDuration； "end"时包含point、dropResult（"success" \| "fail"）、id（目标节点ID，仅在成功时包含）、hostName。 - 触摸事件：action（"down" \| "up"）、fingerId、point；"down"时还包含id（命中节点ID）。 |
 | [ArkUI_ErrorCode OH_ArkUI_NativeModule_UIInfoCollectionRegisterInteractionObserver(ArkUI_ContextHandle uiContext, uint32_t eventMask, uint32_t \*registerID, OH_ArkUI_NativeModule_UIInfoCollectionInteractionJsonCallback callback, void \*userData)](#oh_arkui_nativemodule_uiinfocollectionregisterinteractionobserver) | - | 注册UI交互事件观察者。<br> 该函数不是线程安全的，不能在非UI线程中调用。 观察者仅接收eventMask指定类型的事件回调。同一个UI实例可以注册多个观察者。 使用相同的callback和userData组合重复注册，会创建一个新的独立观察者，并分配新的注册ID。<br> 不再使用观察者时，必须调用[OH_ArkUI_NativeModule_UIInfoCollectionUnregisterInteractionObserver()](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uiinfocollectionunregisterinteractionobserver) 注销回调。 |
 | [ArkUI_ErrorCode OH_ArkUI_NativeModule_UIInfoCollectionUnregisterInteractionObserver(uint32_t registerID)](#oh_arkui_nativemodule_uiinfocollectionunregisterinteractionobserver) | - | 注销交互事件观察者。<br> 本次调用完成后，不再调用对应的回调函数。<br> 该函数不是线程安全的，不能在非UI线程中调用。 |
 | [typedef void (\*OH_ArkUI_NativeModule_UIAgentJsonCallback)(ArkUI_ContextHandle context, uint64_t requestId, ArkUI_ErrorCode errorCode, OH_ArkUI_NativeModule_UIJsonWrapper \*json, void \*userData)](#oh_arkui_nativemodule_uiagentjsoncallback) | OH_ArkUI_NativeModule_UIAgentJsonCallback | 定义异步JSON树采集请求完成时调用的回调函数类型。<br> 每个被接受的请求均在UI线程上触发且仅触发一次回调。 仅当errorCode为ARKUI_ERROR_CODE_NO_ERROR时，回调才会接收非NULL的JSON对象并取得其所有权。 调用方必须调用OH_ArkUI_NativeModule_UIJsonWrapperDestroy释放该对象。 |
@@ -60,7 +60,7 @@
 | [ArkUI_ErrorCode OH_ArkUI_NativeModule_UIContentChangeEventGetType(const OH_ArkUI_NativeModule_UIContentChangeEvent\* event, OH_ArkUI_NativeModule_UIContentChangeEventType\* type)](#oh_arkui_nativemodule_uicontentchangeeventgettype) | - | 从ArkUI状态变化事件快照中获取事件类型。 |
 | [ArkUI_ErrorCode OH_ArkUI_NativeModule_UIContentChangeEventGetTimestamp(const OH_ArkUI_NativeModule_UIContentChangeEvent\* event, uint64_t\* nanoTimestamp)](#oh_arkui_nativemodule_uicontentchangeeventgettimestamp) | - | 获取ArkUI状态变化事件快照的单调时间戳。<br> 该时间戳在事件完成时记录，单位为纳秒，使用单调时钟，不表示日历时间。 |
 | [ArkUI_ErrorCode OH_ArkUI_NativeModule_UIContentChangeEventGetContext(const OH_ArkUI_NativeModule_UIContentChangeEvent\* event, ArkUI_ContextHandle\* uiContext)](#oh_arkui_nativemodule_uicontentchangeeventgetcontext) | - | 获取与ArkUI状态变化事件快照关联的UI上下文。<br> 返回的句柄为借用句柄，调用方不拥有其所有权，不得释放该句柄，也不得在回调返回后使用该句柄。 |
-| [ArkUI_ErrorCode OH_ArkUI_NativeModule_UIContentChangeEventGetContentChangeEventJson(const OH_ArkUI_NativeModule_UIContentChangeEvent\* event, const OH_ArkUI_NativeModule_UIJsonWrapper\*\* json)](#oh_arkui_nativemodule_uicontentchangeeventgetcontentchangeeventjson) | - | 从ArkUI状态变化事件快照中获取内容变化事件详情，并以JSON数据对象返回。<br> JSON输出的顶层包含schemaVersion字段，并包含内容变化类型、触发节点、目标节点、浮层类型， 以及根据事件类别决定是否包含的子树转储信息。<br> 页面事件标识目标页面，滚动事件标识发生滚动的节点，浮层事件标识浮层节点并提供浮层类型，例如"dialog"。 触发节点是引起内容变化的节点，在浮层事件和一般的开始、结束场景中可用。 对于页面事件和滚动事件，如果无法提供触发节点，则该节点为NULL。 如果无法提供目标节点，操作仍然成功，返回的JSON中仍包含schemaVersion字段。 JSON数据对象中引用的句柄均为借用句柄，不得释放，也不得在回调返回后使用。 |
+| [ArkUI_ErrorCode OH_ArkUI_NativeModule_UIContentChangeEventGetContentChangeEventJson(const OH_ArkUI_NativeModule_UIContentChangeEvent\* event, const OH_ArkUI_NativeModule_UIJsonWrapper\*\* json)](#oh_arkui_nativemodule_uicontentchangeeventgetcontentchangeeventjson) | - | 从ArkUI状态变化事件快照中获取内容变化事件详情，并以JSON封装对象返回。<br> JSON输出的顶层包含schemaVersion字段，并包含内容变化类型、触发节点、目标节点、浮层类型， 以及根据事件类别决定是否包含的子树转储信息。<br> 页面事件标识目标页面，滚动事件标识发生滚动的节点，浮层事件标识浮层节点并提供浮层类型，例如"dialog"。 触发节点是引起内容变化的节点，在浮层事件和一般的开始、结束场景中可用。 对于页面事件和滚动事件，如果无法提供触发节点，则该节点为NULL。 如果无法提供目标节点，操作仍然成功，返回的JSON中仍包含schemaVersion字段。 JSON封装对象中引用的句柄均为借用句柄，不得释放，也不得在回调返回后使用。 |
 | [typedef void (\*OH_ArkUI_NativeModule_ImageCollectionCallback)(ArkUI_ErrorCode errorCode, OH_ArkUI_NativeModule_ImageCollection\* collection, void\* userData)](#oh_arkui_nativemodule_imagecollectioncallback) | OH_ArkUI_NativeModule_ImageCollectionCallback | 定义用于返回ArkUI节点图像采集结果的回调函数类型。<br> 对于每个被接受的请求，框架都会在UI线程上调用且仅调用一次此回调。每个非<b>NULL</b>的 <b>collection</b>都会转移给调用方。即使部分结果项失败，也会返回集合。 调用方必须调用<b>OH_ArkUI_NativeModule_ImageCollectionDestroy</b>释放每个非<b>NULL</b>集合。<br> 框架将<b>userData</b>原样传回，不会解引用该指针，也不会复制或释放其指向的对象。 调用方必须保证该对象在回调结束使用前一直有效。 |
 | [ArkUI_ErrorCode OH_ArkUI_NativeModule_GetImagesByNodeIdAsync(ArkUI_ContextHandle context, const int32_t\* nodeIds, uint32_t count, OH_ArkUI_NativeModule_ImageCollectionCallback callback, void\* userData)](#oh_arkui_nativemodule_getimagesbynodeidasync) | - | 异步采集指定ArkUI节点ID对应的图像。<br> 单次请求可包含<b>1</b>到<b>20</b>个互不重复的节点ID。 框架会在本函数返回前复制<b>nodeIds</b>数组。 如果<b>count</b>小于等于<b>0</b>或大于<b>20</b>，本函数返回 [ARKUI_ERROR_CODE_PARAM_OUT_OF_RANGE](capi-error-code-h.md#arkui_errorcode)。<br> 每个被接受的节点ID在结果集合中都有对应的结果项，即使未找到该节点或无法截取其图像。 对于<b>Image</b>节点，如果可以获取其源<b>PixelMap</b>，则返回完整的源<b>PixelMap</b>； 否则，对节点边界内的渲染内容进行截图。非<b>Image</b>节点同样对节点边界内的渲染内容进行截图。 节点无需处于可见状态。<br> 如果找不到请求的节点ID对应的ArkUI节点，对应结果项会报告 <b>ARKUI_ERROR_CODE_NODE_NOT_FOUND</b>，调用方应检查节点ID。 截图超时时，对应结果项报告<b>ARKUI_ERROR_CODE_COMPONENT_SNAPSHOT_TIMEOUT</b>，调用方可以重试请求。 消费集合中的结果项时可以获取该结果项的错误码。 任一结果项失败时，回调会报告[ARKUI_ERROR_CODE_COLLECTION_PARTIAL_FAILED](capi-error-code-h.md#arkui_errorcode)，但仍会返回集合。<br> 调用方可以从任意线程调用本函数。对于每个被接受的请求， 框架都会在<b>context</b>关联的UI线程上调用且仅调用一次<b>callback</b>。 如果上一次请求尚未完成，本函数返回[ARKUI_ERROR_CODE_COMMAND_UNFINISHED](capi-error-code-h.md#arkui_errorcode)。 调用方必须等待该请求完成后再提交下一次请求。 |
 | [ArkUI_ErrorCode OH_ArkUI_NativeModule_ImageCollectionTakeItemByNodeId(OH_ArkUI_NativeModule_ImageCollection\* collection, int32_t nodeId, OH_PixelmapNative\*\* outPixelmap, ArkUI_ErrorCode\* outItemError)](#oh_arkui_nativemodule_imagecollectiontakeitembynodeid) | - | 取出指定节点ID对应的结果。<br> 对于图像采集成功的结果项，本函数将<b>PixelMap</b>的所有权转移给调用方。 调用方必须调用<b>OH_PixelmapNative_Destroy</b>释放该对象。 本函数也可取出图像采集失败的结果项，此时会将<b>*outPixelmap</b>设置为<b>NULL</b>， 并将该结果项的错误码写入<b>*outItemError</b>。集合中每个节点ID对应的结果仅可取出一次。<br> 销毁集合时，仅释放调用方尚未取出的<b>PixelMap</b>实例， 已转移给调用方的<b>PixelMap</b>不会因此失效。<br> 调用方不得针对同一个集合，将本函数与其他集合操作接口并发调用。 |
@@ -205,7 +205,7 @@ typedef void (*OH_ArkUI_NativeModule_UIInfoCollectionInteractionJsonCallback)(co
 
 **描述：**
 
-定义接收感知到的交互事件的回调类型。<br> 回调通过借用的[OH_ArkUI_NativeModule_UIJsonWrapper](capi-arkui-nativemodule-oh-arkui-nativemodule-uijsonwrapper.md)对象接收事件数据， 不取得该对象的所有权。对象仅在本次回调执行期间有效，回调不得保留或销毁该对象。 事件数据中的所有位置坐标均相对于屏幕（显示器），单位为物理像素（px）。 事件数据顶层始终包含schemaVersion字段。 顶层结构为{ "schemaVersion": 1, "type": "<event type>", ... }。<br> 各事件类型对应的字段见下方列表。
+定义接收感知到的交互事件的回调类型。<br> 回调通过借用的[OH_ArkUI_NativeModule_UIJsonWrapper](capi-arkui-nativemodule-oh-arkui-nativemodule-uijsonwrapper.md)对象接收事件数据， 不取得该对象的所有权。对象仅在本次回调执行期间有效，回调不得保留或销毁该对象。 事件数据中的所有位置坐标均相对于屏幕（显示器），单位为物理像素（px）。 事件数据顶层始终包含schemaVersion字段。 顶层结构为{ "schemaVersion": "<协议版本号>", "type": "<事件类型>", ... }。<br> 各事件类型对应的字段见下方列表。
 
 - 点击手势或点击事件：id、point、count、fingers。
 - 长按手势：id、point、actualDuration（毫秒）、action（"end"）。
@@ -226,8 +226,8 @@ typedef void (*OH_ArkUI_NativeModule_UIInfoCollectionInteractionJsonCallback)(co
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const OH_ArkUI_NativeModule_UIJsonWrapper](capi-arkui-nativemodule-oh-arkui-nativemodule-uijsonwrapper.md) \*json | [入参] 借用的JSON对象，仅在本次回调执行期间有效。 |
-| void \*userData | [入参] 注册时传入的自定义用户数据，可以为NULL。框架不取得其所有权， 也不会解引用或释放该指针。 |
+| [const OH_ArkUI_NativeModule_UIJsonWrapper](capi-arkui-nativemodule-oh-arkui-nativemodule-uijsonwrapper.md) \*json | [in] 借用的JSON对象，仅在本次回调执行期间有效。 |
+| void \*userData | [in] 注册时传入的自定义用户数据，可以为NULL。框架不取得其所有权， 也不会解引用或释放该指针。 |
 
 ### OH_ArkUI_NativeModule_UIInfoCollectionRegisterInteractionObserver()
 
@@ -249,11 +249,11 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_UIInfoCollectionRegisterInteractionObserve
 
 | 参数项 | 描述 |
 | -- | -- |
-| [ArkUI_ContextHandle](capi-arkui-nativemodule-arkui-context8h.md) uiContext | [入参] 指向UI实例的指针，不能为NULL。 |
-| uint32_t eventMask | [入参] 要监听的事件类型位掩码，由 [OH_ArkUI_NativeModule_UIInfoCollection_InteractionEventType](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uiinfocollection_interactioneventtype)的枚举值按位或组合而成。 支持的标志位范围为OH_ARKUI_NATIVEMODULE_UIINFOCOLLECTION_INTERACTION_EVENT_TAP至 OH_ARKUI_NATIVEMODULE_UIINFOCOLLECTION_INTERACTION_EVENT_TOUCH，范围外的位会被忽略。 如果未设置任何受支持的标志位，则返回[ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode)。 |
-| uint32_t \*registerID | [出参] 用于接收观察者注册ID的指针，不能为NULL。 其指向的值无需初始化；注册成功时写入注册ID，失败时设置为0。 |
-| [OH_ArkUI_NativeModule_UIInfoCollectionInteractionJsonCallback](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uiinfocollectioninteractionjsoncallback) callback | [入参] 匹配事件发生时调用的回调函数，不能为NULL。 |
-| void \*userData | [入参] 传给回调的自定义用户数据，可以为NULL。框架不取得其所有权； 调用方必须保证该数据在观察者注销前一直有效。 |
+| [ArkUI_ContextHandle](capi-arkui-nativemodule-arkui-context8h.md) uiContext | [in] 指向UI实例的指针，不能为NULL。 |
+| uint32_t eventMask | [in] 要监听的事件类型位掩码，由 [OH_ArkUI_NativeModule_UIInfoCollection_InteractionEventType](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uiinfocollection_interactioneventtype)的枚举值按位或组合而成。 支持的标志位范围为OH_ARKUI_NATIVEMODULE_UIINFOCOLLECTION_INTERACTION_EVENT_TAP至 OH_ARKUI_NATIVEMODULE_UIINFOCOLLECTION_INTERACTION_EVENT_TOUCH，范围外的位会被忽略。 如果未设置任何受支持的标志位，则返回[ARKUI_ERROR_CODE_PARAM_INVALID](capi-error-code-h.md#arkui_errorcode)。 |
+| uint32_t \*registerID | [out] 用于接收观察者注册ID的指针，不能为NULL。 其指向的值无需初始化；注册成功时写入注册ID，失败时设置为0。 |
+| [OH_ArkUI_NativeModule_UIInfoCollectionInteractionJsonCallback](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uiinfocollectioninteractionjsoncallback) callback | [in] 匹配事件发生时调用的回调函数，不能为NULL。 |
+| void \*userData | [in] 传给回调的自定义用户数据，可以为NULL。框架不取得其所有权； 调用方必须保证该数据在观察者注销前一直有效。 |
 
 **返回值：**
 
@@ -281,7 +281,7 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_UIInfoCollectionUnregisterInteractionObser
 
 | 参数项 | 描述 |
 | -- | -- |
-| uint32_t registerID | [入参] 注册成功时返回的注册ID。 |
+| uint32_t registerID | [in] 注册成功时返回的注册ID。 |
 
 **返回值：**
 
@@ -305,17 +305,15 @@ typedef void (*OH_ArkUI_NativeModule_UIAgentJsonCallback)(ArkUI_ContextHandle co
 
 **起始版本：** 26.1.0
 
-**资源释放：** OH_ArkUI_NativeModule_UIJsonWrapperDestroy {json}.
-
 **参数：**
 
 | 参数项 | 描述 |
 | -- | -- |
-| [ArkUI_ContextHandle](capi-arkui-nativemodule-arkui-context8h.md) context | [入参] 发起请求时使用的UI上下文。 |
-| uint64_t requestId | [入参] 分配给已接受请求的标识符。 |
-| [ArkUI_ErrorCode](capi-error-code-h.md#arkui_errorcode) errorCode | [入参] 请求的处理结果。 |
-| [OH_ArkUI_NativeModule_UIJsonWrapper](capi-arkui-nativemodule-oh-arkui-nativemodule-uijsonwrapper.md) \*json | [入参] 不可变的JSON结果。请求失败时为NULL，成功时包含以JSON结构表示的控件树。 JSON对象顶层包含schemaVersion字段。开发者必须在使用完毕后释放该对象。 |
-| void \*userData | [入参] 调用方传给OH_ArkUI_NativeModule_UIAgentGetTreeJsonAsync的数据。 可以为NULL，表示未提供自定义上下文。 该指针被原样传回，框架不会解引用或释放其指向的数据。 数据的所有权仍归调用方，调用方必须保证数据在本次回调返回前一直有效。 |
+| [ArkUI_ContextHandle](capi-arkui-nativemodule-arkui-context8h.md) context | [in] 发起请求时使用的UI上下文。 |
+| uint64_t requestId | [in] 分配给已接受请求的标识符。 |
+| [ArkUI_ErrorCode](capi-error-code-h.md#arkui_errorcode) errorCode | [in] 请求的处理结果。 |
+| [OH_ArkUI_NativeModule_UIJsonWrapper](capi-arkui-nativemodule-oh-arkui-nativemodule-uijsonwrapper.md) \*json | [in] 不可变的JSON结果。请求失败时为NULL，成功时包含以JSON结构表示的控件树。 JSON对象顶层包含schemaVersion字段。开发者必须在使用完毕后释放该对象。 |
+| void \*userData | [in] 调用方传给OH_ArkUI_NativeModule_UIAgentGetTreeJsonAsync的数据。 可以为NULL，表示未提供自定义上下文。 该指针被原样传回，框架不会解引用或释放其指向的数据。 数据的所有权仍归调用方，调用方必须保证数据在本次回调返回前一直有效。 |
 
 ### OH_ArkUI_NativeModule_UIAgentTreeRequestCreate()
 
@@ -339,8 +337,8 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_UIAgentTreeRequestCreate(OH_ArkUI_NativeMo
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_ArkUI_NativeModule_UIAgentTreeType](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uiagenttreetype) treeType | [入参] UI树类型，必须为OH_ArkUI_NativeModule_UIAgentTreeType中的枚举值。 |
-| [OH_ArkUI_NativeModule_UIAgentTreeRequest](capi-arkui-nativemodule-oh-arkui-nativemodule-uiagenttreerequest.md) \*\*request | [出参] 用于接收创建的请求对象的指针的地址，不能为NULL。创建成功时，request解引用为非NULL指针，并指向一个有效的 [OH_ArkUI_NativeModule_UIAgentTreeRequest](capi-arkui-nativemodule-oh-arkui-nativemodule-uiagenttreerequest.md) 对象，调用方拥有该对象的所有权，使用完成后必须调用 [OH_ArkUI_NativeModule_UIAgentTreeRequestDestroy()](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uiagenttreerequestdestroy)释放该对象。 创建失败时，request解引用为NULL，调用方无需释放。 |
+| [OH_ArkUI_NativeModule_UIAgentTreeType](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uiagenttreetype) treeType | [in] UI树类型，必须为OH_ArkUI_NativeModule_UIAgentTreeType中的枚举值。 |
+| [OH_ArkUI_NativeModule_UIAgentTreeRequest](capi-arkui-nativemodule-oh-arkui-nativemodule-uiagenttreerequest.md) \*\*request | [out] 用于接收创建的请求对象的指针的地址，不能为NULL。创建成功时，request解引用为非NULL指针，并指向一个有效的 [OH_ArkUI_NativeModule_UIAgentTreeRequest](capi-arkui-nativemodule-oh-arkui-nativemodule-uiagenttreerequest.md) 对象，调用方拥有该对象的所有权，使用完成后必须调用 [OH_ArkUI_NativeModule_UIAgentTreeRequestDestroy()](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uiagenttreerequestdestroy)释放该对象。 创建失败时，request解引用为NULL，调用方无需释放。 |
 
 **返回值：**
 
@@ -368,7 +366,7 @@ void OH_ArkUI_NativeModule_UIAgentTreeRequestDestroy(OH_ArkUI_NativeModule_UIAge
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_ArkUI_NativeModule_UIAgentTreeRequest](capi-arkui-nativemodule-oh-arkui-nativemodule-uiagenttreerequest.md) \*request | [入参] 要销毁的请求对象。 |
+| [OH_ArkUI_NativeModule_UIAgentTreeRequest](capi-arkui-nativemodule-oh-arkui-nativemodule-uiagenttreerequest.md) \*request | [in] 要销毁的请求对象。 |
 
 ### OH_ArkUI_NativeModule_UIAgentTreeRequestSetFilterPureLayoutNodes()
 
@@ -390,8 +388,8 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_UIAgentTreeRequestSetFilterPureLayoutNodes
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_ArkUI_NativeModule_UIAgentTreeRequest](capi-arkui-nativemodule-oh-arkui-nativemodule-uiagenttreerequest.md) \*request | [入参] 要配置的请求对象。 |
-| bool enabled | [入参] 是否过滤纯布局节点。 |
+| [OH_ArkUI_NativeModule_UIAgentTreeRequest](capi-arkui-nativemodule-oh-arkui-nativemodule-uiagenttreerequest.md) \*request | [in] 要配置的请求对象。 |
+| bool enabled | [in] 是否过滤纯布局节点。 |
 
 **返回值：**
 
@@ -419,8 +417,8 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_UIAgentTreeRequestSetFilterOccludedNodes(O
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_ArkUI_NativeModule_UIAgentTreeRequest](capi-arkui-nativemodule-oh-arkui-nativemodule-uiagenttreerequest.md) \*request | [入参] 要配置的请求对象，不能为NULL。 |
-| bool enabled | [入参] true表示启用遮挡过滤，false表示关闭遮挡过滤。 |
+| [OH_ArkUI_NativeModule_UIAgentTreeRequest](capi-arkui-nativemodule-oh-arkui-nativemodule-uiagenttreerequest.md) \*request | [in] 要配置的请求对象，不能为NULL。 |
+| bool enabled | [in] true表示启用遮挡过滤，false表示关闭遮挡过滤。 |
 
 **返回值：**
 
@@ -448,8 +446,8 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_UIAgentTreeRequestSetOcclusionOpacityThres
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_ArkUI_NativeModule_UIAgentTreeRequest](capi-arkui-nativemodule-oh-arkui-nativemodule-uiagenttreerequest.md) \*request | [入参] UI树采集请求。 |
-| float threshold | [入参] 不透明度阈值，取值范围为[0.0, 1.0]。 |
+| [OH_ArkUI_NativeModule_UIAgentTreeRequest](capi-arkui-nativemodule-oh-arkui-nativemodule-uiagenttreerequest.md) \*request | [in] UI树采集请求。 |
+| float threshold | [in] 不透明度阈值，取值范围为[0.0, 1.0]。 |
 
 **返回值：**
 
@@ -477,8 +475,8 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_UIAgentTreeRequestSetInteractionInfo(OH_Ar
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_ArkUI_NativeModule_UIAgentTreeRequest](capi-arkui-nativemodule-oh-arkui-nativemodule-uiagenttreerequest.md) \*request | [入参] 要配置的请求对象，不能为NULL。 |
-| bool enabled | [入参] true表示采集交互信息，false表示不采集。 |
+| [OH_ArkUI_NativeModule_UIAgentTreeRequest](capi-arkui-nativemodule-oh-arkui-nativemodule-uiagenttreerequest.md) \*request | [in] 要配置的请求对象，不能为NULL。 |
+| bool enabled | [in] true表示采集交互信息，false表示不采集。 |
 
 **返回值：**
 
@@ -506,8 +504,8 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_UIAgentTreeRequestSetAccessibilityInfo(OH_
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_ArkUI_NativeModule_UIAgentTreeRequest](capi-arkui-nativemodule-oh-arkui-nativemodule-uiagenttreerequest.md) \*request | [入参] 要配置的请求对象，不能为NULL。 |
-| bool enabled | [入参] true表示采集无障碍信息，false表示不采集。 |
+| [OH_ArkUI_NativeModule_UIAgentTreeRequest](capi-arkui-nativemodule-oh-arkui-nativemodule-uiagenttreerequest.md) \*request | [in] 要配置的请求对象，不能为NULL。 |
+| bool enabled | [in] true表示采集无障碍信息，false表示不采集。 |
 
 **返回值：**
 
@@ -535,8 +533,8 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_UIAgentTreeRequestSetCollectVisualProperti
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_ArkUI_NativeModule_UIAgentTreeRequest](capi-arkui-nativemodule-oh-arkui-nativemodule-uiagenttreerequest.md) \*request | [入参] 要配置的请求对象，不能为NULL。 |
-| bool enabled | [入参] true表示采集高级视觉属性，false表示不采集。 |
+| [OH_ArkUI_NativeModule_UIAgentTreeRequest](capi-arkui-nativemodule-oh-arkui-nativemodule-uiagenttreerequest.md) \*request | [in] 要配置的请求对象，不能为NULL。 |
+| bool enabled | [in] true表示采集高级视觉属性，false表示不采集。 |
 
 **返回值：**
 
@@ -564,8 +562,8 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_UIAgentTreeRequestSetCollectFunctionalProp
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_ArkUI_NativeModule_UIAgentTreeRequest](capi-arkui-nativemodule-oh-arkui-nativemodule-uiagenttreerequest.md) \*request | [入参] 要配置的请求对象，不能为NULL。 |
-| bool enabled | [入参] true表示采集高级功能属性，false表示不采集。 |
+| [OH_ArkUI_NativeModule_UIAgentTreeRequest](capi-arkui-nativemodule-oh-arkui-nativemodule-uiagenttreerequest.md) \*request | [in] 要配置的请求对象，不能为NULL。 |
+| bool enabled | [in] true表示采集高级功能属性，false表示不采集。 |
 
 **返回值：**
 
@@ -595,10 +593,10 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_UIAgentGetTreeJson(ArkUI_ContextHandle con
 
 | 参数项 | 描述 |
 | -- | -- |
-| [ArkUI_ContextHandle](capi-arkui-nativemodule-arkui-context8h.md) context | [入参] 待采集UI树所属的UI上下文。 |
-| [const OH_ArkUI_NativeModule_UIAgentTreeRequest](capi-arkui-nativemodule-oh-arkui-nativemodule-uiagenttreerequest.md) \*request | [入参] 采集请求。 |
-| [OH_ArkUI_NativeModule_UIJsonFormat](capi-ui-json-wrapper-h.md#oh_arkui_nativemodule_uijsonformat) format | [入参] JSON输出格式。 |
-| [OH_ArkUI_NativeModule_UIJsonWrapper](capi-arkui-nativemodule-oh-arkui-nativemodule-uijsonwrapper.md) \*\*json | [出参] 用于接收不可变JSON结果对象的输出参数，不能为NULL， 且必须指向在整个调用期间有效的可写存储空间。调用方无需预先初始化*json。 成功时，*json为非NULL，结果对象顶层包含schemaVersion字段。调用方拥有结果对象的所有权， 必须调用[OH_ArkUI_NativeModule_UIJsonWrapperDestroy()](capi-ui-json-wrapper-h.md#oh_arkui_nativemodule_uijsonwrapperdestroy)释放该对象。 任何失败时，只要json指向有效的可写存储空间，*json均置为NULL，调用方无需释放结果对象。 |
+| [ArkUI_ContextHandle](capi-arkui-nativemodule-arkui-context8h.md) context | [in] 待采集UI树所属的UI上下文。 |
+| [const OH_ArkUI_NativeModule_UIAgentTreeRequest](capi-arkui-nativemodule-oh-arkui-nativemodule-uiagenttreerequest.md) \*request | [in] 采集请求。 |
+| [OH_ArkUI_NativeModule_UIJsonFormat](capi-ui-json-wrapper-h.md#oh_arkui_nativemodule_uijsonformat) format | [in] JSON输出格式。 |
+| [OH_ArkUI_NativeModule_UIJsonWrapper](capi-arkui-nativemodule-oh-arkui-nativemodule-uijsonwrapper.md) \*\*json | [out] 用于接收不可变JSON结果对象的输出参数，不能为NULL， 且必须指向在整个调用期间有效的可写存储空间。调用方无需预先初始化*json。 成功时，*json为非NULL，结果对象顶层包含schemaVersion字段。调用方拥有结果对象的所有权， 必须调用[OH_ArkUI_NativeModule_UIJsonWrapperDestroy()](capi-ui-json-wrapper-h.md#oh_arkui_nativemodule_uijsonwrapperdestroy)释放该对象。 任何失败时，只要json指向有效的可写存储空间，*json均置为NULL，调用方无需释放结果对象。 |
 
 **返回值：**
 
@@ -622,16 +620,18 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_UIAgentGetTreeJsonAsync(ArkUI_ContextHandl
 
 **起始版本：** 26.1.0
 
+**资源释放：** [OH_ArkUI_NativeModule_UIJsonWrapperDestroy()](capi-ui-json-wrapper-h.md#oh_arkui_nativemodule_uijsonwrapperdestroy)
+
 **参数：**
 
 | 参数项 | 描述 |
 | -- | -- |
-| [ArkUI_ContextHandle](capi-arkui-nativemodule-arkui-context8h.md) context | [入参] 待采集UI树所属的UI上下文。 |
-| [const OH_ArkUI_NativeModule_UIAgentTreeRequest](capi-arkui-nativemodule-oh-arkui-nativemodule-uiagenttreerequest.md) \*request | [入参] 采集请求。 |
-| [OH_ArkUI_NativeModule_UIJsonFormat](capi-ui-json-wrapper-h.md#oh_arkui_nativemodule_uijsonformat) format | [入参] JSON输出格式。 |
-| [OH_ArkUI_NativeModule_UIAgentJsonCallback](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uiagentjsoncallback) callback | [入参] 请求完成时调用的回调函数。请求成功时，回调取得JSON对象的所有权， 必须调用OH_ArkUI_NativeModule_UIJsonWrapperDestroy释放该对象。 JSON对象顶层包含schemaVersion字段。 |
-| void \*userData | [入参] 调用方提供的、传给回调的数据，可以为NULL，表示未提供自定义上下文。 框架仅保存指针值直至请求完成，并将其原样传回，不会复制、解引用或释放指针指向的数据。 数据归调用方所有，调用方必须保证数据在完成回调返回前一直有效；请求被同步拒绝时不保留该指针。 |
-| uint64_t \*requestId | [出参] 用于接收已接受请求的标识符的输出参数。 |
+| [ArkUI_ContextHandle](capi-arkui-nativemodule-arkui-context8h.md) context | [in] 待采集UI树所属的UI上下文。 |
+| [const OH_ArkUI_NativeModule_UIAgentTreeRequest](capi-arkui-nativemodule-oh-arkui-nativemodule-uiagenttreerequest.md) \*request | [in] 采集请求。 |
+| [OH_ArkUI_NativeModule_UIJsonFormat](capi-ui-json-wrapper-h.md#oh_arkui_nativemodule_uijsonformat) format | [in] JSON输出格式。 |
+| [OH_ArkUI_NativeModule_UIAgentJsonCallback](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uiagentjsoncallback) callback | [in] 请求完成时调用的回调函数。请求成功时，回调取得其json参数中的JSON对象的所有权， 必须调用OH_ArkUI_NativeModule_UIJsonWrapperDestroy释放该对象。 JSON对象顶层包含schemaVersion字段。 |
+| void \*userData | [in] 调用方提供的、传给回调的数据，可以为NULL，表示未提供自定义上下文。 框架仅保存指针值直至请求完成，并将其原样传回，不会复制、解引用或释放指针指向的数据。 数据归调用方所有，调用方必须保证数据在完成回调返回前一直有效；请求被同步拒绝时不保留该指针。 |
+| uint64_t \*requestId | [out] 用于接收已接受请求的标识符的输出参数。 |
 
 **返回值：**
 
@@ -661,8 +661,8 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_UIAgentGetPageText(ArkUI_ContextHandle uiC
 
 | 参数项 | 描述 |
 | -- | -- |
-| [ArkUI_ContextHandle](capi-arkui-nativemodule-arkui-context8h.md) uiContext | [入参] 要采集文本的目标UI实例的上下文。 |
-| [OH_ArkUI_NativeModule_UIJsonWrapper](capi-arkui-nativemodule-oh-arkui-nativemodule-uijsonwrapper.md)\*\* pageText | [出参] 用于接收结果对象的输出指针地址，不能为NULL，调用方应将其指向的指针初始化为NULL。 调用成功时，输出指针指向的地址为一个[OH_ArkUI_NativeModule_UIJsonWrapper](capi-arkui-nativemodule-oh-arkui-nativemodule-uijsonwrapper.md)有效对象，JSON对象顶层包含 schemaVersion字段可用于做兼容性判断。调用方在使用完成后必须调用[OH_ArkUI_NativeModule_UIJsonWrapperDestroy()](capi-ui-json-wrapper-h.md#oh_arkui_nativemodule_uijsonwrapperdestroy)释放 该对象。调用失败时，则其指向的对象指针为NULL。 |
+| [ArkUI_ContextHandle](capi-arkui-nativemodule-arkui-context8h.md) uiContext | [in] 要采集文本的目标UI实例的上下文。 |
+| [OH_ArkUI_NativeModule_UIJsonWrapper](capi-arkui-nativemodule-oh-arkui-nativemodule-uijsonwrapper.md)\*\* pageText | [out] 用于接收结果对象的输出指针地址，不能为NULL，调用方应将其指向的指针初始化为NULL。 调用成功时，输出指针指向的地址为一个[OH_ArkUI_NativeModule_UIJsonWrapper](capi-arkui-nativemodule-oh-arkui-nativemodule-uijsonwrapper.md)有效对象，JSON对象顶层包含 schemaVersion字段可用于做兼容性判断。调用方在使用完成后必须调用[OH_ArkUI_NativeModule_UIJsonWrapperDestroy()](capi-ui-json-wrapper-h.md#oh_arkui_nativemodule_uijsonwrapperdestroy)释放 该对象。调用失败时，则其指向的对象指针为NULL。 |
 
 **返回值：**
 
@@ -690,8 +690,8 @@ typedef void (*OH_ArkUI_NativeModule_UIContentChangeEventCallback)(const OH_ArkU
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const OH_ArkUI_NativeModule_UIContentChangeEvent](capi-arkui-nativemodule-oh-arkui-nativemodule-uicontentchangeevent.md)\* event | [入参] 指向不可变事件快照的指针。 |
-| void\* userData | [入参] 注册回调时传入的指针，可以为NULL。 |
+| [const OH_ArkUI_NativeModule_UIContentChangeEvent](capi-arkui-nativemodule-oh-arkui-nativemodule-uicontentchangeevent.md)\* event | [in] 指向不可变事件快照的指针。 |
+| void\* userData | [in] 注册回调时传入的指针，可以为NULL。 |
 
 ### OH_ArkUI_NativeModule_RegisterUIContentChangeEvent()
 
@@ -713,13 +713,13 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_RegisterUIContentChangeEvent(ArkUI_Context
 
 | 参数项 | 描述 |
 | -- | -- |
-| [ArkUI_ContextHandle](capi-arkui-nativemodule-arkui-context8h.md) uiContext | [入参] 要监听的UI上下文。该句柄必须在订阅存续期间保持有效。 |
-| bool withStart | [入参] 是否上报开始事件。true表示上报开始事件，例如页面切换开始、滚动开始； false表示仅上报结束事件。 |
-| uint32_t eventMask | [入参] 要订阅的事件类别，由 [OH_ArkUI_NativeModule_UIContentChangeEventCategory](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uicontentchangeeventcategory)的枚举值按位或组合而成，不能为0。 [OH_ARKUI_NATIVEMODULE_EVENT_CATEGORY_SCROLL](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uicontentchangeeventcategory)类别不区分滚动子类型。 如需忽略特定滚动事件，请在ignoreMask中设置 [OH_ARKUI_NATIVEMODULE_CONTENTCHANGE_IGNORE_SCROLLTO](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uicontentchangeignoretype)或 [OH_ARKUI_NATIVEMODULE_CONTENTCHANGE_IGNORE_SCROLLBY](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uicontentchangeignoretype)对应的标志位。 |
-| uint32_t ignoreMask | [入参] 要忽略的事件类型，由 [OH_ArkUI_NativeModule_UIContentChangeIgnoreType](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uicontentchangeignoretype)的枚举值按位或组合而成。 |
-| void\* userData | [入参] 传给回调的用户自定义数据。该指针可以为NULL，数据的所有权归调用方。 |
-| [OH_ArkUI_NativeModule_UIContentChangeEventCallback](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uicontentchangeeventcallback) callback | [入参] 匹配事件发生时调用的回调函数，不能为NULL。 |
-| uint64_t\* subscriptionId | [出参] 用于接收订阅ID的指针。操作成功时写入非零订阅ID。 |
+| [ArkUI_ContextHandle](capi-arkui-nativemodule-arkui-context8h.md) uiContext | [in] 要监听的UI上下文。该句柄必须在订阅存续期间保持有效。 |
+| bool withStart | [in] 是否上报开始事件。true表示上报开始事件，例如页面切换开始、滚动开始； false表示仅上报结束事件。 |
+| uint32_t eventMask | [in] 要订阅的事件类别，由 [OH_ArkUI_NativeModule_UIContentChangeEventCategory](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uicontentchangeeventcategory)的枚举值按位或组合而成，不能为0。 [OH_ARKUI_NATIVEMODULE_EVENT_CATEGORY_SCROLL](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uicontentchangeeventcategory)类别不区分滚动子类型。 如需忽略特定滚动事件，请在ignoreMask中设置 [OH_ARKUI_NATIVEMODULE_CONTENTCHANGE_IGNORE_SCROLLTO](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uicontentchangeignoretype)或 [OH_ARKUI_NATIVEMODULE_CONTENTCHANGE_IGNORE_SCROLLBY](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uicontentchangeignoretype)对应的标志位。 |
+| uint32_t ignoreMask | [in] 要忽略的事件类型，由 [OH_ArkUI_NativeModule_UIContentChangeIgnoreType](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uicontentchangeignoretype)的枚举值按位或组合而成。 |
+| void\* userData | [in] 传给回调的用户自定义数据。该指针可以为NULL，数据的所有权归调用方。 |
+| [OH_ArkUI_NativeModule_UIContentChangeEventCallback](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uicontentchangeeventcallback) callback | [in] 匹配事件发生时调用的回调函数，不能为NULL。 |
+| uint64_t\* subscriptionId | [out] 用于接收订阅ID的指针。操作成功时写入非零订阅ID。 |
 
 **返回值：**
 
@@ -747,8 +747,8 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_UnRegisterUIContentChangeEvent(ArkUI_Conte
 
 | 参数项 | 描述 |
 | -- | -- |
-| [ArkUI_ContextHandle](capi-arkui-nativemodule-arkui-context8h.md) uiContext | [入参] 订阅所属的UI上下文。 |
-| uint64_t subscriptionId | [入参] 属于uiContext且仍然有效的订阅ID，必须为非零值。 |
+| [ArkUI_ContextHandle](capi-arkui-nativemodule-arkui-context8h.md) uiContext | [in] 订阅所属的UI上下文。 |
+| uint64_t subscriptionId | [in] 属于uiContext且仍然有效的订阅ID，必须为非零值。 |
 
 **返回值：**
 
@@ -776,8 +776,8 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_UIContentChangeEventGetType(const OH_ArkUI
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const OH_ArkUI_NativeModule_UIContentChangeEvent](capi-arkui-nativemodule-oh-arkui-nativemodule-uicontentchangeevent.md)\* event | [入参] 指向事件快照的指针，仅在回调执行期间有效。 |
-| [OH_ArkUI_NativeModule_UIContentChangeEventType](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uicontentchangeeventtype)\* type | [出参] 用于接收事件类型的指针，操作成功时写入。 |
+| [const OH_ArkUI_NativeModule_UIContentChangeEvent](capi-arkui-nativemodule-oh-arkui-nativemodule-uicontentchangeevent.md)\* event | [in] 指向事件快照的指针，仅在回调执行期间有效。 |
+| [OH_ArkUI_NativeModule_UIContentChangeEventType](capi-ui-info-collection-h.md#oh_arkui_nativemodule_uicontentchangeeventtype)\* type | [out] 用于接收事件类型的指针，操作成功时写入。 |
 
 **返回值：**
 
@@ -805,8 +805,8 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_UIContentChangeEventGetTimestamp(const OH_
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const OH_ArkUI_NativeModule_UIContentChangeEvent](capi-arkui-nativemodule-oh-arkui-nativemodule-uicontentchangeevent.md)\* event | [入参] 指向事件快照的指针，仅在回调执行期间有效。 |
-| uint64_t\* nanoTimestamp | [出参] 用于接收单调时间戳的指针，操作成功时写入，单位为纳秒。 |
+| [const OH_ArkUI_NativeModule_UIContentChangeEvent](capi-arkui-nativemodule-oh-arkui-nativemodule-uicontentchangeevent.md)\* event | [in] 指向事件快照的指针，仅在回调执行期间有效。 |
+| uint64_t\* nanoTimestamp | [out] 用于接收单调时间戳的指针，操作成功时写入，单位为纳秒。 |
 
 **返回值：**
 
@@ -834,8 +834,8 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_UIContentChangeEventGetContext(const OH_Ar
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const OH_ArkUI_NativeModule_UIContentChangeEvent](capi-arkui-nativemodule-oh-arkui-nativemodule-uicontentchangeevent.md)\* event | [入参] 指向事件快照的指针，仅在回调执行期间有效。 |
-| [ArkUI_ContextHandle](capi-arkui-nativemodule-arkui-context8h.md)\* uiContext | [出参] 用于接收借用的UI上下文句柄的指针，操作成功时写入。 |
+| [const OH_ArkUI_NativeModule_UIContentChangeEvent](capi-arkui-nativemodule-oh-arkui-nativemodule-uicontentchangeevent.md)\* event | [in] 指向事件快照的指针，仅在回调执行期间有效。 |
+| [ArkUI_ContextHandle](capi-arkui-nativemodule-arkui-context8h.md)\* uiContext | [out] 用于接收借用的UI上下文句柄的指针，操作成功时写入。 |
 
 **返回值：**
 
@@ -851,7 +851,7 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_UIContentChangeEventGetContentChangeEventJ
 
 **描述：**
 
-从ArkUI状态变化事件快照中获取内容变化事件详情，并以JSON数据对象返回。<br> JSON输出的顶层包含schemaVersion字段，并包含内容变化类型、触发节点、目标节点、浮层类型， 以及根据事件类别决定是否包含的子树转储信息。<br> 页面事件标识目标页面，滚动事件标识发生滚动的节点，浮层事件标识浮层节点并提供浮层类型，例如"dialog"。 触发节点是引起内容变化的节点，在浮层事件和一般的开始、结束场景中可用。 对于页面事件和滚动事件，如果无法提供触发节点，则该节点为NULL。 如果无法提供目标节点，操作仍然成功，返回的JSON中仍包含schemaVersion字段。 JSON数据对象中引用的句柄均为借用句柄，不得释放，也不得在回调返回后使用。
+从ArkUI状态变化事件快照中获取内容变化事件详情，并以JSON封装对象返回。<br> JSON输出的顶层包含schemaVersion字段，并包含内容变化类型、触发节点、目标节点、浮层类型， 以及根据事件类别决定是否包含的子树转储信息。<br> 页面事件标识目标页面，滚动事件标识发生滚动的节点，浮层事件标识浮层节点并提供浮层类型，例如"dialog"。 触发节点是引起内容变化的节点，在浮层事件和一般的开始、结束场景中可用。 对于页面事件和滚动事件，如果无法提供触发节点，则该节点为NULL。 如果无法提供目标节点，操作仍然成功，返回的JSON中仍包含schemaVersion字段。 JSON封装对象中引用的句柄均为借用句柄，不得释放，也不得在回调返回后使用。
 
 <!--Device-ArkUI_ErrorCode OH_ArkUI_NativeModule_UIContentChangeEventGetContentChangeEventJson(const OH_ArkUI_NativeModule_UIContentChangeEvent* event, const OH_ArkUI_NativeModule_UIJsonWrapper** json)--><!--Device-ArkUI_ErrorCode OH_ArkUI_NativeModule_UIContentChangeEventGetContentChangeEventJson(const OH_ArkUI_NativeModule_UIContentChangeEvent* event, const OH_ArkUI_NativeModule_UIJsonWrapper** json)-End-->
 
@@ -863,8 +863,8 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_UIContentChangeEventGetContentChangeEventJ
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const OH_ArkUI_NativeModule_UIContentChangeEvent](capi-arkui-nativemodule-oh-arkui-nativemodule-uicontentchangeevent.md)\* event | [入参] 指向事件快照的指针，仅在回调执行期间有效。 |
-| [const OH_ArkUI_NativeModule_UIJsonWrapper](capi-arkui-nativemodule-oh-arkui-nativemodule-uijsonwrapper.md)\*\* json | [出参] 用于接收包含内容变化事件详情的[OH_ArkUI_NativeModule_UIJsonWrapper](capi-arkui-nativemodule-oh-arkui-nativemodule-uijsonwrapper.md)对象的输出参数，生命周期由框架 管理，调用方不得释放该对象，也不得在回调函数退出后继续使用该对象。失败时其指向的指针为NULL。 |
+| [const OH_ArkUI_NativeModule_UIContentChangeEvent](capi-arkui-nativemodule-oh-arkui-nativemodule-uicontentchangeevent.md)\* event | [in] 指向事件快照的指针，仅在回调执行期间有效。 |
+| [const OH_ArkUI_NativeModule_UIJsonWrapper](capi-arkui-nativemodule-oh-arkui-nativemodule-uijsonwrapper.md)\*\* json | [out] 用于接收包含内容变化事件详情的[OH_ArkUI_NativeModule_UIJsonWrapper](capi-arkui-nativemodule-oh-arkui-nativemodule-uijsonwrapper.md)对象的输出参数，生命周期由框架 管理，调用方不得释放该对象，也不得在回调函数退出后继续使用该对象。失败时其指向的指针为NULL。 |
 
 **返回值：**
 
@@ -888,15 +888,13 @@ typedef void (*OH_ArkUI_NativeModule_ImageCollectionCallback)(ArkUI_ErrorCode er
 
 **起始版本：** 26.1.0
 
-**资源释放：** [OH_ArkUI_NativeModule_ImageCollectionDestroy()](#oh_arkui_nativemodule_imagecollectiondestroy)
-
 **参数：**
 
 | 参数项 | 描述 |
 | -- | -- |
-| [ArkUI_ErrorCode](capi-error-code-h.md#arkui_errorcode) errorCode | [入参] 请求的整体处理结果。 <ul> <li>[ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode) 表示所有结果项均成功。</li> <li>[ARKUI_ERROR_CODE_COLLECTION_PARTIAL_FAILED](capi-error-code-h.md#arkui_errorcode) 表示部分结果项采集失败。</li> <li>[ARKUI_ERROR_CODE_UI_CONTEXT_INVALID](capi-error-code-h.md#arkui_errorcode) 表示请求被接受后，关联的UI上下文失效。</li> <li>[ARKUI_ERROR_CODE_RESOURCE_EXHAUSTED](capi-error-code-h.md#arkui_errorcode) 表示集合分配失败。</li> </ul> |
-| [OH_ArkUI_NativeModule_ImageCollection](capi-arkui-nativemodule-oh-arkui-nativemodule-imagecollection.md)\* collection | [入参] 结果集合。所有结果项均成功或部分结果项失败时为非<b>NULL</b>值； UI上下文失效或集合分配失败时为<b>NULL</b>。 |
-| void\* userData | [入参] 调用方自定义的上下文指针，可以为<b>NULL</b>。 |
+| [ArkUI_ErrorCode](capi-error-code-h.md#arkui_errorcode) errorCode | [in] 请求的整体处理结果。 <ul> <li>[ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode) 表示所有结果项均成功。</li> <li>[ARKUI_ERROR_CODE_COLLECTION_PARTIAL_FAILED](capi-error-code-h.md#arkui_errorcode) 表示部分结果项采集失败。</li> <li>[ARKUI_ERROR_CODE_UI_CONTEXT_INVALID](capi-error-code-h.md#arkui_errorcode) 表示请求被接受后，关联的UI上下文失效。</li> <li>[ARKUI_ERROR_CODE_RESOURCE_EXHAUSTED](capi-error-code-h.md#arkui_errorcode) 表示集合分配失败。</li> </ul> |
+| [OH_ArkUI_NativeModule_ImageCollection](capi-arkui-nativemodule-oh-arkui-nativemodule-imagecollection.md)\* collection | [in] 结果集合。所有结果项均成功或部分结果项失败时为非<b>NULL</b>值； UI上下文失效或集合分配失败时为<b>NULL</b>。 |
+| void\* userData | [in] 调用方自定义的上下文指针，可以为<b>NULL</b>。 |
 
 ### OH_ArkUI_NativeModule_GetImagesByNodeIdAsync()
 
@@ -914,15 +912,17 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_GetImagesByNodeIdAsync(ArkUI_ContextHandle
 
 **起始版本：** 26.1.0
 
+**资源释放：** [OH_ArkUI_NativeModule_ImageCollectionDestroy()](#oh_arkui_nativemodule_imagecollectiondestroy)
+
 **参数：**
 
 | 参数项 | 描述 |
 | -- | -- |
-| [ArkUI_ContextHandle](capi-arkui-nativemodule-arkui-context8h.md) context | [入参] 用于处理请求的UI上下文，不能为<b>NULL</b>。 |
-| const int32_t\* nodeIds | [入参] 指向节点ID数组首元素的指针。数组包含<b>count</b>个互不重复的ArkUI节点ID， 指针不能为NULL。 |
-| uint32_t count | [入参] 节点ID的数量，有效范围为(0, 20]。 |
-| [OH_ArkUI_NativeModule_ImageCollectionCallback](capi-ui-info-collection-h.md#oh_arkui_nativemodule_imagecollectioncallback) callback | [入参] 用于接收结果的回调函数，不能为<b>NULL</b>。 |
-| void\* userData | [入参] 调用方自定义的上下文指针，会原样传给回调，可以为<b>NULL</b>。 |
+| [ArkUI_ContextHandle](capi-arkui-nativemodule-arkui-context8h.md) context | [in] 用于处理请求的ArkUI上下文，不能为<b>NULL</b>。 |
+| const int32_t\* nodeIds | [in] 指向节点ID数组首元素的指针。数组包含<b>count</b>个互不重复的ArkUI节点ID， 指针不能为NULL。 |
+| uint32_t count | [in] 节点ID的数量，有效范围为(0, 20]。 |
+| [OH_ArkUI_NativeModule_ImageCollectionCallback](capi-ui-info-collection-h.md#oh_arkui_nativemodule_imagecollectioncallback) callback | [in] 用于接收结果的回调函数，不能为<b>NULL</b>。 回调通过其collection参数接收结果集合；调用方拥有每个非空集合的所有权，必须调用 OH_ArkUI_NativeModule_ImageCollectionDestroy释放。 |
+| void\* userData | [in] 调用方自定义的上下文指针，会原样传给回调，可以为<b>NULL</b>。 |
 
 **返回值：**
 
@@ -952,10 +952,10 @@ ArkUI_ErrorCode OH_ArkUI_NativeModule_ImageCollectionTakeItemByNodeId(OH_ArkUI_N
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_ArkUI_NativeModule_ImageCollection](capi-arkui-nativemodule-oh-arkui-nativemodule-imagecollection.md)\* collection | [入参] 要从中取出结果项的图像集合，不能为NULL。 |
-| int32_t nodeId | [入参] 要取出的结果项对应的ArkUI节点ID。 |
-| [OH_PixelmapNative](../../apis-image-kit/c-apis/capi-image-nativemodule-oh-pixelmapnative.md)\*\* outPixelmap | [出参] 用于接收所有权已转移的PixelMap的输出参数，不能为NULL。 对于失败的结果项，其指向的PixelMap指针会被设置为NULL。 |
-| [ArkUI_ErrorCode](capi-error-code-h.md#arkui_errorcode)\* outItemError | [出参] 用于接收该结果项错误码的输出参数，不能为NULL。 <ul> <li>[ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode) 表示结果项采集成功。</li> <li>[ARKUI_ERROR_CODE_NODE_NOT_FOUND](capi-error-code-h.md#arkui_errorcode) 表示采集图像时未找到请求的节点ID对应的ArkUI节点。</li> <li>[ARKUI_ERROR_CODE_RESOURCE_EXHAUSTED](capi-error-code-h.md#arkui_errorcode) 表示生成图像结果所需的内存分配失败。</li> <li>[ARKUI_ERROR_CODE_COMPONENT_SNAPSHOT_TIMEOUT](capi-error-code-h.md#arkui_errorcode) 表示截图超时。</li> </ul> |
+| [OH_ArkUI_NativeModule_ImageCollection](capi-arkui-nativemodule-oh-arkui-nativemodule-imagecollection.md)\* collection | [in] 要从中取出结果项的图像集合，不能为NULL。 |
+| int32_t nodeId | [in] 要取出的结果项对应的ArkUI节点ID。 |
+| [OH_PixelmapNative](../../apis-image-kit/c-apis/capi-image-nativemodule-oh-pixelmapnative.md)\*\* outPixelmap | [out] 用于接收所有权已转移的PixelMap的输出参数，不能为NULL。 对于失败的结果项，其指向的PixelMap指针会被设置为NULL。 |
+| [ArkUI_ErrorCode](capi-error-code-h.md#arkui_errorcode)\* outItemError | [out] 用于接收该结果项错误码的输出参数，不能为NULL。 <ul> <li>[ARKUI_ERROR_CODE_NO_ERROR](capi-error-code-h.md#arkui_errorcode) 表示结果项采集成功。</li> <li>[ARKUI_ERROR_CODE_NODE_NOT_FOUND](capi-error-code-h.md#arkui_errorcode) 表示采集图像时未找到请求的节点ID对应的ArkUI节点。</li> <li>[ARKUI_ERROR_CODE_RESOURCE_EXHAUSTED](capi-error-code-h.md#arkui_errorcode) 表示生成图像结果所需的内存分配失败。</li> <li>[ARKUI_ERROR_CODE_COMPONENT_SNAPSHOT_TIMEOUT](capi-error-code-h.md#arkui_errorcode) 表示截图超时。</li> </ul> |
 
 **返回值：**
 
@@ -983,6 +983,6 @@ void OH_ArkUI_NativeModule_ImageCollectionDestroy(OH_ArkUI_NativeModule_ImageCol
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_ArkUI_NativeModule_ImageCollection](capi-arkui-nativemodule-oh-arkui-nativemodule-imagecollection.md)\* collection | [入参] 要销毁的图像集合，可以为<b>NULL</b>。 如果<b>collection</b>为<b>NULL</b>，则不执行任何操作。 |
+| [OH_ArkUI_NativeModule_ImageCollection](capi-arkui-nativemodule-oh-arkui-nativemodule-imagecollection.md)\* collection | [in] 要销毁的图像集合，可以为<b>NULL</b>。 如果<b>collection</b>为<b>NULL</b>，则不执行任何操作。 |
 
 

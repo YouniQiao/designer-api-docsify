@@ -43,9 +43,31 @@
   <!--Del-->
   - [CooperateMsg(system api)](arkts-distributedservice-cooperate-cooperatemsg-e-sys.md)<!--DelEnd-->
 <!--Del-->
-- [@ohos.distributed.softbusBase(This module provides the capabilities for device perception.)](arkts-distributedservice-distributed-softbusbase.md)<!--DelEnd-->
+- [@ohos.distributed.softbusBase(This module provides the capabilities for device perception and near-field cross-device data transmission.)](arkts-distributedservice-distributed-softbusbase.md)<!--DelEnd-->
+  <!--Del-->
+  - [close(system api)](arkts-distributedservice-softbusbase-close-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [connect(system api)](arkts-distributedservice-softbusbase-connect-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [createSocket(system api)](arkts-distributedservice-softbusbase-createsocket-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [getPerceptionDeviceList(system api)](arkts-distributedservice-softbusbase-getperceptiondevicelist-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [listen(system api)](arkts-distributedservice-softbusbase-listen-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [offClose(system api)](arkts-distributedservice-softbusbase-offclose-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [offConnect(system api)](arkts-distributedservice-softbusbase-offconnect-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [offReceiveBytes(system api)](arkts-distributedservice-softbusbase-offreceivebytes-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [onClose(system api)](arkts-distributedservice-softbusbase-onclose-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [onConnect(system api)](arkts-distributedservice-softbusbase-onconnect-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [onReceiveBytes(system api)](arkts-distributedservice-softbusbase-onreceivebytes-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [sendBytes(system api)](arkts-distributedservice-softbusbase-sendbytes-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [setPerceptionAdvHighFreq(system api)](arkts-distributedservice-softbusbase-setperceptionadvhighfreq-f-sys.md)<!--DelEnd-->
   <!--Del-->
@@ -57,11 +79,23 @@
   <!--Del-->
   - [stopPerceptionScan(system api)](arkts-distributedservice-softbusbase-stopperceptionscan-f-sys.md)<!--DelEnd-->
   <!--Del-->
+  - [ConnectionConfig(system api)](arkts-distributedservice-softbusbase-connectionconfig-i-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [EventCallbackInfo(system api)](arkts-distributedservice-softbusbase-eventcallbackinfo-i-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [PeerSocketInfo(system api)](arkts-distributedservice-softbusbase-peersocketinfo-i-sys.md)<!--DelEnd-->
+  <!--Del-->
   - [PerceptionDeviceInfo(system api)](arkts-distributedservice-softbusbase-perceptiondeviceinfo-i-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [SocketInfo(system api)](arkts-distributedservice-softbusbase-socketinfo-i-sys.md)<!--DelEnd-->
   <!--Del-->
   - [PerceptionCycle(system api)](arkts-distributedservice-softbusbase-perceptioncycle-e-sys.md)<!--DelEnd-->
   <!--Del-->
   - [PerceptionType(system api)](arkts-distributedservice-softbusbase-perceptiontype-e-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [QosType(system api)](arkts-distributedservice-softbusbase-qostype-e-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [TransDataType(system api)](arkts-distributedservice-softbusbase-transdatatype-e-sys.md)<!--DelEnd-->
 - [@ohos.distributedDeviceManager(Device Management)](arkts-distributedservice-distributeddevicemanager.md)
   - [createDeviceManager](arkts-distributedservice-distributeddevicemanager-createdevicemanager-f.md)
   - [releaseDeviceManager](arkts-distributedservice-distributeddevicemanager-releasedevicemanager-f.md)

@@ -26,7 +26,7 @@ import { softbusBase } from '@kit.DistributedServiceKit';
 customData: ArrayBuffer
 ```
 
-广告中携带的自定义数据，为ArrayBuffer格式的二进制数据。长度与发现设备的广告中携带的自定义数据的长度。个字节。最大长度为5。
+广告中携带的自定义数据，为ArrayBuffer格式的二进制数据。长度与发现设备的广告中携带的自定义数据的长度相同。最大长度为5个字节。
 
 **类型：** ArrayBuffer
 

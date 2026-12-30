@@ -256,6 +256,8 @@ showControlButton(value: boolean)
 
 Sets whether to display the control button. The control button is used to toggle the **showSideBar** attribute. Tapping it shows or hides the sidebar and updates the **showSideBar** attribute value.
 
+Tapping the control button animates the sidebar as it appears or disappears.
+
 **Since:** 8
 
 **Atomic service API:** This API can be used in atomic services since API version 11.

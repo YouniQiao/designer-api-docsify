@@ -4,7 +4,7 @@
 declare type EllipseShape = import('../api/@ohos.arkui.shape').EllipseShape
 ```
 
-Defines the EllipseShape type.
+Defines the **EllipseShape** type for **clipShape** and **maskShape**. It extends **BaseShape**.
 
 **Type:** import('../api/@ohos.arkui.shape').EllipseShape
 

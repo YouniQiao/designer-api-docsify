@@ -20,7 +20,7 @@ declare class IndicatorComponentAttribute extends CommonMethod<IndicatorComponen
 count(totalCount: number)
 ```
 
-设置导航点总数量。
+设置导航点总数量。未与Swiper绑定时，可通过该接口自定义导航点数量。 Indicator组件与Swiper绑定时，以Swiper的页面数量为准。
 
 单独导航点组件和Swiper绑定的时候，以Swiper的页面数量为准。
 
@@ -40,7 +40,7 @@ count(totalCount: number)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| totalCount | number | 是 |  |
+| totalCount | number | 是 | 导航点总数量。<br>未与Swiper绑定时，总数至少为2。<br>默认值：2，传入0、1或负数时按2处理。 |
 
 ## initialIndex
 
@@ -68,7 +68,7 @@ initialIndex(index: number)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| index | number | 是 |  |
+| index | number | 是 | 首次显示的导航点索引。<br>默认值：0。 |
 
 ## loop
 
@@ -96,7 +96,7 @@ loop(isLoop: boolean)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| isLoop | boolean | 是 |  |
+| isLoop | boolean | 是 | 是否开启循环。true为开启循环，false为不开启循环。<br>默认值：true。 |
 
 ## onChange
 
@@ -104,7 +104,13 @@ loop(isLoop: boolean)
 onChange(event: Callback<number>)
 ```
 
-当索引值变化时调用。
+当前显示元素索引变化时触发该事件，返回值为当前显示元素的索引值。 Swiper组件结合LazyForEach使用时，不能在onChange事件里触发子页面UI的刷新。
+
+> **说明：** 
+> 
+> - 如果是动画引起的索引变化，回调在动画结束时触发。
+> 
+> - 与onSelected的区别：onSelected在选中状态改变时立即触发，onChange在动画结束后触发。
 
 **起始版本：** 15
 
@@ -122,7 +128,7 @@ onChange(event: Callback<number>)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| event | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;number&gt; | 是 |  |
+| event | [Callback](arkts-arkui-common-comp-callback-i.md)&lt;number&gt; | 是 | 当前显示元素的索引。 |
 
 ## style
 
@@ -148,7 +154,7 @@ style(indicatorStyle: DotIndicator | DigitIndicator)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| indicatorStyle | [DotIndicator](arkts-arkui-swiper-comp-dotindicator-c.md) &#124; [DigitIndicator](arkts-arkui-swiper-comp-digitindicator-c.md) | 是 | 可选导航点指示器样式。<br> - DotIndicator：圆点指示器样式。<br> - DigitIndicator：数字指示器样式。<br>  默认类型：DotIndicator。 |
+| indicatorStyle | [DotIndicator](arkts-arkui-swiper-comp-dotindicator-c.md) &#124; [DigitIndicator](arkts-arkui-swiper-comp-digitindicator-c.md) | 是 | 可选导航点指示器样式。<br> - DotIndicator：圆点指示器样式，适用于展示简洁的位置提示。<br> - DigitIndicator：数字指示器样式，适用于需要明确显示当前位置的场景。<br>  默认类型：DotIndicator。 |
 
 ## vertical
 
@@ -156,9 +162,7 @@ style(indicatorStyle: DotIndicator | DigitIndicator)
 vertical(isVertical: boolean)
 ```
 
-设置是否为纵向滑动。
-
-单独导航点组件和Swiper绑定的时候，该属性不生效。
+设置导航点是否为纵向排列。 Indicator组件与Swiper绑定时，该属性不生效。
 
 **起始版本：** 15
 
@@ -176,4 +180,4 @@ vertical(isVertical: boolean)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| isVertical | boolean | 是 |  |
+| isVertical | boolean | 是 | 是否为纵向排列。true为纵向排列，false为横向排列。<br>默认值：false。 |

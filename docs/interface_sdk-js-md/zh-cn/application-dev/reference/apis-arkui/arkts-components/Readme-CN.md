@@ -247,6 +247,8 @@
   - [ReadonlyEnvKey](arkts-arkui-common-comp-readonlyenvkey-c.md)
   - [ReadonlySystemEnvKey](arkts-arkui-common-comp-readonlysystemenvkey-c.md)
   - [ScrollableCommonMethod](arkts-arkui-common-comp-scrollablecommonmethod-c.md)
+  <!--Del-->
+  - [ScrollableCommonMethod（系统接口）](arkts-arkui-common-comp-scrollablecommonmethod-c-sys.md)<!--DelEnd-->
   - [ScrollResult](arkts-arkui-common-comp-scrollresult-c.md)
   - [SystemEnvKey](arkts-arkui-common-comp-systemenvkey-c.md)
   - [TextContentControllerBase](arkts-arkui-common-comp-textcontentcontrollerbase-c.md)

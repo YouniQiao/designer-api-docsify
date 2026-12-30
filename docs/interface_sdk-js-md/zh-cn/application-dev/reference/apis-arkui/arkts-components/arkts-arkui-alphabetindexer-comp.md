@@ -6,6 +6,10 @@
 > 
 > 
 > 从API version 12开始，触控反馈默认开启；使用前请按[enableHapticFeedback](arkts-arkui-alphabetindexer-comp-attribute.md#enablehapticfeedback)的说明配置振动权限。
+> 
+> - 一级索引项：索引条上的字母索引，如'#'、'A'、'B'、'C'等。
+> 
+> - 二级索引项：提示弹窗中显示的具体内容列表项，通过onRequestPopupData回调返回。
 
 ## 子组件
 

@@ -140,6 +140,8 @@ popupBackground(color: Optional<ColorMetrics>)
 
 Sets the background color of the pop-up window.
 
+If you set a background color here, avoid also setting **popupBackgroundBlurStyle**.
+
 **Since:** 18
 
 **Atomic service API:** This API can be used in atomic services since API version 18.

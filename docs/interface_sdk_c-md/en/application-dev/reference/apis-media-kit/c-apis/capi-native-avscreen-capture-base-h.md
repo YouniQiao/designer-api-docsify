@@ -32,7 +32,6 @@ The file declares the common structs, character constants, and enums used for ru
 | [OH_AudioBuffer](capi-avscreencapture-oh-audiobuffer.md) | OH_AudioBuffer | The struct describes the configuration such as the size, type, and timestamp of audio data. |
 | [OH_AVScreenCaptureHighlightConfig](capi-avscreencapture-oh-avscreencapturehighlightconfig.md) | OH_AVScreenCaptureHighlightConfig | The struct describes the style of the highlight border shown during screen capture, including its shape, thickness, and color. |
 | [OH_MultiDisplayCapability](capi-avscreencapture-oh-multidisplaycapability.md) | OH_MultiDisplayCapability | Defines a struct for the multi-screen recording capability. It includes whether the multi-screen supports joint recording and the width and height of the screen for joint recording. |
-| [OH_NativeBuffer](capi-avscreencapture-oh-nativebuffer.md) | OH_NativeBuffer | The struct describes the native video stream class for screen capture. |
 | [OH_AVScreenCapture](capi-avscreencapture-oh-avscreencapture.md) | OH_AVScreenCapture | Defines all the asynchronous callback function pointers of an **OH_AVScreenCapture** instance. To ensure the normal running of **OH_AVScreenCapture**, you must register the instance of this struct with the **<br>OH_AVScreenCapture** instance to process the information reported by the callback functions. |
 | [OH_AVScreenCapture_ContentFilter](capi-avscreencapture-oh-avscreencapture-contentfilter.md) | OH_AVScreenCapture_ContentFilter | The OH_AVScreenCapture_ContentFilter struct describes the filter used to filter audio and video content. |
 | [OH_AVScreenCapture_CaptureStrategy](capi-avscreencapture-oh-avscreencapture-capturestrategy.md) | OH_AVScreenCapture_CaptureStrategy | The OH_AVScreenCapture_CaptureStrategy struct describes the screen capture strategy. |
@@ -56,7 +55,7 @@ The file declares the common structs, character constants, and enums used for ru
 | [OH_ScreenCaptureHighlightMode](#oh_screencapturehighlightmode) | OH_ScreenCaptureHighlightMode | Enumerates the display modes of the highlight border shown during screen capture. |
 | [OH_AVScreenCapture_FillMode](#oh_avscreencapture_fillmode) | OH_AVScreenCapture_FillMode | Enumerates the image fill modes. |
 | [OH_CapturePickerMode](#oh_capturepickermode) | OH_CapturePickerMode | Enumerates the display modes of the picker. |
-| [OH_AVScreenCapture_AutoPauseCaptureSceneEnum](#oh_avscreencapture_autopausecapturesceneenum) | - | Scene Enumeration for Auto Pause Screen Capture. |
+| [OH_AVScreenCapture_AutoPauseCaptureSceneEnum](#oh_avscreencapture_autopausecapturesceneenum) | OH_AVScreenCapture_AutoPauseCaptureSceneEnum | Scene enumeration that automatically pauses screen capture. |
 
 ### Functions
 
@@ -77,7 +76,9 @@ The file declares the common structs, character constants, and enums used for ru
 
 | Name | Description |
 | -- | -- |
-| const char \*OH_SCREEN_CAPTURE_CONTENT_RECT | Key for obtaining the valid content area information in the screen recording image frame. The returned value is an int32_t array. The array length is 4. The array elements are defined as [top,left,width,height]. The value can be obtained from [OH_AVFormat_GetIntBuffer()](../../apis-avcodec-kit/c-apis/capi-native-avformat-h.md#oh_avformat_getintbuffer).<br>**Since**: 26.0.0<br>**System capability**: SystemCapability.Multimedia.Media.AVScreenCapture<br><!--Device-const char *OH_SCREEN_CAPTURE_CONTENT_RECT--><!--Device-const char *OH_SCREEN_CAPTURE_CONTENT_RECT-End--> |
+| const char \*OH_SCREEN_CAPTURE_CONTENT_RECT | Key for obtaining the information about the valid content area in the screen recording image frame.<br> The return value obtained through this key is an int32_t array. The array length is 4 and the unit is pixel (px). Array elements are defined as [left, top, width, height], where left indicates the horizontal coordinate of the upper left corner of the rectangular window, and top indicates the vertical coordinate of the upper left corner of the rectangular window, width indicates the width of the rectangular window, and height indicates the height of the rectangular window. Array elements can be obtained from [OH_AVFormat_GetIntBuffer()](../../apis-avcodec-kit/c-apis/capi-native-avformat-h.md#oh_avformat_getintbuffer).<br>**Since**: 26.0.0<br>**System capability**: SystemCapability.Multimedia.Media.AVScreenCapture<br><!--Device-const char *OH_SCREEN_CAPTURE_CONTENT_RECT--><!--Device-const char *OH_SCREEN_CAPTURE_CONTENT_RECT-End--> |
+| const char \*OH_SCREEN_CAPTURE_SCREEN_RECT | Key for obtaining the location information of the valid content on the original screen.<br> The return value obtained through this key is an int32_t array. The array length is 4 and the unit is pixel (px). Array elements are defined as [left, top, width, height], where left indicates the horizontal coordinate of the upper left corner of the rectangular window, and top indicates the vertical coordinate of the upper left corner of the rectangular window, width indicates the width of the rectangular window, and height indicates the height of the rectangular window. Array elements can be obtained from [OH_AVFormat_GetIntBuffer()](../../apis-avcodec-kit/c-apis/capi-native-avformat-h.md#oh_avformat_getintbuffer).<br>**Since**: 26.1.0<br>**System capability**: SystemCapability.Multimedia.Media.AVScreenCapture<br><!--Device-const char *OH_SCREEN_CAPTURE_SCREEN_RECT--><!--Device-const char *OH_SCREEN_CAPTURE_SCREEN_RECT-End--> |
+| const char \*OH_SCREEN_CAPTURE_SCREEN_ORIENTATION | Obtains the device direction when the current frame is captured. The value type is int32_t. Value range: {0, 90, 180, 270}. Use [OH_AVFormat_GetIntValue()](../../apis-avcodec-kit/c-apis/capi-native-avformat-h.md#oh_avformat_getintvalue) with this key to get the corresponding value.<br>**Since**: 26.1.0<br>**System capability**: SystemCapability.Multimedia.Media.AVScreenCapture<br><!--Device-const char *OH_SCREEN_CAPTURE_SCREEN_ORIENTATION--><!--Device-const char *OH_SCREEN_CAPTURE_SCREEN_ORIENTATION-End--> |
 | uint32_t OH_AVScreenCapture_AutoPauseSceneSet | Conditional set declaration for auto pause screen capture.<br>**Since**: 26.1.0<br>**System capability**: SystemCapability.Multimedia.Media.AVScreenCapture<br><!--Device-uint32_t OH_AVScreenCapture_AutoPauseSceneSet--><!--Device-uint32_t OH_AVScreenCapture_AutoPauseSceneSet-End--> |
 | typedef uint32_t OH_AVScreenCapture_AutoPauseSceneSet | Conditional set declaration for auto pause screen capture.<br>**Since**: 26.1.0<br>**System capability**: SystemCapability.Multimedia.Media.AVScreenCapture<br><!--Device-typedef uint32_t OH_AVScreenCapture_AutoPauseSceneSet--><!--Device-typedef uint32_t OH_AVScreenCapture_AutoPauseSceneSet-End--> |
 
@@ -105,6 +106,7 @@ Enumerates the screen capture modes.
 | OH_CAPTURE_SPECIFIED_SCREEN = 1 | capture a specified screen<br><!--Device-OH_CAPTURE_SPECIFIED_SCREEN = 1--><!--Device-OH_CAPTURE_SPECIFIED_SCREEN = 1-End--> |
 | OH_CAPTURE_SPECIFIED_WINDOW = 2 | capture a specified window<br><!--Device-OH_CAPTURE_SPECIFIED_WINDOW = 2--><!--Device-OH_CAPTURE_SPECIFIED_WINDOW = 2-End--> |
 | OH_CAPTURE_VIRTUAL_EXTENDED_SCREEN = 3 | Create a virtual extended screen and capture the contents of that screen<br>**Since**: 26.0.1<br><!--Device-OH_CAPTURE_VIRTUAL_EXTENDED_SCREEN = 3--><!--Device-OH_CAPTURE_VIRTUAL_EXTENDED_SCREEN = 3-End--> |
+| OH_CAPTURE_SPECIFIED_WINDOW_CONTENT_ONLY = 4 | Only the valid content in the window is recorded. When the ratio of the window size to the video output size is the same, the valid content in the window fills the canvas. The enumeration "OH_CAPTURE_SPECIFIED_WINDOW" actually outputs the layout of the specified window on the screen.<br>**Since**: 26.1.0<br><!--Device-OH_CAPTURE_SPECIFIED_WINDOW_CONTENT_ONLY = 4--><!--Device-OH_CAPTURE_SPECIFIED_WINDOW_CONTENT_ONLY = 4-End--> |
 | OH_CAPTURE_INVAILD = -1 | <!--Device-OH_CAPTURE_INVAILD = -1--><!--Device-OH_CAPTURE_INVAILD = -1-End--> |
 
 ### OH_AudioCaptureSourceType
@@ -421,9 +423,9 @@ enum OH_AVScreenCapture_AutoPauseCaptureSceneEnum
 
 **Description**
 
-Scene Enumeration for Auto Pause Screen Capture.
+Scene enumeration that automatically pauses screen capture.
 
-<!--Device-enum typedef OH_AVScreenCapture_AutoPauseCaptureSceneEnum--><!--Device-enum typedef OH_AVScreenCapture_AutoPauseCaptureSceneEnum-End-->
+<!--Device-enum OH_AVScreenCapture_AutoPauseCaptureSceneEnum--><!--Device-enum OH_AVScreenCapture_AutoPauseCaptureSceneEnum-End-->
 
 **System capability**: SystemCapability.Multimedia.Media.AVScreenCapture
 

@@ -24,7 +24,7 @@ declare class StepperAttribute extends CommonMethod<StepperAttribute>
 onChange(callback: (prevIndex: number, index: number) => void)
 ```
 
-点击切换标签时的回调。
+点击当前StepperItem的prevLabel进行步骤切换时触发该回调；或点击当前StepperItem的nextLabel，当前页面不为步骤导航器最后一个StepperItem且ItemState属性为Normal时，触发该回调。
 
 **起始版本：** 8
 
@@ -50,7 +50,7 @@ onChange(callback: (prevIndex: number, index: number) => void)
 onFinish(callback: () => void)
 ```
 
-点击完成标签时的回调。
+步骤导航器最后一个StepperItem的nextLabel被点击时，并且ItemState属性为Normal时，触发该回调。
 
 **起始版本：** 8
 
@@ -76,7 +76,7 @@ onFinish(callback: () => void)
 onNext(callback: (index: number, pendingIndex: number) => void)
 ```
 
-点击下一步标签时的回调。
+点击StepperItem的nextLabel切换下一步骤时，当前页面不为步骤导航器最后一个StepperItem且ItemState属性为Normal时，触发该回调。
 
 **起始版本：** 8
 
@@ -102,7 +102,7 @@ onNext(callback: (index: number, pendingIndex: number) => void)
 onPrevious(callback: (index: number, pendingIndex: number) => void)
 ```
 
-点击上一步标签时的回调。
+点击StepperItem的prevLabel切换上一步骤时触发该回调。
 
 **起始版本：** 8
 
@@ -128,7 +128,7 @@ onPrevious(callback: (index: number, pendingIndex: number) => void)
 onSkip(callback: () => void)
 ```
 
-点击跳过标签时的回调。
+当前显示的StepperItem状态为ItemState.Skip时，nextLabel被点击时触发该回调。
 
 **起始版本：** 8
 

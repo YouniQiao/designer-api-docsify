@@ -8,7 +8,7 @@ declare enum PanelHeight
 
 > **说明：** 
 > 
-> 从API version 10开始支持，从API version 12开始废弃。
+> 从API version 10开始支持，从API version 12开始废弃。建议使用SheetSize替代。
 
 **起始版本：** 10
 

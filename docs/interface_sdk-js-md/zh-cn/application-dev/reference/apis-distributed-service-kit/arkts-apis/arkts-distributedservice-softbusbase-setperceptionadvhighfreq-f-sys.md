@@ -12,7 +12,7 @@ import { softbusBase } from '@kit.DistributedServiceKit';
 function setPerceptionAdvHighFreq(type: PerceptionType, customData?: ArrayBuffer): Promise<void>
 ```
 
-将活跃感知广播主切换为高频，持续10s。高频期后到期后，广播会自动恢复到之前的频率。自定义负载可以在同样的时间。
+将活跃感知广播切换为高频，持续10s。高频期到期后，广播会自动恢复到之前的频率。自定义负载可以同时更新。
 
 **起始版本：** 26.0.1
 
@@ -31,7 +31,7 @@ function setPerceptionAdvHighFreq(type: PerceptionType, customData?: ArrayBuffer
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | type | [PerceptionType](arkts-distributedservice-softbusbase-perceptiontype-e-sys.md) | 是 | 感知业务类型。详细信息请参见[PerceptionType](arkts-distributedservice-softbusbase-perceptiontype-e-sys.md)。 |
-| customData | ArrayBuffer | 否 | 广告中携带的自定义负载。该数据结构定义如下：应用层协议。如果长度超过5字节，则会抛出错误。<br>最大长度为5。默认值：一个空的ArrayBuffer。<br>The maximum length is 5. Default value: An empty ArrayBuffer. |
+| customData | ArrayBuffer | 否 | 广告中携带的自定义负载，其数据结构由应用层协议定义。如果长度超过5字节，则会抛出错误。<br>最大长度为5。默认值：一个空的ArrayBuffer。<br>The maximum length is 5. Default value: An empty ArrayBuffer. |
 
 **返回值：**
 

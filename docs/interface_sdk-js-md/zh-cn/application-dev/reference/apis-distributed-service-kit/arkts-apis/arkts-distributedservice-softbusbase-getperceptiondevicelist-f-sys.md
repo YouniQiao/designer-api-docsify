@@ -12,7 +12,7 @@ import { softbusBase } from '@kit.DistributedServiceKit';
 function getPerceptionDeviceList(type: PerceptionType): Promise<PerceptionDeviceInfo[]>
 ```
 
-获取感知扫描发现的设备列表。在调用该接口之前，请先调用[startPerceptionScan](arkts-distributedservice-softbusbase-startperceptionscan-f-sys.md)开始扫描。停止扫描后调用[stopPerceptionScan](arkts-distributedservice-softbusbase-stopperceptionscan-f-sys.md)，清除已发现设备列表。
+获取感知扫描发现的设备列表。在调用该接口之前，请先调用[startPerceptionScan](arkts-distributedservice-softbusbase-startperceptionscan-f-sys.md)开始扫描。调用[stopPerceptionScan](arkts-distributedservice-softbusbase-stopperceptionscan-f-sys.md)停止扫描后，已发现设备列表将被清除。如果未发现任何设备，或在调用[startPerceptionScan](arkts-distributedservice-softbusbase-startperceptionscan-f-sys.md)之前，返回空数组。
 
 **起始版本：** 26.0.1
 
@@ -36,7 +36,7 @@ function getPerceptionDeviceList(type: PerceptionType): Promise<PerceptionDevice
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;[PerceptionDeviceInfo](arkts-distributedservice-softbusbase-perceptiondeviceinfo-i-sys.md)[]&gt; | Promise用于返回感知发现的设备列表扫描。如果未发现任何设备，或在调用之前，返回空数组[startPerceptionScan](arkts-distributedservice-softbusbase-startperceptionscan-f-sys.md)。 |
+| Promise&lt;[PerceptionDeviceInfo](arkts-distributedservice-softbusbase-perceptiondeviceinfo-i-sys.md)[]&gt; | Promise用于返回感知扫描发现的设备列表。如果未发现任何设备，或在调用[startPerceptionScan](arkts-distributedservice-softbusbase-startperceptionscan-f-sys.md)之前，返回空数组。 |
 
 **错误码：**
 

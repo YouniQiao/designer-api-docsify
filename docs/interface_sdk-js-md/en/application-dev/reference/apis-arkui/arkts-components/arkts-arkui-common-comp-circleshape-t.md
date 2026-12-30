@@ -4,7 +4,7 @@
 declare type CircleShape = import('../api/@ohos.arkui.shape').CircleShape
 ```
 
-Defines the CircleShape type.
+Defines the **CircleShape** type for **clipShape** and **maskShape**. It extends **BaseShape**.
 
 **Type:** import('../api/@ohos.arkui.shape').CircleShape
 

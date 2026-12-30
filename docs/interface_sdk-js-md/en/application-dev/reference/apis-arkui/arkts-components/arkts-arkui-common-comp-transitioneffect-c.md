@@ -91,6 +91,8 @@ combine(transitionEffect: TransitionEffect): TransitionEffect
 
 Combination of transition effects.
 
+Each effect can specify its own **animation** settings. If omitted, the effect inherits the settings of the preceding effect or, if none are available, those of the **animateTo** call that triggered the transition. Without any of these settings, the component appears or disappears immediately. A property does not animate if its transition value equals its default value.
+
 **Since:** 10
 
 **Model restriction:** This API can be used only in the stage model.

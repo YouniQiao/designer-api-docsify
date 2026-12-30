@@ -584,11 +584,13 @@ systemTonePlayer.getSupportedHapticsFeatures().then((features: Array<systemSound
 start(toneOptions?: SystemToneOptions): Promise<number>
 ```
 
-Start playing the system tone. By default, the audio and haptic will not be muted. Using tone options to mute audio or haptics. If haptics is needed, caller should have the permission of ohos.permission.VIBRATE.
+Starts playing a system tone. This API uses a promise to return the result.
+
+> **NOTE:** 
+> 
+> To trigger vibration, the **ohos.permission.VIBRATE** permission must be requested. If this permission is not requested, only the sound is played and no vibration is triggered.
 
 **Since:** 11
-
-**Required permissions:** [ohos.permission.VIBRATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionvibrate)
 
 <!--Device-SystemTonePlayer-start(toneOptions?: SystemToneOptions): Promise<int>--><!--Device-SystemTonePlayer-start(toneOptions?: SystemToneOptions): Promise<int>-End-->
 
@@ -612,7 +614,6 @@ Start playing the system tone. By default, the audio and haptic will not be mute
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [202](../../errorcode-universal.md#202-permission-verification-failed-for-calling-a-system-api) | Caller is not a system application. |
 | [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1.Mandatory parameters are left unspecified; 2.Incorrect parameter types. |
 | [5400102](../../apis-media-kit/errorcode-media.md#5400102-unsupported-operation) | Operation not allowed. |

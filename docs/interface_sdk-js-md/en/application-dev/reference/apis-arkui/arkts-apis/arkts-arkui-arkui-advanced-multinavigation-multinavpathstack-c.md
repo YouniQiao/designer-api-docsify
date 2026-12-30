@@ -152,7 +152,7 @@ Obtains the indexes of all the navigation destination pages that match **name**.
 
 | Type | Description |
 | --- | --- |
-| Array&lt;number&gt; | Indexes of all the matching navigation destination pages. <br>Value range of the number type: [0, +∞). |
+| Array&lt;number&gt; | Nonnegative indexes of all matching navigation destination pages. <br>Value range of the number type: [0, +∞). |
 
 ## getParamByIndex
 

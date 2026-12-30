@@ -1658,7 +1658,7 @@ inputMethod.getController().on('getTextIndexAtCursor', () => {
 on(type: 'setPreviewText', callback: SetPreviewTextCallback): void
 ```
 
-Subscribes to the event for text preview operations in an input method application. This API uses an asynchronous callback to return the result. <br> <br> 
+Subscribes to the event for text preview operations in an input method application. This API uses an asynchronous callback to return the result. The callback is invoked when the input method application calls [setPreviewText](arkts-ime-inputmethodengine-inputclient-i.md#setpreviewtext) or [setPreviewTextSync](arkts-ime-inputmethodengine-inputclient-i.md#setpreviewtextsync) to set the preview text. The callback receives the preview text content and range, and the application needs to display the preview text in the edit box. <br> <br> 
 > **NOTE:** <br>
 > <br>
 > To use the text preview function, you need to subscribe to this event before calling <br>

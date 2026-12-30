@@ -4,7 +4,7 @@
 export declare class TreeListenerV2
 ```
 
-树视图组件的监听器，可以将此对象绑定至树视图组件，然后通过它监听树视图的节点的变化，同一个树视图监听器不可以控制多个树视图组件。
+树视图组件的监听器，用于监听树视图节点的变化。将此对象绑定至树视图组件后使用，同一个树视图监听器不可以控制多个树视图组件。该监听器提供on和once两种事件注册方式：on方法持续监听事件直至取消，once方法监听一次后自动销毁。使用完毕后，需在组件销毁时调用offNodeClick、offNodeAdd等方法取消监听，避免内存泄漏。
 
 **起始版本：** 26.0.0
 
@@ -40,7 +40,7 @@ offNodeAdd(callback?: OnChangedCallback): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [OnChangedCallback](arkts-arkui-onchangedcallback-t.md) | 否 |  |
+| callback | [OnChangedCallback](arkts-arkui-onchangedcallback-t.md) | 否 | 节点添加回调函数。传入时取消对应的监听，否则取消所有节点添加监听。 |
 
 ## offNodeClick
 
@@ -64,7 +64,7 @@ offNodeClick(callback?: OnChangedCallback): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [OnChangedCallback](arkts-arkui-onchangedcallback-t.md) | 否 |  |
+| callback | [OnChangedCallback](arkts-arkui-onchangedcallback-t.md) | 否 | 节点点击回调函数。传入时取消对应的监听，否则取消所有节点点击监听。 |
 
 ## offNodeDelete
 
@@ -88,7 +88,7 @@ offNodeDelete(callback?: OnChangedCallback): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [OnChangedCallback](arkts-arkui-onchangedcallback-t.md) | 否 |  |
+| callback | [OnChangedCallback](arkts-arkui-onchangedcallback-t.md) | 否 | 节点删除回调函数。传入时取消对应的监听，否则取消所有节点删除监听。 |
 
 ## offNodeModify
 
@@ -112,7 +112,7 @@ offNodeModify(callback?: OnChangedCallback): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [OnChangedCallback](arkts-arkui-onchangedcallback-t.md) | 否 |  |
+| callback | [OnChangedCallback](arkts-arkui-onchangedcallback-t.md) | 否 | 节点修改回调函数。传入时取消对应的监听，否则取消所有节点修改监听。 |
 
 ## offNodeMove
 
@@ -136,7 +136,7 @@ offNodeMove(callback?: OnChangedCallback): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [OnChangedCallback](arkts-arkui-onchangedcallback-t.md) | 否 |  |
+| callback | [OnChangedCallback](arkts-arkui-onchangedcallback-t.md) | 否 | 节点移动回调函数。传入时取消对应的监听，否则取消所有节点移动监听。 |
 
 ## onceNodeAdd
 
@@ -160,7 +160,7 @@ onceNodeAdd(callback: OnChangedCallback): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [OnChangedCallback](arkts-arkui-onchangedcallback-t.md) | 是 |  |
+| callback | [OnChangedCallback](arkts-arkui-onchangedcallback-t.md) | 是 | 节点添加回调函数。 |
 
 ## onceNodeClick
 
@@ -184,7 +184,7 @@ onceNodeClick(callback: OnChangedCallback): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [OnChangedCallback](arkts-arkui-onchangedcallback-t.md) | 是 |  |
+| callback | [OnChangedCallback](arkts-arkui-onchangedcallback-t.md) | 是 | 节点点击回调函数。 |
 
 ## onceNodeDelete
 
@@ -208,7 +208,7 @@ onceNodeDelete(callback: OnChangedCallback): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [OnChangedCallback](arkts-arkui-onchangedcallback-t.md) | 是 |  |
+| callback | [OnChangedCallback](arkts-arkui-onchangedcallback-t.md) | 是 | 节点删除回调函数。 |
 
 ## onceNodeModify
 
@@ -232,7 +232,7 @@ onceNodeModify(callback: OnChangedCallback): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [OnChangedCallback](arkts-arkui-onchangedcallback-t.md) | 是 |  |
+| callback | [OnChangedCallback](arkts-arkui-onchangedcallback-t.md) | 是 | 节点修改回调函数。 |
 
 ## onceNodeMove
 
@@ -240,7 +240,7 @@ onceNodeModify(callback: OnChangedCallback): void
 onceNodeMove(callback: OnChangedCallback): void
 ```
 
-注册节点移动事件监听，监听一次后自动销毁。使用callback回调。
+注册节点移动事件监听，监听一次后自动销毁。节点移动通过拖拽操作触发。使用callback回调。
 
 **起始版本：** 26.0.0
 
@@ -256,7 +256,7 @@ onceNodeMove(callback: OnChangedCallback): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [OnChangedCallback](arkts-arkui-onchangedcallback-t.md) | 是 |  |
+| callback | [OnChangedCallback](arkts-arkui-onchangedcallback-t.md) | 是 | 节点移动回调函数。 |
 
 ## onNodeAdd
 
@@ -280,7 +280,7 @@ onNodeAdd(callback: OnChangedCallback): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [OnChangedCallback](arkts-arkui-onchangedcallback-t.md) | 是 |  |
+| callback | [OnChangedCallback](arkts-arkui-onchangedcallback-t.md) | 是 | 节点添加回调函数。 |
 
 ## onNodeClick
 
@@ -304,7 +304,7 @@ onNodeClick(callback: OnChangedCallback): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [OnChangedCallback](arkts-arkui-onchangedcallback-t.md) | 是 |  |
+| callback | [OnChangedCallback](arkts-arkui-onchangedcallback-t.md) | 是 | 节点点击回调函数。 |
 
 ## onNodeDelete
 
@@ -328,7 +328,7 @@ onNodeDelete(callback: OnChangedCallback): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [OnChangedCallback](arkts-arkui-onchangedcallback-t.md) | 是 |  |
+| callback | [OnChangedCallback](arkts-arkui-onchangedcallback-t.md) | 是 | 节点删除回调函数。 |
 
 ## onNodeModify
 
@@ -352,7 +352,7 @@ onNodeModify(callback: OnChangedCallback): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [OnChangedCallback](arkts-arkui-onchangedcallback-t.md) | 是 |  |
+| callback | [OnChangedCallback](arkts-arkui-onchangedcallback-t.md) | 是 | 节点修改回调函数。 |
 
 ## onNodeMove
 
@@ -376,4 +376,4 @@ onNodeMove(callback: OnChangedCallback): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [OnChangedCallback](arkts-arkui-onchangedcallback-t.md) | 是 |  |
+| callback | [OnChangedCallback](arkts-arkui-onchangedcallback-t.md) | 是 | 节点移动回调函数。 |

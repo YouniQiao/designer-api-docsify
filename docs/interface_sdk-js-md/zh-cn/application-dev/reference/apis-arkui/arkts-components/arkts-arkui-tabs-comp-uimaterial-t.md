@@ -4,7 +4,7 @@
 declare type UIMaterial = import('../api/@ohos.arkui.uiMaterial').uiMaterial
 ```
 
-材质
+系统材质模块。在设置tabBar悬浮样式系统材质属性时使用其中的ImmersiveMaterial类型。
 
 **类型：** import('../api/@ohos.arkui.uiMaterial').uiMaterial
 

@@ -78,7 +78,7 @@ ERR_INVALID_PARAM = -2
 ERR_KEY_NOT_MATCH = -4
 ```
 
-未匹配到key值，对于[setBlanklessLoadingWithKey](arkts-arkweb-webview-webviewcontroller-c.md#setblanklessloadingwithkey)需与[getBlanklessInfoWithKey](arkts-arkweb-webview-webviewcontroller-c.md#getblanklessinfowithkey)配套使用并且key值一致，否则返回该错误码。
+未匹配到key值。[setBlanklessLoadingWithKey](arkts-arkweb-webview-webviewcontroller-c.md#setblanklessloadingwithkey)需与[getBlanklessInfoWithKey](arkts-arkweb-webview-webviewcontroller-c.md#getblanklessinfowithkey)配套使用，且两个接口的key值必须一致，否则返回该错误码。
 
 **起始版本：** 20
 
@@ -92,7 +92,7 @@ ERR_KEY_NOT_MATCH = -4
 ERR_SIGNIFICANT_CHANGE = -5
 ```
 
-当相似度较低时，系统会判定为跳变太大，[setBlanklessLoadingWithKey](arkts-arkweb-webview-webviewcontroller-c.md#setblanklessloadingwithkey)接口不会成功启用插帧。
+当相似度较低时，系统会判定页面跳变过大，[setBlanklessLoadingWithKey](arkts-arkweb-webview-webviewcontroller-c.md#setblanklessloadingwithkey)接口将无法启用插帧。
 
 **起始版本：** 20
 

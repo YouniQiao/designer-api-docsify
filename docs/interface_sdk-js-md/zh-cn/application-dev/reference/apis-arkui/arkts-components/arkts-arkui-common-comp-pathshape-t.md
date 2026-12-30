@@ -4,7 +4,7 @@
 declare type PathShape = import('../api/@ohos.arkui.shape').PathShape
 ```
 
-导入PathShape类型对象。
+用于clipShape和maskShape接口的路径形状，继承自CommonShapeMethod。
 
 **类型：** import('../api/@ohos.arkui.shape').PathShape
 

@@ -28,7 +28,7 @@ backgroundMask(color: ResourceColor)
 
 > **说明：** 
 > 
-> 从API version 9开始支持，从API version 12开始废弃。建议使用
+> 从API version 9开始支持，从API version 12开始废弃。建议使用SheetOptions中的maskColor替代。
 
 **起始版本：** 9
 
@@ -58,7 +58,7 @@ customHeight(value: Dimension | PanelHeight)
 
 > **说明：** 
 > 
-> 从API version 10开始支持，从API version 12开始废弃。建议使用
+> 从API version 10开始支持，从API version 12开始废弃。建议使用SheetOptions中的height替代。
 
 **起始版本：** 10
 
@@ -88,7 +88,7 @@ dragBar(value: boolean)
 
 > **说明：** 
 > 
-> 从API version 7开始支持，从API version 12开始废弃。建议使用
+> 从API version 7开始支持，从API version 12开始废弃。建议使用SheetOptions中的dragBar替代。
 
 **起始版本：** 7
 
@@ -118,7 +118,7 @@ fullHeight(value: number | string)
 
 > **说明：** 
 > 
-> 从API version 7开始支持，从API version 12开始废弃。建议使用
+> 从API version 7开始支持，从API version 12开始废弃。建议使用SheetOptions中的height替代。
 
 **起始版本：** 7
 
@@ -150,7 +150,7 @@ halfHeight(value: number | string)
 > 
 > 此属性仅在type为Foldable或Temporary时生效。当type为Minibar时，Half模式不生效，halfHeight设置无效。
 > 
-> 从API version 7开始支持，从API version 12开始废弃。建议使用
+> 从API version 7开始支持，从API version 12开始废弃。建议使用SheetOptions中的height替代。
 
 **起始版本：** 7
 
@@ -182,7 +182,7 @@ miniHeight(value: number | string)
 > 
 > 此属性仅在type为Minibar或Foldable时生效。当type为Temporary时，Mini模式不生效，miniHeight设置无效。
 > 
-> 从API version 7开始支持，从API version 12开始废弃。建议使用
+> 从API version 7开始支持，从API version 12开始废弃。建议使用SheetOptions中的height替代。
 
 **起始版本：** 7
 
@@ -212,7 +212,7 @@ mode(value: PanelMode)
 
 > **说明：** 
 > 
-> 从API version 7开始支持，从API version 12开始废弃。建议使用
+> 从API version 7开始支持，从API version 12开始废弃。建议使用SheetOptions中的preferType替代。
 
 **起始版本：** 7
 
@@ -305,7 +305,7 @@ onHeightChange(callback: (value: number) => void)
 
 > **说明：** 
 > 
-> 从API version 9开始支持，从API version 12开始废弃。建议使用
+> 从API version 9开始支持，从API version 12开始废弃。建议使用SheetOptions中的onHeightDidChange替代。
 
 **起始版本：** 9
 
@@ -335,7 +335,7 @@ show(value: boolean)
 
 > **说明：** 
 > 
-> 从API version 7开始支持，从API version 12开始废弃。建议使用
+> 从API version 7开始支持，从API version 12开始废弃。建议使用SheetOptions中的isShow替代。
 
 **起始版本：** 7
 
@@ -365,7 +365,7 @@ showCloseIcon(value: boolean)
 
 > **说明：** 
 > 
-> 从API version 10开始支持，从API version 12开始废弃。建议使用
+> 从API version 10开始支持，从API version 12开始废弃。建议使用SheetOptions中的showClose替代。
 
 **起始版本：** 10
 
@@ -395,7 +395,7 @@ type(value: PanelType)
 
 > **说明：** 
 > 
-> 从API version 7开始支持，从API version 12开始废弃。建议使用
+> 从API version 7开始支持，从API version 12开始废弃。建议使用SheetOptions中的preferType替代。
 
 **起始版本：** 7
 

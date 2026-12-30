@@ -538,6 +538,8 @@ preloadPath(info: NavPathInfo, options?: PreloadOptions): Promise<void>
 
 Preloads navigation destination page specified by **info**. The preload page will not be displayed immediately, but will be cached. When **pushPath** is called later with matching parameters, preloaded instance will be used for fast display.
 
+Preloading immediately creates the **NavDestination** node and triggers **aboutToAppear** and **onDidBuild** on its custom component. The cached page is reused when both the page name and parameters match.
+
 **Since:** 26.0.1
 
 **Model restriction:** This API can be used only in the stage model.

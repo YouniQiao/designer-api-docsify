@@ -13,7 +13,7 @@ function getSearchResult(privacySearchResult: PrivacySearchResult, privacyProtoc
         Promise<SearchResult>
 ```
 
-Get the privacy search result and the final search outcome. Decrypts the search result ciphertexts returned by privacySearch to obtain the final match result and optional attached value. This API uses a promise to return the result.
+Obtain the final search result based on the private search result. Decrypt the result ciphertext returned by [privacySearch](arkts-dataprotection-privacycomputation-privacysearch-f.md) to obtain the final matching result and optional additional values.
 
 **Since:** 26.0.1
 
@@ -29,14 +29,14 @@ Get the privacy search result and the final search outcome. Decrypts the search 
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| privacySearchResult | [PrivacySearchResult](arkts-dataprotection-privacycomputation-privacysearchresult-i.md) | Yes | The result returned by privacySearch. |
-| privacyProtocol | [PrivacyProtocol](arkts-dataprotection-privacycomputation-privacyprotocol-i.md) | Yes | The privacy protocol configuration, including data set size and protocol type. |
+| privacySearchResult | [PrivacySearchResult](arkts-dataprotection-privacycomputation-privacysearchresult-i.md) | Yes | The results returned by the privacy search. |
+| privacyProtocol | [PrivacyProtocol](arkts-dataprotection-privacycomputation-privacyprotocol-i.md) | Yes | Privacy protocol configuration, including the data set size and protocol type. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;[SearchResult](arkts-dataprotection-privacycomputation-searchresult-i.md)&gt; | Promise used to return the searchResult. |
+| Promise&lt;[SearchResult](arkts-dataprotection-privacycomputation-searchresult-i.md)&gt; | Promise object, which returns searchResult. |
 
 **Error codes:**
 

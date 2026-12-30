@@ -85,7 +85,7 @@ Returns to the specified page.
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | index | number | Yes | Index of the target page to navigate to. <br>Value range: [0, +∞). |
-| params | Object | No | Parameters carried when returning to the page. |
+| params | Object | No | Optional parameters that the target page can retrieve with **getParams()**. |
 
 **Examples**
 
@@ -366,6 +366,8 @@ hideAlertBeforeBackPage(): void
 ```
 
 Disables the display of a confirm dialog box before returning to the previous page.
+
+Call this method after **showAlertBeforeBackPage()** when confirmation is no longer needed, for example, after saving changes.
 
 **Since:** 10
 

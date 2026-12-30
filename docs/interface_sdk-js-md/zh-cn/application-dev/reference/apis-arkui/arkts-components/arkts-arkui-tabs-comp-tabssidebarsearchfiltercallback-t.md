@@ -4,7 +4,7 @@
 declare type TabsSidebarSearchFilterCallback = (tabIndex: number, text: string) => boolean
 ```
 
-定义可搜索侧边栏标签栏的选项。
+Tabs侧边页签栏搜索框的搜索过滤函数。
 
 **起始版本：** 26.0.1
 
@@ -20,7 +20,7 @@ declare type TabsSidebarSearchFilterCallback = (tabIndex: number, text: string) 
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| tabIndex | number | 是 | 要筛选的选项卡的索引。 |
+| tabIndex | number | 是 | 待判断是否进行过滤的页签索引。<br>取值范围：[0, 页签总数-1]，页签包含被搜索过滤隐藏的页签和通过tabBarVisibility属性隐藏的页签。 |
 | text | string | 是 | 当前搜索文本。 |
 
 **返回值：**

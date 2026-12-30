@@ -18,7 +18,7 @@ Indicator组件的控制器，可以将此对象绑定至Indicator组件来控�
 changeIndex(index: number, useAnimation?: boolean):void
 ```
 
-翻至指定导航点。适用于需要跳转到指定导航点的场景。
+翻至指定导航点。使用该方法前须确保该控制器已绑定至Indicator组件。适用于需要跳转到指定导航点的场景。
 
 **起始版本：** 15
 

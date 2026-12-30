@@ -20,4 +20,4 @@ declare type OnChangedCallback = (callbackParam: CallbackParamV2) => void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callbackParam | [CallbackParamV2](arkts-arkui-arkui-advanced-treeviewv2-callbackparamv2-i.md) | 是 | The result of event. |
+| callbackParam | [CallbackParamV2](arkts-arkui-arkui-advanced-treeviewv2-callbackparamv2-i.md) | 是 | 节点回调参数，用于传递节点事件回调的参数信息。 |

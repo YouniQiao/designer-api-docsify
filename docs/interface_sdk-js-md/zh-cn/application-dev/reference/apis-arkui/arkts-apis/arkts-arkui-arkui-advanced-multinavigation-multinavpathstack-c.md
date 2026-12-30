@@ -148,7 +148,7 @@ getIndexByName(name: string): Array<number>
 
 | 类型 | 说明 |
 | --- | --- |
-| Array&lt;number&gt; | Indexes of all the matching navigation destination pages. <br>Value range of the number type: [0, +∞). |
+| Array&lt;number&gt; | 返回全部名为name的NavDestination页面的位置索引。<br>number类型的取值范围：[0, +∞) |
 
 ## getParamByIndex
 
@@ -250,17 +250,17 @@ moveIndexToTop(index: number, animated?: boolean): void
 
 > **说明：** 
 
-> 根据找到的第一个名为name的页面的不同，MultiNavigation会进行不同的处理：
+> 根据指定的index页面的不同，MultiNavigation会进行不同的处理：
 
-> 1)当找到的是最上层主页或者全屏页，此时不做任何处理；
+> 1)当指定的是最上层主页或者全屏页的index，此时不做任何处理；
 
-> 2)当找到的是最上层主页对应的详情页，则会将对应的详情页移到栈顶；
+> 2)当指定的是最上层主页对应的详情页的index，则会将对应的详情页移到栈顶；
 
-> 3)当找到的是非最上层的主页，则会将主页和对应所有详情页移到栈顶，详情页相对栈关系不变；
+> 3)当指定的是非最上层的主页的index，则会将主页和对应所有详情页移到栈顶，详情页相对栈关系不变；
 
-> 4)当找到的是非最上层的详情页，则会将主页和对应所有详情页移到栈顶，且将目标详情页移动到对应所有详情页的栈顶；
+> 4)当指定的是非最上层的详情页的index，则会将主页和对应所有详情页移到栈顶，且将目标详情页移动到对应所有详情页的栈顶；
 
-> 5)当找到的是非最上层的全屏页，则会将全屏页移动到栈顶。
+> 5)当指定的是非最上层的全屏页的index，则会将全屏页移动到栈顶。
 
 **起始版本：** 14
 
@@ -289,17 +289,17 @@ moveToTop(name: string, animated?: boolean): number
 
 > **说明：** 
 
-> 根据指定的index页面的不同，MultiNavigation会进行不同的处理：
+> 根据找到的第一个名为name的页面的不同，MultiNavigation会进行不同的处理：
 
-> 1)当指定的是最上层主页或者全屏页的index，此时不做任何处理；
+> 1)当找到的是最上层主页或者全屏页，此时不做任何处理；
 
-> 2)当指定的是最上层主页对应的详情页的index，则会将对应的详情页移到栈顶；
+> 2)当找到的是最上层主页对应的详情页，则会将对应的详情页移到栈顶；
 
-> 3)当指定的是非最上层的主页的index，则会将主页和对应所有详情页移到栈顶，详情页相对栈关系不变；
+> 3)当找到的是非最上层的主页，则会将主页和对应所有详情页移到栈顶，详情页相对栈关系不变；
 
-> 4)当指定的是非最上层的详情页的index，则会将主页和对应所有详情页移到栈顶，且将目标详情页移动到对应所有详情页的栈顶；
+> 4)当找到的是非最上层的详情页，则会将主页和对应所有详情页移到栈顶，且将目标详情页移动到对应所有详情页的栈顶；
 
-> 5)当指定的是非最上层的全屏页的index，则会将全屏页移动到栈顶。
+> 5)当找到的是非最上层的全屏页，则会将全屏页移动到栈顶。
 
 **起始版本：** 14
 
@@ -473,7 +473,7 @@ popToName(name: string, animated?: boolean): number
 
 | 类型 | 说明 |
 | --- | --- |
-| number | Returns the index of the first navigation destination page that matches **name** from the bottom of the navigation stack; returns **-1** if no such a page is found. <br>Value range: [-1, +∞). |
+| number | 如果栈中存在名为name的NavDestination页面，则返回由栈底开始第一个名为name的NavDestination页面的索引，否则返回-1。<br>取值范围：[-1, +∞) |
 
 ## popToName
 
@@ -505,7 +505,7 @@ popToName(name: string, result: Object, animated?: boolean): number
 
 | 类型 | 说明 |
 | --- | --- |
-| number | Returns the index of the first navigation destination page that matches **name** from the bottom of the navigation stack; returns **-1** if no such a page is found. <br>Value range: [-1, +∞). |
+| number | 如果栈中存在名为name的NavDestination页面，则返回由栈底开始第一个名为name的NavDestination页面的索引，否则返回-1。<br>取值范围：[-1, +∞) |
 
 ## pushPath
 
@@ -723,7 +723,7 @@ replacePath(info: NavPathInfo, options?: NavigationOptions): void
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | info | [NavPathInfo](../arkts-components/arkts-arkui-navigation-comp-navpathinfo-c.md) | 是 | NavDestination页面的信息。 |
-| options | [NavigationOptions](../arkts-components/arkts-arkui-navigation-comp-navigationoptions-i.md) | 否 | 页面栈操作选项。仅支持其中的animated字段。 |
+| options | [NavigationOptions](../arkts-components/arkts-arkui-navigation-comp-navigationoptions-i.md) | 否 | 页面栈操作选项。仅支持其中的animated字段，使用其他字段将被忽略。省略时使用默认动画配置。 |
 
 ## replacePathByName
 
@@ -748,7 +748,7 @@ replacePathByName(name: string, param: Object, animated?: boolean): void
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | name | string | 是 | NavDestination页面名称。 |
-| param | Object | 是 | NavDestination页面详细参数。 |
+| param | Object | 是 | NavDestination页面详细参数，用于向目标页面传递自定义数据。具体字段规格请参考NavDestination相关文档。 |
 | animated | boolean | 否 | 是否支持转场动画。<br>默认值：true<br>true：支持转场动画。<br>false：不支持转场动画。 |
 
 ## setHomeWidthRange
@@ -830,7 +830,7 @@ size(): number
 
 | 类型 | 说明 |
 | --- | --- |
-| number | Stack size. <br>Value range: [0, +∞). |
+| number | 返回栈大小。<br>取值范围：[0, +∞) |
 
 ## switchFullScreenState
 

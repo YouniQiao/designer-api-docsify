@@ -24,11 +24,13 @@ import { audioHaptic } from '@kit.AudioKit';
 createPlayer(id: number, options?: AudioHapticPlayerOptions): Promise<AudioHapticPlayer>
 ```
 
-Create an audio haptic player. This method uses a promise to return the result. If haptics is needed, caller should have the permission of ohos.permission.VIBRATE.
+Creates an audio-haptic player. This API uses a promise to return the result.
+
+> **NOTE:** 
+> 
+> To trigger vibration, the **ohos.permission.VIBRATE** permission must be requested. If this permission is not requested, only the sound is played and no vibration is triggered.
 
 **Since:** 11
-
-**Required permissions:** [ohos.permission.VIBRATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionvibrate)
 
 <!--Device-AudioHapticManager-createPlayer(id: number, options?: AudioHapticPlayerOptions): Promise<AudioHapticPlayer>--><!--Device-AudioHapticManager-createPlayer(id: number, options?: AudioHapticPlayerOptions): Promise<AudioHapticPlayer>-End-->
 
@@ -38,8 +40,8 @@ Create an audio haptic player. This method uses a promise to return the result. 
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| id | number | Yes | Source ID. |
-| options | [AudioHapticPlayerOptions](arkts-audio-audiohaptic-audiohapticplayeroptions-i.md) | No | Options of the audio-haptic player. |
+| id | number | Yes | ID of the resource registered using [registerSource](#registersource) or [registerSourceFromFd](#registersourcefromfd). This parameter identifies a specific audio-haptic file. **registerSourceFromFd** is supported since API version 20. |
+| options | [AudioHapticPlayerOptions](arkts-audio-audiohaptic-audiohapticplayeroptions-i.md) | No | Audio-haptic player options, which are used to configure the audio and vibration behavior during playback (for example, whether to mute the audio or disable vibration). Pass this parameter when custom playback behavior is required. If this parameter is not passed, the default playback configuration (normal audio and vibration playback) is used. |
 
 **Return value:**
 
@@ -51,7 +53,6 @@ Create an audio haptic player. This method uses a promise to return the result. 
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [201](../../errorcode-universal.md#201-permission-denied) | Permission denied. |
 | [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1.Mandatory parameters are left unspecified; 2.Incorrect parameter types. |
 | [5400102](../../apis-media-kit/errorcode-media.md#5400102-unsupported-operation) | Operation not allowed. |
 | [5400103](../../apis-media-kit/errorcode-media.md#5400103-io-error) | I/O error. |

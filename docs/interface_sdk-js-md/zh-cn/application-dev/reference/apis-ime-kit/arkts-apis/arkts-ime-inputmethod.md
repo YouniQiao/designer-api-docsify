@@ -67,8 +67,8 @@ import { inputMethod } from '@kit.IMEKit';
 | [getCurrentInputMethodSubtype](arkts-ime-inputmethod-getcurrentinputmethodsubtype-f-sys.md#getcurrentinputmethodsubtype-1) | 获取指定用户的当前输入法子类型。 |
 | [getDefaultInputMethod](arkts-ime-inputmethod-getdefaultinputmethod-f-sys.md#getdefaultinputmethod-1) | 获取指定用户的默认输入法。 |
 | [getSystemInputMethodConfigAbility](arkts-ime-inputmethod-getsysteminputmethodconfigability-f-sys.md#getsysteminputmethodconfigability-1) | 获取指定用户的系统输入法设置界面Ability信息。用于启动系统输入法配置界面。 |
-| [switchInputMethod](arkts-ime-inputmethod-switchinputmethod-f-sys.md#switchinputmethod-1) | 切换输入法，使用promise异步回调。 |
-| [switchInputMethodWithUserId](arkts-ime-inputmethod-switchinputmethodwithuserid-f-sys.md#switchinputmethodwithuserid-1) | 切换输入法，使用promise异步回调。 |
+| [switchInputMethod](arkts-ime-inputmethod-switchinputmethod-f-sys.md#switchinputmethod-1) | 切换输入法，使用promise异步回调。<br> <br>  > **注意** <br> <br> > 该接口在评估管理开启时无法切换到其他输入法应用。 |
+| [switchInputMethodWithUserId](arkts-ime-inputmethod-switchinputmethodwithuserid-f-sys.md#switchinputmethodwithuserid-1) | 切换输入法，使用promise异步回调。<br> <br>  > **注意** <br> <br> > 该接口在评估管理开启时无法切换到其他输入法应用。 |
 <!--DelEnd-->
 
 ### 接口

@@ -376,7 +376,10 @@ inputClient.finishTextPreviewSync();
 getAttachOptions(): AttachOptions
 ```
 
-获取绑定输入法时的附加选项。
+获取绑定输入法时的附加选项。<br> <br> 
+> **注意：** <br>
+> <br>
+> 从API version 20开始，错误码`801 Capability not supported.`被移除。
 
 **起始版本：** 19
 
@@ -1388,7 +1391,10 @@ console.info(`attachOptionsDidChange unsubscribed from attachOptionsDidChange`);
 on(type: 'attachOptionsDidChange', callback: Callback<AttachOptions>): void
 ```
 
-订阅绑定输入法时的附加选项变更事件。使用callback异步回调。
+订阅绑定输入法时的附加选项变更事件。使用callback异步回调。<br> <br> 
+> **注意：** <br>
+> <br>
+> 从API version 20开始，错误码`801 Capability not supported.`被移除。
 
 **起始版本：** 19
 
@@ -1957,7 +1963,7 @@ sendMessage(msgId: string, msgParam?: ArrayBuffer): Promise<void>
 发送自定义通信至已绑定当前输入法应用的编辑框应用。使用Promise异步回调。<br> <br> 
 > **说明：** <br>
 > <br>
-> 该接口需要编辑框与输入法绑定并进入编辑状态，且输入法应用处于完整体验模式时才能调用。<br>
+> 该接口需要编辑框与输入法绑定并进入编辑状态，且输入法应用处于完整访问模式时才能调用。<br>
 > <br>
 > msgId最大限制256B，msgParam最大限制128KB。
 
@@ -1988,7 +1994,6 @@ sendMessage(msgId: string, msgParam?: ArrayBuffer): Promise<void>
 | --- | --- |
 | [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes:  1. Incorrect parameter types. 2. Incorrect parameter length. |
 | [12800003](../errorcode-inputmethod-framework.md#12800003-客户端应用异常) | input method client error. Possible causes: 1.the edit box is not focused. 2.no edit box is bound to current input method application. 3.ipc failed due to the large amount of data transferred or other reasons. |
-| [12800008](../errorcode-inputmethod-framework.md#12800008-输入法管理服务异常) | input method manager service error. Possible cause: a system error, such as null pointer, IPC exception. |
 | [12800009](../errorcode-inputmethod-framework.md#12800009-输入法客户端未绑定) | input method client detached. |
 | [12800014](../errorcode-inputmethod-framework.md#12800014-输入法应用非完整访问模式) | the input method is in basic mode. |
 | [12800015](../errorcode-inputmethod-framework.md#12800015-消息接收端无法接收自定义通信数据) | the other side does not accept the request. |

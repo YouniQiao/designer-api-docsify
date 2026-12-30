@@ -4,7 +4,7 @@
 declare type RectShape = import('../api/@ohos.arkui.shape').RectShape
 ```
 
-Defines the RectShape type.
+Defines the **RectShape** type for **clipShape** and **maskShape**. It extends **BaseShape**.
 
 **Type:** import('../api/@ohos.arkui.shape').RectShape
 

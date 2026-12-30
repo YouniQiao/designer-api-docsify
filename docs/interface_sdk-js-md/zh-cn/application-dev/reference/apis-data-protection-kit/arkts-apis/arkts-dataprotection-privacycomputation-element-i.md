@@ -4,7 +4,7 @@
 interface Element
 ```
 
-定义隐私搜索使用的数据集元素。每个元素包含一个用于匹配的键。可选的哈希算法，以及用于PIR协议检索的可选值。
+定义隐私搜索使用的数据集元素。每个元素包含一个用于匹配的键、可选的哈希算法，以及用于PIR协议检索的可选附加值。
 
 **起始版本：** 26.0.1
 
@@ -24,7 +24,7 @@ import { privacyComputation } from '@kit.DataProtectionKit';
 elemKey: Uint8Array
 ```
 
-数据集元素的键，用于与隐私目标进行匹配。
+数据集元素的键，用于与隐私目标进行匹配。长度必须不大于1KB。
 
 **类型：** Uint8Array
 
@@ -44,7 +44,7 @@ elemKey: Uint8Array
 elemValue?: Uint8Array
 ```
 
-与元素键关联的值。该字段在PIR协议中使用。当找到匹配项时，检索附加的值。如果未指定，则元素只支持键匹配，不支持值检索。
+与元素键关联的附加值。<br>**说明：** <br>仅在PIR协议中使用，当找到匹配元素时检索该附加值。<br>未指定时元素只支持键匹配，不支持值检索。
 
 **类型：** Uint8Array
 
@@ -64,7 +64,7 @@ elemValue?: Uint8Array
 hashAlg?: HashAlg
 ```
 
-用于散列元素键的散列算法。如果未指定，则元素键将与无哈希算法默认值一起使用。
+用于对元素键计算哈希值的哈希算法。未显式指定哈希算法时，默认为NONE。需与发起端目标元素的哈希算法保持一致，否则无法匹配。
 
 **类型：** [HashAlg](arkts-dataprotection-privacycomputation-hashalg-e.md)
 

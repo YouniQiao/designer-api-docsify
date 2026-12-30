@@ -20,4 +20,4 @@ declare type SaveStateCallback = () => Record<string, Object> | null
 
 | 类型 | 说明 |
 | --- | --- |
-| Record&lt;string, Object&gt; &#124; null | Custom page state. |
+| Record&lt;string, Object&gt; &#124; null | 自定义页面状态。状态对象必须可序列化，否则不会被保存；返回null表示不保存页面状态。 |

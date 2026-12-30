@@ -4,7 +4,7 @@
 declare type SubHeaderV2IconType = ResourceStr | SymbolGlyphModifier
 ```
 
-SubHeaderV2IconType
+图标内容的联合类型。
 
 **起始版本：** 18
 

@@ -20,6 +20,8 @@ icon: ResourceStr | SymbolGlyphModifier
 
 需要设置的图标。
 
+当图标类型为SymbolGlyphModifier时，图标颜色仅支持通过SymbolGlyphModifier的fontColor属性修改。
+
 **类型：** [ResourceStr](../arkts-apis/arkts-arkui-resourcestr-t.md) &#124; [SymbolGlyphModifier](arkts-arkui-common-comp-symbolglyphmodifier-t.md)
 
 **起始版本：** 26.0.0

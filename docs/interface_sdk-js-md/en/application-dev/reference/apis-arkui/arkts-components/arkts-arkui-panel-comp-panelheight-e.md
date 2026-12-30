@@ -6,6 +6,8 @@ declare enum PanelHeight
 
 Enum for custom content display area.
 
+Use **SheetSize** instead.
+
 **Since:** 10
 
 **Deprecated since:** 12

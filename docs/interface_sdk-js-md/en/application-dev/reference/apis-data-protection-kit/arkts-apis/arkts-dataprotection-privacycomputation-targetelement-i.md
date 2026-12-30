@@ -4,7 +4,7 @@
 interface TargetElement
 ```
 
-Defines the target element for privacy computation, including the raw element data and an optional hash algorithm.
+Defines the target elements of the privacy calculation, including the original element data and the optional hash algorithm.
 
 **Since:** 26.0.1
 
@@ -24,7 +24,7 @@ import { privacyComputation } from '@kit.DataProtectionKit';
 elemData: Uint8Array
 ```
 
-The raw data of the target element to be searched for.
+The raw data of the target element to search for. The length must be less than or equal to 1 KB.
 
 **Type:** Uint8Array
 
@@ -44,7 +44,7 @@ The raw data of the target element to be searched for.
 hashAlg?: HashAlg
 ```
 
-The hash algorithm used for hashing the target element. If not specified, the element data will be used with no hash algorithm default.
+The hash algorithm used to compute the hash value on the target element. If no hash algorithm is explicitly specified, the default value is NONE. The value must be the same as the hash algorithm of the responder data set element. Otherwise, the data set element cannot be matched.
 
 **Type:** [HashAlg](arkts-dataprotection-privacycomputation-hashalg-e.md)
 

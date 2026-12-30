@@ -12,7 +12,7 @@ import { metadataBinding } from '@kit.MultimodalAwarenessKit';
 function decodeImage(encodedImage: image.PixelMap): Promise<string>
 ```
 
-Decodes the information carried in the image. This API uses a promise to return the result.
+Parses the information carried in an image. This API extracts the embedded metadata from the image using the corresponding decoding algorithm. This API uses a promise to return the result asynchronously.
 
 **Since:** 18
 

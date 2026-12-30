@@ -2115,7 +2115,7 @@ Obtains rawData object from an image. The rawData object usually occupies a larg
 
 | Type | Description |
 | -- | -- |
-| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | [IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode) if the execution is successful. <br>[IMAGE_BAD_SOURCE](capi-image-common-h.md#image_errorcode) Bad source. <br>[IMAGE_SOURCE_INVALID_PARAMETER](capi-image-common-h.md#image_errorcode) if the rawData object is invalid. <br>[IMAGE_SOURCE_UNSUPPORTED_MIME_TYPE](capi-image-common-h.md#image_errorcode) Unsupported MIME type. |
+| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | Returns one of the following result codes: [IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode) if the execution is successful. [IMAGE_BAD_SOURCE](capi-image-common-h.md#image_errorcode) The source of the error. [IMAGE_SOURCE_ALLOC_FAILED](capi-image-common-h.md#image_errorcode) Memory allocation failed. [IMAGE_SOURCE_INVALID_PARAMETER](capi-image-common-h.md#image_errorcode) If the rawData object is invalid. [IMAGE_SOURCE_UNSUPPORTED_MIME_TYPE](capi-image-common-h.md#image_errorcode) Unsupported MIME type. |
 
 ### OH_ImageSourceNative_GetBufferFromRawData()
 

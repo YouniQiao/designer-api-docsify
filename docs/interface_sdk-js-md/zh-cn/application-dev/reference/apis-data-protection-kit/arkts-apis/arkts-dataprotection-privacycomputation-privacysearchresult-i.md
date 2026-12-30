@@ -4,7 +4,7 @@
 interface PrivacySearchResult
 ```
 
-定义隐私搜索操作的结果，包含结果的密文。和可选值密文。
+定义隐私搜索操作的结果，包含结果密文与可选的附加值密文。
 
 **起始版本：** 26.0.1
 
@@ -24,7 +24,7 @@ import { privacyComputation } from '@kit.DataProtectionKit';
 resultCipherText: Uint8Array[]
 ```
 
-隐私搜索生成的结果密文数组。这些密文对搜索结果进行编码，需要通过getSearchResult进行解密。
+隐私搜索生成的结果密文数组。可通过[getSearchResult](arkts-dataprotection-privacycomputation-getsearchresult-f.md)进行解密。
 
 **类型：** Uint8Array[]
 
@@ -44,7 +44,7 @@ resultCipherText: Uint8Array[]
 valueCipherText?: Uint8Array[]
 ```
 
-使用PIR协议进行隐私搜索时生成的值密文数组。这些密文包含与匹配元素相关的加密值。
+使用PIR协议进行隐私搜索时生成的附加值密文数组。这些密文包含与匹配元素相关的加密值。<br>**说明：** 仅PIR协议下存在，PSI协议不读取该值。
 
 **类型：** Uint8Array[]
 

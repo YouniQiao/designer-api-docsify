@@ -1888,7 +1888,7 @@ Sets the font for this application. This API can be called only on the main thre
 
 <!--Device-ApplicationContext-setFont(font: string, enableAnimation: boolean): void--><!--Device-ApplicationContext-setFont(font: string, enableAnimation: boolean): void-End-->
 
-**System capability:** SystemCapability.Ability.AbilityRuntime.Core
+**System capability:** SystemCapability.Ability.AbilityRuntime.Core @mainthread
 
 **Parameters:**
 

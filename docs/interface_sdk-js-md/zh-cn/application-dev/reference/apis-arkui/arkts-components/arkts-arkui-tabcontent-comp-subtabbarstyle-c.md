@@ -146,7 +146,7 @@ indicator(value: IndicatorStyle): SubTabBarStyle
 
 | 类型 | 说明 |
 | --- | --- |
-| [SubTabBarStyle](arkts-arkui-tabcontent-comp-subtabbarstyle-c.md) | 返回SubTabBarStyle对象本身。 |
+| [SubTabBarStyle](arkts-arkui-tabcontent-comp-subtabbarstyle-c.md) | 返回SubTabBarStyle对象本身，用于链式调用。 |
 
 ## indicator
 

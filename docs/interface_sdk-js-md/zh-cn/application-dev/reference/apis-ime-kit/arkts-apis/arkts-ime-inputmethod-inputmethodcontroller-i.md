@@ -1688,7 +1688,7 @@ inputMethod.getController().on('getTextIndexAtCursor', () => {
 on(type: 'setPreviewText', callback: SetPreviewTextCallback): void
 ```
 
-订阅输入法应用操作文本预览内容的事件。使用callback异步回调。<br> <br> 
+订阅输入法应用操作文本预览内容的事件。使用callback异步回调。当输入法应用调用[setPreviewText](arkts-ime-inputmethodengine-inputclient-i.md#setpreviewtext)或[setPreviewTextSync](arkts-ime-inputmethodengine-inputclient-i.md#setpreviewtextsync)设置预上屏文本时触发回调。回调接收预上屏文本内容和范围，应用需在编辑框中显示该预上屏文本。<br> <br> 
 > **说明：** <br>
 > <br>
 > 使用预览文本功能，需在调用<br>
@@ -1924,7 +1924,7 @@ sendMessage(msgId: string, msgParam?: ArrayBuffer): Promise<void>
 发送自定义通信至输入法应用。使用Promise异步回调。<br> <br> 
 > **说明：** <br>
 > <br>
-> 该接口需要编辑框与输入法绑定并进入编辑状态，且输入法应用处于完整体验模式时才能调用。<br>
+> 该接口需要编辑框与输入法绑定并进入编辑状态，且输入法应用处于完整访问模式时才能调用。<br>
 > <br>
 > msgId最大限制256B，msgParam最大限制128KB。
 

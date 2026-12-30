@@ -81,8 +81,8 @@ Tabs(options?: TabsOptions)
 | [OnTabsContentWillChangeCallback](arkts-arkui-tabs-comp-ontabscontentwillchangecallback-t.md) | 自定义Tabs页面切换拦截事件能力，新页面即将显示时触发的回调。 |
 | [OnTabsGestureSwipeCallback](arkts-arkui-tabs-comp-ontabsgestureswipecallback-t.md) | 在页面跟手滑动过程中，逐帧触发的回调。 |
 | [TabsCustomContentTransitionCallback](arkts-arkui-tabs-comp-tabscustomcontenttransitioncallback-t.md) | 自定义Tabs页面切换动画开始时触发的回调。 |
-| [TabsSidebarSearchFilterCallback](arkts-arkui-tabs-comp-tabssidebarsearchfiltercallback-t.md) | 定义可搜索侧边栏标签栏的选项。 |
-| [UIMaterial](arkts-arkui-tabs-comp-uimaterial-t.md) | 材质 |
+| [TabsSidebarSearchFilterCallback](arkts-arkui-tabs-comp-tabssidebarsearchfiltercallback-t.md) | Tabs侧边页签栏搜索框的搜索过滤函数。 |
+| [UIMaterial](arkts-arkui-tabs-comp-uimaterial-t.md) | 系统材质模块。在设置tabBar悬浮样式系统材质属性时使用其中的ImmersiveMaterial类型。 |
 
 ### 枚举
 
@@ -93,7 +93,7 @@ Tabs(options?: TabsOptions)
 | [BarOverlapMode](arkts-arkui-tabs-comp-baroverlapmode-e.md) | TabBar与TabContent的重叠模式枚举。 |
 | [BarPosition](arkts-arkui-tabs-comp-barposition-e.md) | Tabs页签位置枚举。 |
 | [LayoutStyle](arkts-arkui-tabs-comp-layoutstyle-e.md) | [Scrollable](arkts-arkui-tabs-comp-attribute.md#barmode-2)模式下不滚动时的页签排布方式枚举。 |
-| [TabBarDisplayMode](arkts-arkui-tabs-comp-tabbardisplaymode-e.md) | 枚举不同Tabs容器大小下标签栏的实际显示方式。此枚举用于[barDisplayModeBreakpoint](arkts-arkui-tabs-comp-attribute.md#bardisplaymodebreakpoint)中指定不同断点大小的显示模式。只有当**TabBarStyle**设置为**侧栏自适应表**或**侧栏**。 |
+| [TabBarDisplayMode](arkts-arkui-tabs-comp-tabbardisplaymode-e.md) | 不同Tabs容器断点下页签栏的实际显示模式枚举。该枚举用于[barDisplayModeBreakpoint](arkts-arkui-tabs-comp-attribute.md#bardisplaymodebreakpoint)接口指定不同断点下的显示模式。 |
 | [TabBarStyle](arkts-arkui-tabs-comp-tabbarstyle-e.md) | 枚举标签栏的显示样式。 |
 | [TabsCacheMode](arkts-arkui-tabs-comp-tabscachemode-e.md) | 子组件的缓存模式。 |
 | [TabsNestedScrollMode](arkts-arkui-tabs-comp-tabsnestedscrollmode-e.md) | Tabs组件和父组件的嵌套滚动模式枚举。 |

@@ -27,7 +27,7 @@
 | [native_dialog.h](capi-native-dialog-h.md) | 提供ArkUI在Native侧的自定义弹窗接口定义集合，支持创建、显示、更新、关闭自定义弹窗， 以及设置弹窗样式、背景、边框、阴影等属性，支持注册弹窗生命周期事件监听，适用于需要在Native侧 实现灵活弹窗交互的场景。 |
 | [error_code.h](capi-error-code-h.md) | 定义ArkUI Native API的错误码枚举值，用于表示接口调用结果或失败原因。 |
 | [common_type.h](capi-common-type-h.md) | 定义ArkUI Native API的公共类型。 |
-| [drawable_descriptor.h](capi-drawable-descriptor-h.md) | 提供DrawableDescriptor接口的类型定义。 |
+| [drawable_descriptor.h](capi-drawable-descriptor-h.md) | 提供NativeDrawableDescriptor接口的类型定义。 |
 | [ui_json_wrapper.h](capi-ui-json-wrapper-h.md) | 声明UI感知与控制等接口共用的JSON数据对象。<br> 错误通过文档中规定的返回值报告。这些接口不使用errno传递错误； 调用后的errno值未定义，不得用它判断调用是否成功。<br> 在满足对象生命周期要求的前提下，这些函数可在任意线程（包括UI线程）调用。 对同一个有效对象的只读查询可并发执行，调用方必须保证销毁操作不与对象及其借用数据的任何使用并发。 对独立对象的操作可并发执行。这些函数不触发应用回调；满足所有权和生命周期要求时，可在回调中调用。 这些函数不具备异步信号安全性，不得在信号处理函数中调用。 查询同步读取本地内存，创建和销毁还会分配或释放内存，不提供异步完成或取消操作，也不保证内存分配器的最大耗时。 |
 | [native_node_napi.h](capi-native-node-napi-h.md) | 提供ArkTS侧的FrameNode转换NodeHandle的方式。 |
 | [ui_info_collection.h](capi-ui-info-collection-h.md) | 声明供应用内智能体和UI自动化使用的接口，用于监听UI交互事件并获取命中的节点。<br> 返回状态码的函数通过ArkUI_ErrorCode报告错误，异步执行结果通过相应的完成回调报告。 这些接口不使用errno传递错误；调用后的errno值未定义，不得用它判断调用是否成功。 |
@@ -40,7 +40,7 @@
 | [scroll.h](capi-scroll-h.md) | 提供滚动方向、边缘效果、滚动条状态、内容裁剪、嵌套滚动、滚动状态和滚动来源等枚举，用于配置和监听Scroll组件及相关可滚动组件的行为。 |
 | [list_item.h](capi-list-item-h.md) | 为<b>NativeNode</b>API提供共享的列表项相关类型和函数定义。 |
 | [grid.h](capi-grid-h.md) | 定义Grid组件相关的枚举和接口。 |
-| [custom_attributes.h](capi-custom-attributes-h.md) | 为NativeNode API提供自定义节点事件定义。 |
+| [custom_attributes.h](capi-custom-attributes-h.md) | Provides custom node event definitions for <b>NativeNode</b> APIs. |
 | [xcomponent.h](capi-xcomponent-h.md) | XComponent组件枚举类型定义，用于描述XComponent的渲染类型，支持EGL/OpenGLES绘制及媒体数据写入场景，可满足开发者定制内容单独或与组件合成展示的渲染需求。 |
 | [rich_editor.h](capi-rich-editor-h.md) | 定义文本编辑器相关的结构体、枚举和函数。文本编辑器提供富文本编辑能力，支持自定义文本选择菜单、属性字符串控制器、段落样式和文本样式设置，以及触感反馈控制等功能，适用于需要在应用中实现富文本编辑和自定义交互菜单的场景。 |
 | [image_span.h](capi-image-span-h.md) | 定义ImageSpan相关的枚举，用于在富文本中嵌入图片并控制图片与文本的对齐方式。支持多种对齐模式，适用于图文混排场景，可实现图片与文本的精确对齐，提升富文本的展示效果。 |

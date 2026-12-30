@@ -582,9 +582,11 @@ start(toneOptions?: SystemToneOptions): Promise<number>
 
 开始播放提示音。使用Promise异步回调。
 
-**起始版本：** 11
+> **注意：**
+> 
+> 应用需要触发振动时，必须申请ohos.permission.VIBRATE权限；未申请该权限时，仅播放声音，不触发振动。
 
-**需要权限：** [ohos.permission.VIBRATE](../../../security/AccessToken/permissions-for-all.md#ohospermissionvibrate)
+**起始版本：** 11
 
 <!--Device-SystemTonePlayer-start(toneOptions?: SystemToneOptions): Promise<int>--><!--Device-SystemTonePlayer-start(toneOptions?: SystemToneOptions): Promise<int>-End-->
 
@@ -608,7 +610,6 @@ start(toneOptions?: SystemToneOptions): Promise<number>
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [201](../../errorcode-universal.md#201-api权限校验失败) | Permission denied. |
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Caller is not a system application. |
 | [401](../../errorcode-universal.md#401-函数参数数量或参数类型不匹配) | Parameter error. Possible causes: 1.Mandatory parameters are left unspecified; 2.Incorrect parameter types. |
 | [5400102](../../apis-media-kit/errorcode-media.md#5400102-当前状态不支持此操作) | Operation not allowed. |

@@ -4,7 +4,7 @@
 interface PrivacySearchResult
 ```
 
-Defines the result of a privacy search operation, containing the result ciphertexts and optional value ciphertexts.
+Defines the result of the privacy search operation, including the result ciphertext and optional additional value ciphertext.
 
 **Since:** 26.0.1
 
@@ -24,7 +24,7 @@ import { privacyComputation } from '@kit.DataProtectionKit';
 resultCipherText: Uint8Array[]
 ```
 
-The array of result ciphertexts generated during the privacy search. These ciphertexts encode the search result and need to be decrypted by getSearchResult.
+Ciphertext array of privacy search results. [getSearchResult](arkts-dataprotection-privacycomputation-getsearchresult-f.md) can be used for decryption.
 
 **Type:** Uint8Array[]
 
@@ -44,7 +44,7 @@ The array of result ciphertexts generated during the privacy search. These ciphe
 valueCipherText?: Uint8Array[]
 ```
 
-The array of value ciphertexts generated during the privacy search when using PIR protocol. These ciphertexts contain the encrypted values associated with the matched elements.
+ciphertext array of additional values generated when the PIR protocol is used for privacy search. These ciphertexts contain encrypted values associated with the matching elements. <br>**Note:** This parameter is available only for the PIR protocol. The PSI protocol does not read this parameter.
 
 **Type:** Uint8Array[]
 

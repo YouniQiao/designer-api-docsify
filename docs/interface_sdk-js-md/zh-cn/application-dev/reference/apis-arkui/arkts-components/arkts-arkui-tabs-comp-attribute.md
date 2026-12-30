@@ -153,7 +153,7 @@ barBackgroundBlurStyle(style: BlurStyle, options: BackgroundBlurStyleOptions)
 barBackgroundColor(value: ResourceColor)
 ```
 
-设置TabBar的背景颜色。
+设置TabBar的背景颜色。该接口也可以设置Tabs侧边页签栏的背景颜色，具体情况请参考sidebarBackgroundColor接口的说明。
 
 **起始版本：** 10
 
@@ -201,7 +201,7 @@ barBackgroundEffect(options: BackgroundEffectOptions)
 barDisplayModeBreakpoint(style: Optional<TabsBreakpointType<TabBarDisplayMode>>)
 ```
 
-为不同的Tabs容器大小设置tab栏的显示方式。
+设置不同Tabs容器断点下页签栏的显示模式，仅当barStyle属性设置为TabBarStyle.SIDEBAR_ADAPTABLE时生效。未通过该接口设置时，显示模式默认值为：{ sm: TabBarDisplayMode.BOTTOM_TABBAR, md: TabBarDisplayMode.BOTTOM_TABBAR, lg: TabBarDisplayMode.SIDEBAR }。
 
 **起始版本：** 26.0.1
 
@@ -217,7 +217,7 @@ barDisplayModeBreakpoint(style: Optional<TabsBreakpointType<TabBarDisplayMode>>)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| style | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[TabsBreakpointType](arkts-arkui-tabs-comp-tabsbreakpointtype-i.md)&lt;[TabBarDisplayMode](arkts-arkui-tabs-comp-tabbardisplaymode-e.md)&gt;&gt; | 是 | Display mode of the tab bar for different Tabs container sizes. |
+| style | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[TabsBreakpointType](arkts-arkui-tabs-comp-tabsbreakpointtype-i.md)&lt;[TabBarDisplayMode](arkts-arkui-tabs-comp-tabbardisplaymode-e.md)&gt;&gt; | 是 | 不同Tabs容器断点下页签栏的显示模式。<br>设置undefined时，恢复默认显示模式。 |
 
 ## barFloatingStyle
 
@@ -226,6 +226,8 @@ barFloatingStyle(style: Optional<FloatingTabBarStyle>)
 ```
 
 为页签栏启用浮动样式。
+
+底部悬浮栏生效需同时满足以下条件：barOverlap设置为true、vertical设置为false、barPosition设置为End。
 
 **起始版本：** 26.0.0
 
@@ -241,7 +243,7 @@ barFloatingStyle(style: Optional<FloatingTabBarStyle>)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| style | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[FloatingTabBarStyle](arkts-arkui-tabs-comp-floatingtabbarstyle-i.md)&gt; | 是 | 页签栏的浮动样式 |
+| style | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[FloatingTabBarStyle](arkts-arkui-tabs-comp-floatingtabbarstyle-i.md)&gt; | 是 | TabBar的悬浮样式配置。<br>设置undefined时，取消悬浮样式，恢复默认样式。 |
 
 ## barGridAlign
 
@@ -601,7 +603,7 @@ divider(value: DividerStyle | null)
 edgeEffect(edgeEffect: Optional<EdgeEffect>)
 ```
 
-设置边缘滑动效果。
+设置边缘滑动效果。当滑动到边缘时，根据设置的边缘效果类型执行相应的回弹动作：Spring模式使用弹簧曲线实现弹性回弹效果，Fade模式使用渐变透明度实现视觉反馈，None模式不执行任何边缘效果。边缘效果的触发条件为滑动内容超出容器边界。
 
 > **说明：** 
 
@@ -645,7 +647,7 @@ fadingEdge(value: boolean)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | boolean | 是 | 页签超过容器宽度时是否渐隐消失。<br>默认值：true，页签超过容器宽度时会渐隐消失。设置为false时，页签超过容器宽度直接截断显示，不产生任何渐变效果?。 |
+| value | boolean | 是 | 页签超过容器宽度时是否渐隐消失。<br>默认值：true，页签超过容器宽度时会渐隐消失。设置为false时，页签超过容器宽度直接截断显示。若未设置[barBackgroundColor](#barbackgroundcolor)属性，页签末端仍会显示默认的白色渐隐效果。 |
 
 ## maxSidebarWidth
 
@@ -799,7 +801,7 @@ onAnimationStart(handler: OnTabsAnimationStartCallback)
 onBarDisplayModeChange(callback: Optional<Callback<TabBarDisplayMode>>)
 ```
 
-TabBar显示方式改变后触发。
+页签栏显示模式切换事件。使用callback异步回调。
 
 **起始版本：** 26.0.1
 
@@ -932,6 +934,10 @@ onGestureSwipe(handler: OnTabsGestureSwipeCallback)
 ```
 
 在页面跟手滑动过程中，逐帧触发该回调，用于监听当前显示页面的实时滑动状态。
+
+> **说明：** 
+> 
+> - 当使用customContentTransition自定义切换动画时，此事件不触发。
 
 **起始版本：** 11
 
@@ -1343,7 +1349,7 @@ sidebarFooter(footer: Optional<ComponentContent>)
 sidebarHeader(header: Optional<ComponentContent>)
 ```
 
-设置侧边栏标签栏的标题内容。
+设置侧边页签栏的头部内容，未通过该接口设置时，侧边页签栏不显示自定义头部区域。
 
 **起始版本：** 26.0.1
 
@@ -1359,7 +1365,7 @@ sidebarHeader(header: Optional<ComponentContent>)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| header | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[ComponentContent](../arkts-apis/arkts-arkui-componentcontent-c.md)&gt; | 是 | Header content of the sidebar tab bar. |
+| header | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[ComponentContent](../arkts-apis/arkts-arkui-componentcontent-c.md)&gt; | 是 | 侧边页签栏的头部内容。<br>设置undefined时，侧边页签栏不显示自定义头部区域。 |
 
 ## sidebarPosition
 
@@ -1383,7 +1389,7 @@ sidebarPosition(position: Optional<BarPosition>)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| position | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[BarPosition](arkts-arkui-tabs-comp-barposition-e.md)&gt; | 是 | 侧边栏标签栏的位置。开始**。 |
+| position | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[BarPosition](arkts-arkui-tabs-comp-barposition-e.md)&gt; | 是 | 侧边页签栏的显示位置。<br>设置undefined时，恢复默认显示位置。 |
 
 ## sidebarResizable
 
@@ -1415,7 +1421,7 @@ sidebarResizable(value: Optional<boolean>)
 sidebarSearchable(searchOptions?: TabsSidebarSearchableOptions)
 ```
 
-设置侧边栏标签栏的搜索选项。
+设置侧边页签栏的搜索选项。
 
 **起始版本：** 26.0.1
 
@@ -1431,7 +1437,7 @@ sidebarSearchable(searchOptions?: TabsSidebarSearchableOptions)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| searchOptions | [TabsSidebarSearchableOptions](arkts-arkui-tabs-comp-tabssidebarsearchableoptions-i.md) | 否 | 侧边栏标签栏的搜索选项。 |
+| searchOptions | [TabsSidebarSearchableOptions](arkts-arkui-tabs-comp-tabssidebarsearchableoptions-i.md) | 否 | 侧边页签栏的搜索选项。不设置时不显示搜索框。 |
 
 ## sidebarSelectedBoardColor
 
@@ -1439,7 +1445,7 @@ sidebarSearchable(searchOptions?: TabsSidebarSearchableOptions)
 sidebarSelectedBoardColor(value: Optional<ResourceColor>)
 ```
 
-设置侧边栏模式下tab板的选择颜色。
+设置Tabs侧边页签栏中页签的背板颜色。
 
 **起始版本：** 26.0.1
 
@@ -1455,7 +1461,7 @@ sidebarSelectedBoardColor(value: Optional<ResourceColor>)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md)&gt; | 是 | 侧边栏模式下tab板选择的颜色。<br>默认值：**#19007DFF**。 |
+| value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md)&gt; | 是 | Tabs侧边页签栏中页签的背板颜色。<br>设置undefined时，恢复系统默认颜色。<br>默认值：**#19007DFF**。 |
 
 ## sidebarSelectedIconColor
 
@@ -1463,7 +1469,12 @@ sidebarSelectedBoardColor(value: Optional<ResourceColor>)
 sidebarSelectedIconColor(value: Optional<ResourceColor>)
 ```
 
-设置侧边栏模式下选项卡图标的选定颜色。
+设置Tabs侧边页签栏中页签图标的选中态颜色。
+
+> **说明：** 
+> 
+> - 该属性只适用于Symbol、SVG类型图片。
+> - 当页签样式为BottomTabBarStyle时，其iconStyle属性中TabBarIconStyle的selectedColor优先级高于sidebarSelectedIconColor。
 
 **起始版本：** 26.0.1
 
@@ -1479,7 +1490,7 @@ sidebarSelectedIconColor(value: Optional<ResourceColor>)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md)&gt; | 是 | 侧边栏模式下tab图标的选中颜色。<br>默认值：**#ff182431**。 |
+| value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md)&gt; | 是 | Tabs侧边页签栏中页签图标的选中态颜色，只适用于Symbol、SVG类型图片。<br>设置undefined时，恢复系统默认颜色。<br>默认值：**#ff182431**。 |
 
 ## sidebarSelectedTextColor
 
@@ -1487,7 +1498,11 @@ sidebarSelectedIconColor(value: Optional<ResourceColor>)
 sidebarSelectedTextColor(value: Optional<ResourceColor>)
 ```
 
-设置侧边栏模式下选项卡文本的选定颜色。
+设置Tabs侧边页签栏中页签文本的选中态颜色。
+
+> **说明：** 
+> 
+> - 当页签样式为SubTabBarStyle或BottomTabBarStyle时（二者作为tabBar参数互斥使用），其labelStyle属性中LabelStyle的selectedColor优先级高于sidebarSelectedTextColor。
 
 **起始版本：** 26.0.1
 
@@ -1503,7 +1518,7 @@ sidebarSelectedTextColor(value: Optional<ResourceColor>)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md)&gt; | 是 | 侧边栏模式下选项卡文本的选定颜色。<br>默认值：**#ff182431**。 |
+| value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md)&gt; | 是 | Tabs侧边页签栏中页签文本的选中态颜色。<br>设置undefined时，恢复系统默认颜色。<br>默认值：**#ff182431**。 |
 
 ## sidebarTitleBar
 
@@ -1535,7 +1550,12 @@ sidebarTitleBar(value: Optional<TabsSidebarTitleBarOptions>)
 sidebarUnselectedIconColor(value: Optional<ResourceColor>)
 ```
 
-设置侧边栏模式下选项卡图标的未选中颜色。
+设置Tabs侧边页签栏中页签图标的非选中态颜色。
+
+> **说明：** 
+> 
+> - 该属性只适用于Symbol、SVG类型图片。
+> - 当页签样式为BottomTabBarStyle时，其iconStyle属性中TabBarIconStyle的unselectedColor优先级高于sidebarUnselectedIconColor。
 
 **起始版本：** 26.0.1
 
@@ -1551,7 +1571,7 @@ sidebarUnselectedIconColor(value: Optional<ResourceColor>)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md)&gt; | 是 | 侧边栏模式下选项卡图标的未选中颜色。<br>默认值：**#99182431**。 |
+| value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md)&gt; | 是 | Tabs侧边页签栏中页签图标的非选中态颜色，只适用于Symbol、SVG类型图片。<br>设置undefined时，恢复系统默认颜色。<br>默认值：**#99182431**。 |
 
 ## sidebarUnselectedTextColor
 
@@ -1559,7 +1579,11 @@ sidebarUnselectedIconColor(value: Optional<ResourceColor>)
 sidebarUnselectedTextColor(value: Optional<ResourceColor>)
 ```
 
-设置侧边栏模式下选项卡文本的未选中颜色。
+设置Tabs侧边页签栏中页签文本的非选中态颜色。
+
+> **说明：** 
+> 
+> - 当页签样式为SubTabBarStyle或BottomTabBarStyle时（二者作为tabBar参数互斥使用），其labelStyle属性中LabelStyle的unselectedColor优先级高于sidebarUnselectedTextColor。
 
 **起始版本：** 26.0.1
 
@@ -1575,7 +1599,7 @@ sidebarUnselectedTextColor(value: Optional<ResourceColor>)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md)&gt; | 是 | 侧边栏模式下选项卡文本的未选中颜色。<br>默认值：**#99182431**。 |
+| value | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[ResourceColor](../arkts-apis/arkts-arkui-resourcecolor-t.md)&gt; | 是 | Tabs侧边页签栏中页签文本的非选中态颜色。<br>设置undefined时，恢复系统默认颜色。<br>默认值：**#99182431**。 |
 
 ## sidebarWidth
 

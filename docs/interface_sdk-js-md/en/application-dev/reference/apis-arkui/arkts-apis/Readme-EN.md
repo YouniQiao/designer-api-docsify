@@ -1638,7 +1638,11 @@
 - [matrix2d](arkts-arkui-matrix2d.md)
   - [Matrix2D](arkts-arkui-matrix2d-c.md)
 - [scroll_common](arkts-arkui-scrollcommon.md)
+  <!--Del-->
+  - [FocusScrollOptions(system api)](arkts-arkui-focusscrolloptions-i-sys.md)<!--DelEnd-->
   - [ScrollSnapOffsetProvider](arkts-arkui-scrollsnapoffsetprovider-i.md)
+  <!--Del-->
+  - [FocusScrollMode(system api)](arkts-arkui-focusscrollmode-e-sys.md)<!--DelEnd-->
 - [security_component](arkts-arkui-securitycomponent.md)
   - [SecurityComponentMethod](arkts-arkui-securitycomponentmethod-c.md)
   <!--Del-->

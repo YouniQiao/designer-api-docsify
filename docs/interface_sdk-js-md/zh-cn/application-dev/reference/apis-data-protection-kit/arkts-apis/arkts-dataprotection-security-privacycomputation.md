@@ -20,24 +20,24 @@ import { privacyComputation } from '@kit.DataProtectionKit';
 
 | 名称 | 说明 |
 | --- | --- |
-| [genPrivacyTarget](arkts-dataprotection-privacycomputation-genprivacytarget-f.md#genprivacytarget-1) | 为给定元素生成隐私目标。隐私目标是加密的表示的搜索元素，可以用于保护隐私的搜索，而不会泄露原始数据。 |
-| [getSearchResult](arkts-dataprotection-privacycomputation-getsearchresult-f.md#getsearchresult-1) | 获取隐私搜索结果和最终搜索结果。解密搜索结果密文privateSearch返回，获取最终匹配结果和可选的附加值。 |
-| [privacySearch](arkts-dataprotection-privacycomputation-privacysearch-f.md#privacysearch-1) | 执行隐私保护搜索。根据加密的隐私目标搜索给定的数据集元素而不向对方透露目标或数据集内容。 |
+| [genPrivacyTarget](arkts-dataprotection-privacycomputation-genprivacytarget-f.md#genprivacytarget-1) | 为给定元素生成隐私目标。隐私目标是加密的表示，可用于隐私搜索而不泄露原始数据。 |
+| [getSearchResult](arkts-dataprotection-privacycomputation-getsearchresult-f.md#getsearchresult-1) | 根据隐私搜索结果获取最终搜索结果。解密[privacySearch](arkts-dataprotection-privacycomputation-privacysearch-f.md)返回的结果密文，获取最终匹配结果与可选的附加值。 |
+| [privacySearch](arkts-dataprotection-privacycomputation-privacysearch-f.md#privacysearch-1) | 执行隐私搜索。根据加密的隐私目标搜索给定的数据集元素，不向对方透露目标或数据集内容。 |
 
 ### 接口
 
 | 名称 | 说明 |
 | --- | --- |
-| [Element](arkts-dataprotection-privacycomputation-element-i.md) | 定义隐私搜索使用的数据集元素。每个元素包含一个用于匹配的键。可选的哈希算法，以及用于PIR协议检索的可选值。 |
-| [PrivacyProtocol](arkts-dataprotection-privacycomputation-privacyprotocol-i.md) | 定义隐私协议配置，包括数据集大小、协议类型等。用于隐私保护计算。 |
-| [PrivacySearchResult](arkts-dataprotection-privacycomputation-privacysearchresult-i.md) | 定义隐私搜索操作的结果，包含结果的密文。和可选值密文。 |
-| [SearchResult](arkts-dataprotection-privacycomputation-searchresult-i.md) | 定义解密后的最终搜索结果，指示是否找到匹配项以及与匹配元素关联的可选附加值。 |
-| [TargetElement](arkts-dataprotection-privacycomputation-targetelement-i.md) | 定义隐私计算的目标元素，包括原始元素数据和可选的哈希算法。 |
+| [Element](arkts-dataprotection-privacycomputation-element-i.md) | 定义隐私搜索使用的数据集元素。每个元素包含一个用于匹配的键、可选的哈希算法，以及用于PIR协议检索的可选附加值。 |
+| [PrivacyProtocol](arkts-dataprotection-privacycomputation-privacyprotocol-i.md) | 定义隐私协议配置，包括数据集大小与协议类型。 |
+| [PrivacySearchResult](arkts-dataprotection-privacycomputation-privacysearchresult-i.md) | 定义隐私搜索操作的结果，包含结果密文与可选的附加值密文。 |
+| [SearchResult](arkts-dataprotection-privacycomputation-searchresult-i.md) | 定义解密后的最终搜索结果，指示是否找到匹配元素，以及该匹配元素关联的可选附加值。 |
+| [TargetElement](arkts-dataprotection-privacycomputation-targetelement-i.md) | 定义隐私计算的目标元素，包括原始元素数据与可选的哈希算法。 |
 
 ### 枚举
 
 | 名称 | 说明 |
 | --- | --- |
-| [DataSetSize](arkts-dataprotection-privacycomputation-datasetsize-e.md) | 枚举隐私协议支持的数据集大小。数据集大小定义单个结果密文可以包含的比较次数。的总数生成的结果密文由elements.size/dataSetSize决定。选择一个根据隐私搜索中元素的数量和可接受的每个结果密文的大小。 |
-| [HashAlg](arkts-dataprotection-privacycomputation-hashalg-e.md) | 定义用于隐私保护计算的哈希算法。 |
-| [ProtocolType](arkts-dataprotection-privacycomputation-protocoltype-e.md) | 枚举隐私协议类型。协议类型决定隐私保护用于搜索操作的计算方法。 |
+| [DataSetSize](arkts-dataprotection-privacycomputation-datasetsize-e.md) | 枚举隐私协议支持的数据集大小。数据集大小定义单个结果密文可以包含的比较次数，生成的结果密文总数由⌈elements.size/dataSetSize⌉决定。 |
+| [HashAlg](arkts-dataprotection-privacycomputation-hashalg-e.md) | 定义用于隐私计算的哈希算法枚举。用于对目标元素或数据集元素计算哈希值。发起端目标元素与响应端数据集元素需使用相同的哈希算法，否则无法匹配。 |
+| [ProtocolType](arkts-dataprotection-privacycomputation-protocoltype-e.md) | 隐私协议类型的枚举，决定了隐私搜索的算法。 |

@@ -80,7 +80,6 @@
     - [OH_AudioBuffer](capi-avscreencapture-oh-audiobuffer.md)
     - [OH_AVScreenCaptureHighlightConfig](capi-avscreencapture-oh-avscreencapturehighlightconfig.md)
     - [OH_MultiDisplayCapability](capi-avscreencapture-oh-multidisplaycapability.md)
-    - [OH_NativeBuffer](capi-avscreencapture-oh-nativebuffer.md)
     - [OH_AVScreenCapture](capi-avscreencapture-oh-avscreencapture.md)
     - [OH_AVScreenCapture_ContentFilter](capi-avscreencapture-oh-avscreencapture-contentfilter.md)
     - [OH_AVScreenCapture_CaptureStrategy](capi-avscreencapture-oh-avscreencapture-capturestrategy.md)

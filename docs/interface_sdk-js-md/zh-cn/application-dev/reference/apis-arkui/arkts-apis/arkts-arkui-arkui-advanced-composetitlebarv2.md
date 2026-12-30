@@ -12,7 +12,7 @@ import { ComposeTitleBarV2, ComposeTitleBarV2MenuItem, ComposeTitleBarV2MenuItem
 
 | 名称 | 说明 |
 | --- | --- |
-| [ComposeTitleBarV2MenuItem](arkts-arkui-arkui-advanced-composetitlebarv2-composetitlebarv2menuitem-c.md) | 菜单项类，用于定义标题栏左侧头像或右侧菜单项。 |
+| [ComposeTitleBarV2MenuItem](arkts-arkui-arkui-advanced-composetitlebarv2-composetitlebarv2menuitem-c.md) | 菜单项类，用于定义标题栏左侧头像或右侧菜单项。当作为item属性使用时，该菜单项仅作为头像展示，因不具备交互功能，不支持设置isEnabled、action和symbolStyle属性；当作为menuItems属性使用时，该菜单项支持所有属性。 |
 
 ### 结构体
 

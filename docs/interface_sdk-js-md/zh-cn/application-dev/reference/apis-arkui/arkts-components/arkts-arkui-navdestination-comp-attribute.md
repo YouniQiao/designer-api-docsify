@@ -183,7 +183,15 @@ enableNavigationIndicator(enabled: Optional<boolean>)
 > **说明：** 
 
 > 该属性满足如下全部条件时才生效：
-
+> 
+> - 应用主窗口全屏显示。
+> 
+> - Navigation占满页面。
+> 
+> - NavDestination占满Navigation。
+> 
+> - 页面跳转模式为STANDARD。
+> 
 > 设置系统导航条的实际效果依赖于具体的设备支持情况，具体参考窗口的
 > [setSpecificSystemBarEnabled](../arkts-apis/arkts-arkui-window-window-i.md#setspecificsystembarenabled)
 > 接口。
@@ -251,7 +259,7 @@ fullScreenOverlay(fullScreenOverlay: Optional<boolean>)
 
 设置NavDestination是否以全屏覆盖模式显示。
 
-当参数设置为true时，在Navigation分栏模式下，当前页面会覆盖整个Navigation容器，包括NavBar和内容区。该配置作用于当前NavDestination的所有实例；当路由栈中已有页面以全屏覆盖模式显示时，其后入栈的[DIALOG](arkts-arkui-navdestination-comp-navdestinationmode-e.md)页面与未将fullScreenOverlay为false的[STANDARD](arkts-arkui-navdestination-comp-navdestinationmode-e.md)页面也会继承为全屏覆盖显示。未通过该接口设置时，NavDestination默认是普通显示模式，遵循Navigation分栏显示规则。
+当参数设置为true时，在Navigation分栏模式下，当前页面会覆盖整个Navigation容器，包括NavBar和内容区。该配置作用于当前NavDestination的所有实例；当路由栈中已有页面以全屏覆盖模式显示时，其后入栈的[DIALOG](arkts-arkui-navdestination-comp-navdestinationmode-e.md)页面与未将fullScreenOverlay设置为false的[STANDARD](arkts-arkui-navdestination-comp-navdestinationmode-e.md)页面也会继承为全屏覆盖显示。未通过该接口设置时，NavDestination默认是普通显示模式，遵循Navigation分栏显示规则。
 
 **起始版本：** 26.0.0
 
@@ -513,7 +521,7 @@ NavDestination处于激活态（处于栈顶可操作，且上层无特殊组件
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[Callback](arkts-arkui-common-comp-callback-i.md)&lt;[NavDestinationActiveReason](arkts-arkui-navdestination-comp-navdestinationactivereason-e.md)&gt;&gt; | 是 | Indicates callback when destination is active. |
+| callback | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[Callback](arkts-arkui-common-comp-callback-i.md)&lt;[NavDestinationActiveReason](arkts-arkui-navdestination-comp-navdestinationactivereason-e.md)&gt;&gt; | 是 | NavDestination由非激活态变为激活态的原因。 |
 
 ## onBackPressed
 
@@ -590,7 +598,7 @@ NavDestination处于非激活态（处于非栈顶不可操作，或处于栈顶
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[Callback](arkts-arkui-common-comp-callback-i.md)&lt;[NavDestinationActiveReason](arkts-arkui-navdestination-comp-navdestinationactivereason-e.md)&gt;&gt; | 是 | Indicates callback when destination is inactive. |
+| callback | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[Callback](arkts-arkui-common-comp-callback-i.md)&lt;[NavDestinationActiveReason](arkts-arkui-navdestination-comp-navdestinationactivereason-e.md)&gt;&gt; | 是 | NavDestination由激活态变为非激活态的原因。 |
 
 ## onNewParam
 
@@ -620,7 +628,7 @@ onNewParam(callback: Optional<Callback<ESObject>>)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[Callback](arkts-arkui-common-comp-callback-i.md)&lt;ESObject&gt;&gt; | 是 | Indicates callback when destination be pushed with singleton mode. |
+| callback | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[Callback](arkts-arkui-common-comp-callback-i.md)&lt;ESObject&gt;&gt; | 是 | onNewParam触发时的回调函数，入参为路由跳转时传递到目标页面的数据。 |
 
 ## onReady
 
@@ -656,9 +664,7 @@ onReady(callback: import('../api/@ohos.base').Callback<NavDestinationContext>)
 onRestoreState(callback: Optional<RestoreStateCallback>)
 ```
 
-设置自定义页面状态恢复回调。
-
-当页面重构时触发。由onSaveState保存的自定义状态将传递给此回调。如果没有保存自定义状态，则传递Null。
+设置自定义页面状态恢复回调。当NavDestination页面被重建时触发该回调，用于恢复页面自定义状态。 该回调配合Navigation的configuration接口使用。页面重建时，系统会将onSaveState返回并保存的状态作为入参传入该回调；如果没有保存自定义状态，则入参为null。
 
 **起始版本：** 26.0.0
 
@@ -702,7 +708,7 @@ NavDestination返回时触发该回调。
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| callback | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[Callback](arkts-arkui-common-comp-callback-i.md)&lt;ESObject&gt;&gt; | 是 | Indicates callback when pop to the navDestination with result. |
+| callback | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[Callback](arkts-arkui-common-comp-callback-i.md)&lt;ESObject&gt;&gt; | 是 | 页面返回回调，入参为pop、popToName、popToIndex接口传入的result参数。如果不传该参数，入参为undefined。 |
 
 ## onSaveState
 
@@ -710,9 +716,7 @@ NavDestination返回时触发该回调。
 onSaveState(callback: Optional<SaveStateCallback>)
 ```
 
-设置自定义页面状态保存回调。
-
-当页面被隐藏时触发。保存自定义页面状态以备恢复。用于创建页面的初始参数由导航单独保留。状态对象必须是可序列化的。
+设置自定义页面状态保存回调。在NavDestination页面的onHidden生命周期后触发该回调，用于保存当前页面的自定义状态，以便页面后续重建时恢复。 该回调配合Navigation的configuration接口使用。页面创建时传入的初始参数由Navigation单独保留，开发者只需在该回调中返回自定义页面状态。返回的状态对象必须可序列化；页面重建时，保存的状态会通过onRestoreState回调传入。
 
 **起始版本：** 26.0.0
 
@@ -927,7 +931,7 @@ recoverable(recoverable: Optional<boolean>)
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| recoverable | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;boolean&gt; | 是 | NavDestination是否可恢复，默认为不可恢复。<br>默认值：false<br>true：路由栈可恢复，需配合Navigation的recoverable属性使用。<br>false：路由栈不可恢复。 |
+| recoverable | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;boolean&gt; | 是 | NavDestination是否可恢复，默认为可恢复。<br>默认值：true<br>true：NavDestination可恢复，需配合Navigation的recoverable属性使用。<br>false：NavDestination不可恢复。 |
 
 ## systemBarStyle
 

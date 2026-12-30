@@ -13,7 +13,7 @@ function getSearchResult(privacySearchResult: PrivacySearchResult, privacyProtoc
         Promise<SearchResult>
 ```
 
-获取隐私搜索结果和最终搜索结果。解密搜索结果密文privateSearch返回，获取最终匹配结果和可选的附加值。
+根据隐私搜索结果获取最终搜索结果。解密[privacySearch](arkts-dataprotection-privacycomputation-privacysearch-f.md)返回的结果密文，获取最终匹配结果与可选的附加值。
 
 **起始版本：** 26.0.1
 
@@ -36,7 +36,7 @@ function getSearchResult(privacySearchResult: PrivacySearchResult, privacyProtoc
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;[SearchResult](arkts-dataprotection-privacycomputation-searchresult-i.md)&gt; | Promise用于返回searchResult。 |
+| Promise&lt;[SearchResult](arkts-dataprotection-privacycomputation-searchresult-i.md)&gt; | Promise对象，返回searchResult。 |
 
 **错误码：**
 

@@ -24,7 +24,7 @@ import { CallbackParamV2, NodeParamV2, TreeControllerV2, TreeListenerV2, TreeLis
 addNode(nodeParam?: NodeParamV2): TreeControllerV2
 ```
 
-点击某个节点后，调用该方法可以触发新增子节点。
+点击某个节点后，调用该方法可以触发新增子节点。添加节点完成后，必须调用buildDone()方法触发树信息的保存，否则添加的节点不会显示在树视图上。支持链式调用，如addNode().addNode().buildDone()。
 
 **起始版本：** 26.0.0
 
@@ -46,7 +46,7 @@ addNode(nodeParam?: NodeParamV2): TreeControllerV2
 
 | 类型 | 说明 |
 | --- | --- |
-| [TreeControllerV2](arkts-arkui-arkui-advanced-treeviewv2-treecontrollerv2-c.md) | 树视图组件的控制器。 |
+| [TreeControllerV2](arkts-arkui-arkui-advanced-treeviewv2-treecontrollerv2-c.md) | 树视图组件的控制器，用于链式调用其他树视图控制方法。 |
 
 ## buildDone
 

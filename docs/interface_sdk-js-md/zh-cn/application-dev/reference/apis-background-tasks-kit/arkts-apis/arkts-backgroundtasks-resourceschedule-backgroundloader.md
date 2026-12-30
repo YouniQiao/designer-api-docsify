@@ -22,14 +22,14 @@ import { backgroundLoader } from '@kit.BackgroundTasksKit';
 | --- | --- |
 | [finishTask](arkts-backgroundtasks-backgroundloader-finishtask-f.md#finishtask-1) | 结束后台加载任务。 |
 | [getTaskInfo](arkts-backgroundtasks-backgroundloader-gettaskinfo-f.md#gettaskinfo-1) | 获取后台预取任务信息。 |
-| [registerTask](arkts-backgroundtasks-backgroundloader-registertask-f.md#registertask-1) | 注册后台加载任务。使用 callee.on(ON_START)来接受系统测触发的任务 |
+| [registerTask](arkts-backgroundtasks-backgroundloader-registertask-f.md#registertask-1) | 注册后台加载任务。使用 callee.on(ON_START)来接收系统侧触发的启动任务 |
 | [unregisterTask](arkts-backgroundtasks-backgroundloader-unregistertask-f.md#unregistertask-1) | 取消注册后台加载任务。 |
 
 ### 接口
 
 | 名称 | 说明 |
 | --- | --- |
-| [TaskInfo](arkts-backgroundtasks-backgroundloader-taskinfo-i.md) | 任务信息 |
+| [TaskInfo](arkts-backgroundtasks-backgroundloader-taskinfo-i.md) | 后台加载任务信息 |
 | [TaskStopInfo](arkts-backgroundtasks-backgroundloader-taskstopinfo-i.md) | 停止任务的信息。 |
 
 ### 枚举

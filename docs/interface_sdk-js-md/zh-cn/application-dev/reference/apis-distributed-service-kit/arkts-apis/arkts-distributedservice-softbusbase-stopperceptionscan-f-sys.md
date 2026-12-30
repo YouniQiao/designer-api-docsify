@@ -12,7 +12,7 @@ import { softbusBase } from '@kit.DistributedServiceKit';
 function stopPerceptionScan(type: PerceptionType): Promise<void>
 ```
 
-停止感知扫描，清除当前所有者的已发现设备列表。扫描后是停止，以前发现的设备列表将被清除，并且无法再通过调用[getPerceptionDeviceList](arkts-distributedservice-softbusbase-getperceptiondevicelist-f-sys.md).
+停止感知扫描，清除当前所有者的已发现设备列表。停止扫描后，以前发现的设备列表将被清除，并且无法再通过调用[getPerceptionDeviceList](arkts-distributedservice-softbusbase-getperceptiondevicelist-f-sys.md)获取。
 
 **起始版本：** 26.0.1
 

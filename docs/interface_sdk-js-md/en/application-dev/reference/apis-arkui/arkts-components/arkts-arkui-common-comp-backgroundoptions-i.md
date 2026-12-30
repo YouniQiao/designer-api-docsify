@@ -6,6 +6,8 @@ declare interface BackgroundOptions
 
 Defines background options.
 
+**Shape**, **RowSplit**, **ColumnSplit**, **SideBarContainer**, **Stepper**, **List**, **Grid**, **WaterFlow**, **Scroll**, **Refresh**, **Swiper**, and **Tabs** set **clip** to **true** by default, clipping any child background that extends beyond their bounds.
+
 **Since:** 20
 
 <!--Device-unnamed-declare interface BackgroundOptions--><!--Device-unnamed-declare interface BackgroundOptions-End-->

@@ -4,7 +4,7 @@
 declare type EllipseShape = import('../api/@ohos.arkui.shape').EllipseShape
 ```
 
-导入EllipseShape类型对象。
+用于clipShape和maskShape接口的椭圆形状。 继承自BaseShape。
 
 **类型：** import('../api/@ohos.arkui.shape').EllipseShape
 

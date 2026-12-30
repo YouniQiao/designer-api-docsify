@@ -46,7 +46,7 @@ duration?: number
 
 Duration of frame interpolation.
 
-The value range is the union of **[200, 2000]** and **{0}**, where **0** indicates that the duration is not specified and the system automatically sets a proper duration.
+The value range is the union of **[200, 2000]** and **{0}**. If this parameter is omitted or set to **0**, the system automatically sets a proper duration.
 
 Unit: ms.
 
@@ -88,7 +88,7 @@ expirationTime?: number
 
 Expiration time of the historical frame, in UTC time.
 
-**T** indicates the current UTC time. If the expiration time is 30 days, the value is 2592000000 ms. The value range is the union of **(T, T + 2592000000]** and **{0}**. **0** indicates that the expiration time is not specified and the default expiration time (7 days) is used.
+**T** indicates the current UTC time. If the expiration time is 30 days, the value is 2592000000 ms. The value range is the union of **(T, T + 2592000000]** and **{0}**. If this parameter is omitted or set to **0**, the default expiration time (7 days) is used.
 
 Unit: ms.
 

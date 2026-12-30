@@ -680,6 +680,8 @@ Sets custom page state restore callback.
 
 Triggered when page is reconstructed. The custom state saved by onSaveState is passed to this callback. Null is passed if no custom state was saved.
 
+Use this callback with **Navigation.configuration**.
+
 **Since:** 26.0.0
 
 **Model restriction:** This API can be used only in the stage model.
@@ -722,7 +724,7 @@ Triggered when the **NavDestination** component returns.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| callback | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[Callback](arkts-arkui-common-comp-callback-i.md)&lt;[ESObject](../../apis-default/arkts-apis/arkts-esobject-t.md)&gt;&gt; | Yes | Indicates callback when pop to the navDestination with result. |
+| callback | [Optional](arkts-arkui-common-comp-optional-t.md)&lt;[Callback](arkts-arkui-common-comp-callback-i.md)&lt;[ESObject](../../apis-default/arkts-apis/arkts-esobject-t.md)&gt;&gt; | Yes | Callback that receives the **result** passed to **pop**, **popToName**, or **popToIndex**, or **undefined** if the result is omitted. |
 
 ## onSaveState
 
@@ -732,7 +734,9 @@ onSaveState(callback: Optional<SaveStateCallback>)
 
 Sets custom page state save callback.
 
-Triggered when page becomes hidden. Save custom page state for potential restoration. The initial param used to create the page is preserved by Navigation separately. State object must be serializable.
+Triggered after **onHidden**. Save custom page state for potential restoration. The initial param used to create the page is preserved by Navigation separately. State object must be serializable.
+
+Use this callback with **Navigation.configuration**. When the page is rebuilt, **onRestoreState** receives the saved state.
 
 **Since:** 26.0.0
 

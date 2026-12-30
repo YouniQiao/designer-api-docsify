@@ -12,7 +12,7 @@ import { privacyComputation } from '@kit.DataProtectionKit';
 function genPrivacyTarget(targetElement: TargetElement, privacyProtocol: PrivacyProtocol): Promise<Uint8Array>
 ```
 
-为给定元素生成隐私目标。隐私目标是加密的表示的搜索元素，可以用于保护隐私的搜索，而不会泄露原始数据。
+为给定元素生成隐私目标。隐私目标是加密的表示，可用于隐私搜索而不泄露原始数据。
 
 **起始版本：** 26.0.1
 
@@ -35,7 +35,7 @@ function genPrivacyTarget(targetElement: TargetElement, privacyProtocol: Privacy
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;Uint8Array&gt; | Promise用于返回加密结果。 |
+| Promise&lt;Uint8Array&gt; | Promise对象，返回加密结果。 |
 
 **错误码：**
 

@@ -1,4 +1,4 @@
-# @ohos.abilityToolAccessCtrl(Tool Access Control Management)
+# @ohos.abilityToolAccessCtrl(Tool Access Control)
 
 The tool access control module provides permission management capabilities for tools(CLI commands and APIs), including permission query, user authorization, and remote authorization. This module interface is used to query the permission status of CLI commands or APIs, authorize tool permissions, or manage remote devices.
 

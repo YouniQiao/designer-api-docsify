@@ -26,7 +26,7 @@ import { softbusBase } from '@kit.DistributedServiceKit';
 customData: ArrayBuffer
 ```
 
-Custom data carried in the advertising, which is binary data in ArrayBuffer format. The length is the same as the length of the custom data carried in the advertising of the discovered device. bytes. The maximum length is 5 bytes.
+Custom data carried in the advertising, which is binary data in ArrayBuffer format. The length is the same as the length of the custom data carried in the advertising of the discovered device. The maximum length is 5 bytes.
 
 **Type:** ArrayBuffer
 

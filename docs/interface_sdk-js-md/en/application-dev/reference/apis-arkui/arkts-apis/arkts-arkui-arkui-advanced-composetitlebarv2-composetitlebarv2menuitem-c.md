@@ -4,7 +4,7 @@
 export declare class ComposeTitleBarV2MenuItem
 ```
 
-Declaration of the menu item on the right side.
+Defines a left avatar or a right-side menu item. When used as **item**, the avatar is noninteractive and does not support **isEnabled**, **action**, or **symbolStyle**. Entries in **menuItems** support all properties.
 
 **Since:** 26.0.0
 

@@ -12,7 +12,7 @@ import { privacyComputation } from '@kit.DataProtectionKit';
 function genPrivacyTarget(targetElement: TargetElement, privacyProtocol: PrivacyProtocol): Promise<Uint8Array>
 ```
 
-Generates a privacy target for the given element. The privacy target is an encrypted representation of the search element that can be used in a privacy-preserving search without revealing the original data. This API uses a promise to return the result.
+Generates a privacy target for the given element. Privacy targets are encrypted representations that can be used for private searches without divulging raw data.
 
 **Since:** 26.0.1
 
@@ -28,14 +28,14 @@ Generates a privacy target for the given element. The privacy target is an encry
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| targetElement | [TargetElement](arkts-dataprotection-privacycomputation-targetelement-i.md) | Yes | The element to search for, including its raw data and optional hash algorithm. |
-| privacyProtocol | [PrivacyProtocol](arkts-dataprotection-privacycomputation-privacyprotocol-i.md) | Yes | The privacy protocol configuration, including data set size and protocol type. |
+| targetElement | [TargetElement](arkts-dataprotection-privacycomputation-targetelement-i.md) | Yes | The element to search for, including its raw data and an optional hashing algorithm. |
+| privacyProtocol | [PrivacyProtocol](arkts-dataprotection-privacycomputation-privacyprotocol-i.md) | Yes | Privacy protocol configuration, including the data set size and protocol type. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;Uint8Array&gt; | Promise used to return the encryption result. |
+| Promise&lt;Uint8Array&gt; | Promise object, which returns the encryption result. |
 
 **Error codes:**
 

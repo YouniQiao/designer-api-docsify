@@ -136,7 +136,7 @@ Navigation(pathInfos: NavPathStack, homeDestination: HomePathInfo)
 | [InterceptionCallback](arkts-arkui-navigation-comp-interceptioncallback-t.md) | Navigation页面跳转前的拦截回调。 |
 | [InterceptionModeCallback](arkts-arkui-navigation-comp-interceptionmodecallback-t.md) | Navigation单双栏显示状态发生变更时的拦截回调。 |
 | [InterceptionShowCallback](arkts-arkui-navigation-comp-interceptionshowcallback-t.md) | Navigation页面跳转前和页面跳转后的拦截回调。 |
-| [Material](arkts-arkui-navigation-comp-material-t.md) | 导入用于Navigation组件的材质类型。 |
+| [Material](arkts-arkui-navigation-comp-material-t.md) | 系统材质对象基类。 |
 | [NavBar](arkts-arkui-navigation-comp-navbar-t.md) | Navigation首页名字。 |
 | [SystemBarStyle](arkts-arkui-navigation-comp-systembarstyle-t.md) | 状态栏的属性。在设置页面级状态栏属性时使用。 |
 

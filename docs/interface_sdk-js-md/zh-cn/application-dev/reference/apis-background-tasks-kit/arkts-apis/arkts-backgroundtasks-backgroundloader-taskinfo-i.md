@@ -4,7 +4,7 @@
 export interface TaskInfo
 ```
 
-任务信息
+后台加载任务信息
 
 **起始版本：** 26.1.0
 

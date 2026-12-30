@@ -4,7 +4,7 @@
 declare type CircleShape = import('../api/@ohos.arkui.shape').CircleShape
 ```
 
-导入CircleShape类型对象。
+用于clipShape和maskShape接口的圆形形状。 继承自BaseShape。
 
 **类型：** import('../api/@ohos.arkui.shape').CircleShape
 

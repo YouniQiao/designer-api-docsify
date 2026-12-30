@@ -48,7 +48,7 @@ Angle between the user's gesture and the screen direction. The array contains th
 gestureSpeed?: number[]
 ```
 
-Gesture speed, in frames per second (fps).
+Gesture speed. The array length is 2. The first element indicates the speed value, and the second element is a reserved bit (fixed at 0). Unit: frames per second.
 
 **Type:** number[]
 

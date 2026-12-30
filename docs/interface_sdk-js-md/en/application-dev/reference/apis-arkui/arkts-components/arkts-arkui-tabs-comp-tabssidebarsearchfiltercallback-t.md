@@ -20,7 +20,7 @@ Search filter callback.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| tabIndex | number | Yes | Index of the tab to filter. |
+| tabIndex | number | Yes | Index of the tab to filter, ranging from 0 to the total number of tabs minus 1. This count includes tabs hidden by the search filter or **tabBarVisibility**. |
 | text | string | Yes | The current search text. |
 
 **Return value:**

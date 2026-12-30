@@ -6,6 +6,10 @@ declare interface TabsSidebarSearchableOptions
 
 定义可搜索侧边栏标签栏的选项。
 
+> **说明：** 
+> 
+> - 页签默认搜索规则：在页签对应的文本信息中查找搜索输入框的内容（忽略大小写），如果能够找到，则认为页签匹配搜索条件，页签会显示；如果找不到则认为不匹配，页签不显示。
+
 **起始版本：** 26.0.1
 
 <!--Device-unnamed-declare interface TabsSidebarSearchableOptions--><!--Device-unnamed-declare interface TabsSidebarSearchableOptions-End-->

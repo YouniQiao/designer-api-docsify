@@ -293,7 +293,7 @@ Constructor
 | [BorderRadiusType](arkts-arkui-common-comp-borderradiustype-t.md) | Enumerates the border corner radius types. |
 | [BuilderCallback](arkts-arkui-common-comp-buildercallback-t.md) | `BuilderCallback` is a type alias of the global `@Builder` function. It serves as the input parameter type of the `mutableBuilder` function and is used to specify the global `@Builder` function to be wrapped. |
 | [BuilderMethodDecorator](arkts-arkui-common-comp-buildermethoddecorator-t.md) | Define Builder Decorator type with config. |
-| [CircleShape](arkts-arkui-common-comp-circleshape-t.md) | Defines the CircleShape type. |
+| [CircleShape](arkts-arkui-common-comp-circleshape-t.md) | Defines the **CircleShape** type for **clipShape** and **maskShape**. It extends **BaseShape**. |
 | [ComponentContent](arkts-arkui-common-comp-componentcontent-t.md) | Represents a constructor used to create a **ComponentContent** object. |
 | [Context](arkts-arkui-common-comp-context-t.md) | Get context. |
 | [CustomBuilder](arkts-arkui-common-comp-custombuilder-t.md) | Defines the CustomBuilder Type. |
@@ -302,7 +302,7 @@ Constructor
 | [DataSyncOptions](arkts-arkui-common-comp-datasyncoptions-t.md) | Defines the input parameter object for **startDataLoading**. |
 | [DragSpringLoadingConfiguration](arkts-arkui-common-comp-dragspringloadingconfiguration-t.md) | Defines the configuration parameters for drag hover detection. |
 | [DrawContext](arkts-arkui-common-comp-drawcontext-t.md) | DrawContext |
-| [EllipseShape](arkts-arkui-common-comp-ellipseshape-t.md) | Defines the EllipseShape type. |
+| [EllipseShape](arkts-arkui-common-comp-ellipseshape-t.md) | Defines the **EllipseShape** type for **clipShape** and **maskShape**. It extends **BaseShape**. |
 | [EnvDecorator](arkts-arkui-common-comp-envdecorator-t.md) | Defines the **EnvDecorator** property decorator type. |
 | [ExtendVersionDecorator](arkts-arkui-common-comp-extendversiondecorator-t.md) | Define Extend Decorator type with version control. |
 | [Filter](arkts-arkui-common-comp-filter-t.md) | Represents a filter object. |
@@ -314,7 +314,7 @@ Constructor
 | [ImageModifier](arkts-arkui-common-comp-imagemodifier-t.md) | ImageModifier |
 | [InputEventListener](arkts-arkui-common-comp-inputeventlistener-t.md) | Input event listener callback type. |
 | [IntentionCode](arkts-arkui-common-comp-intentioncode-t.md) | Intention corresponding to the key. |
-| [Matrix4Transit](arkts-arkui-common-comp-matrix4transit-t.md) | Import the Matrix4Transit type object for common method. |
+| [Matrix4Transit](arkts-arkui-common-comp-matrix4transit-t.md) | Defines a matrix that supports chaining **translate**, **scale**, **rotate**, and **skew** transformations. |
 | [MonitorDecorator](arkts-arkui-common-comp-monitordecorator-t.md) | Represents the actual type of the **@Monitor** decorator. |
 | [NavDestinationInfo](arkts-arkui-common-comp-navdestinationinfo-t.md) | The navigation destination information. |
 | [NavigationInfo](arkts-arkui-common-comp-navigationinfo-t.md) | The navigation information. |
@@ -329,12 +329,12 @@ Constructor
 | [OnWillScrollCallback](arkts-arkui-common-comp-onwillscrollcallback-t.md) | Triggered when the scrollable component is about to scroll. |
 | [OnWillStopDraggingCallback](arkts-arkui-common-comp-onwillstopdraggingcallback-t.md) | Defines the callback invoked when the scrollable component is released. |
 | [Optional](arkts-arkui-common-comp-optional-t.md) | Defines the Optional type. The value can be **undefined**. |
-| [PathShape](arkts-arkui-common-comp-pathshape-t.md) | Defines the PathShape type. |
+| [PathShape](arkts-arkui-common-comp-pathshape-t.md) | Defines the **PathShape** type for **clipShape** and **maskShape**. It extends **CommonShapeMethod**. |
 | [PixelMap](arkts-arkui-common-comp-pixelmap-t.md) | Defines the PixelMap type object for ui component. |
 | [PointerStyle](arkts-arkui-common-comp-pointerstyle-t.md) | Defines the mouse cursor style. |
 | [PopupStateChangeCallback](arkts-arkui-common-comp-popupstatechangecallback-t.md) | Represents the callback invoked when the popup state changes. |
 | [PromptActionDialogController](arkts-arkui-common-comp-promptactiondialogcontroller-t.md) | Import the DialogController type from promptAction. |
-| [RectShape](arkts-arkui-common-comp-rectshape-t.md) | Defines the RectShape type. |
+| [RectShape](arkts-arkui-common-comp-rectshape-t.md) | Defines the **RectShape** type for **clipShape** and **maskShape**. It extends **BaseShape**. |
 | [ReuseIdCallback](arkts-arkui-common-comp-reuseidcallback-t.md) | Triggered to obtain the reuse ID. |
 | [ReusePoolOwnership](arkts-arkui-common-comp-reusepoolownership-t.md) | Defines the ownership type of the global reuse pool. |
 | [RouterPageInfo](arkts-arkui-common-comp-routerpageinfo-t.md) | The router page information. |

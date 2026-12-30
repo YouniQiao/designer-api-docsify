@@ -43,9 +43,31 @@
   <!--Del-->
   - [CooperateMsg（系统接口）](arkts-distributedservice-cooperate-cooperatemsg-e-sys.md)<!--DelEnd-->
 <!--Del-->
-- [@ohos.distributed.softbusBase（This module provides the capabilities for device perception.）](arkts-distributedservice-distributed-softbusbase.md)<!--DelEnd-->
+- [@ohos.distributed.softbusBase（This module provides the capabilities for device perception and near-field cross-device data transmission.）](arkts-distributedservice-distributed-softbusbase.md)<!--DelEnd-->
+  <!--Del-->
+  - [close（系统接口）](arkts-distributedservice-softbusbase-close-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [connect（系统接口）](arkts-distributedservice-softbusbase-connect-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [createSocket（系统接口）](arkts-distributedservice-softbusbase-createsocket-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [getPerceptionDeviceList（系统接口）](arkts-distributedservice-softbusbase-getperceptiondevicelist-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [listen（系统接口）](arkts-distributedservice-softbusbase-listen-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [offClose（系统接口）](arkts-distributedservice-softbusbase-offclose-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [offConnect（系统接口）](arkts-distributedservice-softbusbase-offconnect-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [offReceiveBytes（系统接口）](arkts-distributedservice-softbusbase-offreceivebytes-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [onClose（系统接口）](arkts-distributedservice-softbusbase-onclose-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [onConnect（系统接口）](arkts-distributedservice-softbusbase-onconnect-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [onReceiveBytes（系统接口）](arkts-distributedservice-softbusbase-onreceivebytes-f-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [sendBytes（系统接口）](arkts-distributedservice-softbusbase-sendbytes-f-sys.md)<!--DelEnd-->
   <!--Del-->
   - [setPerceptionAdvHighFreq（系统接口）](arkts-distributedservice-softbusbase-setperceptionadvhighfreq-f-sys.md)<!--DelEnd-->
   <!--Del-->
@@ -57,11 +79,23 @@
   <!--Del-->
   - [stopPerceptionScan（系统接口）](arkts-distributedservice-softbusbase-stopperceptionscan-f-sys.md)<!--DelEnd-->
   <!--Del-->
+  - [ConnectionConfig（系统接口）](arkts-distributedservice-softbusbase-connectionconfig-i-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [EventCallbackInfo（系统接口）](arkts-distributedservice-softbusbase-eventcallbackinfo-i-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [PeerSocketInfo（系统接口）](arkts-distributedservice-softbusbase-peersocketinfo-i-sys.md)<!--DelEnd-->
+  <!--Del-->
   - [PerceptionDeviceInfo（系统接口）](arkts-distributedservice-softbusbase-perceptiondeviceinfo-i-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [SocketInfo（系统接口）](arkts-distributedservice-softbusbase-socketinfo-i-sys.md)<!--DelEnd-->
   <!--Del-->
   - [PerceptionCycle（系统接口）](arkts-distributedservice-softbusbase-perceptioncycle-e-sys.md)<!--DelEnd-->
   <!--Del-->
   - [PerceptionType（系统接口）](arkts-distributedservice-softbusbase-perceptiontype-e-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [QosType（系统接口）](arkts-distributedservice-softbusbase-qostype-e-sys.md)<!--DelEnd-->
+  <!--Del-->
+  - [TransDataType（系统接口）](arkts-distributedservice-softbusbase-transdatatype-e-sys.md)<!--DelEnd-->
 - [@ohos.distributedDeviceManager（设备管理）](arkts-distributedservice-distributeddevicemanager.md)
   - [createDeviceManager](arkts-distributedservice-distributeddevicemanager-createdevicemanager-f.md)
   - [releaseDeviceManager](arkts-distributedservice-distributeddevicemanager-releasedevicemanager-f.md)

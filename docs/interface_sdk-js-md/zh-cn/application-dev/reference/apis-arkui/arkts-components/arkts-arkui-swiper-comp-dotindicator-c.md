@@ -96,13 +96,13 @@ indicatorIcon(iconList: Array<IndicatorIconInfo>): DotIndicator
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| iconList | Array&lt;[IndicatorIconInfo](arkts-arkui-swiper-comp-indicatoriconinfo-i.md)&gt; | 是 | 需要设置的导航点索引。 |
+| iconList | Array&lt;[IndicatorIconInfo](arkts-arkui-swiper-comp-indicatoriconinfo-i.md)&gt; | 是 | 需要设置的导航点图标配置数组，数组中的每一项包含导航点索引index和图标内容icon。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| [DotIndicator](arkts-arkui-swiper-comp-dotindicator-c.md) | 返回DotIndicator。 |
+| [DotIndicator](arkts-arkui-swiper-comp-dotindicator-c.md) | 返回当前圆点指示器，用于支持链式调用配置其他圆点样式属性。 |
 
 ## itemHeight
 
@@ -128,7 +128,7 @@ Swiper组件圆点导航指示器的高。
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | 是 | 设置Swiper组件圆点导航指示器的高，不支持设置百分比。<br>默认值：6<br>单位：vp<br>取值范围：(0, +∞) |
+| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | 是 | 设置Swiper组件圆点导航指示器的高，不支持设置百分比。<br>默认值：6<br>单位：vp<br>取值范围：(0, +∞)，超出范围时按照默认值处理。 |
 
 **返回值：**
 
@@ -160,7 +160,7 @@ Swiper组件圆点导航指示器的宽。
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | 是 | 设置Swiper组件圆点导航指示器的宽，不支持设置百分比。<br>默认值：6<br>单位：vp<br>取值范围：(0, +∞) |
+| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | 是 | 设置Swiper组件圆点导航指示器的宽，不支持设置百分比。<br>默认值：6<br>单位：vp<br>取值范围：(0, +∞)，超出范围时按照默认值处理。 |
 
 **返回值：**
 
@@ -286,7 +286,7 @@ selectedItemHeight(value: Length): DotIndicator
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | 是 | 设置选中Swiper组件圆点导航指示器的高，不支持设置百分比。<br>默认值：6<br>单位：vp<br>取值范围：(0, +∞) |
+| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | 是 | 设置选中Swiper组件圆点导航指示器的高，不支持设置百分比。<br>默认值：6<br>单位：vp<br>取值范围：(0, +∞)，超出范围时按照默认值处理。 |
 
 **返回值：**
 
@@ -318,7 +318,7 @@ selectedItemWidth(value: Length): DotIndicator
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | 是 | 设置选中Swiper组件圆点导航指示器的宽，不支持设置百分比。<br>默认值：6<br>单位：vp<br>取值范围：(0, +∞) |
+| value | [Length](../arkts-apis/arkts-arkui-length-t.md) | 是 | 设置选中Swiper组件圆点导航指示器的宽，不支持设置百分比。<br>默认值：6<br>单位：vp<br>取值范围：(0, +∞)，超出范围时按照默认值处理。 |
 
 **返回值：**
 
@@ -350,7 +350,7 @@ space(space: LengthMetrics): DotIndicator
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| space | [LengthMetrics](../arkts-apis/arkts-arkui-graphics-lengthmetrics-c.md) | 是 | 设置圆点导航点间距，不支持设置百分比。<br>默认值：PC/2in1设备上为10，其他设备为8。<br>单位：vp<br>取值范围：[0, +∞) |
+| space | [LengthMetrics](../arkts-apis/arkts-arkui-graphics-lengthmetrics-c.md) | 是 | 设置圆点导航点间距，不支持设置百分比。<br>默认值：PC/2in1设备上为10，其他设备为8。<br>单位：vp<br>取值范围：[0, +∞)，设置小于0的值时按照默认值处理。 |
 
 **返回值：**
 

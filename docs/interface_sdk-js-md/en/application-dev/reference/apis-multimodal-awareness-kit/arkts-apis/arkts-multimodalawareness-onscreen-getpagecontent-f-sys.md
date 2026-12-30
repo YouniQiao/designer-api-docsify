@@ -28,7 +28,7 @@ Obtains the onscreen content when a window is displayed on the screen.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| options | [ContentOptions](arkts-multimodalawareness-onscreen-contentoptions-i-sys.md) | No | Options for obtaining the onscreen screen content. By default, the window ID is not specified, and other options are **False**. |
+| options | [ContentOptions](arkts-multimodalawareness-onscreen-contentoptions-i-sys.md) | No | Options for obtaining the onscreen content. By default, the window ID is not specified, and other options are **false**. |
 
 **Return value:**
 

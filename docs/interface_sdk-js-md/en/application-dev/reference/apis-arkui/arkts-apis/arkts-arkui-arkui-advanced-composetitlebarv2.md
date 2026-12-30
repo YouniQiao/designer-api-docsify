@@ -12,7 +12,7 @@ import { ComposeTitleBarV2, ComposeTitleBarV2MenuItem, ComposeTitleBarV2MenuItem
 
 | Name | Description |
 | --- | --- |
-| [ComposeTitleBarV2MenuItem](arkts-arkui-arkui-advanced-composetitlebarv2-composetitlebarv2menuitem-c.md) | Declaration of the menu item on the right side. |
+| [ComposeTitleBarV2MenuItem](arkts-arkui-arkui-advanced-composetitlebarv2-composetitlebarv2menuitem-c.md) | Defines a left avatar or a right-side menu item. When used as **item**, the avatar is noninteractive and does not support **isEnabled**, **action**, or **symbolStyle**. Entries in **menuItems** support all properties. |
 
 ### Structs
 

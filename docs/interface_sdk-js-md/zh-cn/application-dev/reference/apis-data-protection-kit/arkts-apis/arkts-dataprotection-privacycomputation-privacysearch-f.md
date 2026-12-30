@@ -13,7 +13,7 @@ function privacySearch(privacyTarget: Uint8Array, elements: Element[], privacyPr
         Promise<PrivacySearchResult>
 ```
 
-执行隐私保护搜索。根据加密的隐私目标搜索给定的数据集元素而不向对方透露目标或数据集内容。
+执行隐私搜索。根据加密的隐私目标搜索给定的数据集元素，不向对方透露目标或数据集内容。
 
 **起始版本：** 26.0.1
 
@@ -37,7 +37,7 @@ function privacySearch(privacyTarget: Uint8Array, elements: Element[], privacyPr
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;[PrivacySearchResult](arkts-dataprotection-privacycomputation-privacysearchresult-i.md)&gt; | 用于返回隐私搜索结果的Promise。 |
+| Promise&lt;[PrivacySearchResult](arkts-dataprotection-privacycomputation-privacysearchresult-i.md)&gt; | Promise对象，返回隐私搜索结果。 |
 
 **错误码：**
 

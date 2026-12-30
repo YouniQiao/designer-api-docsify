@@ -6,6 +6,8 @@ declare interface ScrollEffectOptions
 
 定义标题栏的滑动模糊效果选项。
 
+如果同时设置了NavigationTitleOptions中的backgroundColor，则滚动模糊效果会被标题栏背景色覆盖。
+
 **起始版本：** 26.0.0
 
 <!--Device-unnamed-declare interface ScrollEffectOptions--><!--Device-unnamed-declare interface ScrollEffectOptions-End-->

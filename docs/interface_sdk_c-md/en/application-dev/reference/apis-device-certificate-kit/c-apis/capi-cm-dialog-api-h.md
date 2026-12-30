@@ -2,7 +2,7 @@
 
 ## Overview
 
-Defines the APIs for opening the certificate management dialog box.
+Declares the APIs for opening the certificate management dialog box.
 
 **File to Include**: <device_certificate/certmanager/cm_dialog_api.h>
 
@@ -20,7 +20,7 @@ Defines the APIs for opening the certificate management dialog box.
 
 | Name | Description |
 | -- | -- |
-| [int32_t OH_CertManager_OpenAuthDialogForUkeyProvider(const OH_CertManager_UkeyAuthDialogInfo \*dialogInfo, const OH_CertManager_UkeyAuthRequest \*ukeyAuthRequest, OH_CertManager_UkeyAuthDialogResultCallback callback, const void \*callerContext)](#oh_certmanager_openauthdialogforukeyprovider) | Opens the PIN authentication dialog box for the USB key. This MPI can be invoked only by applications driven by the USB key. Customize dialog boxes in scenarios such as payment and certificate update. The USB key authentication dialog box needs to be implemented by the USB key driver application. This interface is invoked asynchronously and uses OH_CertManager_UkeyAuthDialogResultCallback to return the result. |
+| [int32_t OH_CertManager_OpenAuthDialogForUkeyProvider(const OH_CertManager_UkeyAuthDialogInfo \*dialogInfo, const OH_CertManager_UkeyAuthRequest \*ukeyAuthRequest, OH_CertManager_UkeyAuthDialogResultCallback callback, const void \*callerContext)](#oh_certmanager_openauthdialogforukeyprovider) | Opens the USB key PIN authentication dialog box. This API can be called only by the USB key driver application. It can implement a custom dialog box in scenarios such as payment and certificate update. The USB key authentication dialog box needs to be implemented by the USB key driver application. This API uses the asynchronous callback **OH_CertManager_UkeyAuthDialogResultCallback()**<br>to return the result. |
 
 ## Function description
 
@@ -32,7 +32,7 @@ int32_t OH_CertManager_OpenAuthDialogForUkeyProvider(const OH_CertManager_UkeyAu
 
 **Description**
 
-Opens the PIN authentication dialog box for the USB key. This MPI can be invoked only by applications driven by the USB key. Customize dialog boxes in scenarios such as payment and certificate update. The USB key authentication dialog box needs to be implemented by the USB key driver application. This interface is invoked asynchronously and uses OH_CertManager_UkeyAuthDialogResultCallback to return the result.
+Opens the USB key PIN authentication dialog box. This API can be called only by the USB key driver application. It can implement a custom dialog box in scenarios such as payment and certificate update. The USB key authentication dialog box needs to be implemented by the USB key driver application. This API uses the asynchronous callback **OH_CertManager_UkeyAuthDialogResultCallback()**<br>to return the result.
 
 <!--Device-int32_t OH_CertManager_OpenAuthDialogForUkeyProvider(const OH_CertManager_UkeyAuthDialogInfo *dialogInfo, const OH_CertManager_UkeyAuthRequest *ukeyAuthRequest, OH_CertManager_UkeyAuthDialogResultCallback callback, const void *callerContext)--><!--Device-int32_t OH_CertManager_OpenAuthDialogForUkeyProvider(const OH_CertManager_UkeyAuthDialogInfo *dialogInfo, const OH_CertManager_UkeyAuthRequest *ukeyAuthRequest, OH_CertManager_UkeyAuthDialogResultCallback callback, const void *callerContext)-End-->
 
@@ -46,15 +46,15 @@ Opens the PIN authentication dialog box for the USB key. This MPI can be invoked
 
 | Parameter | Description |
 | -- | -- |
-| [const OH_CertManager_UkeyAuthDialogInfo](capi-certmanager-oh-certmanager-ukeyauthdialoginfo.md) \*dialogInfo | [in] USB key PIN authentication dialog box to be opened. |
-| [const OH_CertManager_UkeyAuthRequest](capi-certmanager-oh-certmanager-ukeyauthrequest.md) \*ukeyAuthRequest | [in] USB key authentication request. |
-| [OH_CertManager_UkeyAuthDialogResultCallback](capi-cm-dialog-type-h.md#oh_certmanager_ukeyauthdialogresultcallback) callback | [in] Callback function, which returns the asynchronous invoking result. |
-| const void \*callerContext | [in] Context information of the caller, which is returned to the caller in the callback function. |
+| [const OH_CertManager_UkeyAuthDialogInfo](capi-certmanager-oh-certmanager-ukeyauthdialoginfo.md) \*dialogInfo | [in] Information about the USB key PIN authentication dialog box to be opened. |
+| [const OH_CertManager_UkeyAuthRequest](capi-certmanager-oh-certmanager-ukeyauthrequest.md) \*ukeyAuthRequest | [in] USB key PIN authentication request. |
+| [OH_CertManager_UkeyAuthDialogResultCallback](capi-cm-dialog-type-h.md#oh_certmanager_ukeyauthdialogresultcallback) callback | [in] Callback used to return the result. |
+| const void \*callerContext | [in] Caller context, which will be returned to the caller through the callback function. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| int32_t | Indicates the error code of certificate management, including the return value of a function and the definition of the result code of callback.<ul> <li>[OH_CERTMANAGER_DIALOG_SUCCESS](capi-cm-dialog-type-h.md#oh_certmanager_dialog_errorcode): Operation succeeded. </li> <li>[OH_CERTMANAGER_DIALOG_HAS_NO_PERMISSION](capi-cm-dialog-type-h.md#oh_certmanager_dialog_errorcode): Failed to verify the permission. </li> <li>[OH_CERTMANAGER_DIALOG_CAPABILITY_NOT_SUPPORTED](capi-cm-dialog-type-h.md#oh_certmanager_dialog_errorcode): The device does not support this function. </li> <li>[OH_CERTMANAGER_DIALOG_INNER_FAILURE](capi-cm-dialog-type-h.md#oh_certmanager_dialog_errorcode): Internal error. Please try again. Possible causes: <br>1. The IPC communication fails. <br>2. Memory operation error. <br>3. File operation error. </li> <li>[OH_CERTMANAGER_DIALOG_OPERATION_CANCELED](capi-cm-dialog-type-h.md#oh_certmanager_dialog_errorcode): The user cancels the operation in the USB Key Authentication dialog box. </li> <li>[OH_CERTMANAGER_DIALOG_OPERATION_FAILED](capi-cm-dialog-type-h.md#oh_certmanager_dialog_errorcode): USB key PIN authentication failed. Possible causes: <br>1. The specified keyUri does not exist. <br>2. If the USB key status is abnormal, ask the user to check the USB key status. </li> <li>[OH_CERTMANAGER_DIALOG_NOT_COMPLY_SECURITY_POLICY](capi-cm-dialog-type-h.md#oh_certmanager_dialog_errorcode): The operation does not comply with the security policy of the device. Only PC/2in1 devices can start the UkeyAuthExtensionAbility dialog box. </li> <li>[OH_CERTMANAGER_DIALOG_PARAMETER_VALIDATION_FAILED](capi-cm-dialog-type-h.md#oh_certmanager_dialog_errorcode): Input parameter validation failed. Possible causes: <br>1. The parameter format is incorrect. <br>2. The parameter range is invalid. </li> <li>[OH_CERTMANAGER_DIALOG_OPERATION_TIMEOUT](capi-cm-dialog-type-h.md#oh_certmanager_dialog_errorcode): The user's operation in the USB key authentication dialog box times out. </li> <li>[OH_CERTMANAGER_DIALOG_NOT_CONCURRENT_SUPPORT](capi-cm-dialog-type-h.md#oh_certmanager_dialog_errorcode): The API does not support concurrent invoking. </li> </ul> |
+| int32_t | Certificate management error codes, including the return value of the function and the result code in the callback. <ul> <li>[OH_CERTMANAGER_DIALOG_SUCCESS](capi-cm-dialog-type-h.md#oh_certmanager_dialog_errorcode) if the operation is successful. </li> <li>[OH_CERTMANAGER_DIALOG_HAS_NO_PERMISSION](capi-cm-dialog-type-h.md#oh_certmanager_dialog_errorcode) if permission verification failed. </li> <li>[OH_CERTMANAGER_DIALOG_CAPABILITY_NOT_SUPPORTED](capi-cm-dialog-type-h.md#oh_certmanager_dialog_errorcode) if the system capability is not supported on the device. </li> <li>[OH_CERTMANAGER_DIALOG_INNER_FAILURE](capi-cm-dialog-type-h.md#oh_certmanager_dialog_errorcode) if an internal error occurred. Try again. Possible causes: <br>1. IPC failed. <br>2. An error occurs during memory manipulation. <br>3. The file operation is incorrect. </li> <li>[OH_CERTMANAGER_DIALOG_OPERATION_CANCELED](capi-cm-dialog-type-h.md#oh_certmanager_dialog_errorcode) if the user cancels the operation in the USB key authentication dialog box. </li> <li>[OH_CERTMANAGER_DIALOG_OPERATION_FAILED](capi-cm-dialog-type-h.md#oh_certmanager_dialog_errorcode) if the USB key PIN authentication fails. The possible causes are as follows: <br>1. The specified key URI does not exist. <br>2. The USB key status is abnormal. Prompt the user to check the USB key status. </li> <li>[OH_CERTMANAGER_DIALOG_NOT_COMPLY_SECURITY_POLICY](capi-cm-dialog-type-h.md#oh_certmanager_dialog_errorcode) if the operation does not comply with the device security policy. Only PCs and 2-in-1 devices can start dialog boxes of the **UkeyAuthExtensionAbility** type. </li> <li>[OH_CERTMANAGER_DIALOG_PARAMETER_VALIDATION_FAILED](capi-cm-dialog-type-h.md#oh_certmanager_dialog_errorcode) if input parameter verification failed. Possible causes: <br>1. The parameter format is incorrect. <br>2. The parameter value range is invalid. </li> <li>[OH_CERTMANAGER_DIALOG_OPERATION_TIMEOUT](capi-cm-dialog-type-h.md#oh_certmanager_dialog_errorcode) if the user operation in the USB key authentication dialog box times out. </li> <li>[OH_CERTMANAGER_DIALOG_NOT_CONCURRENT_SUPPORT](capi-cm-dialog-type-h.md#oh_certmanager_dialog_errorcode) if the APIs cannot be called concurrently. </li> </ul> |
 
 

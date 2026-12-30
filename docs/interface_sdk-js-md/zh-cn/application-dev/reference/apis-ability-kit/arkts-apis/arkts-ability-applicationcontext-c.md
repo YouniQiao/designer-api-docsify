@@ -1867,7 +1867,7 @@ setFont(font: string, enableAnimation: boolean): void
 
 <!--Device-ApplicationContext-setFont(font: string, enableAnimation: boolean): void--><!--Device-ApplicationContext-setFont(font: string, enableAnimation: boolean): void-End-->
 
-**系统能力：** SystemCapability.Ability.AbilityRuntime.Core
+**系统能力：** SystemCapability.Ability.AbilityRuntime.Core @mainthread
 
 **参数：**
 

@@ -65,7 +65,7 @@ import { router } from '@kit.ArkUI';
 
 | 名称 | 说明 |
 | --- | --- |
-| [EnableAlertOptions](arkts-arkui-router-enablealertoptions-i.md) | 页面状态信息。 |
+| [EnableAlertOptions](arkts-arkui-router-enablealertoptions-i.md) | 页面返回询问对话框选项。 |
 | [NamedRouterOptions](arkts-arkui-router-namedrouteroptions-i.md) | 命名路由跳转选项。 |
 | [RouterOptions](arkts-arkui-router-routeroptions-i.md) | 路由跳转选项。 |
 | [RouterState](arkts-arkui-router-routerstate-i.md) | 页面状态信息。 |

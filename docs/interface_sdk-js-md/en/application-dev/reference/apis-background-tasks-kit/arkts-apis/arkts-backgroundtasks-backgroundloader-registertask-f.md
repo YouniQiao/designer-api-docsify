@@ -9,7 +9,7 @@ import { backgroundLoader } from '@kit.BackgroundTasksKit';
 ## registerTask
 
 ```TypeScript
-function registerTask(taskInfo: TaskInfo): void
+function registerTask(taskInfo: TaskInfo): Promise<void>
 ```
 
 Register background load task.
@@ -20,7 +20,7 @@ Register background load task.
 
 **Model restriction:** This API can be used only in the stage model.
 
-<!--Device-backgroundLoader-function registerTask(taskInfo: TaskInfo): void--><!--Device-backgroundLoader-function registerTask(taskInfo: TaskInfo): void-End-->
+<!--Device-backgroundLoader-function registerTask(taskInfo: TaskInfo): Promise<void>--><!--Device-backgroundLoader-function registerTask(taskInfo: TaskInfo): Promise<void>-End-->
 
 **System capability:** SystemCapability.ResourceSchedule.WorkScheduler
 
@@ -30,11 +30,18 @@ Register background load task.
 | --- | --- | --- | --- |
 | taskInfo | [TaskInfo](arkts-backgroundtasks-backgroundloader-taskinfo-i.md) | Yes |  |
 
+**Return value:**
+
+| Type | Description |
+| --- | --- |
+| Promise&lt;void&gt; | Promise that returns no value. |
+
 **Error codes:**
 
 | Error Code ID | Error Message |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-permission-denied) | Permission verification failed. The application does not have the permission required to call the API. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1. The hardware does not support the capability. <br>2. The chip does not support the capability. <br>3. A dependent service feature is not supported. |
 | 9710001 | Memory operation failed. |
 | 9710002 | Parcel operation failed. |
 | 9710003 | Background loader service operation failed. |

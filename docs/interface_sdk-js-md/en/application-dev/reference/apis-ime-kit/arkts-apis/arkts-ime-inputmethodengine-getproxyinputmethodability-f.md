@@ -12,7 +12,7 @@ import { inputMethodEngine } from '@kit.IMEKit';
 function getProxyInputMethodAbility(): ProxyInputMethodAbility | null
 ```
 
-Obtains a [ProxyInputMethodAbility](arkts-ime-inputmethodengine-proxyinputmethodability-i.md) instance. The caller must not be an input method extension; <br> <br>The caller as the proxy input method can use the obtained instance to subscribe to a input start event, and more.
+Common applications obtain [ProxyInputMethodAbility](arkts-ime-inputmethodengine-proxyinputmethodability-i.md) instances. The input method Extension cannot invoke this interface. Check whether the returned object is null before using it. <br> <br>The caller as the proxy input method can use the obtained instance to subscribe to a input start event, and more.
 
 **Since:** 26.1.0
 
@@ -26,7 +26,7 @@ Obtains a [ProxyInputMethodAbility](arkts-ime-inputmethodengine-proxyinputmethod
 
 | Type | Description |
 | --- | --- |
-| [ProxyInputMethodAbility](arkts-ime-inputmethodengine-proxyinputmethodability-i.md) &#124; null | **ProxyInputMethodAbility** instance. |
+| [ProxyInputMethodAbility](arkts-ime-inputmethodengine-proxyinputmethodability-i.md) &#124; null | **ProxyInputMethodAbility** instance. null is returned if the proxy input method is not registered through [registerInAppProxyIme](arkts-ime-inputmethodengine-registerinappproxyime-f.md), or if it has been deregistered through [unregisterInAppProxyIme](arkts-ime-inputmethodengine-unregisterinappproxyime-f.md). |
 
 **Error codes:**
 

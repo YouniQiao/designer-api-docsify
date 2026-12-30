@@ -300,7 +300,7 @@ getInputMethodState(): Promise<EnabledState>
 
 | 类型 | 说明 |
 | --- | --- |
-| Promise&lt;[EnabledState](arkts-ime-inputmethod-enabledstate-e.md)&gt; | Promise对象，返回EnabledState.DISABLED表示未启用； 返回EnabledState.BASIC_MODE表示基础模式；返回EnabledState.FULL_EXPERIENCE_MODE表示完整体验模式 |
+| Promise&lt;[EnabledState](arkts-ime-inputmethod-enabledstate-e.md)&gt; | Promise对象，返回EnabledState.DISABLED表示未启用； 返回EnabledState.BASIC_MODE表示基础访问模式；返回EnabledState.FULL_EXPERIENCE_MODE表示完整访问模式 |
 
 **错误码：**
 

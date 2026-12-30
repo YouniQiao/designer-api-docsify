@@ -4,7 +4,7 @@
 interface EnableAlertOptions
 ```
 
-页面状态信息。
+页面返回询问对话框选项。
 
 **起始版本：** 8
 

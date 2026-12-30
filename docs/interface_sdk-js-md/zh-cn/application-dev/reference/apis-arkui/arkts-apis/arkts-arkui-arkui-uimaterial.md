@@ -74,7 +74,7 @@ import { uiMaterial } from '@kit.ArkUI';
 | [ImmersiveStyle](arkts-arkui-uimaterial-immersivestyle-e.md) | 沉浸式材质样式枚举。不同的材质样式对应不同的材质参数，主要包括材质的模糊程度、高光效果等。开发者可根据UI场景需要选择合适的材质样式：悬浮按钮和轻量提示建议使用`ULTRA_THIN`或`THIN`样式，常规内容区域和卡片建议使用`REGULAR`样式，需要强调层次感或遮挡背景的场景建议使用`THICK`或`ULTRA_THICK`样式。 |
 | [MaterialLevel](arkts-arkui-uimaterial-materiallevel-e.md) | 材质等级枚举，表示设备的算力等级。可通过[uiMaterial.getGlobalMaterialLevel](arkts-arkui-uimaterial-getglobalmateriallevel-f.md)获取当前设备的材质等级。 |
 | [MaterialState](arkts-arkui-uimaterial-materialstate-e.md) | 材质使能状态枚举，表示应用级沉浸式系统材质配置的状态。 |
-| [MaterialType](arkts-arkui-uimaterial-materialtype-e.md) | 系统材质类型枚举。 |
+| [MaterialType](arkts-arkui-uimaterial-materialtype-e.md) | 系统材质类型枚举，当前页面仅包含本模块的系统接口，其他公开类型参见MaterialType。 |
 
 <!--Del-->
 ### 枚举（系统接口）
@@ -83,5 +83,5 @@ import { uiMaterial } from '@kit.ArkUI';
 | --- | --- |
 | [ImmersiveStyle](arkts-arkui-uimaterial-immersivestyle-e-sys.md) | 沉浸式材质样式枚举。不同的材质样式对应不同的材质参数，主要包括材质的模糊程度、高光效果等。开发者可根据UI场景需要选择合适的材质样式：悬浮按钮和轻量提示建议使用`ULTRA_THIN`或`THIN`样式，常规内容区域和卡片建议使用`REGULAR`样式，需要强调层次感或遮挡背景的场景建议使用`THICK`或`ULTRA_THICK`样式。 |
 | [MaterialColorBlendMode](arkts-arkui-uimaterial-materialcolorblendmode-e-sys.md) | 材质颜色混合模式。 |
-| [MaterialType](arkts-arkui-uimaterial-materialtype-e-sys.md) | 系统材质类型枚举。 |
+| [MaterialType](arkts-arkui-uimaterial-materialtype-e-sys.md) | 系统材质类型枚举，当前页面仅包含本模块的系统接口，其他公开类型参见MaterialType。 |
 <!--DelEnd-->

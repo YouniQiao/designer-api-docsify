@@ -12,7 +12,7 @@ import { inputMethodEngine } from '@kit.IMEKit';
 function getProxyInputMethodAbility(): ProxyInputMethodAbility | null
 ```
 
-获取一个[ProxyInputMethodAbility](arkts-ime-inputmethodengine-proxyinputmethodability-i.md)实例。调用者不能是输入法扩展；<br> <br>作为代理输入法的调用者可以使用获得的实例订阅输入开始事件等。
+普通应用获取[ProxyInputMethodAbility](arkts-ime-inputmethodengine-proxyinputmethodability-i.md)实例。输入法Extension不能调用此接口。使用返回对象前须检查是否为null。<br> <br>作为代理输入法的调用者可以使用获得的实例订阅输入开始事件等。
 
 **起始版本：** 26.1.0
 
@@ -26,7 +26,7 @@ function getProxyInputMethodAbility(): ProxyInputMethodAbility | null
 
 | 类型 | 说明 |
 | --- | --- |
-| [ProxyInputMethodAbility](arkts-ime-inputmethodengine-proxyinputmethodability-i.md) &#124; null | **ProxyInputMethodAbility**实例。 |
+| [ProxyInputMethodAbility](arkts-ime-inputmethodengine-proxyinputmethodability-i.md) &#124; null | **ProxyInputMethodAbility**实例。如果未通过[registerInAppProxyIme](arkts-ime-inputmethodengine-registerinappproxyime-f.md)注册代理输入法，或已通过[unregisterInAppProxyIme](arkts-ime-inputmethodengine-unregisterinappproxyime-f.md)取消注册，则返回**null**。 |
 
 **错误码：**
 

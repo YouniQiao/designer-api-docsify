@@ -33,8 +33,8 @@ This file declares the functions related to the font in the drawing module.
 | Name | Description |
 | -- | -- |
 | [OH_Drawing_Font\* OH_Drawing_FontCreate(void)](#oh_drawing_fontcreate) | Creates an **OH_Drawing_Font** object. |
-| [void OH_Drawing_FontSetBaselineSnap(OH_Drawing_Font\* font, bool baselineSnap)](#oh_drawing_fontsetbaselinesnap) | Sets whether the font baselines and pixels alignment when the transformation matrix is axis aligned. |
-| [bool OH_Drawing_FontIsBaselineSnap(const OH_Drawing_Font\* font)](#oh_drawing_fontisbaselinesnap) | Gets whether the font baselines and pixels alignment when the transformation matrix is axis aligned. |
+| [void OH_Drawing_FontSetBaselineSnap(OH_Drawing_Font\* font, bool baselineSnap)](#oh_drawing_fontsetbaselinesnap) | Sets whether the font baselines and pixels alignment when the transformation matrix is axis aligned. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **font** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
+| [bool OH_Drawing_FontIsBaselineSnap(const OH_Drawing_Font\* font)](#oh_drawing_fontisbaselinesnap) | Gets whether the font baselines and pixels alignment when the transformation matrix is axis aligned. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **font** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
 | [void OH_Drawing_FontSetSubpixel(OH_Drawing_Font\* font, bool isSubpixel)](#oh_drawing_fontsetsubpixel) | Sets whether to use sub-pixel rendering for a font. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **font** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
 | [bool OH_Drawing_FontIsSubpixel(const OH_Drawing_Font\* font)](#oh_drawing_fontissubpixel) | Checks whether sub-pixel rendering is used for a font. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **font** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
 | [void OH_Drawing_FontSetForceAutoHinting(OH_Drawing_Font\* font, bool isForceAutoHinting)](#oh_drawing_fontsetforceautohinting) | Sets whether to forcibly use auto hinting, that is, whether to always hint glyphs. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **font** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
@@ -46,7 +46,7 @@ This file declares the functions related to the font in the drawing module.
 | [int OH_Drawing_FontCountText(OH_Drawing_Font\* font, const void\* text, size_t byteLength, OH_Drawing_TextEncoding encoding)](#oh_drawing_fontcounttext) | Obtains the number of glyphs represented by text. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If either **font** or **text** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
 | [uint32_t OH_Drawing_FontTextToGlyphs(const OH_Drawing_Font\* font, const void\* text, uint32_t byteLength, OH_Drawing_TextEncoding encoding, uint16_t\* glyphs, int maxGlyphCount)](#oh_drawing_fonttexttoglyphs) | Converts text into glyph indices. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If any of **font**, **text**, and **glyphs** is NULL, **byteLength** is **0**, or **maxGlyphCount** is less than or equal to 0, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
 | [OH_Drawing_ErrorCode OH_Drawing_FontTextToGlyphsWithFallback(const OH_Drawing_Font \*font, const void \*text, uint32_t byteLength, OH_Drawing_TextEncoding encoding, OH_Drawing_TypefaceFallbackInfo \*\*typefaceFallbackInfo, uint32_t \*infosCount)](#oh_drawing_fonttexttoglyphswithfallback) | Converts text into glyph indices with font fallback support. When the typeface of the current font does not support certain characters, it automatically finds fallback typefaces from the system. If no fallback typeface is found, the typeface of the current font is still used. |
-| [void OH_Drawing_FontGetWidths(const OH_Drawing_Font\* font, const uint16_t\* glyphs, int count, float\* widths)](#oh_drawing_fontgetwidths) | Obtains the width of each glyph in a string of text. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If any of **font**, **glyphs**, and **widths** is NULL, or **count** is **0**, **OH_DRAWING_ERROR_INVALID_PARAMETER**<br>is returned. |
+| [void OH_Drawing_FontGetWidths(const OH_Drawing_Font\* font, const uint16_t\* glyphs, int count, float\* widths)](#oh_drawing_fontgetwidths) | Obtains the width of each glyph in a string of text. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If any of **font**, **glyphs**, and **widths** is NULL, or **count** is less than or equal to **0**, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned. |
 | [OH_Drawing_ErrorCode OH_Drawing_FontMeasureSingleCharacter(const OH_Drawing_Font\* font, const char\* str, float\* textWidth)](#oh_drawing_fontmeasuresinglecharacter) | Measures the width of a single character. If the typeface of the current font does not support the character to measure, the system typeface is used to measure the character width. |
 | [OH_Drawing_ErrorCode OH_Drawing_FontMeasureSingleCharacterWithFeatures(const OH_Drawing_Font\* font, const char\* str, const OH_Drawing_FontFeatures\* fontFeatures, float\* textWidth)](#oh_drawing_fontmeasuresinglecharacterwithfeatures) | Measures the width of a single character with font features. If the typeface of the current font does not support the character to measure, the system typeface is used to measure the character width. |
 | [OH_Drawing_ErrorCode OH_Drawing_FontMeasureText(const OH_Drawing_Font\* font, const void\* text, size_t byteLength, OH_Drawing_TextEncoding encoding, OH_Drawing_Rect\* bounds, float\* textWidth)](#oh_drawing_fontmeasuretext) | Obtains the text width and bounding box. |
@@ -163,7 +163,7 @@ void OH_Drawing_FontSetBaselineSnap(OH_Drawing_Font* font, bool baselineSnap)
 
 **Description**
 
-Sets whether the font baselines and pixels alignment when the transformation matrix is axis aligned.
+Sets whether the font baselines and pixels alignment when the transformation matrix is axis aligned. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **font** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-void OH_Drawing_FontSetBaselineSnap(OH_Drawing_Font* font, bool baselineSnap)--><!--Device-void OH_Drawing_FontSetBaselineSnap(OH_Drawing_Font* font, bool baselineSnap)-End-->
 
@@ -186,7 +186,7 @@ bool OH_Drawing_FontIsBaselineSnap(const OH_Drawing_Font* font)
 
 **Description**
 
-Gets whether the font baselines and pixels alignment when the transformation matrix is axis aligned.
+Gets whether the font baselines and pixels alignment when the transformation matrix is axis aligned. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If **font** is NULL, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-bool OH_Drawing_FontIsBaselineSnap(const OH_Drawing_Font* font)--><!--Device-bool OH_Drawing_FontIsBaselineSnap(const OH_Drawing_Font* font)-End-->
 
@@ -517,7 +517,7 @@ void OH_Drawing_FontGetWidths(const OH_Drawing_Font* font, const uint16_t* glyph
 
 **Description**
 
-Obtains the width of each glyph in a string of text. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If any of **font**, **glyphs**, and **widths** is NULL, or **count** is **0**, **OH_DRAWING_ERROR_INVALID_PARAMETER**<br>is returned.
+Obtains the width of each glyph in a string of text. This API may return an error code. For details, call [OH_Drawing_ErrorCodeGet()](capi-drawing-error-code-h.md#oh_drawing_errorcodeget). If any of **font**, **glyphs**, and **widths** is NULL, or **count** is less than or equal to **0**, **OH_DRAWING_ERROR_INVALID_PARAMETER** is returned.
 
 <!--Device-void OH_Drawing_FontGetWidths(const OH_Drawing_Font* font, const uint16_t* glyphs, int count, float* widths)--><!--Device-void OH_Drawing_FontGetWidths(const OH_Drawing_Font* font, const uint16_t* glyphs, int count, float* widths)-End-->
 

@@ -4,7 +4,7 @@
 declare type PathShape = import('../api/@ohos.arkui.shape').PathShape
 ```
 
-Defines the PathShape type.
+Defines the **PathShape** type for **clipShape** and **maskShape**. It extends **CommonShapeMethod**.
 
 **Type:** import('../api/@ohos.arkui.shape').PathShape
 

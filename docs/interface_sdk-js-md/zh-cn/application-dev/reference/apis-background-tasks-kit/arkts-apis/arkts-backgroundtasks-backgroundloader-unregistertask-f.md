@@ -9,7 +9,7 @@ import { backgroundLoader } from '@kit.BackgroundTasksKit';
 ## unregisterTask
 
 ```TypeScript
-function unregisterTask(taskInfo: TaskInfo): void
+function unregisterTask(taskInfo: TaskInfo): Promise<void>
 ```
 
 取消注册后台加载任务。
@@ -20,7 +20,7 @@ function unregisterTask(taskInfo: TaskInfo): void
 
 **模型约束：** 此接口仅可在Stage模型下使用。
 
-<!--Device-backgroundLoader-function unregisterTask(taskInfo: TaskInfo): void--><!--Device-backgroundLoader-function unregisterTask(taskInfo: TaskInfo): void-End-->
+<!--Device-backgroundLoader-function unregisterTask(taskInfo: TaskInfo): Promise<void>--><!--Device-backgroundLoader-function unregisterTask(taskInfo: TaskInfo): Promise<void>-End-->
 
 **系统能力：** SystemCapability.ResourceSchedule.WorkScheduler
 
@@ -30,11 +30,18 @@ function unregisterTask(taskInfo: TaskInfo): void
 | --- | --- | --- | --- |
 | taskInfo | [TaskInfo](arkts-backgroundtasks-backgroundloader-taskinfo-i.md) | 是 |  |
 
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| Promise&lt;void&gt; | Promise对象，无返回结果。 |
+
 **错误码：**
 
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
+| [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: <br>1. The hardware does not support the capability. <br>2. The chip does not support the capability. <br>3. A dependent service feature is not supported. |
 | [9710001](../errorcode-backgroundLoader.md#9710001-内存操作失败) | Memory operation failed. |
 | [9710002](../errorcode-backgroundLoader.md#9710002-parcel读写操作失败) | Parcel operation failed. |
 | [9710003](../errorcode-backgroundLoader.md#9710003-后台加载系统服务操作失败) | Background loader service operation failed. |

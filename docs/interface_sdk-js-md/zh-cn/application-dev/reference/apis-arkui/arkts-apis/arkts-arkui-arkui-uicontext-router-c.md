@@ -104,7 +104,7 @@ back(index: number, params?: Object): void
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | index | number | 是 | 返回目标页面的索引值，从0开始计数（注意：与[getStateByIndex](#getstatebyindex)的index参数不同，后者从1开始计数）。<br>取值范围：[0, +∞)。如果index超出页面栈范围或不存在对应页面，则不响应用户操作。 |
-| params | Object | 否 | 页面返回时携带的参数。不传入时不携带参数。 |
+| params | Object | 否 | 页面返回时携带的参数。不传入时不携带参数。携带的参数可通过目标页面的getParams方法接收。 |
 
 **示例**
 
@@ -185,7 +185,7 @@ getParams(): Object
 
 | 类型 | 说明 |
 | --- | --- |
-| Object | 发起跳转的页面往当前页传入的参数。 |
+| Object | 返回上一页面通过params字段传递的参数对象，开发者可以通过该对象获取到跳转时传入的具体数据。 |
 
 **示例**
 
@@ -390,7 +390,7 @@ for (let i: number = 0; i < options.length; i++) {
 hideAlertBeforeBackPage(): void
 ```
 
-禁用页面返回询问对话框。适用于用户已完成保存操作可以安全返回、页面状态切换后不再需要返回确认、需要动态控制返回行为等场景。
+禁用页面返回询问对话框。适用于用户已完成保存操作可以安全返回、页面状态切换后不再需要返回确认、需要动态控制返回行为等场景。与showAlertBeforeBackPage()方法成对使用：调用showAlertBeforeBackPage()开启对话框后，可在适当时机调用本方法关闭对话框。
 
 **起始版本：** 10
 

@@ -20,4 +20,4 @@ Custom page state save callback.
 
 | Type | Description |
 | --- | --- |
-| Record&lt;string, Object&gt; &#124; null | Custom page state. |
+| Record&lt;string, Object&gt; &#124; null | Custom page state. Only serializable objects are saved. Return **null** to skip saving the state. |

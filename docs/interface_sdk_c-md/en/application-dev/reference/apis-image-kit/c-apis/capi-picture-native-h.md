@@ -366,7 +366,7 @@ Obtains the pointer to the OH_PixelmapNative object of a gain map.
 
 | Type | Description |
 | -- | -- |
-| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | [IMAGE_SUCCESS](capi-image-common-h.md#image_errorcode) if the execution is successful. <br>[IMAGE_BAD_PARAMETER](capi-image-common-h.md#image_errorcode) picture is nullptr, or gainmapPixelmap is nullptr. |
+| [Image_ErrorCode](capi-image-common-h.md#image_errorcode) | Image_SUCCESS: indicates that the operation is successful. <br>IMAGE_BAD_PARAMETER: The parameter is incorrect. <br>IMAGE_ALLOC_FAILED: Memory allocation failed. |
 
 ### OH_PictureNative_SetAuxiliaryPicture()
 

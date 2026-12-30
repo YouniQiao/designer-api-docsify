@@ -4,7 +4,7 @@
 declare type Matrix4Transit = import('../api/@ohos.matrix4').default.Matrix4Transit
 ```
 
-Import the Matrix4Transit type object for common method.
+Defines a matrix that supports chaining **translate**, **scale**, **rotate**, and **skew** transformations.
 
 **Type:** import('../api/@ohos.matrix4').default.Matrix4Transit
 

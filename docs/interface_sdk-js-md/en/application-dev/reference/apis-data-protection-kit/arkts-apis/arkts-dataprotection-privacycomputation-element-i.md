@@ -4,7 +4,7 @@
 interface Element
 ```
 
-Defines a dataset element used in privacy search. Each element contains a key for matching, an optional hash algorithm, and an optional value for PIR protocol retrieval.
+Defines the dataset elements used by the privacy search. Each element contains a key for matching, an optional hash algorithm, and an optional additional value for PIR protocol retrieval.
 
 **Since:** 26.0.1
 
@@ -24,7 +24,7 @@ import { privacyComputation } from '@kit.DataProtectionKit';
 elemKey: Uint8Array
 ```
 
-The key of the dataset element, used for matching against the privacy target.
+The key of the dataset element, which is used to match the privacy target. The length must be less than or equal to 1 KB.
 
 **Type:** Uint8Array
 
@@ -44,7 +44,7 @@ The key of the dataset element, used for matching against the privacy target.
 elemValue?: Uint8Array
 ```
 
-The value associated with the element key. This field is used in PIR protocol to retrieve the attached value when a match is found. If not specified, the element only supports key matching without value retrieval.
+Additional value associated with the element key. <br>**Note:** <br>Used only in the PIR protocol, this additional value is retrieved when a matching element is found. <br>If this parameter is not specified, only key matching is supported. Value retrieval is not supported.
 
 **Type:** Uint8Array
 
@@ -64,7 +64,7 @@ The value associated with the element key. This field is used in PIR protocol to
 hashAlg?: HashAlg
 ```
 
-The hash algorithm used for hashing the element key. If not specified, the element key will be used with no hash algorithm default.
+The hash algorithm used to compute the hash value on the element key. If no hash algorithm is explicitly specified, the default value is NONE. The hash algorithm must be the same as that of the target element on the initiator. Otherwise, the hash algorithm cannot be matched.
 
 **Type:** [HashAlg](arkts-dataprotection-privacycomputation-hashalg-e.md)
 

@@ -28,4 +28,4 @@ NavDestination自定义转场动画的代理函数。
 
 | 类型 | 说明 |
 | --- | --- |
-| Array&lt;[NavDestinationTransition](arkts-arkui-navdestination-comp-navdestinationtransition-i.md)&gt; &#124; undefined | Array of custom animations for the **NavDestination** page. If **undefined** is returned, the default system animation is used. |
+| Array&lt;[NavDestinationTransition](arkts-arkui-navdestination-comp-navdestinationtransition-i.md)&gt; &#124; undefined | NavDestination页面的自定义动画集合。如果返回undefined则做系统默认动画。 |

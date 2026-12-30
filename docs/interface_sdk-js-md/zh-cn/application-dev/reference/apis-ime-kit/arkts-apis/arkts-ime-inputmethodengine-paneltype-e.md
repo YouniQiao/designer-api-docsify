@@ -34,13 +34,13 @@ SOFT_KEYBOARD = 0
 ## STATUS_BAR
 
 ```TypeScript
-STATUS_BAR
+STATUS_BAR = 1
 ```
 
 状态栏类型。
 
 **起始版本：** 10
 
-<!--Device-PanelType-STATUS_BAR--><!--Device-PanelType-STATUS_BAR-End-->
+<!--Device-PanelType-STATUS_BAR = 1--><!--Device-PanelType-STATUS_BAR = 1-End-->
 
 **系统能力：** SystemCapability.MiscServices.InputMethodFramework

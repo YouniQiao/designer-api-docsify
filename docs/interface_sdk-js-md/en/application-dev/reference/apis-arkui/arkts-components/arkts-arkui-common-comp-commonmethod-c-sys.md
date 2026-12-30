@@ -326,7 +326,7 @@ Specify whether the current component participates in the fusion effect of the a
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | value | boolean &#124; undefined | Yes | Whether the component participates in the fusion effect of the ancestor component **UnionEffectContainer**. The value **true** means that the component participatesin the fusion effect of the ancestor component **UnionEffectContainer**, and **false** means the opposite. |
-| options | [GravityCenterOptions](arkts-arkui-common-comp-gravitycenteroptions-i-sys.md) | No | Gravitational center parameter. GRAVITY_UNION. |
+| options | [GravityCenterOptions](arkts-arkui-common-comp-gravitycenteroptions-i-sys.md) | No | Gravitational center parameter. GRAVITY_UNION. <br>If called multiple times with **GravityCenterOptions**, only the last gravity center takes effect. |
 
 **Return value:**
 

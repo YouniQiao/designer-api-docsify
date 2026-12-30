@@ -12,7 +12,7 @@ import { inputMethodEngine } from '@kit.IMEKit';
 function getProxyKeyboardDelegate(): ProxyKeyboardDelegate | null
 ```
 
-获取一个[ProxyKeyboardDelegate](arkts-ime-inputmethodengine-proxykeyboarddelegate-i.md)实例。调用者不能是输入法扩展；<br> <br>作为代理输入法的调用者可以使用实例订阅一个物理键盘事件，文本选择改变事件，以及更多。
+普通应用获取[ProxyKeyboardDelegate](arkts-ime-inputmethodengine-proxykeyboarddelegate-i.md)实例。输入法Extension不能调用此接口。使用返回对象前须检查是否为null。<br> <br>作为代理输入法的调用者可以使用实例订阅一个物理键盘事件，文本选择改变事件，以及更多。
 
 **起始版本：** 26.1.0
 
@@ -26,7 +26,7 @@ function getProxyKeyboardDelegate(): ProxyKeyboardDelegate | null
 
 | 类型 | 说明 |
 | --- | --- |
-| [ProxyKeyboardDelegate](arkts-ime-inputmethodengine-proxykeyboarddelegate-i.md) &#124; null | **ProxyKeyboardDelegate**实例。 |
+| [ProxyKeyboardDelegate](arkts-ime-inputmethodengine-proxykeyboarddelegate-i.md) &#124; null | **ProxyKeyboardDelegate**实例。如果未通过[registerInAppProxyIme](arkts-ime-inputmethodengine-registerinappproxyime-f.md)注册代理输入法，或已通过[unregisterInAppProxyIme](arkts-ime-inputmethodengine-unregisterinappproxyime-f.md)取消注册，则返回**null**。 |
 
 **错误码：**
 

@@ -4,7 +4,7 @@
 interface SearchResult
 ```
 
-定义解密后的最终搜索结果，指示是否找到匹配项以及与匹配元素关联的可选附加值。
+定义解密后的最终搜索结果，指示是否找到匹配元素，以及该匹配元素关联的可选附加值。
 
 **起始版本：** 26.0.1
 
@@ -24,7 +24,7 @@ import { privacyComputation } from '@kit.DataProtectionKit';
 attachedValues?: Uint8Array[]
 ```
 
-与匹配元素关联的附加值。此字段仅在以下情况下可用：使用PIR协议并找到匹配项；否则未定义。
+与匹配元素关联的附加值。仅当使用PIR协议且匹配成功时返回；否则为undefined。
 
 **类型：** Uint8Array[]
 
@@ -44,7 +44,7 @@ attachedValues?: Uint8Array[]
 matchedResult: boolean
 ```
 
-指示是否在数据集中找到隐私目标。True表示找到了匹配项；false表示不匹配。
+指示是否在数据集中找到隐私目标。true表示找到匹配元素；false表示未匹配。
 
 **类型：** boolean
 

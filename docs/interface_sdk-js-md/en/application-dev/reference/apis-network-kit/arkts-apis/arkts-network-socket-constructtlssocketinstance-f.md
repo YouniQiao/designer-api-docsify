@@ -75,6 +75,7 @@ Upgrades a **TCPSocket** connection to a **TLSSocket** connection.
 | [2300002](../errorcode-net-socket.md#2300002-system-internal-error) | System internal error. |
 | [2303601](../errorcode-net-socket.md#2303601-socket-file-descriptor-is-invalid) | Invalid socket FD. |
 | [2303602](../errorcode-net-socket.md#2303602-socket-is-not-connected) | Socket is not connected. |
+| [2303603](../errorcode-net-socket.md#2303603-hostname-verification-error) | SSL server hostname verification failed.<br>**Applicable version:** 26.1.0 and later |
 
 **Examples**
 

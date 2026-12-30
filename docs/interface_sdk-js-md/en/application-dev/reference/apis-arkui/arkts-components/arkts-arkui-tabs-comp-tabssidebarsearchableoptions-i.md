@@ -6,6 +6,8 @@ declare interface TabsSidebarSearchableOptions
 
 Defines the options for the searchable sidebar tab bar.
 
+By default, the sidebar displays only tabs whose text contains the search string. Matching is case-insensitive.
+
 **Since:** 26.0.1
 
 <!--Device-unnamed-declare interface TabsSidebarSearchableOptions--><!--Device-unnamed-declare interface TabsSidebarSearchableOptions-End-->

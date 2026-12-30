@@ -296,6 +296,10 @@ useUnionEffect(value: boolean | undefined): T
 
 未设置时，默认不使用祖先组件UnionEffectContainer的融合效果。
 
+> **说明：** 
+> 
+> - 多次调用该接口传入GravityCenterOptions参数时，仅最后一次设置的引力中心参数生效。
+
 **起始版本：** 23
 
 **模型约束：** 此接口仅可在Stage模型下使用。

@@ -6,7 +6,7 @@ typedef struct OH_ArkUI_NativeModule_UIJsonWrapper OH_ArkUI_NativeModule_UIJsonW
 
 ## Overview
 
-Defines an opaque, immutable JSON data object.<br> The object holds a JSON string. It is used both to carry data delivered by the framework (UI sensing) and to carry commands injected by the application (UI control). The JSON object must contain a top-level schemaVersion field for version control and future compatibility. This requirement applies both to JSON supplied by the application and to JSON returned or delivered through callbacks by the framework, including results with no collected content.<br> The object is not reference-counted. Copying its pointer creates a borrowed alias, not an independent object or an additional ownership claim. The owner must destroy the object exactly once. Destruction invalidates all aliases and data pointers; do not use or destroy them again.
+Defines an immutable JSON data object whose internal structure is not exposed to the public. This object stores a JSON character string, which is used to carry UI-aware data transferred by the framework and UI control commands injected by applications. This object does not use reference counting. Copying object pointers only produces borrowed aliases and does not create independent objects or increase ownership. The owner of an object must destroy the object only once. After destruction, all aliases and data pointers are invalid and cannot be used or destroyed again.
 
 <!--Device-typedef struct OH_ArkUI_NativeModule_UIJsonWrapper OH_ArkUI_NativeModule_UIJsonWrapper--><!--Device-typedef struct OH_ArkUI_NativeModule_UIJsonWrapper OH_ArkUI_NativeModule_UIJsonWrapper-End-->
 

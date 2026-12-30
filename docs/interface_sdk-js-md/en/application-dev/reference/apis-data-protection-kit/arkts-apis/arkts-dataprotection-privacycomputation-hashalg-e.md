@@ -4,7 +4,7 @@
 enum HashAlg
 ```
 
-Defines the hash algorithms used for privacy-preserving computation.
+Defines the hash algorithm enumeration used for privacy calculation. Used to calculate a hash value for a target element or dataset element. The initiator target element and responder dataset element must use the same hash algorithm. Otherwise, they cannot be matched.
 
 **Since:** 26.0.1
 
@@ -18,7 +18,7 @@ Defines the hash algorithms used for privacy-preserving computation.
 NONE = 0
 ```
 
-No hash algorithm.
+There is no hash algorithm. If no hash algorithm is explicitly specified, the default value is NONE.
 
 **Since:** 26.0.1
 
@@ -36,7 +36,7 @@ No hash algorithm.
 SHA256 = 1
 ```
 
-The SHA256 hash algorithm.
+SHA256 hash algorithm.
 
 **Since:** 26.0.1
 
@@ -54,7 +54,7 @@ The SHA256 hash algorithm.
 SHA384 = 2
 ```
 
-The SHA384 hash algorithm.
+SHA384 hash algorithm.
 
 **Since:** 26.0.1
 
@@ -72,7 +72,7 @@ The SHA384 hash algorithm.
 SHA512 = 3
 ```
 
-The SHA512 hash algorithm.
+SHA512 hash algorithm.
 
 **Since:** 26.0.1
 

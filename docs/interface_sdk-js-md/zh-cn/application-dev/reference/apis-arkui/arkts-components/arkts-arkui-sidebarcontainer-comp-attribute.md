@@ -193,7 +193,7 @@ minSideBarWidth优先于侧边栏子组件minWidth，minSideBarWidth未设置时
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| value | number | 是 | 侧边栏最小宽度。<br>。<br>单位为：vp。取值范围：[0, +∞)。默认值：API version 9及以下版本默认值为200vp，API version 10及以上版本的默认值为240vp。 |
+| value | number | 是 | 侧边栏最小宽度。<br>默认值：API version 9及以下版本默认值为200vp，API version 10及以上版本的默认值为240vp。<br>单位：vp<br>取值范围：[0, +∞)<br>异常值时取默认值。 |
 
 ## minSideBarWidth
 
@@ -253,7 +253,9 @@ onChange(callback: (value: boolean) => void)
 showControlButton(value: boolean)
 ```
 
-设置是否显示控制按钮。控制按钮用于控制showSideBar属性的切换，点击可显示或隐藏侧边栏。
+设置是否显示控制按钮。控制按钮用于控制showSideBar属性的切换，点击可显示或隐藏侧边栏，并更新showSideBar属性值。
+
+通过控制按钮切换侧边栏的显隐会触发侧边栏的显示/隐藏动画。
 
 **起始版本：** 8
 
@@ -275,7 +277,7 @@ showControlButton(value: boolean)
 showSideBar(value: boolean)
 ```
 
-设置是否显示侧边栏。设置该属性值后会触发侧边栏的显示/
+设置是否显示侧边栏。设置该属性值后会触发侧边栏的显示/隐藏动画。 当showSideBar属性未设置时，依据组件大小进行自动显示：小于minSideBarWidth + minContentWidth时默认不显示侧边栏，大于等于时默认显示侧边栏。 从API version 10开始，该属性支持$$双向绑定变量。
 
 当showSideBar属性未设置时，依据组件大小进行自动显示：小于minSideBarWidth + minContentWidth时默认不显示侧边栏，大于等于时默认显示侧边栏。
 

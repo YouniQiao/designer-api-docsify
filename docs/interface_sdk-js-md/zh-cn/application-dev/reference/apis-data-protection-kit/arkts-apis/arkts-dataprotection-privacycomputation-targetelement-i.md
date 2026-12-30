@@ -4,7 +4,7 @@
 interface TargetElement
 ```
 
-定义隐私计算的目标元素，包括原始元素数据和可选的哈希算法。
+定义隐私计算的目标元素，包括原始元素数据与可选的哈希算法。
 
 **起始版本：** 26.0.1
 
@@ -24,7 +24,7 @@ import { privacyComputation } from '@kit.DataProtectionKit';
 elemData: Uint8Array
 ```
 
-要搜索的目标元素的原始数据。
+要搜索的目标元素的原始数据。长度必须不大于1KB。
 
 **类型：** Uint8Array
 
@@ -44,7 +44,7 @@ elemData: Uint8Array
 hashAlg?: HashAlg
 ```
 
-用于散列目标元素的散列算法。如果未指定，则元素数据将与无哈希算法默认值一起使用。
+用于对目标元素计算哈希值的哈希算法。未显式指定哈希算法时，默认为NONE。需与响应端数据集元素的哈希算法保持一致，否则无法匹配。
 
 **类型：** [HashAlg](arkts-dataprotection-privacycomputation-hashalg-e.md)
 

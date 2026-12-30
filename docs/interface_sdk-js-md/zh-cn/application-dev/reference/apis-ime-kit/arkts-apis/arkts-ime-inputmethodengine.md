@@ -1,6 +1,6 @@
 # @ohos.inputMethodEngine(输入法服务)
 
-@ohos.inputMethodEngine模块是面向输入法应用（包括系统输入法和第三方输入法）的服务端API模块，提供了输入法应用与系统输入法框架之间的交互能力。<br> <br>本模块是输入法应用的服务端接口，定义了输入法应用在运行期间所需的全部开放能力，包括输入法生命周期管理、软键盘面板的创建与控制、文本编辑操作（插入、删除、选中文本）、光标控制、物理键盘事件监听、安全模式管理、私有数据通信等。<br> <br>输入法应用通过本模块可以：1）订阅输入法绑定/解绑事件，感知编辑框的连接与断开；2）创建和管理软键盘面板（固定态、悬浮态、候选态）及状态栏面板，控制面板的显示、隐藏、大小调整、位置移动、沉浸模式等；3）通过InputClient对编辑框进行文本插入、删除、选中文本、移动光标、发送功能键和扩展编辑动作等操作；4）通过KeyboardDelegate监听物理键盘按键事件、光标位置变化、文本选择变化、文本内容变化、编辑框属性变化等；5）管理安全模式（基础模式/完全访问模式），支持隐私面板设置；6）与编辑框应用进行私有数据通信和自定义消息通信。<br> <br>当开发输入法应用时使用本模块。本模块需在InputMethodExtensionAbility中使用，适用于系统输入法开发、第三方输入法开发、自定义键盘布局等场景。<br> <br>本模块的核心开放能力由以下关键Interface承载：<br>
+@ohos.inputMethodEngine模块是同时面向输入法应用（系统输入法和第三方输入法）和普通应用（应用内代理输入法）的输入法服务端API模块，提供与系统输入法框架交互、操作编辑框、监听物理键盘按键与编辑框变化等能力。<br> <br>本模块是输入法应用的服务端接口，定义了输入法应用在运行期间所需的全部开放能力，包括输入法生命周期管理、软键盘面板的创建与控制、文本编辑操作（插入、删除、选中文本）、光标控制、物理键盘事件监听、安全模式管理、私有数据通信等。<br> <br>输入法应用通过本模块可以：1）订阅输入法绑定/解绑事件，感知编辑框的连接与断开；2）创建和管理软键盘面板（固定态、悬浮态、候选态）及状态栏面板，控制面板的显示、隐藏、大小调整、位置移动、沉浸模式等；3）通过InputClient对编辑框进行文本插入、删除、选中文本、移动光标、发送功能键和扩展编辑动作等操作；4）通过KeyboardDelegate监听物理键盘按键事件、光标位置变化、文本选择变化、文本内容变化、编辑框属性变化等；5）管理安全模式（基础访问模式/完整访问模式），支持隐私面板设置；6）与编辑框应用进行私有数据通信和自定义消息通信。<br> <br>当开发输入法应用时使用本模块。本模块需在InputMethodExtensionAbility中使用，适用于系统输入法开发、第三方输入法开发、自定义键盘布局等场景。<br> <br>从API版本26.1.0开始，普通应用可通过应用内代理输入法接口注册代理，自行绘制键盘组件并操作同进程内类型匹配的编辑框。代理侧以ProxyInputMethodAbility为核心入口，提供代理事件订阅，并通过ProxyTextInputClient进行文本编辑、ProxyKeyboardDelegate监听物理键盘按键与编辑框变化、ProxyKeyboardController通知框架自定义键盘已隐藏。开发步骤见实现应用内自定义键盘。<br> <br>以下接口供普通Stage模型应用使用，输入法Extension不能使用。<br> <br>| Interface/Class | 说明 | <br>|---|---| <br>| [ProxyInputMethodAbility](arkts-ime-inputmethodengine-proxyinputmethodability-i.md) | 应用内代理输入法能力对象，是代理输入法的核心入口。提供绑定、键盘显示、键盘隐藏和被动注销等事件的订阅能力。通过[getProxyInputMethodAbility()](arkts-ime-inputmethodengine-getproxyinputmethodability-f.md)获取实例。 | <br>| [ProxyTextInputClient](arkts-ime-inputmethodengine-proxytextinputclient-i.md) | 代理文本客户端对象，提供插入文本、删除文本、获取光标前后文本、移动光标、选中文本、发送功能键等能力。通过[onInputStart()](arkts-ime-inputmethodengine-proxyinputmethodability-i.md#oninputstart)订阅绑定事件，在回调中获取实例。 | <br>| [ProxyKeyboardController](arkts-ime-inputmethodengine-proxykeyboardcontroller-i.md) | 应用内代理输入法的键盘控制器对象，提供在应用隐藏自定义键盘后通知框架和编辑框的能力。通过[onInputStart()](arkts-ime-inputmethodengine-proxyinputmethodability-i.md#oninputstart)订阅绑定事件，在回调中获取实例。 | <br>| [ProxyKeyboardDelegate](arkts-ime-inputmethodengine-proxykeyboarddelegate-i.md) | 应用内代理输入法的事件监听对象，提供物理键盘按键、光标位置、文本选区、文本内容及编辑框属性变化事件的监听能力。通过[getProxyKeyboardDelegate()](arkts-ime-inputmethodengine-getproxykeyboarddelegate-f.md)获取实例。 | <br> <br>本模块的核心开放能力由以下关键Interface承载：<br>
 
 | Interface/Class | 说明 | 
 |---|---| 
@@ -31,8 +31,8 @@ import { inputMethodEngine } from '@kit.IMEKit';
 | --- | --- |
 | [getInputMethodAbility](arkts-ime-inputmethodengine-getinputmethodability-f.md#getinputmethodability-1) | 获取输入法能力对象实例[InputMethodAbility](arkts-ime-inputmethodengine-inputmethodability-i.md)，仅支持输入法应用调用。<br> <br>输入法应用获取该实例后，可订阅软键盘显示/隐藏请求事件、创建/销毁输入法面板等。 |
 | [getKeyboardDelegate](arkts-ime-inputmethodengine-getkeyboarddelegate-f.md#getkeyboarddelegate-1) | 获取客户端编辑事件监听代理实例[KeyboardDelegate](arkts-ime-inputmethodengine-keyboarddelegate-i.md)（键盘代理对象）。<br> <br>输入法应用获取该实例后，可订阅物理键盘按键事件、选中文本变化事件等。 |
-| [getProxyInputMethodAbility](arkts-ime-inputmethodengine-getproxyinputmethodability-f.md#getproxyinputmethodability-1) | 获取一个[ProxyInputMethodAbility](arkts-ime-inputmethodengine-proxyinputmethodability-i.md)实例。调用者不能是输入法扩展；<br> <br>作为代理输入法的调用者可以使用获得的实例订阅输入开始事件等。 |
-| [getProxyKeyboardDelegate](arkts-ime-inputmethodengine-getproxykeyboarddelegate-f.md#getproxykeyboarddelegate-1) | 获取一个[ProxyKeyboardDelegate](arkts-ime-inputmethodengine-proxykeyboarddelegate-i.md)实例。调用者不能是输入法扩展；<br> <br>作为代理输入法的调用者可以使用实例订阅一个物理键盘事件，文本选择改变事件，以及更多。 |
+| [getProxyInputMethodAbility](arkts-ime-inputmethodengine-getproxyinputmethodability-f.md#getproxyinputmethodability-1) | 普通应用获取[ProxyInputMethodAbility](arkts-ime-inputmethodengine-proxyinputmethodability-i.md)实例。输入法Extension不能调用此接口。使用返回对象前须检查是否为null。<br> <br>作为代理输入法的调用者可以使用获得的实例订阅输入开始事件等。 |
+| [getProxyKeyboardDelegate](arkts-ime-inputmethodengine-getproxykeyboarddelegate-f.md#getproxykeyboarddelegate-1) | 普通应用获取[ProxyKeyboardDelegate](arkts-ime-inputmethodengine-proxykeyboarddelegate-i.md)实例。输入法Extension不能调用此接口。使用返回对象前须检查是否为null。<br> <br>作为代理输入法的调用者可以使用实例订阅一个物理键盘事件，文本选择改变事件，以及更多。 |
 | [registerInAppProxyIme](arkts-ime-inputmethodengine-registerinappproxyime-f.md#registerinappproxyime-1) | 注册代理输入法。当同进程内的编辑框获焦、触发输入法绑定，且匹配**RegisterOptions**中指定的选项时，该代理输入法激活。 |
 | [unregisterInAppProxyIme](arkts-ime-inputmethodengine-unregisterinappproxyime-f.md#unregisterinappproxyime-1) | 取消由 [registerInAppProxyIme](arkts-ime-inputmethodengine-registerinappproxyime-f.md) 注册的代理输入法。此 API 具有幂等性：即使未注册任何代理，它也会返回成功。 |
 | [createKeyboardDelegate](arkts-ime-inputmethodengine-createkeyboarddelegate-f.md#createkeyboarddelegate-1) | 获取客户端编辑事件监听代理实例[KeyboardDelegate](arkts-ime-inputmethodengine-keyboarddelegate-i.md)。输入法应用获取该实例后，可订阅物理键盘按键事件、选中文本变化事件等。<br> <br> |
@@ -113,8 +113,8 @@ import { inputMethodEngine } from '@kit.IMEKit';
 | [PanelType](arkts-ime-inputmethodengine-paneltype-e.md) | 输入法面板类型枚举。<br> |
 | [RequestKeyboardReason](arkts-ime-inputmethodengine-requestkeyboardreason-e.md) | 枚举，请求键盘输入的原因。<br> |
 | [SecurityMode](arkts-ime-inputmethodengine-securitymode-e.md) | 输入法的安全模式，如BASIC或FULL。 |
-| [SpanType](arkts-ime-inputmethodengine-spantype-e.md) | 枚举，富文本中span的类型。<br> <br> |
-| [UnderlineStyle](arkts-ime-inputmethodengine-underlinestyle-e.md) | 枚举预上屏文本的下划线样式。 |
+| [SpanType](arkts-ime-inputmethodengine-spantype-e.md) | 枚举，定义富文本中span的类型。<br> <br> |
+| [UnderlineStyle](arkts-ime-inputmethodengine-underlinestyle-e.md) | 枚举，预上屏文本的下划线样式。 |
 
 <!--Del-->
 ### 枚举（系统接口）

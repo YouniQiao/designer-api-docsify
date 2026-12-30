@@ -4,7 +4,7 @@
 export declare class EditableTitleBarMenuItemV2
 ```
 
-菜单项配置类。
+菜单项配置类，使用@ObservedV2装饰器，支持状态观察。
 
 **起始版本：** 26.0.0
 

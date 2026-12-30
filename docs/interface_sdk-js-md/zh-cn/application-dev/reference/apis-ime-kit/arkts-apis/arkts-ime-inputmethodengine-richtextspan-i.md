@@ -25,7 +25,7 @@ getContent(): string
 ```
 
 获取span的内容。<br> <br> 
-> **注意** <br> <br> &gt;如果span类型为图片，则内容为图片插入ArkUI富文本组件时携带的标签信息。
+> **注意** <br> <br> &gt;如果span类型为[SpanType.IMAGE](arkts-ime-inputmethodengine-spantype-e.md)，则content为图片插入到ArkUI富文本组件时携带的标签信息，即RichEditorImageSpanOptions中的imageTag属性。
 
 **起始版本：** 26.1.0
 

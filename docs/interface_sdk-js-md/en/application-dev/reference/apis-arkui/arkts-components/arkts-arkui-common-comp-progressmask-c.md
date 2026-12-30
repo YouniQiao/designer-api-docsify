@@ -70,6 +70,8 @@ updateColor(value: ResourceColor): void
 
 Updates the color of the progress mask.
 
+Apply the **ProgressMask** to a component with **mask()** to see updates immediately. Before the mask is applied, this method updates only its internal state.
+
 **Since:** 10
 
 **Model restriction:** This API can be used only in the stage model.
@@ -93,6 +95,8 @@ updateProgress(value: number): void
 ```
 
 Updates the progress value of the progress mask.
+
+Apply the **ProgressMask** to a component with **mask()** to see updates immediately. Before the mask is applied, this method updates only its internal state.
 
 **Since:** 10
 

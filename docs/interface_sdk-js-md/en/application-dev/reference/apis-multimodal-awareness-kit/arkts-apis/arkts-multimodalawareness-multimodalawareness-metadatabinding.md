@@ -29,7 +29,7 @@ import { metadataBinding } from '@kit.MultimodalAwarenessKit';
 
 | Name | Description |
 | --- | --- |
-| [decodeImage](arkts-multimodalawareness-metadatabinding-decodeimage-f-sys.md#decodeimage-1) | Decodes the information carried in the image. This API uses a promise to return the result. |
+| [decodeImage](arkts-multimodalawareness-metadatabinding-decodeimage-f-sys.md#decodeimage-1) | Parses the information carried in an image. This API extracts the embedded metadata from the image using the corresponding decoding algorithm. This API uses a promise to return the result asynchronously. |
 | [encodeImage](arkts-multimodalawareness-metadatabinding-encodeimage-f-sys.md#encodeimage-1) | Embeds information into an image. This API embeds metadata into the image using a specific encoding algorithm. The encoding process has minimal impact on the visual presentation of the image, and the embedded information can be parsed through the decodeImage API. It can be used in scenarios such as anti-counterfeiting and copyright protection. This API uses a promise to return the result asynchronously. |
 | [notifyMetadataBindingEvent](arkts-multimodalawareness-metadatabinding-notifymetadatabindingevent-f-sys.md#notifymetadatabindingevent-1) | Pushes the metadata to be embedded to the application or service that calls the encoding API. The system pushes the information to the application with the specified bundle name and returns the applink information of the current page for subsequent encoding. This API uses a promise to return the result asynchronously. |
 <!--DelEnd-->

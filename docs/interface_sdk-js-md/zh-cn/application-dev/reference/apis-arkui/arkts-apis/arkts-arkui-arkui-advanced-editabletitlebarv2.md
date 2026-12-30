@@ -14,9 +14,9 @@ import { EditableLeftIconTypeV2, EditableTitleBarV2, EditableLeftIconV2, Editabl
 | --- | --- |
 | [EditableLeftIconV2](arkts-arkui-arkui-advanced-editabletitlebarv2-editablelefticonv2-c.md) | 左侧图标配置类，使用@ObservedV2装饰器，支持状态观察。 |
 | [EditableSaveButtonV2](arkts-arkui-arkui-advanced-editabletitlebarv2-editablesavebuttonv2-c.md) | 保存按钮配置类，使用@ObservedV2装饰器，支持状态观察。 |
-| [EditableTitleBarMenuItemV2](arkts-arkui-arkui-advanced-editabletitlebarv2-editabletitlebarmenuitemv2-c.md) | 菜单项配置类。 |
+| [EditableTitleBarMenuItemV2](arkts-arkui-arkui-advanced-editabletitlebarv2-editabletitlebarmenuitemv2-c.md) | 菜单项配置类，使用@ObservedV2装饰器，支持状态观察。 |
 | [EditableTitleBarStyleV2](arkts-arkui-arkui-advanced-editabletitlebarv2-editabletitlebarstylev2-c.md) | 标题栏样式配置类，使用@ObservedV2装饰器，支持状态观察。 |
-| [EditableTitleV2](arkts-arkui-arkui-advanced-editabletitlebarv2-editabletitlev2-c.md) | 标题配置类。 |
+| [EditableTitleV2](arkts-arkui-arkui-advanced-editabletitlebarv2-editabletitlev2-c.md) | 标题配置类，使用@ObservedV2装饰器，支持状态观察。 |
 
 ### 结构体
 
@@ -38,7 +38,7 @@ import { EditableLeftIconTypeV2, EditableTitleBarV2, EditableLeftIconV2, Editabl
 
 | 名称 | 说明 |
 | --- | --- |
-| [EditableTitleBarItemV2](arkts-arkui-editabletitlebaritemv2-t.md) | 左侧图像项类型别名。 |
+| [EditableTitleBarItemV2](arkts-arkui-editabletitlebaritemv2-t.md) | 左侧头像项类型别名。左侧头像不支持配置无障碍属性。 |
 | [EditableTitleBarItemV2Options](arkts-arkui-editabletitlebaritemv2options-t.md) | 左侧图像项配置选项类型别名。 |
 | [OnActionCallback](arkts-arkui-editabletitlebarv2-onactioncallback-t.md) | 点击事件的回调函数类型。 |
 

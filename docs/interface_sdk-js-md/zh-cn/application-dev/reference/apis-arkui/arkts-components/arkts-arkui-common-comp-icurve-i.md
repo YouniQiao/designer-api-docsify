@@ -18,7 +18,7 @@ interface ICurve
 interpolate(fraction : number) : number
 ```
 
-插值曲线的插值计算函数，可以通过传入的归一化时间参数返回当前的插值。
+插值曲线的插值计算函数，可以通过传入的归一化时间参数返回当前的插值。对于springMotion、responsiveSpringMotion、interpolatingSpring等物理曲线，时间不能归一化，调用interpolate函数无法获得有效插值。
 
 **起始版本：** 9
 
