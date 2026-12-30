@@ -46,7 +46,7 @@ import { inputDevice } from '@kit.InputKit';
 
 | 名称 | 说明 |
 | --- | --- |
-| [bindToDisplay](arkts-input-inputdevice-bindtodisplay-f-sys.md#bindtodisplay-1) | 将输入设备绑定到显示器组。仅支持外接USB和蓝牙的鼠标、触摸板、键盘和游戏手柄。绑定后，输入设备将固定在指定显示器所在的显示器组上操作。使用Promise异步回调。 |
+| [bindToDisplay](arkts-input-inputdevice-bindtodisplay-f-sys.md#bindtodisplay-1) | 将输入设备绑定到屏幕组。仅支持外接USB和蓝牙的鼠标、触摸板、键盘和游戏手柄。绑定后，输入设备将固定在指定屏幕所在的屏幕组上操作。使用Promise异步回调。 |
 | [getKeyboardRepeatDelay](arkts-input-inputdevice-getkeyboardrepeatdelay-f-sys.md#getkeyboardrepeatdelay-1) | 获取键盘按键的重复时延，使用callback异步回调。 |
 | [getKeyboardRepeatDelay](arkts-input-inputdevice-getkeyboardrepeatdelay-f-sys.md#getkeyboardrepeatdelay-2) | 获取键盘按键的重复时延，使用Promise异步回调。 |
 | [getKeyboardRepeatRate](arkts-input-inputdevice-getkeyboardrepeatrate-f-sys.md#getkeyboardrepeatrate-1) | 获取键盘按键的重复速率，使用callback异步回调。 |

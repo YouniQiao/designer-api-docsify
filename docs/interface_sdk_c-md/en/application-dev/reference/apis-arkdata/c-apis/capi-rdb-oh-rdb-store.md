@@ -8,7 +8,7 @@ typedef struct OH_Rdb_Store {...} OH_Rdb_Store
 
 Define OH_Rdb_Store type.
 
-<!--Device-typedef struct OH_Rdb_Store {...} OH_Rdb_Store--><!--Device-typedef struct OH_Rdb_Store {...} OH_Rdb_Store-End-->
+<!--Device-struct OH_Rdb_Store {...}--><!--Device-struct OH_Rdb_Store {...}-End-->
 
 **System capability**: SystemCapability.DistributedDataManager.RelationalStore.Core
 

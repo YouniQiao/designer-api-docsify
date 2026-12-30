@@ -38,10 +38,10 @@ Define the OH_Cursor structure type.<br> Provides methods for accessing a databa
 | [int (\*getRowCount)(OH_Cursor \*cursor, int \*count)](#getrowcount) | Function pointer. Obtains the numbers of rows in the result set. |
 | [int (\*goToNextRow)(OH_Cursor \*cursor)](#gotonextrow) | Function pointer. Move the cursor to the next row. |
 | [int (\*getSize)(OH_Cursor \*cursor, int32_t columnIndex, size_t \*size)](#getsize) | Function pointer. Obtains the size of blob or text. |
-| [int (\*getText)(OH_Cursor \*cursor, int32_t columnIndex, char \*value, int length)](#gettext) | Function pointer. Obtains the value of the requested column as a string. |
-| [int (\*getInt64)(OH_Cursor \*cursor, int32_t columnIndex, int64_t \*value)](#getint64) | Function pointer. Obtains the value of the requested column as a int64_t. |
-| [int (\*getReal)(OH_Cursor \*cursor, int32_t columnIndex, double \*value)](#getreal) | Function pointer. Obtains the value of the requested column as a double. |
-| [int (\*getBlob)(OH_Cursor \*cursor, int32_t columnIndex, unsigned char \*value, int length)](#getblob) | Function pointer. Obtains the value of the requested column as a byte array. |
+| [int (\*getText)(OH_Cursor \*cursor, int32_t columnIndex, char \*value, int length)](#gettext) | Function pointer. Obtains the value of the requested column as a string.<br> If the requested column is of the integer, floating-point, NULL, or BLOB type, it is implicitly converted to its text form. An integer is converted to decimal text; a floating-point value is converted to its text representation; NULL and BLOB values are converted to an empty string. If the requested column is of the TYPE_ASSET, TYPE_ASSETS, TYPE_FLOAT_VECTOR, or TYPE_UNLIMITED_INT type, RDB_E_INVALID_OBJECT_TYPE is returned. The value pointer must not be null and length must be positive; otherwise RDB_E_INVALID_ARGS is returned (a positive length is required even when the converted result is an empty string). If length is less than the actual data length (including the string terminator), RDB_ERR is returned. |
+| [int (\*getInt64)(OH_Cursor \*cursor, int32_t columnIndex, int64_t \*value)](#getint64) | Function pointer. Obtains the value of the requested column as a int64_t.<br> If the requested column is of the text, floating-point, NULL, or BLOB type, it is implicitly converted to an integer. A text value is parsed following the C standard strtoll rules (0 if it cannot be parsed); a floating-point value is truncated; NULL and BLOB values return 0. If the requested column is of the TYPE_ASSET, TYPE_ASSETS, TYPE_FLOAT_VECTOR, or TYPE_UNLIMITED_INT type, RDB_E_INVALID_OBJECT_TYPE is returned. |
+| [int (\*getReal)(OH_Cursor \*cursor, int32_t columnIndex, double \*value)](#getreal) | Function pointer. Obtains the value of the requested column as a double.<br> If the requested column is of the integer, text, NULL, or BLOB type, it is implicitly converted to a floating-point value. An integer is converted to a floating-point value; a text value is parsed following the C standard strtod rules (0.0 if it cannot be parsed); NULL and BLOB values return 0.0. If the requested column is of the TYPE_ASSET, TYPE_ASSETS, TYPE_FLOAT_VECTOR, or TYPE_UNLIMITED_INT type, RDB_E_INVALID_OBJECT_TYPE is returned. |
+| [int (\*getBlob)(OH_Cursor \*cursor, int32_t columnIndex, unsigned char \*value, int length)](#getblob) | Function pointer. Obtains the value of the requested column as a byte array.<br> If the requested column is of the string, integer, floating-point, NULL, or BLOB type, it is implicitly converted to a byte array. A string is converted to its byte sequence; integer, floating-point, and NULL values are converted to an empty byte array. If the requested column is of the TYPE_ASSET, TYPE_ASSETS, TYPE_FLOAT_VECTOR, or TYPE_UNLIMITED_INT type, RDB_E_INVALID_OBJECT_TYPE is returned. The value pointer must not be null and length must be positive; otherwise RDB_E_INVALID_ARGS is returned. RDB_ERR is returned when length is less than the actual data length, or when the converted result is an empty byte array (for example, when the column value is NULL, an empty BLOB, an integer, or a floating-point number). |
 | [int (\*isNull)(OH_Cursor \*cursor, int32_t columnIndex, bool \*isNull)](#isnull) | Function pointer. Obtains Whether the value of the requested column is null. |
 | [int (\*destroy)(OH_Cursor \*cursor)](#destroy) | Function pointer. Destroy the result set, releasing all of its resources and making it completely invalid. |
 | [int (\*getAsset)(OH_Cursor \*cursor, int32_t columnIndex, Data_Asset \*value)](#getasset) | Function pointer. Obtains the value of the requested column as an [Data_Asset](capi-rdb-data-asset.md) instance. |
@@ -285,7 +285,7 @@ int (*getText)(OH_Cursor *cursor, int32_t columnIndex, char *value, int length)
 
 **Description**
 
-Function pointer. Obtains the value of the requested column as a string.
+Function pointer. Obtains the value of the requested column as a string.<br> If the requested column is of the integer, floating-point, NULL, or BLOB type, it is implicitly converted to its text form. An integer is converted to decimal text; a floating-point value is converted to its text representation; NULL and BLOB values are converted to an empty string. If the requested column is of the TYPE_ASSET, TYPE_ASSETS, TYPE_FLOAT_VECTOR, or TYPE_UNLIMITED_INT type, RDB_E_INVALID_OBJECT_TYPE is returned. The value pointer must not be null and length must be positive; otherwise RDB_E_INVALID_ARGS is returned (a positive length is required even when the converted result is an empty string). If length is less than the actual data length (including the string terminator), RDB_ERR is returned.
 
 <!--Device-int (*getText)(OH_Cursor *cursor, int32_t columnIndex, char *value, int length)--><!--Device-int (*getText)(OH_Cursor *cursor, int32_t columnIndex, char *value, int length)-End-->
 
@@ -319,7 +319,7 @@ int (*getInt64)(OH_Cursor *cursor, int32_t columnIndex, int64_t *value)
 
 **Description**
 
-Function pointer. Obtains the value of the requested column as a int64_t.
+Function pointer. Obtains the value of the requested column as a int64_t.<br> If the requested column is of the text, floating-point, NULL, or BLOB type, it is implicitly converted to an integer. A text value is parsed following the C standard strtoll rules (0 if it cannot be parsed); a floating-point value is truncated; NULL and BLOB values return 0. If the requested column is of the TYPE_ASSET, TYPE_ASSETS, TYPE_FLOAT_VECTOR, or TYPE_UNLIMITED_INT type, RDB_E_INVALID_OBJECT_TYPE is returned.
 
 <!--Device-int (*getInt64)(OH_Cursor *cursor, int32_t columnIndex, int64_t *value)--><!--Device-int (*getInt64)(OH_Cursor *cursor, int32_t columnIndex, int64_t *value)-End-->
 
@@ -352,7 +352,7 @@ int (*getReal)(OH_Cursor *cursor, int32_t columnIndex, double *value)
 
 **Description**
 
-Function pointer. Obtains the value of the requested column as a double.
+Function pointer. Obtains the value of the requested column as a double.<br> If the requested column is of the integer, text, NULL, or BLOB type, it is implicitly converted to a floating-point value. An integer is converted to a floating-point value; a text value is parsed following the C standard strtod rules (0.0 if it cannot be parsed); NULL and BLOB values return 0.0. If the requested column is of the TYPE_ASSET, TYPE_ASSETS, TYPE_FLOAT_VECTOR, or TYPE_UNLIMITED_INT type, RDB_E_INVALID_OBJECT_TYPE is returned.
 
 <!--Device-int (*getReal)(OH_Cursor *cursor, int32_t columnIndex, double *value)--><!--Device-int (*getReal)(OH_Cursor *cursor, int32_t columnIndex, double *value)-End-->
 
@@ -385,7 +385,7 @@ int (*getBlob)(OH_Cursor *cursor, int32_t columnIndex, unsigned char *value, int
 
 **Description**
 
-Function pointer. Obtains the value of the requested column as a byte array.
+Function pointer. Obtains the value of the requested column as a byte array.<br> If the requested column is of the string, integer, floating-point, NULL, or BLOB type, it is implicitly converted to a byte array. A string is converted to its byte sequence; integer, floating-point, and NULL values are converted to an empty byte array. If the requested column is of the TYPE_ASSET, TYPE_ASSETS, TYPE_FLOAT_VECTOR, or TYPE_UNLIMITED_INT type, RDB_E_INVALID_OBJECT_TYPE is returned. The value pointer must not be null and length must be positive; otherwise RDB_E_INVALID_ARGS is returned. RDB_ERR is returned when length is less than the actual data length, or when the converted result is an empty byte array (for example, when the column value is NULL, an empty BLOB, an integer, or a floating-point number).
 
 <!--Device-int (*getBlob)(OH_Cursor *cursor, int32_t columnIndex, unsigned char *value, int length)--><!--Device-int (*getBlob)(OH_Cursor *cursor, int32_t columnIndex, unsigned char *value, int length)-End-->
 

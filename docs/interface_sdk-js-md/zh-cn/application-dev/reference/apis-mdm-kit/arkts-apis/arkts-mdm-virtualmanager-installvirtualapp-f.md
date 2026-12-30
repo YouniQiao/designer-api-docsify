@@ -47,5 +47,5 @@ function installVirtualApp(filePaths: Array<string>, accountId: number): Promise
 | [9200006](../errorcode-enterpriseDeviceManager.md#9200006-指定的用户id非法) | The specified account ID is invalid. |
 | [9200016](../errorcode-enterpriseDeviceManager.md#9200016-服务超时) | Service timeout. |
 | [9201072](../errorcode-enterpriseDeviceManager.md#9201072-无效路径) | Invalid path. |
-| 9201088 | The virtual machine has not been started. |
-| 9201089 | The number of installation packages exceeds the upper limit. |
+| [9201088](../errorcode-enterpriseDeviceManager.md#9201088-虚拟服务未启动) | The virtual machine has not been started. |
+| [9201089](../errorcode-enterpriseDeviceManager.md#9201089-安装包数量超过上限) | The number of installation packages exceeds the upper limit. |

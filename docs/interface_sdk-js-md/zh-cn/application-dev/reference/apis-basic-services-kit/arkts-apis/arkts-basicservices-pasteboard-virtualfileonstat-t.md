@@ -4,7 +4,7 @@
 type VirtualFileOnStat = (id: string) => Promise<VirtualFileItem>
 ```
 
-用于查询指定虚拟文件的元数据。
+用于获取指定虚拟文件元数据的回调类型。
 
 **起始版本：** 26.1.0
 

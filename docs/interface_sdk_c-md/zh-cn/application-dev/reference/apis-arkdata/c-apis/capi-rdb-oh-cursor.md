@@ -38,10 +38,10 @@ typedef struct OH_Cursor {...} OH_Cursor
 | [int (\*getRowCount)(OH_Cursor \*cursor, int \*count)](#getrowcount) | 函数指针，获取结果集中的行数。 |
 | [int (\*goToNextRow)(OH_Cursor \*cursor)](#gotonextrow) | 函数指针，转到结果集的下一行。 |
 | [int (\*getSize)(OH_Cursor \*cursor, int32_t columnIndex, size_t \*size)](#getsize) | 函数指针，当结果集中列的数据类型是BLOB或者TEXT时，获取其值所需的内存。 |
-| [int (\*getText)(OH_Cursor \*cursor, int32_t columnIndex, char \*value, int length)](#gettext) | 函数指针，以字符串形式获取当前行中指定列的值。 |
-| [int (\*getInt64)(OH_Cursor \*cursor, int32_t columnIndex, int64_t \*value)](#getint64) | 函数指针，以int64_t形式获取当前行中指定列的值。 |
-| [int (\*getReal)(OH_Cursor \*cursor, int32_t columnIndex, double \*value)](#getreal) | 函数指针，以double形式获取当前行中指定列的值。 |
-| [int (\*getBlob)(OH_Cursor \*cursor, int32_t columnIndex, unsigned char \*value, int length)](#getblob) | 函数指针，以字节数组的形式获取当前行中指定列的值。 |
+| [int (\*getText)(OH_Cursor \*cursor, int32_t columnIndex, char \*value, int length)](#gettext) | 函数指针，以字符串形式获取当前行中指定列的值。<br> 若指定列为整型、浮点型、NULL或BLOB类型，会将其隐式转换为文本形式。整型转换为十进制文本；浮点型 转换为其文本表示；NULL和BLOB转换为空字符串。若指定列为TYPE_ASSET、TYPE_ASSETS、 TYPE_FLOAT_VECTOR或TYPE_UNLIMITED_INT类型，则会返回RDB_E_INVALID_OBJECT_TYPE。value需为非空指 针且length需为正数，否则返回RDB_E_INVALID_ARGS（转换结果为空字符串时也需传入正数长度）；当 length小于待写入数据的实际长度（含字符串结尾符）时，返回RDB_ERR。 |
+| [int (\*getInt64)(OH_Cursor \*cursor, int32_t columnIndex, int64_t \*value)](#getint64) | 函数指针，以int64_t形式获取当前行中指定列的值。<br> 若指定列为文本、浮点型、NULL或BLOB类型，会将其隐式转换为整型。文本值按C标准库strtoll的解析规则 转换，无法解析时返回0；浮点型截断取整；NULL和BLOB返回0。若指定列为TYPE_ASSET、TYPE_ASSETS、 TYPE_FLOAT_VECTOR或TYPE_UNLIMITED_INT类型，则会返回RDB_E_INVALID_OBJECT_TYPE。 |
+| [int (\*getReal)(OH_Cursor \*cursor, int32_t columnIndex, double \*value)](#getreal) | 函数指针，以double形式获取当前行中指定列的值。<br> 若指定列为整型、文本、NULL或BLOB类型，会将其隐式转换为浮点数。整型转换为浮点数；文本值按C标准 库strtod的解析规则转换，无法解析时返回0.0；NULL和BLOB返回0.0。若指定列为TYPE_ASSET、 TYPE_ASSETS、TYPE_FLOAT_VECTOR或TYPE_UNLIMITED_INT类型，则会返回RDB_E_INVALID_OBJECT_TYPE。 |
+| [int (\*getBlob)(OH_Cursor \*cursor, int32_t columnIndex, unsigned char \*value, int length)](#getblob) | 函数指针，以字节数组的形式获取当前行中指定列的值。<br> 若指定列为字符串、整型、浮点型、NULL或BLOB类型，会将其隐式转换为字节数组。字符串转换为其字节 序列；整型、浮点型和NULL转换为空字节数组。若指定列为TYPE_ASSET、TYPE_ASSETS、 TYPE_FLOAT_VECTOR或TYPE_UNLIMITED_INT类型，则会返回RDB_E_INVALID_OBJECT_TYPE。value需为非空指 针且length需为正数，否则返回RDB_E_INVALID_ARGS。当length小于待写入数据的实际长度，或转换结果 为空字节数组（如列值为NULL、空BLOB、整型或浮点型）时，返回RDB_ERR。 |
 | [int (\*isNull)(OH_Cursor \*cursor, int32_t columnIndex, bool \*isNull)](#isnull) | 函数指针，检查当前行中指定列的值是否为null。 |
 | [int (\*destroy)(OH_Cursor \*cursor)](#destroy) | 函数指针，关闭结果集。 |
 | [int (\*getAsset)(OH_Cursor \*cursor, int32_t columnIndex, Data_Asset \*value)](#getasset) | 函数指针，以[Data_Asset](capi-rdb-data-asset.md)资产的形式获取当前行中指定列的值。 |
@@ -285,7 +285,7 @@ int (*getText)(OH_Cursor *cursor, int32_t columnIndex, char *value, int length)
 
 **描述：**
 
-函数指针，以字符串形式获取当前行中指定列的值。
+函数指针，以字符串形式获取当前行中指定列的值。<br> 若指定列为整型、浮点型、NULL或BLOB类型，会将其隐式转换为文本形式。整型转换为十进制文本；浮点型 转换为其文本表示；NULL和BLOB转换为空字符串。若指定列为TYPE_ASSET、TYPE_ASSETS、 TYPE_FLOAT_VECTOR或TYPE_UNLIMITED_INT类型，则会返回RDB_E_INVALID_OBJECT_TYPE。value需为非空指 针且length需为正数，否则返回RDB_E_INVALID_ARGS（转换结果为空字符串时也需传入正数长度）；当 length小于待写入数据的实际长度（含字符串结尾符）时，返回RDB_ERR。
 
 <!--Device-int (*getText)(OH_Cursor *cursor, int32_t columnIndex, char *value, int length)--><!--Device-int (*getText)(OH_Cursor *cursor, int32_t columnIndex, char *value, int length)-End-->
 
@@ -319,7 +319,7 @@ int (*getInt64)(OH_Cursor *cursor, int32_t columnIndex, int64_t *value)
 
 **描述：**
 
-函数指针，以int64_t形式获取当前行中指定列的值。
+函数指针，以int64_t形式获取当前行中指定列的值。<br> 若指定列为文本、浮点型、NULL或BLOB类型，会将其隐式转换为整型。文本值按C标准库strtoll的解析规则 转换，无法解析时返回0；浮点型截断取整；NULL和BLOB返回0。若指定列为TYPE_ASSET、TYPE_ASSETS、 TYPE_FLOAT_VECTOR或TYPE_UNLIMITED_INT类型，则会返回RDB_E_INVALID_OBJECT_TYPE。
 
 <!--Device-int (*getInt64)(OH_Cursor *cursor, int32_t columnIndex, int64_t *value)--><!--Device-int (*getInt64)(OH_Cursor *cursor, int32_t columnIndex, int64_t *value)-End-->
 
@@ -352,7 +352,7 @@ int (*getReal)(OH_Cursor *cursor, int32_t columnIndex, double *value)
 
 **描述：**
 
-函数指针，以double形式获取当前行中指定列的值。
+函数指针，以double形式获取当前行中指定列的值。<br> 若指定列为整型、文本、NULL或BLOB类型，会将其隐式转换为浮点数。整型转换为浮点数；文本值按C标准 库strtod的解析规则转换，无法解析时返回0.0；NULL和BLOB返回0.0。若指定列为TYPE_ASSET、 TYPE_ASSETS、TYPE_FLOAT_VECTOR或TYPE_UNLIMITED_INT类型，则会返回RDB_E_INVALID_OBJECT_TYPE。
 
 <!--Device-int (*getReal)(OH_Cursor *cursor, int32_t columnIndex, double *value)--><!--Device-int (*getReal)(OH_Cursor *cursor, int32_t columnIndex, double *value)-End-->
 
@@ -385,7 +385,7 @@ int (*getBlob)(OH_Cursor *cursor, int32_t columnIndex, unsigned char *value, int
 
 **描述：**
 
-函数指针，以字节数组的形式获取当前行中指定列的值。
+函数指针，以字节数组的形式获取当前行中指定列的值。<br> 若指定列为字符串、整型、浮点型、NULL或BLOB类型，会将其隐式转换为字节数组。字符串转换为其字节 序列；整型、浮点型和NULL转换为空字节数组。若指定列为TYPE_ASSET、TYPE_ASSETS、 TYPE_FLOAT_VECTOR或TYPE_UNLIMITED_INT类型，则会返回RDB_E_INVALID_OBJECT_TYPE。value需为非空指 针且length需为正数，否则返回RDB_E_INVALID_ARGS。当length小于待写入数据的实际长度，或转换结果 为空字节数组（如列值为NULL、空BLOB、整型或浮点型）时，返回RDB_ERR。
 
 <!--Device-int (*getBlob)(OH_Cursor *cursor, int32_t columnIndex, unsigned char *value, int length)--><!--Device-int (*getBlob)(OH_Cursor *cursor, int32_t columnIndex, unsigned char *value, int length)-End-->
 

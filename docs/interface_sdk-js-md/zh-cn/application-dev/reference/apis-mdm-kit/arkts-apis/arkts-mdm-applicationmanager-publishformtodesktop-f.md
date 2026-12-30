@@ -45,10 +45,10 @@ function publishFormToDesktop(formInfo: FormInfo): string
 | [9200002](../errorcode-enterpriseDeviceManager.md#9200002-设备管理器权限不够) | The administrator application does not have permission to manage the device. |
 | [9200012](../errorcode-enterpriseDeviceManager.md#9200012-参数校验失败) | Parameter verification failed. |
 | [9200016](../errorcode-enterpriseDeviceManager.md#9200016-服务超时) | Service timeout. |
-| 9201047 | Form count limit reached or insufficient home screen space to add forms. |
-| 9201049 | The form does not exist. |
-| 9201050 | The form type is not supported. |
-| 9201051 | Failed to add the form to the desktop. |
+| [9201047](../errorcode-enterpriseDeviceManager.md#9201047-卡片数量达到上限或桌面空间不足) | Form count limit reached or insufficient home screen space to add forms. |
+| [9201049](../errorcode-enterpriseDeviceManager.md#9201049-卡片不存在) | The form does not exist. |
+| [9201050](../errorcode-enterpriseDeviceManager.md#9201050-卡片类型不支持) | The form type is not supported. |
+| [9201051](../errorcode-enterpriseDeviceManager.md#9201051-添加卡片到桌面失败) | Failed to add the form to the desktop. |
 
 **示例**
 

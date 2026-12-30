@@ -4,7 +4,7 @@
 class VirtualBaseItem
 ```
 
-虚拟文件和文件夹的基础类型。
+虚拟文件元数据的基类，[VirtualFileItem](arkts-basicservices-pasteboard-virtualfileitem-c.md)和[VirtualDirItem](arkts-basicservices-pasteboard-virtualdiritem-c.md)均继承本类型。本类型不支持直接作为[VirtualFileInfo](arkts-basicservices-pasteboard-virtualfileinfo-c.md)的itemInfo传入，传入后抛出401错误码。
 
 **起始版本：** 26.1.0
 

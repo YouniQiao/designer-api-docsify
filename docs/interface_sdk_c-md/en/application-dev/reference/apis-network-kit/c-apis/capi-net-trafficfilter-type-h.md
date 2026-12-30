@@ -37,8 +37,11 @@ Declares the common types and error codes required for network traffic filtering
 | [OH_TrafficFilter_TCPFlagsMatch](capi-trafficfilter-oh-trafficfilter-tcpflagsmatch.md) | OH_TrafficFilter_TCPFlagsMatch | Defines the TCP flag matching condition. It is valid only for the TCP protocol. |
 | [OH_TrafficFilter_ConntrackMatch](capi-trafficfilter-oh-trafficfilter-conntrackmatch.md) | OH_TrafficFilter_ConntrackMatch | Defines the connection tracking match condition. |
 | [OH_TrafficFilter_FilterRule](capi-trafficfilter-oh-trafficfilter-filterrule.md) | OH_TrafficFilter_FilterRule | Defines a packet filtering rule. The conditions within a single **OH_TrafficFilter_FilterRule** struct are in a logical AND relationship, and multiple rules added to the same **OH_TrafficFilter_PacketController** are in a logical OR relationship. Initialization rule: Before calling [OH_TrafficFilter_AddPacketRule()](capi-net-trafficfilter-h.md#oh_trafficfilter_addpacketrule), the caller must clear this struct to zero (for example, using **memset**), and then set [size](capi-trafficfilter-oh-trafficfilter-connectioninfo.md) to the actual size of the struct allocated by the caller, usually **sizeof(OH_TrafficFilter_FilterRule)**. Binary compatibility rule (ABI, that is, application binary interface, which ensures that code compiled by old and new versions can recognize each other's struct layout): The system determines which fields can be safely read based on [size](capi-trafficfilter-oh-trafficfilter-connectioninfo.md). If [size](capi-trafficfilter-oh-trafficfilter-connectioninfo.md) is smaller than the minimum size required by the current API, the API returns [OH_TRAFFICFILTER_ERROR_INVALID_PARAM](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode). If [size](capi-trafficfilter-oh-trafficfilter-connectioninfo.md) is larger than the size known to the system, the extra fields are ignored. Failure rule: If [OH_TrafficFilter_AddPacketRule()](capi-net-trafficfilter-h.md#oh_trafficfilter_addpacketrule) returns an error, it is not guaranteed that the rule has been added or taken effect. The caller should check the return value before assuming that the rule has taken effect. |
+| [OH_TrafficFilter_CaptureConfig](capi-trafficfilter-oh-trafficfilter-captureconfig.md) | OH_TrafficFilter_CaptureConfig | Configure the packet capture session. A packet capture session consists of a filtering rule and an independent kernel ring buffer. The filtering rule and ring buffer are created by the system when [OH_TrafficFilter_CreateCaptureSession()](capi-net-trafficfilter-h.md#oh_trafficfilter_createcapturesession) is called. The file descriptor of the ring buffer is held and used by the system internally and is not provided to the caller. Packet capture records are delivered through the callback registered by [OH_TrafficFilter_RegisterCaptureCallback()](capi-net-trafficfilter-h.md#oh_trafficfilter_registercapturecallback). After [OH_TrafficFilter_StartCapture()](capi-net-trafficfilter-h.md#oh_trafficfilter_startcapture) is invoked to start packet capture, the internal consumption thread of the system delivers the records through the callback. The filter criteria consist of the UID, packet capture direction, protocol, source/destination IP address( single IP address), and source/destination port range. If the value of ifindex is not 0, only packets on the interface are matched. The packet capture direction and UID are matched by the system in the kernel(and isolated by system user). Other conditions are met.(Protocol, source/destination IP address, source/destination port range) Matches in the kernel. You can view all packets that pass through the mounting point of the kernel packet capture, including packets blocked by firewalls or network policies. The source/destination IP address must be a single IPv4 or IPv6 address. 0.0.0.0 or:: indicates any IP address. When both the source and destination IP addresses are specific addresses, they must have the same address family; otherwise, [OH_TRAFFICFILTER_ERROR_INVALID_PARAM](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) is returned. ICMP/ICMPv6 does not support port filtering. When configuring ICMP/ICMPv6, all port fields must be set to 0. Otherwise, [OH_TRAFFICFILTER_ERROR_INVALID_PARAM](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) is returned. UID selection(packet capture range): - When capturing all applications(full packet capture), set uid to UINT32_MAX. - Set uid to the UID of the specified application when fetching a specified application. - Only single-UID filtering is supported. UID range filtering is not supported. If uid is set to another value, only packets with this UID are matched. Initialization rule: Before calling [OH_TrafficFilter_CreateCaptureSession()](capi-net-trafficfilter-h.md#oh_trafficfilter_createcapturesession), the caller must clear the structure(for example, use memset), and then set size to the actual size of the structure allocated by the caller, which is usually sizeof( OH_TrafficFilter_CaptureConfig). Binary compatibility rules(ABI, that is, the application binary interface, ensures that the code compiled in the old and new versions can identify the structure layout of each other): The system determines which fields can be securely read by size. If size is less than the minimum size required by the current interface, the interface returns [OH_TRAFFICFILTER_ERROR_INVALID_PARAM](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode). If the size is greater than the size known to the system, the extra fields are ignored. Fields added in later versions should be zero-initialized when not in use. |
+| [OH_TrafficFilter_CaptureRecord](capi-trafficfilter-oh-trafficfilter-capturerecord.md) | OH_TrafficFilter_CaptureRecord | Indicates the packet capture record. A record corresponds to a captured packet(or its truncated part). The system uses the internal transmission header to store the filtering metadata such as the UID and direction, followed by the original IP data. The system peels off the internal transfer header and delivers the record through this structure. |
 | [OH_TrafficFilter_Redirector](capi-trafficfilter-oh-trafficfilter-redirector.md) | OH_TrafficFilter_Redirector | Defines a traffic redirector. |
 | [OH_TrafficFilter_PacketController](capi-trafficfilter-oh-trafficfilter-packetcontroller.md) | OH_TrafficFilter_PacketController | Defines the packet controller. |
+| [OH_TrafficFilter_CaptureSession](capi-trafficfilter-oh-trafficfilter-capturesession.md) | OH_TrafficFilter_CaptureSession | Handle of the packet capture session. The handle is managed by the system. The caller cannot modify it, copy it to other processes, or release it. After [OH_TrafficFilter_DestroyCaptureSession()](capi-net-trafficfilter-h.md#oh_trafficfilter_destroycapturesession) is successfully called, the handle becomes invalid. |
 
 ### Enums
 
@@ -49,6 +52,7 @@ Declares the common types and error codes required for network traffic filtering
 | [OH_TrafficFilter_IPFamily](#oh_trafficfilter_ipfamily) | OH_TrafficFilter_IPFamily | Defines an IP address family. |
 | [OH_TrafficFilter_PortMatchType](#oh_trafficfilter_portmatchtype) | OH_TrafficFilter_PortMatchType | Defines a port match type. |
 | [OH_TrafficFilter_HookPoint](#oh_trafficfilter_hookpoint) | OH_TrafficFilter_HookPoint | Enumerates the hook points, specifying where the rule takes effect in the network protocol stack. As packets pass through the kernel network protocol stack, hook points are triggered at different stages, and the rule intercepts packets at the corresponding hook points. For example, the INPUT chain processes packets entering the local device, and the OUTPUT chain processes packets sent from the local device. |
+| [OH_TrafficFilter_CaptureDirection](#oh_trafficfilter_capturedirection) | OH_TrafficFilter_CaptureDirection | Indicates the direction in which packets are captured in bypass mode. This parameter specifies whether to capture incoming, outgoing, or bidirectional packets in a packet capture session. |
 | [OH_TrafficFilter_PacketDecision](#oh_trafficfilter_packetdecision) | OH_TrafficFilter_PacketDecision | Enumerates the packet processing decision types. |
 | [OH_TrafficFilter_PacketCopyMode](#oh_trafficfilter_packetcopymode) | OH_TrafficFilter_PacketCopyMode | Enumerates the packet copy modes. |
 
@@ -75,12 +79,21 @@ Declares the common types and error codes required for network traffic filtering
 | OH_TRAFFICFILTER_PROTO_UDP           17 | Protocol constant: UDP.<br>**Since**: 26.0.0 |
 | OH_TRAFFICFILTER_PROTO_ICMP          1 | Protocol constant: ICMP.<br>**Since**: 26.0.0 |
 | OH_TRAFFICFILTER_PROTO_ICMPV6        58 | Protocol constant: ICMPv6.<br>**Since**: 26.0.0 |
+| OH_TRAFFICFILTER_CAPTURE_SESSION_MAX      5 | Maximum number of capture sessions globally.<br>**Since**: 26.1.0 |
+| OH_TRAFFICFILTER_CAPTURE_USER_SESSION_MAX 2 | Maximum number of capture sessions per user.<br>**Since**: 26.1.0 |
+| OH_TRAFFICFILTER_CAPTURE_MAX_SNAPLEN      65535 | Maximum capture length (snaplen) in bytes. 0 means no truncation.<br>**Since**: 26.1.0 |
+| OH_TRAFFICFILTER_CAPTURE_DEFAULT_SNAPLEN  1500 | Default capture length (snaplen) in bytes.<br>**Since**: 26.1.0 |
+| OH_TRAFFICFILTER_CAPTURE_DEFAULT_RINGBUF_SIZE   (2 \* 1024 \* 1024) | Default ring buffer capacity in bytes.<br>**Since**: 26.1.0 |
+| OH_TRAFFICFILTER_CAPTURE_MIN_RINGBUF_SIZE      (1 \* 1024 \* 1024) | Minimum ring buffer capacity in bytes.<br>**Since**: 26.1.0 |
+| OH_TRAFFICFILTER_CAPTURE_MAX_RINGBUF_SIZE      (16 \* 1024 \* 1024) | Maximum ring buffer capacity in bytes.<br>**Since**: 26.1.0 |
+| OH_TRAFFICFILTER_CAPTURE_DEFAULT_TIMEOUT_SEC   600 | Default capture session timeout in seconds. The system reclaims the session when no consumer activity is observed within this window (for example, the capturing application exited silently).<br>**Since**: 26.1.0 |
 
 ### Functions
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
 | [typedef OH_TrafficFilter_PacketDecision (\*OH_TrafficFilter_PacketCallback)(const OH_TrafficFilter_PacketDesc\* packet, void\* userData)](#oh_trafficfilter_packetcallback) | OH_TrafficFilter_PacketCallback | Packet callback function type |
+| [typedef void (\*OH_TrafficFilter_CaptureCallback)(const OH_TrafficFilter_CaptureRecord \*record, void \*userData)](#oh_trafficfilter_capturecallback) | OH_TrafficFilter_CaptureCallback | Callback function type of packet capture records. This interface is invoked each time a packet capture record is obtained from the ring buffer. It needs to be registered through [OH_TrafficFilter_RegisterCaptureCallback()](capi-net-trafficfilter-h.md#oh_trafficfilter_registercapturecallback). |
 
 ## Enum type description
 
@@ -111,6 +124,8 @@ Defines the error codes for traffic filtering and redirection.
 | OH_TRAFFICFILTER_ERROR_GROUP_ID_IN_USE = (OH_TRAFFICFILTER_E_BASE + 104) | Group ID already in use.<br>**Since**: 26.0.0<br><!--Device-OH_TRAFFICFILTER_ERROR_GROUP_ID_IN_USE = (OH_TRAFFICFILTER_E_BASE + 104)--><!--Device-OH_TRAFFICFILTER_ERROR_GROUP_ID_IN_USE = (OH_TRAFFICFILTER_E_BASE + 104)-End--> |
 | OH_TRAFFICFILTER_ERROR_NFQUEUE_ERROR = (OH_TRAFFICFILTER_E_BASE + 105) | NFQueue error (initialization failed or no available queue).<br>**Since**: 26.0.0<br><!--Device-OH_TRAFFICFILTER_ERROR_NFQUEUE_ERROR = (OH_TRAFFICFILTER_E_BASE + 105)--><!--Device-OH_TRAFFICFILTER_ERROR_NFQUEUE_ERROR = (OH_TRAFFICFILTER_E_BASE + 105)-End--> |
 | OH_TRAFFICFILTER_ERROR_TPROXY_ERROR = (OH_TRAFFICFILTER_E_BASE + 106) | The UDP redirection in TPROXY mode fails. Scenarios include transparent socket creation failure, TPR proxy resource exhaustion, policy-based routing or rule delivery failure, service unavailability, or IPC invoking failure.<br>**Since**: 26.1.0<br><!--Device-OH_TRAFFICFILTER_ERROR_TPROXY_ERROR = (OH_TRAFFICFILTER_E_BASE + 106)--><!--Device-OH_TRAFFICFILTER_ERROR_TPROXY_ERROR = (OH_TRAFFICFILTER_E_BASE + 106)-End--> |
+| OH_TRAFFICFILTER_ERROR_CAPTURE_SESSION_LIMIT = (OH_TRAFFICFILTER_E_BASE + 107) | The number of global packet capture sessions has reached the upper limit(five) of the system or the upper limit(two) of packet capture sessions of a single application UID.<br>**Since**: 26.1.0<br><!--Device-OH_TRAFFICFILTER_ERROR_CAPTURE_SESSION_LIMIT = (OH_TRAFFICFILTER_E_BASE + 107)--><!--Device-OH_TRAFFICFILTER_ERROR_CAPTURE_SESSION_LIMIT = (OH_TRAFFICFILTER_E_BASE + 107)-End--> |
+| OH_TRAFFICFILTER_ERROR_CAPTURE_ERROR = (OH_TRAFFICFILTER_E_BASE + 108) | An internal error occurs in the packet capture service. This parameter is returned when the packet capture service is unavailable, the IPC fails to be invoked, or the packet capture resource fails to be allocated.<br>**Since**: 26.1.0<br><!--Device-OH_TRAFFICFILTER_ERROR_CAPTURE_ERROR = (OH_TRAFFICFILTER_E_BASE + 108)--><!--Device-OH_TRAFFICFILTER_ERROR_CAPTURE_ERROR = (OH_TRAFFICFILTER_E_BASE + 108)-End--> |
 
 ### OH_TrafficFilter_IPMatchType
 
@@ -205,6 +220,28 @@ Enumerates the hook points, specifying where the rule takes effect in the networ
 | OH_TRAFFICFILTER_HOOK_PREROUTING | PREROUTING chain that processes packets that have arrived at the NIC but not been routed.<br>**Since**: 26.0.0<br><!--Device-OH_TRAFFICFILTER_HOOK_PREROUTING--><!--Device-OH_TRAFFICFILTER_HOOK_PREROUTING-End--> |
 | OH_TRAFFICFILTER_HOOK_POSTROUTING | POSTROUTING chain that processes packets about to be sent from the NIC.<br>**Since**: 26.0.0<br><!--Device-OH_TRAFFICFILTER_HOOK_POSTROUTING--><!--Device-OH_TRAFFICFILTER_HOOK_POSTROUTING-End--> |
 
+### OH_TrafficFilter_CaptureDirection
+
+```c
+enum OH_TrafficFilter_CaptureDirection
+```
+
+**Description**
+
+Indicates the direction in which packets are captured in bypass mode. This parameter specifies whether to capture incoming, outgoing, or bidirectional packets in a packet capture session.
+
+<!--Device-enum OH_TrafficFilter_CaptureDirection--><!--Device-enum OH_TrafficFilter_CaptureDirection-End-->
+
+**System capability**: SystemCapability.Communication.NetManager.NetFirewall
+
+**Since**: 26.1.0
+
+| Enum item | Description |
+| -- | -- |
+| OH_TRAFFICFILTER_CAPTURE_DIR_BOTH = 0 | Capture incoming and outgoing packets at the same time.<br>**Since**: 26.1.0<br><!--Device-OH_TRAFFICFILTER_CAPTURE_DIR_BOTH = 0--><!--Device-OH_TRAFFICFILTER_CAPTURE_DIR_BOTH = 0-End--> |
+| OH_TRAFFICFILTER_CAPTURE_DIR_INGRESS = 1 | Captures only incoming packets.<br>**Since**: 26.1.0<br><!--Device-OH_TRAFFICFILTER_CAPTURE_DIR_INGRESS = 1--><!--Device-OH_TRAFFICFILTER_CAPTURE_DIR_INGRESS = 1-End--> |
+| OH_TRAFFICFILTER_CAPTURE_DIR_EGRESS = 2 | Only packets in the direction are captured.<br>**Since**: 26.1.0<br><!--Device-OH_TRAFFICFILTER_CAPTURE_DIR_EGRESS = 2--><!--Device-OH_TRAFFICFILTER_CAPTURE_DIR_EGRESS = 2-End--> |
+
 ### OH_TrafficFilter_PacketDecision
 
 ```c
@@ -280,5 +317,28 @@ Packet callback function type
 | Type | Description |
 | -- | -- |
 | [OH_TrafficFilter_PacketDecision](capi-net-trafficfilter-type-h.md#oh_trafficfilter_packetdecision) | Packet decision (ACCEPT or DROP) |
+
+### OH_TrafficFilter_CaptureCallback()
+
+```c
+typedef void (*OH_TrafficFilter_CaptureCallback)(const OH_TrafficFilter_CaptureRecord *record, void *userData)
+```
+
+**Description**
+
+Callback function type of packet capture records. This interface is invoked each time a packet capture record is obtained from the ring buffer. It needs to be registered through [OH_TrafficFilter_RegisterCaptureCallback()](capi-net-trafficfilter-h.md#oh_trafficfilter_registercapturecallback).
+
+<!--Device-typedef void (*OH_TrafficFilter_CaptureCallback)(const OH_TrafficFilter_CaptureRecord *record, void *userData)--><!--Device-typedef void (*OH_TrafficFilter_CaptureCallback)(const OH_TrafficFilter_CaptureRecord *record, void *userData)-End-->
+
+**System capability**: SystemCapability.Communication.NetManager.NetFirewall
+
+**Since**: 26.1.0
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [const OH_TrafficFilter_CaptureRecord](capi-trafficfilter-oh-trafficfilter-capturerecord.md) \*record | [in] Packet capture records. Valid only during the current callback call. |
+| void \*userData | [in] User data, that is, the value transferred during registration callback. |
 
 

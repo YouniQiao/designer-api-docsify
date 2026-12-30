@@ -84,7 +84,7 @@
   - [Capability](arkts-multimodalawareness-carawareness-capability-e.md)
   <!--Del-->
   - [Capability(system api)](arkts-multimodalawareness-carawareness-capability-e-sys.md)<!--DelEnd-->
-- [@ohos.multimodalAwareness.deviceStatus(Device status awareness)](arkts-multimodalawareness-multimodalawareness-devicestatus.md)
+- [@ohos.multimodalAwareness.deviceStatus(Device Status Awareness)](arkts-multimodalawareness-multimodalawareness-devicestatus.md)
   <!--Del-->
   - [getDeviceRotationRadian(system api)](arkts-multimodalawareness-devicestatus-getdevicerotationradian-f-sys.md)<!--DelEnd-->
   - [off](arkts-multimodalawareness-devicestatus-off-f.md)

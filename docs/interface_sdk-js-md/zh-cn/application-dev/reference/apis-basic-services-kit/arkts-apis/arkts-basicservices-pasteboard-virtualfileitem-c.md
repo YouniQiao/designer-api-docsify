@@ -4,7 +4,7 @@
 class VirtualFileItem extends VirtualBaseItem
 ```
 
-虚拟文件的元数据。
+虚拟文件元数据，继承自[VirtualBaseItem](arkts-basicservices-pasteboard-virtualbaseitem-c.md)，type固定为FILE。开发者创建PasteData以及写入剪贴板时只需声明文件元数据（如文件名、大小），无需写入完整文件内容，文件内容在粘贴端读取时通过[VirtualFileInfo](arkts-basicservices-pasteboard-virtualfileinfo-c.md)的onRead回调按需提供。
 
 **继承/实现关系：** VirtualFileItem extends [VirtualBaseItem](arkts-basicservices-pasteboard-virtualbaseitem-c.md)
 
@@ -66,7 +66,7 @@ size?: number
 readonly type: VirtualItemType = VirtualItemType.FILE
 ```
 
-文件类型，值为[FILE](arkts-basicservices-pasteboard-virtualitemtype-e.md#file)。
+继承自[VirtualBaseItem](arkts-basicservices-pasteboard-virtualbaseitem-c.md)。虚拟文件类型，固定为[FILE](arkts-basicservices-pasteboard-virtualitemtype-e.md#file)。
 
 **类型：** [VirtualItemType](arkts-basicservices-pasteboard-virtualitemtype-e.md)
 

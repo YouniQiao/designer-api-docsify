@@ -8,7 +8,7 @@ typedef struct OH_Rdb_Config {...} OH_Rdb_Config
 
 管理关系型数据库配置。
 
-<!--Device-typedef struct OH_Rdb_Config {...} OH_Rdb_Config--><!--Device-typedef struct OH_Rdb_Config {...} OH_Rdb_Config-End-->
+<!--Device-struct OH_Rdb_Config {...}--><!--Device-struct OH_Rdb_Config {...}-End-->
 
 **系统能力：** SystemCapability.DistributedDataManager.RelationalStore.Core
 

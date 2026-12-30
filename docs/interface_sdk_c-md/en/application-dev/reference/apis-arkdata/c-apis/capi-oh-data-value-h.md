@@ -32,28 +32,28 @@ Provides functions and enumerations related to the data value. <br>Since API ver
 | -- | -- |
 | [OH_Data_Value \*OH_Value_Create(void)](#oh_value_create) | Creates an OH_Data_Value instance object. |
 | [int OH_Value_Destroy(OH_Data_Value \*value)](#oh_value_destroy) | Destroys an OH_Data_Value instance object. |
-| [int OH_Value_PutNull(OH_Data_Value \*value)](#oh_value_putnull) | Set empty data to the OH_Data_Value object. |
-| [int OH_Value_PutInt(OH_Data_Value \*value, int64_t val)](#oh_value_putint) | Set integer data to the OH_Data_Value object. |
-| [int OH_Value_PutReal(OH_Data_Value \*value, double val)](#oh_value_putreal) | Set decimal data to the OH_Data_Value object. |
-| [int OH_Value_PutText(OH_Data_Value \*value, const char \*val)](#oh_value_puttext) | Set string data to the OH_Data_Value object. |
-| [int OH_Value_PutBlob(OH_Data_Value \*value, const unsigned char \*val, size_t length)](#oh_value_putblob) | Set binary data to the OH_Data_Value object. |
-| [int OH_Value_PutAsset(OH_Data_Value \*value, const Data_Asset \*val)](#oh_value_putasset) | Set Data_Asset data to the OH_Data_Value object. |
-| [int OH_Value_PutAssets(OH_Data_Value \*value, const Data_Asset \*const \*val, size_t length)](#oh_value_putassets) | Set multiple Data_Asset data to the OH_Data_Value object. |
-| [int OH_Value_PutFloatVector(OH_Data_Value \*value, const float \*val, size_t length)](#oh_value_putfloatvector) | Set float array data to the OH_Data_Value object. |
-| [int OH_Value_PutUnlimitedInt(OH_Data_Value \*value, int sign, const uint64_t \*trueForm, size_t length)](#oh_value_putunlimitedint) | Set an integer of any length data to the OH_Data_Value object. |
-| [int OH_Value_GetType(OH_Data_Value \*value, OH_ColumnType \*type)](#oh_value_gettype) | Get data type from OH_Data_Value object. |
-| [int OH_Value_IsNull(OH_Data_Value \*value, bool \*val)](#oh_value_isnull) | Check whether the data is empty from OH_Data_Value object. |
-| [int OH_Value_GetInt(OH_Data_Value \*value, int64_t \*val)](#oh_value_getint) | Get integer data from OH_Data_Value object. |
-| [int OH_Value_GetReal(OH_Data_Value \*value, double \*val)](#oh_value_getreal) | Get decimal data from OH_Data_Value object. |
-| [int OH_Value_GetText(OH_Data_Value \*value, const char \*\*val)](#oh_value_gettext) | Get string data from OH_Data_Value object. |
-| [int OH_Value_GetBlob(OH_Data_Value \*value, const uint8_t \*\*val, size_t \*length)](#oh_value_getblob) | Get binary data from OH_Data_Value object. |
-| [int OH_Value_GetAsset(OH_Data_Value \*value, Data_Asset \*val)](#oh_value_getasset) | Get Data_Asset data from OH_Data_Value object. |
-| [int OH_Value_GetAssetsCount(OH_Data_Value \*value, size_t \*length)](#oh_value_getassetscount) | Get multiple Data_Asset size from OH_Data_Value object. |
-| [int OH_Value_GetAssets(OH_Data_Value \*value, Data_Asset \*\*val, size_t inLen, size_t \*outLen)](#oh_value_getassets) | Get multiple Data_Asset data from OH_Data_Value object. |
-| [int OH_Value_GetFloatVectorCount(OH_Data_Value \*value, size_t \*length)](#oh_value_getfloatvectorcount) | Get float array data size from OH_Data_Value object. |
-| [int OH_Value_GetFloatVector(OH_Data_Value \*value, float \*val, size_t inLen, size_t \*outLen)](#oh_value_getfloatvector) | Get float array from OH_Data_Value object. |
-| [int OH_Value_GetUnlimitedIntBand(OH_Data_Value \*value, size_t \*length)](#oh_value_getunlimitedintband) | Get an integer of any length data size from OH_Data_Value object. |
-| [int OH_Value_GetUnlimitedInt(OH_Data_Value \*value, int \*sign, uint64_t \*trueForm, size_t inLen, size_t \*outLen)](#oh_value_getunlimitedint) | Get an integer of any length data from OH_Data_Value object. |
+| [int OH_Value_PutNull(OH_Data_Value \*value)](#oh_value_putnull) | Set empty data to the OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access. |
+| [int OH_Value_PutInt(OH_Data_Value \*value, int64_t val)](#oh_value_putint) | Set integer data to the OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access. |
+| [int OH_Value_PutReal(OH_Data_Value \*value, double val)](#oh_value_putreal) | Set decimal data to the OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access. |
+| [int OH_Value_PutText(OH_Data_Value \*value, const char \*val)](#oh_value_puttext) | Set string data to the OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access. |
+| [int OH_Value_PutBlob(OH_Data_Value \*value, const unsigned char \*val, size_t length)](#oh_value_putblob) | Set binary data to the OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access. |
+| [int OH_Value_PutAsset(OH_Data_Value \*value, const Data_Asset \*val)](#oh_value_putasset) | Set Data_Asset data to the OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access. |
+| [int OH_Value_PutAssets(OH_Data_Value \*value, const Data_Asset \*const \*val, size_t length)](#oh_value_putassets) | Set multiple Data_Asset data to the OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access. |
+| [int OH_Value_PutFloatVector(OH_Data_Value \*value, const float \*val, size_t length)](#oh_value_putfloatvector) | Set float array data to the OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access. |
+| [int OH_Value_PutUnlimitedInt(OH_Data_Value \*value, int sign, const uint64_t \*trueForm, size_t length)](#oh_value_putunlimitedint) | Set an integer of any length data to the OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access. |
+| [int OH_Value_GetType(OH_Data_Value \*value, OH_ColumnType \*type)](#oh_value_gettype) | Get data type from OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access. |
+| [int OH_Value_IsNull(OH_Data_Value \*value, bool \*val)](#oh_value_isnull) | Check whether the data is empty from OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access. |
+| [int OH_Value_GetInt(OH_Data_Value \*value, int64_t \*val)](#oh_value_getint) | Get integer data from OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access. |
+| [int OH_Value_GetReal(OH_Data_Value \*value, double \*val)](#oh_value_getreal) | Get decimal data from OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access. |
+| [int OH_Value_GetText(OH_Data_Value \*value, const char \*\*val)](#oh_value_gettext) | Get string data from OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access. |
+| [int OH_Value_GetBlob(OH_Data_Value \*value, const uint8_t \*\*val, size_t \*length)](#oh_value_getblob) | Get binary data from OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access. |
+| [int OH_Value_GetAsset(OH_Data_Value \*value, Data_Asset \*val)](#oh_value_getasset) | Get Data_Asset data from OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access. |
+| [int OH_Value_GetAssetsCount(OH_Data_Value \*value, size_t \*length)](#oh_value_getassetscount) | Get multiple Data_Asset size from OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access. |
+| [int OH_Value_GetAssets(OH_Data_Value \*value, Data_Asset \*\*val, size_t inLen, size_t \*outLen)](#oh_value_getassets) | Get multiple Data_Asset data from OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access. |
+| [int OH_Value_GetFloatVectorCount(OH_Data_Value \*value, size_t \*length)](#oh_value_getfloatvectorcount) | Get float array data size from OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access. |
+| [int OH_Value_GetFloatVector(OH_Data_Value \*value, float \*val, size_t inLen, size_t \*outLen)](#oh_value_getfloatvector) | Get float array from OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access. |
+| [int OH_Value_GetUnlimitedIntBand(OH_Data_Value \*value, size_t \*length)](#oh_value_getunlimitedintband) | Get an integer of any length data size from OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access. |
+| [int OH_Value_GetUnlimitedInt(OH_Data_Value \*value, int \*sign, uint64_t \*trueForm, size_t inLen, size_t \*outLen)](#oh_value_getunlimitedint) | Get an integer of any length data from OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access. |
 
 ## Enum type description
 
@@ -151,7 +151,7 @@ int OH_Value_PutNull(OH_Data_Value *value)
 
 **Description**
 
-Set empty data to the OH_Data_Value object.
+Set empty data to the OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access.
 
 <!--Device-int OH_Value_PutNull(OH_Data_Value *value)--><!--Device-int OH_Value_PutNull(OH_Data_Value *value)-End-->
 
@@ -179,7 +179,7 @@ int OH_Value_PutInt(OH_Data_Value *value, int64_t val)
 
 **Description**
 
-Set integer data to the OH_Data_Value object.
+Set integer data to the OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access.
 
 <!--Device-int OH_Value_PutInt(OH_Data_Value *value, int64_t val)--><!--Device-int OH_Value_PutInt(OH_Data_Value *value, int64_t val)-End-->
 
@@ -208,7 +208,7 @@ int OH_Value_PutReal(OH_Data_Value *value, double val)
 
 **Description**
 
-Set decimal data to the OH_Data_Value object.
+Set decimal data to the OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access.
 
 <!--Device-int OH_Value_PutReal(OH_Data_Value *value, double val)--><!--Device-int OH_Value_PutReal(OH_Data_Value *value, double val)-End-->
 
@@ -237,7 +237,7 @@ int OH_Value_PutText(OH_Data_Value *value, const char *val)
 
 **Description**
 
-Set string data to the OH_Data_Value object.
+Set string data to the OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access.
 
 <!--Device-int OH_Value_PutText(OH_Data_Value *value, const char *val)--><!--Device-int OH_Value_PutText(OH_Data_Value *value, const char *val)-End-->
 
@@ -266,7 +266,7 @@ int OH_Value_PutBlob(OH_Data_Value *value, const unsigned char *val, size_t leng
 
 **Description**
 
-Set binary data to the OH_Data_Value object.
+Set binary data to the OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access.
 
 <!--Device-int OH_Value_PutBlob(OH_Data_Value *value, const unsigned char *val, size_t length)--><!--Device-int OH_Value_PutBlob(OH_Data_Value *value, const unsigned char *val, size_t length)-End-->
 
@@ -296,7 +296,7 @@ int OH_Value_PutAsset(OH_Data_Value *value, const Data_Asset *val)
 
 **Description**
 
-Set Data_Asset data to the OH_Data_Value object.
+Set Data_Asset data to the OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access.
 
 <!--Device-int OH_Value_PutAsset(OH_Data_Value *value, const Data_Asset *val)--><!--Device-int OH_Value_PutAsset(OH_Data_Value *value, const Data_Asset *val)-End-->
 
@@ -325,7 +325,7 @@ int OH_Value_PutAssets(OH_Data_Value *value, const Data_Asset *const *val, size_
 
 **Description**
 
-Set multiple Data_Asset data to the OH_Data_Value object.
+Set multiple Data_Asset data to the OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access.
 
 <!--Device-int OH_Value_PutAssets(OH_Data_Value *value, const Data_Asset *const *val, size_t length)--><!--Device-int OH_Value_PutAssets(OH_Data_Value *value, const Data_Asset *const *val, size_t length)-End-->
 
@@ -355,7 +355,7 @@ int OH_Value_PutFloatVector(OH_Data_Value *value, const float *val, size_t lengt
 
 **Description**
 
-Set float array data to the OH_Data_Value object.
+Set float array data to the OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access.
 
 <!--Device-int OH_Value_PutFloatVector(OH_Data_Value *value, const float *val, size_t length)--><!--Device-int OH_Value_PutFloatVector(OH_Data_Value *value, const float *val, size_t length)-End-->
 
@@ -385,7 +385,7 @@ int OH_Value_PutUnlimitedInt(OH_Data_Value *value, int sign, const uint64_t *tru
 
 **Description**
 
-Set an integer of any length data to the OH_Data_Value object.
+Set an integer of any length data to the OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access.
 
 <!--Device-int OH_Value_PutUnlimitedInt(OH_Data_Value *value, int sign, const uint64_t *trueForm, size_t length)--><!--Device-int OH_Value_PutUnlimitedInt(OH_Data_Value *value, int sign, const uint64_t *trueForm, size_t length)-End-->
 
@@ -416,7 +416,7 @@ int OH_Value_GetType(OH_Data_Value *value, OH_ColumnType *type)
 
 **Description**
 
-Get data type from OH_Data_Value object.
+Get data type from OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access.
 
 <!--Device-int OH_Value_GetType(OH_Data_Value *value, OH_ColumnType *type)--><!--Device-int OH_Value_GetType(OH_Data_Value *value, OH_ColumnType *type)-End-->
 
@@ -445,7 +445,7 @@ int OH_Value_IsNull(OH_Data_Value *value, bool *val)
 
 **Description**
 
-Check whether the data is empty from OH_Data_Value object.
+Check whether the data is empty from OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access.
 
 <!--Device-int OH_Value_IsNull(OH_Data_Value *value, bool *val)--><!--Device-int OH_Value_IsNull(OH_Data_Value *value, bool *val)-End-->
 
@@ -474,7 +474,7 @@ int OH_Value_GetInt(OH_Data_Value *value, int64_t *val)
 
 **Description**
 
-Get integer data from OH_Data_Value object.
+Get integer data from OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access.
 
 <!--Device-int OH_Value_GetInt(OH_Data_Value *value, int64_t *val)--><!--Device-int OH_Value_GetInt(OH_Data_Value *value, int64_t *val)-End-->
 
@@ -503,7 +503,7 @@ int OH_Value_GetReal(OH_Data_Value *value, double *val)
 
 **Description**
 
-Get decimal data from OH_Data_Value object.
+Get decimal data from OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access.
 
 <!--Device-int OH_Value_GetReal(OH_Data_Value *value, double *val)--><!--Device-int OH_Value_GetReal(OH_Data_Value *value, double *val)-End-->
 
@@ -532,7 +532,7 @@ int OH_Value_GetText(OH_Data_Value *value, const char **val)
 
 **Description**
 
-Get string data from OH_Data_Value object.
+Get string data from OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access.
 
 <!--Device-int OH_Value_GetText(OH_Data_Value *value, const char **val)--><!--Device-int OH_Value_GetText(OH_Data_Value *value, const char **val)-End-->
 
@@ -561,7 +561,7 @@ int OH_Value_GetBlob(OH_Data_Value *value, const uint8_t **val, size_t *length)
 
 **Description**
 
-Get binary data from OH_Data_Value object.
+Get binary data from OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access.
 
 <!--Device-int OH_Value_GetBlob(OH_Data_Value *value, const uint8_t **val, size_t *length)--><!--Device-int OH_Value_GetBlob(OH_Data_Value *value, const uint8_t **val, size_t *length)-End-->
 
@@ -591,7 +591,7 @@ int OH_Value_GetAsset(OH_Data_Value *value, Data_Asset *val)
 
 **Description**
 
-Get Data_Asset data from OH_Data_Value object.
+Get Data_Asset data from OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access.
 
 <!--Device-int OH_Value_GetAsset(OH_Data_Value *value, Data_Asset *val)--><!--Device-int OH_Value_GetAsset(OH_Data_Value *value, Data_Asset *val)-End-->
 
@@ -620,7 +620,7 @@ int OH_Value_GetAssetsCount(OH_Data_Value *value, size_t *length)
 
 **Description**
 
-Get multiple Data_Asset size from OH_Data_Value object.
+Get multiple Data_Asset size from OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access.
 
 <!--Device-int OH_Value_GetAssetsCount(OH_Data_Value *value, size_t *length)--><!--Device-int OH_Value_GetAssetsCount(OH_Data_Value *value, size_t *length)-End-->
 
@@ -649,7 +649,7 @@ int OH_Value_GetAssets(OH_Data_Value *value, Data_Asset **val, size_t inLen, siz
 
 **Description**
 
-Get multiple Data_Asset data from OH_Data_Value object.
+Get multiple Data_Asset data from OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access.
 
 <!--Device-int OH_Value_GetAssets(OH_Data_Value *value, Data_Asset **val, size_t inLen, size_t *outLen)--><!--Device-int OH_Value_GetAssets(OH_Data_Value *value, Data_Asset **val, size_t inLen, size_t *outLen)-End-->
 
@@ -685,7 +685,7 @@ int OH_Value_GetFloatVectorCount(OH_Data_Value *value, size_t *length)
 
 **Description**
 
-Get float array data size from OH_Data_Value object.
+Get float array data size from OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access.
 
 <!--Device-int OH_Value_GetFloatVectorCount(OH_Data_Value *value, size_t *length)--><!--Device-int OH_Value_GetFloatVectorCount(OH_Data_Value *value, size_t *length)-End-->
 
@@ -714,7 +714,7 @@ int OH_Value_GetFloatVector(OH_Data_Value *value, float *val, size_t inLen, size
 
 **Description**
 
-Get float array from OH_Data_Value object.
+Get float array from OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access.
 
 <!--Device-int OH_Value_GetFloatVector(OH_Data_Value *value, float *val, size_t inLen, size_t *outLen)--><!--Device-int OH_Value_GetFloatVector(OH_Data_Value *value, float *val, size_t inLen, size_t *outLen)-End-->
 
@@ -750,7 +750,7 @@ int OH_Value_GetUnlimitedIntBand(OH_Data_Value *value, size_t *length)
 
 **Description**
 
-Get an integer of any length data size from OH_Data_Value object.
+Get an integer of any length data size from OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access.
 
 <!--Device-int OH_Value_GetUnlimitedIntBand(OH_Data_Value *value, size_t *length)--><!--Device-int OH_Value_GetUnlimitedIntBand(OH_Data_Value *value, size_t *length)-End-->
 
@@ -779,7 +779,7 @@ int OH_Value_GetUnlimitedInt(OH_Data_Value *value, int *sign, uint64_t *trueForm
 
 **Description**
 
-Get an integer of any length data from OH_Data_Value object.
+Get an integer of any length data from OH_Data_Value object.<br> The same OH_Data_Value object must not be used concurrently from multiple threads; the caller must synchronize access.
 
 <!--Device-int OH_Value_GetUnlimitedInt(OH_Data_Value *value, int *sign, uint64_t *trueForm, size_t inLen, size_t *outLen)--><!--Device-int OH_Value_GetUnlimitedInt(OH_Data_Value *value, int *sign, uint64_t *trueForm, size_t inLen, size_t *outLen)-End-->
 

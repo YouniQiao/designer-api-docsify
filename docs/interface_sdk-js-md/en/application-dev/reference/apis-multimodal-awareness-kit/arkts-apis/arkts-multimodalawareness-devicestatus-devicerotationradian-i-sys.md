@@ -4,7 +4,7 @@
 export interface DeviceRotationRadian
 ```
 
-Interface for device rotation radian
+Three-dimensional rotation status information of the device
 
 **Since:** 20
 
@@ -26,7 +26,7 @@ import { deviceStatus } from '@kit.MultimodalAwarenessKit';
 x: number
 ```
 
-indicates X-RotationRadian
+Rotation radians of the device in the X-axis direction
 
 **Type:** number
 
@@ -44,7 +44,7 @@ indicates X-RotationRadian
 y: number
 ```
 
-indicates Y-RotationRadian
+Rotation radians of the device in the Y-axis direction
 
 **Type:** number
 
@@ -62,7 +62,7 @@ indicates Y-RotationRadian
 z: number
 ```
 
-indicates Z-RotationRadian
+Rotation radians of the device in the Z-axis direction
 
 **Type:** number
 

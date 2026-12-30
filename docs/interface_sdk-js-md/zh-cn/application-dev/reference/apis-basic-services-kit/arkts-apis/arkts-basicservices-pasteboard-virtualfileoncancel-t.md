@@ -4,7 +4,7 @@
 type VirtualFileOnCancel = (idList: Array<string>) => Promise<void>
 ```
 
-用于取消指定虚拟文件的操作。
+用于取消指定虚拟文件操作的回调类型。
 
 **起始版本：** 26.1.0
 

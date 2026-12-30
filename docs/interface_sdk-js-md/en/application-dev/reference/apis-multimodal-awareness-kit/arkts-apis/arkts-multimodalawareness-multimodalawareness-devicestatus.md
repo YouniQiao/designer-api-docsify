@@ -1,4 +1,4 @@
-# @ohos.multimodalAwareness.deviceStatus(Device status awareness)
+# @ohos.multimodalAwareness.deviceStatus(Device Status Awareness)
 
 This module provides the capability of sensing the device status. It senses the physical status of the device in real time through sensors, helping you adjust application behavior based on the physical status of the device.
 
@@ -38,7 +38,7 @@ import { deviceStatus } from '@kit.MultimodalAwarenessKit';
 
 | Name | Description |
 | --- | --- |
-| [DeviceRotationRadian](arkts-multimodalawareness-devicestatus-devicerotationradian-i-sys.md) | Interface for device rotation radian |
+| [DeviceRotationRadian](arkts-multimodalawareness-devicestatus-devicerotationradian-i-sys.md) | Three-dimensional rotation status information of the device |
 <!--DelEnd-->
 
 ### Enums

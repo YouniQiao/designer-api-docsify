@@ -4,7 +4,7 @@
 type VirtualFileOnRead = (id: string, offset: number, length: number) => Promise<Uint8Array>
 ```
 
-用于查询指定虚拟文件的文件内容。
+用于按需读取指定虚拟文件内容的回调类型。
 
 **起始版本：** 26.1.0
 

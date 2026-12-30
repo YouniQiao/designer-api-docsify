@@ -28,7 +28,7 @@ The posture data contains the rotation angles of the x, y, and z axes, that is, 
 
 | Type | Description |
 | --- | --- |
-| Promise&lt;[DeviceRotationRadian](arkts-multimodalawareness-devicestatus-devicerotationradian-i-sys.md)&gt; | The result of device rotation radian. |
+| Promise&lt;[DeviceRotationRadian](arkts-multimodalawareness-devicestatus-devicerotationradian-i-sys.md)&gt; | Three-dimensional rotation status information of the device. |
 
 **Error codes:**
 

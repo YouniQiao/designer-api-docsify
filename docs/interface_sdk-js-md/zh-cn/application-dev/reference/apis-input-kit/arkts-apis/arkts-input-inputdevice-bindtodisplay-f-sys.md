@@ -12,7 +12,7 @@ import { inputDevice } from '@kit.InputKit';
 function bindToDisplay(inputDeviceId: number, displayId: number): Promise<void>
 ```
 
-将输入设备绑定到显示器组。仅支持外接USB和蓝牙的鼠标、触摸板、键盘和游戏手柄。绑定后，输入设备将固定在指定显示器所在的显示器组上操作。使用Promise异步回调。
+将输入设备绑定到屏幕组。仅支持外接USB和蓝牙的鼠标、触摸板、键盘和游戏手柄。绑定后，输入设备将固定在指定屏幕所在的屏幕组上操作。使用Promise异步回调。
 
 **起始版本：** 26.0.1
 
@@ -31,7 +31,7 @@ function bindToDisplay(inputDeviceId: number, displayId: number): Promise<void>
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | inputDeviceId | number | 是 | 输入设备的ID。如果输入服务重启或输入设备重连，此ID可能会发生变化。取值应为≥0的整数。 |
-| displayId | number | 是 | 目标显示器的ID。取值应为≥0的整数。 |
+| displayId | number | 是 | 目标屏幕的ID。取值应为≥0的整数。 |
 
 **返回值：**
 
@@ -47,7 +47,7 @@ function bindToDisplay(inputDeviceId: number, displayId: number): Promise<void>
 | [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
 | [3800001](../errorcode-infraredemitter.md#3800001-多模输入服务内部错误) | Input service exception. |
 | [3900001](../errorcode-inputdevice.md#3900001-指定的设备不存在) | The specified input device does not exist. |
-| [3900004](../errorcode-inputdevice.md#3900004-指定的显示器不存在) | The specified display does not exist. |
+| [3900004](../errorcode-inputdevice.md#3900004-指定的屏幕不存在) | The specified display does not exist. |
 | [3900005](../errorcode-inputdevice.md#3900005-不支持的输入设备) | Unsupported input device. |
 
 <!--Del-->

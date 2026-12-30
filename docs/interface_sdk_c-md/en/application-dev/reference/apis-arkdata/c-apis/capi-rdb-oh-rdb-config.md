@@ -8,7 +8,7 @@ typedef struct OH_Rdb_Config {...} OH_Rdb_Config
 
 Manages relational database configurations.
 
-<!--Device-typedef struct OH_Rdb_Config {...} OH_Rdb_Config--><!--Device-typedef struct OH_Rdb_Config {...} OH_Rdb_Config-End-->
+<!--Device-struct OH_Rdb_Config {...}--><!--Device-struct OH_Rdb_Config {...}-End-->
 
 **System capability**: SystemCapability.DistributedDataManager.RelationalStore.Core
 

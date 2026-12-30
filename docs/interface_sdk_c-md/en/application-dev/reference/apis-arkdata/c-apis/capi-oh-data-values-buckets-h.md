@@ -25,9 +25,9 @@ Provides functions and enumerations related to the data value buckets.
 | Name | Description |
 | -- | -- |
 | [OH_Data_VBuckets \*OH_VBuckets_Create(void)](#oh_vbuckets_create) | Creates an OH_Data_VBuckets instance object. |
-| [int OH_VBuckets_Destroy(OH_Data_VBuckets \*buckets)](#oh_vbuckets_destroy) | Destroys an OH_Data_VBuckets instance object. |
-| [int OH_VBuckets_PutRow(OH_Data_VBuckets \*buckets, const OH_VBucket \*row)](#oh_vbuckets_putrow) | Add an OH_VBucket to OH_Data_VBuckets object. |
-| [int OH_VBuckets_PutRows(OH_Data_VBuckets \*buckets, const OH_Data_VBuckets \*rows)](#oh_vbuckets_putrows) | Add an OH_Data_VBuckets to OH_Data_VBuckets object. |
+| [int OH_VBuckets_Destroy(OH_Data_VBuckets \*buckets)](#oh_vbuckets_destroy) | Destroys an OH_Data_VBuckets instance object.<br> This API destroys only the OH_Data_VBuckets object itself. The rows added through OH_VBuckets_PutRow or OH_VBuckets_PutRows are not destroyed and must be destroyed by the caller separately. |
+| [int OH_VBuckets_PutRow(OH_Data_VBuckets \*buckets, const OH_VBucket \*row)](#oh_vbuckets_putrow) | Add an OH_VBucket to OH_Data_VBuckets object.<br> This API adds only the pointer of row to the OH_Data_VBuckets object, without copying the data of row or taking over the ownership of row. The lifecycle of row is managed by the caller: row must remain valid until all APIs that use the OH_Data_VBuckets object (for example, OH_Rdb_BatchInsert) complete execution, and must be destroyed by calling the destroy method of row only after that. If row is destroyed early, OH_Data_VBuckets holds a dangling pointer, and dereferencing it in subsequent APIs is undefined behavior (use-after-free) that may crash or produce unexpected results. |
+| [int OH_VBuckets_PutRows(OH_Data_VBuckets \*buckets, const OH_Data_VBuckets \*rows)](#oh_vbuckets_putrows) | Add an OH_Data_VBuckets to OH_Data_VBuckets object.<br> Similar to OH_VBuckets_PutRow, this API adds only the pointers of the rows in rows, without copying the data or taking over the ownership. The rows must remain valid until related operations (for example, OH_Rdb_BatchInsert) complete execution, and must be destroyed by the caller. |
 | [int OH_VBuckets_RowCount(OH_Data_VBuckets \*buckets, size_t \*count)](#oh_vbuckets_rowcount) | Gets the number of rows in OH_Data_VBuckets object. |
 
 ## Function description
@@ -67,7 +67,7 @@ int OH_VBuckets_Destroy(OH_Data_VBuckets *buckets)
 
 **Description**
 
-Destroys an OH_Data_VBuckets instance object.
+Destroys an OH_Data_VBuckets instance object.<br> This API destroys only the OH_Data_VBuckets object itself. The rows added through OH_VBuckets_PutRow or OH_VBuckets_PutRows are not destroyed and must be destroyed by the caller separately.
 
 <!--Device-int OH_VBuckets_Destroy(OH_Data_VBuckets *buckets)--><!--Device-int OH_VBuckets_Destroy(OH_Data_VBuckets *buckets)-End-->
 
@@ -95,7 +95,7 @@ int OH_VBuckets_PutRow(OH_Data_VBuckets *buckets, const OH_VBucket *row)
 
 **Description**
 
-Add an OH_VBucket to OH_Data_VBuckets object.
+Add an OH_VBucket to OH_Data_VBuckets object.<br> This API adds only the pointer of row to the OH_Data_VBuckets object, without copying the data of row or taking over the ownership of row. The lifecycle of row is managed by the caller: row must remain valid until all APIs that use the OH_Data_VBuckets object (for example, OH_Rdb_BatchInsert) complete execution, and must be destroyed by calling the destroy method of row only after that. If row is destroyed early, OH_Data_VBuckets holds a dangling pointer, and dereferencing it in subsequent APIs is undefined behavior (use-after-free) that may crash or produce unexpected results.
 
 <!--Device-int OH_VBuckets_PutRow(OH_Data_VBuckets *buckets, const OH_VBucket *row)--><!--Device-int OH_VBuckets_PutRow(OH_Data_VBuckets *buckets, const OH_VBucket *row)-End-->
 
@@ -108,7 +108,7 @@ Add an OH_VBucket to OH_Data_VBuckets object.
 | Parameter | Description |
 | -- | -- |
 | [OH_Data_VBuckets](capi-rdb-oh-data-vbuckets.md) \*buckets | Represents a pointer to an instance of OH_Data_VBuckets. |
-| [const OH_VBucket](capi-rdb-oh-vbucket.md) \*row | Represents a pointer to an instance of OH_VBucket. |
+| [const OH_VBucket](capi-rdb-oh-vbucket.md) \*row | Represents a pointer to an instance of OH_VBucket. The ownership of row is retained by the caller. |
 
 **Returns**:
 
@@ -124,7 +124,7 @@ int OH_VBuckets_PutRows(OH_Data_VBuckets *buckets, const OH_Data_VBuckets *rows)
 
 **Description**
 
-Add an OH_Data_VBuckets to OH_Data_VBuckets object.
+Add an OH_Data_VBuckets to OH_Data_VBuckets object.<br> Similar to OH_VBuckets_PutRow, this API adds only the pointers of the rows in rows, without copying the data or taking over the ownership. The rows must remain valid until related operations (for example, OH_Rdb_BatchInsert) complete execution, and must be destroyed by the caller.
 
 <!--Device-int OH_VBuckets_PutRows(OH_Data_VBuckets *buckets, const OH_Data_VBuckets *rows)--><!--Device-int OH_VBuckets_PutRows(OH_Data_VBuckets *buckets, const OH_Data_VBuckets *rows)-End-->
 

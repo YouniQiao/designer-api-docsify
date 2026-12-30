@@ -20,7 +20,7 @@ Provide the definition of the C interface for the audio module.
 | [native_audio_accessory_common.h](capi-native-audio-accessory-common-h.md) | Declare common types for external audio accessory device interfaces. |
 | [native_audiostream_base.h](capi-native-audiostream-base-h.md) | Declare the underlying data structure. |
 | [native_audiocapturer.h](capi-native-audiocapturer-h.md) | Declare audio stream related interfaces for input type. |
-| [native_audio_manager.h](capi-native-audio-manager-h.md) | Declare audio manager related interfaces. |
+| [native_audio_manager.h](capi-native-audio-manager-h.md) | The file declares the APIs for basic audio management. These APIs can be used to query audio scene information and listen for audio scene changes. |
 | [native_audio_accessory_manager.h](capi-native-audio-accessory-manager-h.md) | Declare audio accessory manager related interfaces. |
 | [native_audio_session_manager.h](capi-native-audio-session-manager-h.md) | Declare audio session manager related interfaces.<br> This file interfaces are used for the creation of audioSessionManager as well as activating/deactivating the audio session as well as checking and listening the audio session deactivated events. |
 | [native_audio_volume_manager.h](capi-native-audio-volume-manager-h.md) | Declare audio volume manager related interfaces.<br> This file interfaces are used for the creation of AudioVolumeManager. |

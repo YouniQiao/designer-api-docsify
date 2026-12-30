@@ -31,6 +31,13 @@ Declares the C APIs for network traffic filtering and redirection. This header f
 | [int32_t OH_TrafficFilter_DestroyPacketController(OH_TrafficFilter_PacketController\* controller)](#oh_trafficfilter_destroypacketcontroller) | Destroys a packet controller instance. Destroys the controller instance and releases related resources (including rules). After the call, the handle becomes invalid. |
 | [int32_t OH_TrafficFilter_RegisterPacketCallback(OH_TrafficFilter_PacketController\* controller, OH_TrafficFilter_PacketCallback callback, void\* userData)](#oh_trafficfilter_registerpacketcallback) | Registers a packet callback function. Registers a callback function to process intercepted packets. When a packet matches a filter rule, the callback is triggered. To release the callback, call [OH_TrafficFilter_UnregisterPacketCallback()](capi-net-trafficfilter-h.md#oh_trafficfilter_unregisterpacketcallback). |
 | [int32_t OH_TrafficFilter_UnregisterPacketCallback(OH_TrafficFilter_PacketController\* controller)](#oh_trafficfilter_unregisterpacketcallback) | Unregisters the packet callback function. |
+| [int32_t OH_TrafficFilter_CreateCaptureSession(const OH_TrafficFilter_CaptureConfig \*config, OH_TrafficFilter_CaptureSession \*\*session)](#oh_trafficfilter_createcapturesession) | Create an off-line packet capture session to send copies of the packets that match the filtering conditions to the application process. The bypass packet capture session consists of a filtering rule and an independent kernel ring buffer. The bypass packet capture session is used to send copies of packets that match the filtering conditions to the application process without affecting the forwarding of original packets. After a session is created, filtering rules and ring buffers are created by the system. The file descriptors of the ring buffers are held and used by the system and are not provided to the caller. Packet capture records are sent through the [OH_TrafficFilter_RegisterCaptureCallback()](capi-net-trafficfilter-h.md#oh_trafficfilter_registercapturecallback) registered callback. Resource management: Each session occupies a ring buffer slot. In the current version, the system supports a maximum of five sessions, and a single application UID(invoking party UID) supports a maximum of two concurrent sessions. [OH_TrafficFilter_DestroyCaptureSession()](capi-net-trafficfilter-h.md#oh_trafficfilter_destroycapturesession) must be invoked to release resources. Sessions do not automatically expire and occupy slots before being destroyed. The application process is reclaimed by the system after it exits. If the function fails, no valid session is returned. |
+| [int32_t OH_TrafficFilter_UpdateCaptureConfig(OH_TrafficFilter_CaptureSession \*session, const OH_TrafficFilter_CaptureConfig \*config)](#oh_trafficfilter_updatecaptureconfig) | Update the filtering rules for packet capture sessions. The UID, packet capture direction, protocol, maximum number of bytes that can be captured in each packet, source/destination IP address, port range, and interface index of a session can be updated. The session cannot be updated when it is started. You need to invoke [OH_TrafficFilter_StopCapture()](capi-net-trafficfilter-h.md#oh_trafficfilter_stopcapture) to stop packet capture. After a packet capture session is created, the pcapHeader configuration cannot be modified. If the new pcapHeader value is different from that when the session is created(the value of one pcapHeader is 0 and the value of the other pcapHeader is not 0), [OH_TRAFFICFILTER_ERROR_INVALID_PARAM](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) is returned. |
+| [int32_t OH_TrafficFilter_RegisterCaptureCallback(OH_TrafficFilter_CaptureSession \*session, OH_TrafficFilter_CaptureCallback callback, void \*userData)](#oh_trafficfilter_registercapturecallback) | Registers the packet capture record callback. This callback is triggered each time a packet capture record is obtained from the ring buffer. This function is used to set the callback status of a session in the system. This function must be completed before [OH_TrafficFilter_StartCapture()](capi-net-trafficfilter-h.md#oh_trafficfilter_startcapture) is called. Invoking this function repeatedly replaces the existing callback. When a session is started, the callback cannot be changed. You need to invoke [OH_TrafficFilter_StopCapture()](capi-net-trafficfilter-h.md#oh_trafficfilter_stopcapture) to stop packet capture. |
+| [int32_t OH_TrafficFilter_UnregisterCaptureCallback(OH_TrafficFilter_CaptureSession \*session)](#oh_trafficfilter_unregistercapturecallback) | Callback for deregistering packet capture records. Deregisters the callback registered by [OH_TrafficFilter_RegisterCaptureCallback()](capi-net-trafficfilter-h.md#oh_trafficfilter_registercapturecallback). After this interface is invoked, packet capture records are not sent to the callback.(The local accumulated records that are not sent are discarded when packet capture is stopped.) This function waits for the callback that is being executed to return(the upper limit of timeout is 3s). The callback cannot be blocked indefinitely or userData cannot be released during execution. After the function is returned, the callback is not invoked with the userData. When a session is started, you cannot log out of the callback. You need to invoke [OH_TrafficFilter_StopCapture()](capi-net-trafficfilter-h.md#oh_trafficfilter_stopcapture) to stop packet capture. |
+| [int32_t OH_TrafficFilter_StartCapture(OH_TrafficFilter_CaptureSession \*session)](#oh_trafficfilter_startcapture) | Start a packet capture session, read packet capture records from the kernel ring buffer, and send the records through callback. After startup, packet capture records are continuously read from the kernel ring buffer and sent through registered callbacks. The callback must have been registered with [OH_TrafficFilter_RegisterCaptureCallback()](capi-net-trafficfilter-h.md#oh_trafficfilter_registercapturecallback) before starting, otherwise [OH_TRAFFICFILTER_ERROR_CAPTURE_ERROR](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) is returned. Stopped sessions can be started again. |
+| [int32_t OH_TrafficFilter_StopCapture(OH_TrafficFilter_CaptureSession \*session)](#oh_trafficfilter_stopcapture) | Stop the packet capture session. After the packet capture is stopped, the does not send packet capture records to the callback, and the local accumulated records that are not sent are discarded. Stopping a stopped session succeeds and no action is taken. |
+| [int32_t OH_TrafficFilter_DestroyCaptureSession(OH_TrafficFilter_CaptureSession \*session)](#oh_trafficfilter_destroycapturesession) | Destroy the packet capture session, delete the filtering rule, and release the ring buffer slot. When a session is destroyed, the filtering rule is deleted, the system ring buffer slot is released, and the ring buffer file descriptor of the session is closed. The handle becomes invalid and cannot be used again. This function waits for the callback that is being executed to return. The timeout limit is 3s. The session cannot be destroyed when it is started. You need to invoke [OH_TrafficFilter_StopCapture()](capi-net-trafficfilter-h.md#oh_trafficfilter_stopcapture) to stop packet capture. |
 
 ## Function description
 
@@ -439,5 +446,223 @@ Unregisters the packet callback function.
 | Type | Description |
 | -- | -- |
 | int32_t | <ul><li>[OH_TRAFFICFILTER_OK](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode): Success.</li> <li>[OH_TRAFFICFILTER_ERROR_PERMISSION_DENIED](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode): Permission denied.</li> <li>[OH_TRAFFICFILTER_ERROR_INVALID_PARAM](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode): **controller** is NULL.</li></ul> |
+
+### OH_TrafficFilter_CreateCaptureSession()
+
+```c
+int32_t OH_TrafficFilter_CreateCaptureSession(const OH_TrafficFilter_CaptureConfig *config, OH_TrafficFilter_CaptureSession **session)
+```
+
+**Description**
+
+Create an off-line packet capture session to send copies of the packets that match the filtering conditions to the application process. The bypass packet capture session consists of a filtering rule and an independent kernel ring buffer. The bypass packet capture session is used to send copies of packets that match the filtering conditions to the application process without affecting the forwarding of original packets. After a session is created, filtering rules and ring buffers are created by the system. The file descriptors of the ring buffers are held and used by the system and are not provided to the caller. Packet capture records are sent through the [OH_TrafficFilter_RegisterCaptureCallback()](capi-net-trafficfilter-h.md#oh_trafficfilter_registercapturecallback) registered callback. Resource management: Each session occupies a ring buffer slot. In the current version, the system supports a maximum of five sessions, and a single application UID(invoking party UID) supports a maximum of two concurrent sessions. [OH_TrafficFilter_DestroyCaptureSession()](capi-net-trafficfilter-h.md#oh_trafficfilter_destroycapturesession) must be invoked to release resources. Sessions do not automatically expire and occupy slots before being destroyed. The application process is reclaimed by the system after it exits. If the function fails, no valid session is returned.
+
+<!--Device-int32_t OH_TrafficFilter_CreateCaptureSession(const OH_TrafficFilter_CaptureConfig *config, OH_TrafficFilter_CaptureSession **session)--><!--Device-int32_t OH_TrafficFilter_CreateCaptureSession(const OH_TrafficFilter_CaptureConfig *config, OH_TrafficFilter_CaptureSession **session)-End-->
+
+**System capability**: SystemCapability.Communication.NetManager.NetFirewall
+
+**Required permission**: ohos.permission.kernel.TRAFFIC_FILTER
+
+**Since**: 26.1.0
+
+**Resource release**: [OH_TrafficFilter_DestroyCaptureSession()](#oh_trafficfilter_destroycapturesession)
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [const OH_TrafficFilter_CaptureConfig](capi-trafficfilter-oh-trafficfilter-captureconfig.md) \*config | [in] Packet capture configuration parameters. The value cannot be NULL. Run the memset command to clear the size field and set the size field. |
+| [OH_TrafficFilter_CaptureSession](capi-trafficfilter-oh-trafficfilter-capturesession.md) \*\*session | [out] Output parameter. If the packet capture is successful, this parameter is the session handle. |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| int32_t | <ul><li>[OH_TRAFFICFILTER_OK](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - Success. </li> <li>[OH_TRAFFICFILTER_ERROR_PERMISSION_DENIED](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - Missing permission. </li> <li>[OH_TRAFFICFILTER_ERROR_INVALID_PARAM](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - The config or session is NULL, or the config field is invalid. (For example, the packet capture direction or protocol value is invalid, the address family of the source IP address is inconsistent with that of the destination IP address, and port filtering is configured for ICMP/ICMPv6.) NIC index [0, 65535]) </li> <li>[OH_TRAFFICFILTER_ERROR_CAPTURE_SESSION_LIMIT](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - System global session limit reached (5) or maximum number of UID sessions for a single application (two). </li> <li>[OH_TRAFFICFILTER_ERROR_CAPTURE_ERROR](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - Internal error of the packet capture service (service unavailable, IPC invoking failure, or resource allocation failure) </li></ul> |
+
+### OH_TrafficFilter_UpdateCaptureConfig()
+
+```c
+int32_t OH_TrafficFilter_UpdateCaptureConfig(OH_TrafficFilter_CaptureSession *session, const OH_TrafficFilter_CaptureConfig *config)
+```
+
+**Description**
+
+Update the filtering rules for packet capture sessions. The UID, packet capture direction, protocol, maximum number of bytes that can be captured in each packet, source/destination IP address, port range, and interface index of a session can be updated. The session cannot be updated when it is started. You need to invoke [OH_TrafficFilter_StopCapture()](capi-net-trafficfilter-h.md#oh_trafficfilter_stopcapture) to stop packet capture. After a packet capture session is created, the pcapHeader configuration cannot be modified. If the new pcapHeader value is different from that when the session is created(the value of one pcapHeader is 0 and the value of the other pcapHeader is not 0), [OH_TRAFFICFILTER_ERROR_INVALID_PARAM](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) is returned.
+
+<!--Device-int32_t OH_TrafficFilter_UpdateCaptureConfig(OH_TrafficFilter_CaptureSession *session, const OH_TrafficFilter_CaptureConfig *config)--><!--Device-int32_t OH_TrafficFilter_UpdateCaptureConfig(OH_TrafficFilter_CaptureSession *session, const OH_TrafficFilter_CaptureConfig *config)-End-->
+
+**System capability**: SystemCapability.Communication.NetManager.NetFirewall
+
+**Required permission**: ohos.permission.kernel.TRAFFIC_FILTER
+
+**Since**: 26.1.0
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [OH_TrafficFilter_CaptureSession](capi-trafficfilter-oh-trafficfilter-capturesession.md) \*session | [in] Packet capture session handle, which is created by using [OH_TrafficFilter_CreateCaptureSession()](capi-net-trafficfilter-h.md#oh_trafficfilter_createcapturesession). |
+| [const OH_TrafficFilter_CaptureConfig](capi-trafficfilter-oh-trafficfilter-captureconfig.md) \*config | [in] New packet capture configuration. The value cannot be NULL. Run the memset command to clear the size field and set the size field. |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| int32_t | <ul><li>[OH_TRAFFICFILTER_OK](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - Success. </li> <li>[OH_TRAFFICFILTER_ERROR_PERMISSION_DENIED](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - Missing permission. </li> <li>[OH_TRAFFICFILTER_ERROR_INVALID_PARAM](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - If the session or config is NULL, the config field is invalid, The value of * or pcapHeader is different from that when the session is created (one is 0 and the other is not 0). </li> <li>[OH_TRAFFICFILTER_ERROR_NOT_FOUND](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - The specified session handle was not found. </li> <li>[OH_TRAFFICFILTER_ERROR_CAPTURE_ERROR](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - The session is started and is invoked in the packet capture callback, or an internal error occurs in the packet capture service. </li></ul> |
+
+### OH_TrafficFilter_RegisterCaptureCallback()
+
+```c
+int32_t OH_TrafficFilter_RegisterCaptureCallback(OH_TrafficFilter_CaptureSession *session, OH_TrafficFilter_CaptureCallback callback, void *userData)
+```
+
+**Description**
+
+Registers the packet capture record callback. This callback is triggered each time a packet capture record is obtained from the ring buffer. This function is used to set the callback status of a session in the system. This function must be completed before [OH_TrafficFilter_StartCapture()](capi-net-trafficfilter-h.md#oh_trafficfilter_startcapture) is called. Invoking this function repeatedly replaces the existing callback. When a session is started, the callback cannot be changed. You need to invoke [OH_TrafficFilter_StopCapture()](capi-net-trafficfilter-h.md#oh_trafficfilter_stopcapture) to stop packet capture.
+
+<!--Device-int32_t OH_TrafficFilter_RegisterCaptureCallback(OH_TrafficFilter_CaptureSession *session, OH_TrafficFilter_CaptureCallback callback, void *userData)--><!--Device-int32_t OH_TrafficFilter_RegisterCaptureCallback(OH_TrafficFilter_CaptureSession *session, OH_TrafficFilter_CaptureCallback callback, void *userData)-End-->
+
+**System capability**: SystemCapability.Communication.NetManager.NetFirewall
+
+**Required permission**: ohos.permission.kernel.TRAFFIC_FILTER
+
+**Since**: 26.1.0
+
+**Resource release**: [OH_TrafficFilter_UnregisterCaptureCallback()](#oh_trafficfilter_unregistercapturecallback)
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [OH_TrafficFilter_CaptureSession](capi-trafficfilter-oh-trafficfilter-capturesession.md) \*session | [in] Packet capture session handle, which is created by using [OH_TrafficFilter_CreateCaptureSession()](capi-net-trafficfilter-h.md#oh_trafficfilter_createcapturesession). |
+| [OH_TrafficFilter_CaptureCallback](capi-net-trafficfilter-type-h.md#oh_trafficfilter_capturecallback) callback | [in] Callback function triggered when a record is captured. The value cannot be NULL. The callback function cannot be blocked infinitely.(The upper limit of timeout is 3s. The current data will be cleared after timeout.), and the next callback is not triggered before the previous callback is returned. |
+| void \*userData | [in] User data sent back to the callback. This data is held by the caller and must remain valid until the callback is replaced, deregistered, or the session is destroyed and the corresponding ongoing callback is completed. |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| int32_t | <ul><li>[OH_TRAFFICFILTER_OK](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - Success, existing callbacks will be replaced. </li> <li>[OH_TRAFFICFILTER_ERROR_PERMISSION_DENIED](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - Missing permission. </li> <li>[OH_TRAFFICFILTER_ERROR_INVALID_PARAM](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - The session or callback is NULL. </li> <li>[OH_TRAFFICFILTER_ERROR_NOT_FOUND](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - The specified session handle was not found. </li> <li>[OH_TRAFFICFILTER_ERROR_CAPTURE_ERROR](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - The session is started and is invoked in the packet capture callback, or an internal error occurs in the packet capture service. </li></ul> |
+
+### OH_TrafficFilter_UnregisterCaptureCallback()
+
+```c
+int32_t OH_TrafficFilter_UnregisterCaptureCallback(OH_TrafficFilter_CaptureSession *session)
+```
+
+**Description**
+
+Callback for deregistering packet capture records. Deregisters the callback registered by [OH_TrafficFilter_RegisterCaptureCallback()](capi-net-trafficfilter-h.md#oh_trafficfilter_registercapturecallback). After this interface is invoked, packet capture records are not sent to the callback.(The local accumulated records that are not sent are discarded when packet capture is stopped.) This function waits for the callback that is being executed to return(the upper limit of timeout is 3s). The callback cannot be blocked indefinitely or userData cannot be released during execution. After the function is returned, the callback is not invoked with the userData. When a session is started, you cannot log out of the callback. You need to invoke [OH_TrafficFilter_StopCapture()](capi-net-trafficfilter-h.md#oh_trafficfilter_stopcapture) to stop packet capture.
+
+<!--Device-int32_t OH_TrafficFilter_UnregisterCaptureCallback(OH_TrafficFilter_CaptureSession *session)--><!--Device-int32_t OH_TrafficFilter_UnregisterCaptureCallback(OH_TrafficFilter_CaptureSession *session)-End-->
+
+**System capability**: SystemCapability.Communication.NetManager.NetFirewall
+
+**Required permission**: ohos.permission.kernel.TRAFFIC_FILTER
+
+**Since**: 26.1.0
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [OH_TrafficFilter_CaptureSession](capi-trafficfilter-oh-trafficfilter-capturesession.md) \*session | [in] Packet capture session handle, which is created by using [OH_TrafficFilter_CreateCaptureSession()](capi-net-trafficfilter-h.md#oh_trafficfilter_createcapturesession). |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| int32_t | <ul><li>[OH_TRAFFICFILTER_OK](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - Success. </li> <li>[OH_TRAFFICFILTER_ERROR_PERMISSION_DENIED](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - Missing permission. </li> <li>[OH_TRAFFICFILTER_ERROR_INVALID_PARAM](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - The session is NULL. </li> <li>[OH_TRAFFICFILTER_ERROR_NOT_FOUND](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - The specified session handle was not found. </li> <li>[OH_TRAFFICFILTER_ERROR_CAPTURE_ERROR](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - The session is started and is invoked in the packet capture callback, or an internal error occurs in the packet capture service. </li></ul> |
+
+### OH_TrafficFilter_StartCapture()
+
+```c
+int32_t OH_TrafficFilter_StartCapture(OH_TrafficFilter_CaptureSession *session)
+```
+
+**Description**
+
+Start a packet capture session, read packet capture records from the kernel ring buffer, and send the records through callback. After startup, packet capture records are continuously read from the kernel ring buffer and sent through registered callbacks. The callback must have been registered with [OH_TrafficFilter_RegisterCaptureCallback()](capi-net-trafficfilter-h.md#oh_trafficfilter_registercapturecallback) before starting, otherwise [OH_TRAFFICFILTER_ERROR_CAPTURE_ERROR](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) is returned. Stopped sessions can be started again.
+
+<!--Device-int32_t OH_TrafficFilter_StartCapture(OH_TrafficFilter_CaptureSession *session)--><!--Device-int32_t OH_TrafficFilter_StartCapture(OH_TrafficFilter_CaptureSession *session)-End-->
+
+**System capability**: SystemCapability.Communication.NetManager.NetFirewall
+
+**Required permission**: ohos.permission.kernel.TRAFFIC_FILTER
+
+**Since**: 26.1.0
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [OH_TrafficFilter_CaptureSession](capi-trafficfilter-oh-trafficfilter-capturesession.md) \*session | [in] Packet capture session handle, which is created by using [OH_TrafficFilter_CreateCaptureSession()](capi-net-trafficfilter-h.md#oh_trafficfilter_createcapturesession). |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| int32_t | <ul><li>[OH_TRAFFICFILTER_OK](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - Success. </li> <li>[OH_TRAFFICFILTER_ERROR_PERMISSION_DENIED](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - Missing permission. </li> <li>[OH_TRAFFICFILTER_ERROR_INVALID_PARAM](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - The session is NULL. </li> <li>[OH_TRAFFICFILTER_ERROR_NOT_FOUND](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - The specified session handle was not found. </li> <li>[OH_TRAFFICFILTER_ERROR_CAPTURE_ERROR](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - Session unregistered callback, session started, This API is invoked in the packet capture callback or an internal error occurs in the packet capture service. </li></ul> |
+
+### OH_TrafficFilter_StopCapture()
+
+```c
+int32_t OH_TrafficFilter_StopCapture(OH_TrafficFilter_CaptureSession *session)
+```
+
+**Description**
+
+Stop the packet capture session. After the packet capture is stopped, the does not send packet capture records to the callback, and the local accumulated records that are not sent are discarded. Stopping a stopped session succeeds and no action is taken.
+
+<!--Device-int32_t OH_TrafficFilter_StopCapture(OH_TrafficFilter_CaptureSession *session)--><!--Device-int32_t OH_TrafficFilter_StopCapture(OH_TrafficFilter_CaptureSession *session)-End-->
+
+**System capability**: SystemCapability.Communication.NetManager.NetFirewall
+
+**Required permission**: ohos.permission.kernel.TRAFFIC_FILTER
+
+**Since**: 26.1.0
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [OH_TrafficFilter_CaptureSession](capi-trafficfilter-oh-trafficfilter-capturesession.md) \*session | [in] Packet capture session handle, which is created by using [OH_TrafficFilter_CreateCaptureSession()](capi-net-trafficfilter-h.md#oh_trafficfilter_createcapturesession). |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| int32_t | <ul><li>[OH_TRAFFICFILTER_OK](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - Success. Stopping a stopped session also succeeds with no action. </li> <li>[OH_TRAFFICFILTER_ERROR_PERMISSION_DENIED](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - Missing permission. </li> <li>[OH_TRAFFICFILTER_ERROR_INVALID_PARAM](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - The session is NULL. </li> <li>[OH_TRAFFICFILTER_ERROR_NOT_FOUND](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - The specified session handle was not found. </li> <li>[OH_TRAFFICFILTER_ERROR_CAPTURE_ERROR](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - The session is never started and is invoked in the packet capture callback, or an internal error occurs in the packet capture service. </li></ul> |
+
+### OH_TrafficFilter_DestroyCaptureSession()
+
+```c
+int32_t OH_TrafficFilter_DestroyCaptureSession(OH_TrafficFilter_CaptureSession *session)
+```
+
+**Description**
+
+Destroy the packet capture session, delete the filtering rule, and release the ring buffer slot. When a session is destroyed, the filtering rule is deleted, the system ring buffer slot is released, and the ring buffer file descriptor of the session is closed. The handle becomes invalid and cannot be used again. This function waits for the callback that is being executed to return. The timeout limit is 3s. The session cannot be destroyed when it is started. You need to invoke [OH_TrafficFilter_StopCapture()](capi-net-trafficfilter-h.md#oh_trafficfilter_stopcapture) to stop packet capture.
+
+<!--Device-int32_t OH_TrafficFilter_DestroyCaptureSession(OH_TrafficFilter_CaptureSession *session)--><!--Device-int32_t OH_TrafficFilter_DestroyCaptureSession(OH_TrafficFilter_CaptureSession *session)-End-->
+
+**System capability**: SystemCapability.Communication.NetManager.NetFirewall
+
+**Required permission**: ohos.permission.kernel.TRAFFIC_FILTER
+
+**Since**: 26.1.0
+
+**Parameters**:
+
+| Parameter | Description |
+| -- | -- |
+| [OH_TrafficFilter_CaptureSession](capi-trafficfilter-oh-trafficfilter-capturesession.md) \*session | [in] Packet capture session handle, which is created by using [OH_TrafficFilter_CreateCaptureSession()](capi-net-trafficfilter-h.md#oh_trafficfilter_createcapturesession). |
+
+**Returns**:
+
+| Type | Description |
+| -- | -- |
+| int32_t | <ul><li>[OH_TRAFFICFILTER_OK](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - Success. </li> <li>[OH_TRAFFICFILTER_ERROR_PERMISSION_DENIED](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - Missing permission. </li> <li>[OH_TRAFFICFILTER_ERROR_INVALID_PARAM](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - The session is NULL. </li> <li>[OH_TRAFFICFILTER_ERROR_NOT_FOUND](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - The specified session handle was not found. </li> <li>[OH_TRAFFICFILTER_ERROR_CAPTURE_ERROR](capi-net-trafficfilter-type-h.md#oh_trafficfilter_errcode) - The session is started and is invoked in the packet capture callback, or an internal error occurs in the packet capture service. </li></ul> |
 
 

@@ -145,7 +145,7 @@ endAxis(axis: Axis): Promise<void>
 moveTo(displayId: number, displayX: number, displayY: number): Promise<void>
 ```
 
-将鼠标光标移动到指定的显示器坐标。使用Promise异步回调。
+将鼠标光标移动到指定的屏幕坐标。使用Promise异步回调。
 
 **起始版本：** 26.0.0
 
@@ -162,9 +162,9 @@ moveTo(displayId: number, displayX: number, displayY: number): Promise<void>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| displayId | number | 是 | 目标显示器ID。 |
-| displayX | number | 是 | 目标位置相对于显示器左边缘的X坐标，单位为像素（px）。若超出显示器有效范围，则实际坐标值会规约到有效范围[0, 显示器宽度-1]。 |
-| displayY | number | 是 | 目标位置相对于显示器上边缘的Y坐标，单位为像素（px）。若超出显示器有效范围，则实际坐标值会规约到有效范围[0, 显示器高度-1]。 |
+| displayId | number | 是 | 目标屏幕ID。 |
+| displayX | number | 是 | 目标位置相对于屏幕左边缘的X坐标，单位为像素（px）。若超出屏幕有效范围，则实际坐标值会规约到有效范围[0, 屏幕宽度-1]。 |
+| displayY | number | 是 | 目标位置相对于屏幕上边缘的Y坐标，单位为像素（px）。若超出屏幕有效范围，则实际坐标值会规约到有效范围[0, 屏幕高度-1]。 |
 
 **返回值：**
 
@@ -177,7 +177,7 @@ moveTo(displayId: number, displayX: number, displayY: number): Promise<void>
 | 错误码ID | 错误信息 |
 | --- | --- |
 | [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
-| [4300002](../errorcode-inputeventclient.md#4300002-显示器不存在) | The display does not exist. |
+| [4300002](../errorcode-inputeventclient.md#4300002-屏幕不存在) | The display does not exist. |
 | [3800001](../errorcode-infraredemitter.md#3800001-多模输入服务内部错误) | Input service exception. |
 
 **示例**

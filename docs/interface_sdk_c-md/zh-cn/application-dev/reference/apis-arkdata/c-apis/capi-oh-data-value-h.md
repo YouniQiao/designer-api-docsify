@@ -34,28 +34,28 @@
 | -- | -- |
 | [OH_Data_Value \*OH_Value_Create(void)](#oh_value_create) | 创建OH_Data_Value实例，用于存储单条键值对数据。 |
 | [int OH_Value_Destroy(OH_Data_Value \*value)](#oh_value_destroy) | 销毁OH_Data_Value对象。 |
-| [int OH_Value_PutNull(OH_Data_Value \*value)](#oh_value_putnull) | 添加空数据。 |
-| [int OH_Value_PutInt(OH_Data_Value \*value, int64_t val)](#oh_value_putint) | 添加整型数据。 |
-| [int OH_Value_PutReal(OH_Data_Value \*value, double val)](#oh_value_putreal) | 添加REAL类型数据。 |
-| [int OH_Value_PutText(OH_Data_Value \*value, const char \*val)](#oh_value_puttext) | 添加字符串类型数据。 |
-| [int OH_Value_PutBlob(OH_Data_Value \*value, const unsigned char \*val, size_t length)](#oh_value_putblob) | 添加BLOB类型数据。 |
-| [int OH_Value_PutAsset(OH_Data_Value \*value, const Data_Asset \*val)](#oh_value_putasset) | 添加ASSET类型数据。 |
-| [int OH_Value_PutAssets(OH_Data_Value \*value, const Data_Asset \*const \*val, size_t length)](#oh_value_putassets) | 添加ASSETS类型数据。 |
-| [int OH_Value_PutFloatVector(OH_Data_Value \*value, const float \*val, size_t length)](#oh_value_putfloatvector) | 添加float数组类型数据。 |
-| [int OH_Value_PutUnlimitedInt(OH_Data_Value \*value, int sign, const uint64_t \*trueForm, size_t length)](#oh_value_putunlimitedint) | 添加任意长度的整型数组数据。 |
-| [int OH_Value_GetType(OH_Data_Value \*value, OH_ColumnType \*type)](#oh_value_gettype) | 获取数据类型。 |
-| [int OH_Value_IsNull(OH_Data_Value \*value, bool \*val)](#oh_value_isnull) | 检查数据是否为空。 |
-| [int OH_Value_GetInt(OH_Data_Value \*value, int64_t \*val)](#oh_value_getint) | 获取整型数据。 |
-| [int OH_Value_GetReal(OH_Data_Value \*value, double \*val)](#oh_value_getreal) | 获取REAL类型数据。 |
-| [int OH_Value_GetText(OH_Data_Value \*value, const char \*\*val)](#oh_value_gettext) | 获取字符串类型数据。 |
-| [int OH_Value_GetBlob(OH_Data_Value \*value, const uint8_t \*\*val, size_t \*length)](#oh_value_getblob) | 获取BLOB类型数据。 |
-| [int OH_Value_GetAsset(OH_Data_Value \*value, Data_Asset \*val)](#oh_value_getasset) | 获取ASSET类型数据。 |
-| [int OH_Value_GetAssetsCount(OH_Data_Value \*value, size_t \*length)](#oh_value_getassetscount) | 获取ASSETS类型数据的大小。 |
-| [int OH_Value_GetAssets(OH_Data_Value \*value, Data_Asset \*\*val, size_t inLen, size_t \*outLen)](#oh_value_getassets) | 获取ASSETS类型数据。 |
-| [int OH_Value_GetFloatVectorCount(OH_Data_Value \*value, size_t \*length)](#oh_value_getfloatvectorcount) | 获取float数组类型数据的大小。 |
-| [int OH_Value_GetFloatVector(OH_Data_Value \*value, float \*val, size_t inLen, size_t \*outLen)](#oh_value_getfloatvector) | 获取float数组类型数据。 |
-| [int OH_Value_GetUnlimitedIntBand(OH_Data_Value \*value, size_t \*length)](#oh_value_getunlimitedintband) | 获取任意长度的整型数据的大小。 |
-| [int OH_Value_GetUnlimitedInt(OH_Data_Value \*value, int \*sign, uint64_t \*trueForm, size_t inLen, size_t \*outLen)](#oh_value_getunlimitedint) | 获取任意长度的整型数据。 |
+| [int OH_Value_PutNull(OH_Data_Value \*value)](#oh_value_putnull) | 添加空数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。 |
+| [int OH_Value_PutInt(OH_Data_Value \*value, int64_t val)](#oh_value_putint) | 添加整型数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。 |
+| [int OH_Value_PutReal(OH_Data_Value \*value, double val)](#oh_value_putreal) | 添加REAL类型数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。 |
+| [int OH_Value_PutText(OH_Data_Value \*value, const char \*val)](#oh_value_puttext) | 添加字符串类型数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。 |
+| [int OH_Value_PutBlob(OH_Data_Value \*value, const unsigned char \*val, size_t length)](#oh_value_putblob) | 添加BLOB类型数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。 |
+| [int OH_Value_PutAsset(OH_Data_Value \*value, const Data_Asset \*val)](#oh_value_putasset) | 添加ASSET类型数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。 |
+| [int OH_Value_PutAssets(OH_Data_Value \*value, const Data_Asset \*const \*val, size_t length)](#oh_value_putassets) | 添加ASSETS类型数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。 |
+| [int OH_Value_PutFloatVector(OH_Data_Value \*value, const float \*val, size_t length)](#oh_value_putfloatvector) | 添加float数组类型数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。 |
+| [int OH_Value_PutUnlimitedInt(OH_Data_Value \*value, int sign, const uint64_t \*trueForm, size_t length)](#oh_value_putunlimitedint) | 添加任意长度的整型数组数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。 |
+| [int OH_Value_GetType(OH_Data_Value \*value, OH_ColumnType \*type)](#oh_value_gettype) | 获取数据类型。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。 |
+| [int OH_Value_IsNull(OH_Data_Value \*value, bool \*val)](#oh_value_isnull) | 检查数据是否为空。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。 |
+| [int OH_Value_GetInt(OH_Data_Value \*value, int64_t \*val)](#oh_value_getint) | 获取整型数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。 |
+| [int OH_Value_GetReal(OH_Data_Value \*value, double \*val)](#oh_value_getreal) | 获取REAL类型数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。 |
+| [int OH_Value_GetText(OH_Data_Value \*value, const char \*\*val)](#oh_value_gettext) | 获取字符串类型数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。 |
+| [int OH_Value_GetBlob(OH_Data_Value \*value, const uint8_t \*\*val, size_t \*length)](#oh_value_getblob) | 获取BLOB类型数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。 |
+| [int OH_Value_GetAsset(OH_Data_Value \*value, Data_Asset \*val)](#oh_value_getasset) | 获取ASSET类型数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。 |
+| [int OH_Value_GetAssetsCount(OH_Data_Value \*value, size_t \*length)](#oh_value_getassetscount) | 获取ASSETS类型数据的大小。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。 |
+| [int OH_Value_GetAssets(OH_Data_Value \*value, Data_Asset \*\*val, size_t inLen, size_t \*outLen)](#oh_value_getassets) | 获取ASSETS类型数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。 |
+| [int OH_Value_GetFloatVectorCount(OH_Data_Value \*value, size_t \*length)](#oh_value_getfloatvectorcount) | 获取float数组类型数据的大小。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。 |
+| [int OH_Value_GetFloatVector(OH_Data_Value \*value, float \*val, size_t inLen, size_t \*outLen)](#oh_value_getfloatvector) | 获取float数组类型数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。 |
+| [int OH_Value_GetUnlimitedIntBand(OH_Data_Value \*value, size_t \*length)](#oh_value_getunlimitedintband) | 获取任意长度的整型数据的大小。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。 |
+| [int OH_Value_GetUnlimitedInt(OH_Data_Value \*value, int \*sign, uint64_t \*trueForm, size_t inLen, size_t \*outLen)](#oh_value_getunlimitedint) | 获取任意长度的整型数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。 |
 
 ## 枚举类型说明
 
@@ -153,7 +153,7 @@ int OH_Value_PutNull(OH_Data_Value *value)
 
 **描述：**
 
-添加空数据。
+添加空数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。
 
 <!--Device-int OH_Value_PutNull(OH_Data_Value *value)--><!--Device-int OH_Value_PutNull(OH_Data_Value *value)-End-->
 
@@ -181,7 +181,7 @@ int OH_Value_PutInt(OH_Data_Value *value, int64_t val)
 
 **描述：**
 
-添加整型数据。
+添加整型数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。
 
 <!--Device-int OH_Value_PutInt(OH_Data_Value *value, int64_t val)--><!--Device-int OH_Value_PutInt(OH_Data_Value *value, int64_t val)-End-->
 
@@ -210,7 +210,7 @@ int OH_Value_PutReal(OH_Data_Value *value, double val)
 
 **描述：**
 
-添加REAL类型数据。
+添加REAL类型数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。
 
 <!--Device-int OH_Value_PutReal(OH_Data_Value *value, double val)--><!--Device-int OH_Value_PutReal(OH_Data_Value *value, double val)-End-->
 
@@ -239,7 +239,7 @@ int OH_Value_PutText(OH_Data_Value *value, const char *val)
 
 **描述：**
 
-添加字符串类型数据。
+添加字符串类型数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。
 
 <!--Device-int OH_Value_PutText(OH_Data_Value *value, const char *val)--><!--Device-int OH_Value_PutText(OH_Data_Value *value, const char *val)-End-->
 
@@ -268,7 +268,7 @@ int OH_Value_PutBlob(OH_Data_Value *value, const unsigned char *val, size_t leng
 
 **描述：**
 
-添加BLOB类型数据。
+添加BLOB类型数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。
 
 <!--Device-int OH_Value_PutBlob(OH_Data_Value *value, const unsigned char *val, size_t length)--><!--Device-int OH_Value_PutBlob(OH_Data_Value *value, const unsigned char *val, size_t length)-End-->
 
@@ -298,7 +298,7 @@ int OH_Value_PutAsset(OH_Data_Value *value, const Data_Asset *val)
 
 **描述：**
 
-添加ASSET类型数据。
+添加ASSET类型数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。
 
 <!--Device-int OH_Value_PutAsset(OH_Data_Value *value, const Data_Asset *val)--><!--Device-int OH_Value_PutAsset(OH_Data_Value *value, const Data_Asset *val)-End-->
 
@@ -327,7 +327,7 @@ int OH_Value_PutAssets(OH_Data_Value *value, const Data_Asset *const *val, size_
 
 **描述：**
 
-添加ASSETS类型数据。
+添加ASSETS类型数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。
 
 <!--Device-int OH_Value_PutAssets(OH_Data_Value *value, const Data_Asset *const *val, size_t length)--><!--Device-int OH_Value_PutAssets(OH_Data_Value *value, const Data_Asset *const *val, size_t length)-End-->
 
@@ -357,7 +357,7 @@ int OH_Value_PutFloatVector(OH_Data_Value *value, const float *val, size_t lengt
 
 **描述：**
 
-添加float数组类型数据。
+添加float数组类型数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。
 
 <!--Device-int OH_Value_PutFloatVector(OH_Data_Value *value, const float *val, size_t length)--><!--Device-int OH_Value_PutFloatVector(OH_Data_Value *value, const float *val, size_t length)-End-->
 
@@ -387,7 +387,7 @@ int OH_Value_PutUnlimitedInt(OH_Data_Value *value, int sign, const uint64_t *tru
 
 **描述：**
 
-添加任意长度的整型数组数据。
+添加任意长度的整型数组数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。
 
 <!--Device-int OH_Value_PutUnlimitedInt(OH_Data_Value *value, int sign, const uint64_t *trueForm, size_t length)--><!--Device-int OH_Value_PutUnlimitedInt(OH_Data_Value *value, int sign, const uint64_t *trueForm, size_t length)-End-->
 
@@ -418,7 +418,7 @@ int OH_Value_GetType(OH_Data_Value *value, OH_ColumnType *type)
 
 **描述：**
 
-获取数据类型。
+获取数据类型。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。
 
 <!--Device-int OH_Value_GetType(OH_Data_Value *value, OH_ColumnType *type)--><!--Device-int OH_Value_GetType(OH_Data_Value *value, OH_ColumnType *type)-End-->
 
@@ -447,7 +447,7 @@ int OH_Value_IsNull(OH_Data_Value *value, bool *val)
 
 **描述：**
 
-检查数据是否为空。
+检查数据是否为空。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。
 
 <!--Device-int OH_Value_IsNull(OH_Data_Value *value, bool *val)--><!--Device-int OH_Value_IsNull(OH_Data_Value *value, bool *val)-End-->
 
@@ -476,7 +476,7 @@ int OH_Value_GetInt(OH_Data_Value *value, int64_t *val)
 
 **描述：**
 
-获取整型数据。
+获取整型数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。
 
 <!--Device-int OH_Value_GetInt(OH_Data_Value *value, int64_t *val)--><!--Device-int OH_Value_GetInt(OH_Data_Value *value, int64_t *val)-End-->
 
@@ -505,7 +505,7 @@ int OH_Value_GetReal(OH_Data_Value *value, double *val)
 
 **描述：**
 
-获取REAL类型数据。
+获取REAL类型数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。
 
 <!--Device-int OH_Value_GetReal(OH_Data_Value *value, double *val)--><!--Device-int OH_Value_GetReal(OH_Data_Value *value, double *val)-End-->
 
@@ -534,7 +534,7 @@ int OH_Value_GetText(OH_Data_Value *value, const char **val)
 
 **描述：**
 
-获取字符串类型数据。
+获取字符串类型数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。
 
 <!--Device-int OH_Value_GetText(OH_Data_Value *value, const char **val)--><!--Device-int OH_Value_GetText(OH_Data_Value *value, const char **val)-End-->
 
@@ -563,7 +563,7 @@ int OH_Value_GetBlob(OH_Data_Value *value, const uint8_t **val, size_t *length)
 
 **描述：**
 
-获取BLOB类型数据。
+获取BLOB类型数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。
 
 <!--Device-int OH_Value_GetBlob(OH_Data_Value *value, const uint8_t **val, size_t *length)--><!--Device-int OH_Value_GetBlob(OH_Data_Value *value, const uint8_t **val, size_t *length)-End-->
 
@@ -593,7 +593,7 @@ int OH_Value_GetAsset(OH_Data_Value *value, Data_Asset *val)
 
 **描述：**
 
-获取ASSET类型数据。
+获取ASSET类型数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。
 
 <!--Device-int OH_Value_GetAsset(OH_Data_Value *value, Data_Asset *val)--><!--Device-int OH_Value_GetAsset(OH_Data_Value *value, Data_Asset *val)-End-->
 
@@ -622,7 +622,7 @@ int OH_Value_GetAssetsCount(OH_Data_Value *value, size_t *length)
 
 **描述：**
 
-获取ASSETS类型数据的大小。
+获取ASSETS类型数据的大小。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。
 
 <!--Device-int OH_Value_GetAssetsCount(OH_Data_Value *value, size_t *length)--><!--Device-int OH_Value_GetAssetsCount(OH_Data_Value *value, size_t *length)-End-->
 
@@ -651,7 +651,7 @@ int OH_Value_GetAssets(OH_Data_Value *value, Data_Asset **val, size_t inLen, siz
 
 **描述：**
 
-获取ASSETS类型数据。
+获取ASSETS类型数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。
 
 <!--Device-int OH_Value_GetAssets(OH_Data_Value *value, Data_Asset **val, size_t inLen, size_t *outLen)--><!--Device-int OH_Value_GetAssets(OH_Data_Value *value, Data_Asset **val, size_t inLen, size_t *outLen)-End-->
 
@@ -687,7 +687,7 @@ int OH_Value_GetFloatVectorCount(OH_Data_Value *value, size_t *length)
 
 **描述：**
 
-获取float数组类型数据的大小。
+获取float数组类型数据的大小。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。
 
 <!--Device-int OH_Value_GetFloatVectorCount(OH_Data_Value *value, size_t *length)--><!--Device-int OH_Value_GetFloatVectorCount(OH_Data_Value *value, size_t *length)-End-->
 
@@ -716,7 +716,7 @@ int OH_Value_GetFloatVector(OH_Data_Value *value, float *val, size_t inLen, size
 
 **描述：**
 
-获取float数组类型数据。
+获取float数组类型数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。
 
 <!--Device-int OH_Value_GetFloatVector(OH_Data_Value *value, float *val, size_t inLen, size_t *outLen)--><!--Device-int OH_Value_GetFloatVector(OH_Data_Value *value, float *val, size_t inLen, size_t *outLen)-End-->
 
@@ -752,7 +752,7 @@ int OH_Value_GetUnlimitedIntBand(OH_Data_Value *value, size_t *length)
 
 **描述：**
 
-获取任意长度的整型数据的大小。
+获取任意长度的整型数据的大小。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。
 
 <!--Device-int OH_Value_GetUnlimitedIntBand(OH_Data_Value *value, size_t *length)--><!--Device-int OH_Value_GetUnlimitedIntBand(OH_Data_Value *value, size_t *length)-End-->
 
@@ -781,7 +781,7 @@ int OH_Value_GetUnlimitedInt(OH_Data_Value *value, int *sign, uint64_t *trueForm
 
 **描述：**
 
-获取任意长度的整型数据。
+获取任意长度的整型数据。<br> 不允许并发使用同一个OH_Data_Value对象，需由调用方自行同步保护。
 
 <!--Device-int OH_Value_GetUnlimitedInt(OH_Data_Value *value, int *sign, uint64_t *trueForm, size_t inLen, size_t *outLen)--><!--Device-int OH_Value_GetUnlimitedInt(OH_Data_Value *value, int *sign, uint64_t *trueForm, size_t inLen, size_t *outLen)-End-->
 

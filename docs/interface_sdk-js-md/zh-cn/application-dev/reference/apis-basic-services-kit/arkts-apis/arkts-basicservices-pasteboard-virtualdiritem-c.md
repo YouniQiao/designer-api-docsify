@@ -4,7 +4,7 @@
 class VirtualDirItem extends VirtualBaseItem
 ```
 
-虚拟文件夹的元数据。
+虚拟文件夹元数据，继承自[VirtualBaseItem](arkts-basicservices-pasteboard-virtualbaseitem-c.md)，type固定为DIR。文件夹仅用于组织虚拟文件树的层级结构，粘贴端按目录层级访问其中的文件时，仍会触发对应文件的[onRead](arkts-basicservices-pasteboard-virtualfileinfo-c.md#onread)回调获取数据。
 
 **继承/实现关系：** VirtualDirItem extends [VirtualBaseItem](arkts-basicservices-pasteboard-virtualbaseitem-c.md)
 
@@ -46,7 +46,7 @@ subItems?: Array<VirtualFileItem | VirtualDirItem>
 readonly type: VirtualItemType = VirtualItemType.DIR
 ```
 
-文件类型，值为[DIR](arkts-basicservices-pasteboard-virtualitemtype-e.md#dir)。
+继承自[VirtualBaseItem](arkts-basicservices-pasteboard-virtualbaseitem-c.md)。虚拟文件类型，固定为[DIR](arkts-basicservices-pasteboard-virtualitemtype-e.md#dir)。
 
 **类型：** [VirtualItemType](arkts-basicservices-pasteboard-virtualitemtype-e.md)
 

@@ -4,7 +4,7 @@
 class VirtualFileInfo
 ```
 
-虚拟文件信息。
+表示虚拟文件信息，用于流式文件复制。
 
 **起始版本：** 26.1.0
 
@@ -24,7 +24,7 @@ import { pasteboard } from '@kit.BasicServicesKit';
 itemInfo: VirtualFileItem | VirtualDirItem
 ```
 
-文件或文件夹的元数据。
+虚拟文件或虚拟文件夹的元数据。
 
 **类型：** [VirtualFileItem](arkts-basicservices-pasteboard-virtualfileitem-c.md) &#124; [VirtualDirItem](arkts-basicservices-pasteboard-virtualdiritem-c.md)
 
@@ -64,7 +64,7 @@ onCancel: VirtualFileOnCancel
 onRead: VirtualFileOnRead
 ```
 
-查询指定虚拟文件的文件内容的回调。
+按需读取指定虚拟文件内容的回调。
 
 **类型：** [VirtualFileOnRead](arkts-basicservices-pasteboard-virtualfileonread-t.md)
 

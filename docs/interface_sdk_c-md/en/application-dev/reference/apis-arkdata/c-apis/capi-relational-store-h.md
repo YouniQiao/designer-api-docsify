@@ -1195,7 +1195,7 @@ Inserts a row of data into the target table.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the rowId if success, returns a specific error code. <br>RDB_ERR - Indicates that the function execution exception. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. <br>Specific error codes can be referenced OH_Rdb_ErrCode. |
+| int | Returns the rowId if success, returns a specific error code. <br>RDB_ERR - Indicates that the function execution exception. This is a generic failure code: multiple failure scenarios, such as the target table not existing, a table constraint violation, or the database already closed, all return this error code, and the specific failure cause cannot be distinguished by the return value. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. <br>Specific error codes can be referenced OH_Rdb_ErrCode. |
 
 **Reference**:
 
@@ -1264,7 +1264,7 @@ Inserts a batch of data into the target table.<br> A maximum of 32766 parameters
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. <br>Returns RDB_OK if the execution is successful. <br>Returns RDB_E_ERROR database common error. <br>Returns RDB_E_INVALID_ARGS if invalid input parameter. <br>Returns RDB_E_ALREADY_CLOSED database already closed. <br>Returns RDB_E_WAL_SIZE_OVER_LIMIT the WAL file size over default limit. <br>Returns RDB_E_SQLITE_FULL SQLite: The database is full. <br>Returns RDB_E_SQLITE_CORRUPT database corrupted. <br>Returns RDB_E_SQLITE_PERM SQLite: Access permission denied. <br>Returns RDB_E_SQLITE_BUSY SQLite: The database file is locked. <br>Returns RDB_E_SQLITE_LOCKED SQLite: A table in the database is locked. <br>Returns RDB_E_SQLITE_NOMEM SQLite: The database is out of memory. <br>Returns RDB_E_SQLITE_READONLY SQLite: Attempt to write a readonly database. <br>Returns RDB_E_SQLITE_IOERR SQLite: Some kind of disk I/O error occurred. <br>Returns RDB_E_SQLITE_TOO_BIG SQLite: TEXT or BLOB exceeds size limit. <br>Returns RDB_E_SQLITE_MISMATCH SQLite: Data type mismatch. <br>Returns RDB_E_SQLITE_CONSTRAINT SQLite: Abort due to constraint violation. |
+| int | Returns the status code of the execution. <br>Returns RDB_OK if the execution is successful; changes is the number of rows actually inserted. <br>Returns RDB_E_SQLITE_CONSTRAINT if the insertion violates a constraint; changes is the number of rows actually inserted, which may be 0 or a partially successful count depending on the conflict resolution (RDB_CONFLICT_IGNORE skips conflicting rows and returns RDB_OK). <br>Returns RDB_E_INVALID_ARGS if invalid input parameter (including exceeding the parameter count limit of a single batch insert). <br>Returns RDB_E_ALREADY_CLOSED database already closed. <br>Returns RDB_E_DATABASE_BUSY database busy. <br>Returns RDB_E_SQLITE_BUSY SQLite: The database file is locked. <br>Returns RDB_E_SQLITE_LOCKED SQLite: A table in the database is locked. <br>Returns RDB_E_ERROR database common error. <br>For error codes other than RDB_OK and RDB_E_SQLITE_CONSTRAINT, changes is -1. |
 
 ### OH_Rdb_Update()
 
@@ -1294,7 +1294,7 @@ Updates data in the database based on specified conditions.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the number of rows changed if success, otherwise, returns a specific error code. <br>RDB_ERR - Indicates that the function execution exception. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. <br>Specific error codes can be referenced OH_Rdb_ErrCode. |
+| int | Returns the number of rows changed if success, otherwise, returns a specific error code. <br>RDB_ERR - Indicates that the function execution exception. This is a generic failure code: multiple failure scenarios, such as the target table not existing, a table constraint violation, or the database already closed, all return this error code, and the specific failure cause cannot be distinguished by the return value. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. <br>Specific error codes can be referenced OH_Rdb_ErrCode. |
 
 **Reference**:
 
@@ -1360,7 +1360,7 @@ Deletes data from the database based on specified conditions.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the number of rows changed if success, otherwise, returns a specific error code. <br>RDB_ERR - Indicates that the function execution exception. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. <br>Specific error codes can be referenced OH_Rdb_ErrCode. |
+| int | Returns the number of rows changed if success, otherwise, returns a specific error code. <br>RDB_ERR - Indicates that the function execution exception. This is a generic failure code: multiple failure scenarios, such as the target table not existing or the database already closed, all return this error code, and the specific failure cause cannot be distinguished by the return value. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. <br>Specific error codes can be referenced OH_Rdb_ErrCode. |
 
 **Reference**:
 
@@ -1674,7 +1674,7 @@ Begins a transaction in EXCLUSIVE mode.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. |
+| int | Returns the status code of the execution. <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. <br>RDB_E_STEP_RESULT_CLOSED - The database is already closed. <br>RDB_E_CON_OVER_LIMIT - The database connection count is used up. <br>RDB_E_NOT_SUPPORTED - The database is read-only or a vector database, and transactions are not supported. <br>RDB_E_WAL_SIZE_OVER_LIMIT - The WAL file size is over the default limit. <br>RDB_E_ERROR - Database common error. |
 
 **Reference**:
 
@@ -1707,7 +1707,7 @@ Rolls back a transaction in EXCLUSIVE mode.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. |
+| int | Returns the status code of the execution. <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. <br>RDB_E_NO_TRANSACTION_IN_SESSION - No transaction is currently active. <br>RDB_E_STEP_RESULT_CLOSED - The database is already closed. <br>RDB_E_CON_OVER_LIMIT - The database connection count is used up. <br>RDB_E_NOT_SUPPORTED - The database is read-only or a vector database, and transactions are not supported. <br>RDB_E_ERROR - Database common error. |
 
 **Reference**:
 
@@ -1740,7 +1740,7 @@ Commits a transaction in EXCLUSIVE mode.
 
 | Type | Description |
 | -- | -- |
-| int | Returns the status code of the execution. <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. |
+| int | Returns the status code of the execution. <br>RDB_OK - success. <br>RDB_E_INVALID_ARGS - The error code for common invalid args. <br>RDB_E_STEP_RESULT_CLOSED - The database is already closed. <br>RDB_E_CON_OVER_LIMIT - The database connection count is used up. <br>RDB_E_NOT_SUPPORTED - The database is read-only or a vector database, and transactions are not supported. <br>RDB_E_ERROR - Database common error. |
 
 **Reference**:
 
