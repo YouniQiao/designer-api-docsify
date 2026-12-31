@@ -40,7 +40,7 @@ descriptor: LaunchServiceDescriptor
 pid: number
 ```
 
-LaunchService进程的pid。0表示进程未在运行，大于0表示正在运行进程的pid。取值限定为整数。
+LaunchService进程的pid。0表示进程未在运行，大于0表示正在运行进程的pid。取值限定为非负整数。
 
 **类型：** number
 

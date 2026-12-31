@@ -24,7 +24,7 @@ import { webview } from '@kit.ArkWeb';
 historyRawUrl: string
 ```
 
-Original URL of the historical page.
+Original URL of the historical page, that is, the initially requested URL for navigation (falls back to the display URL if empty). When a redirect occurs, **historyRawUrl** is the pre-redirect URL and **historyUrl** is the post-redirect URL.
 
 **Type:** string
 

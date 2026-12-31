@@ -18,7 +18,7 @@ enum WebHttpCookieSameSitePolicy
 LAX = 1
 ```
 
-允许特定的跨站请求携带cookie，如某些get请求的导航场景。
+允许在安全请求方法（如GET）的顶级导航跨站请求中携带cookie。
 
 **起始版本：** 23
 
@@ -32,7 +32,7 @@ LAX = 1
 NONE = 0
 ```
 
-允许在跨站请求中携带cookie，但必须同时设置secure属性。
+允许在跨站请求中携带cookie，但必须同时设置secure属性；否则该cookie会被拒绝设置，且不会在请求中携带。
 
 **起始版本：** 23
 

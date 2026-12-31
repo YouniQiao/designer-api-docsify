@@ -28,7 +28,7 @@ Disconnect from the LaunchService process.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| connectionId | number | Yes | Returned connection ID [connectService](arkts-ability-launchservicemanager-connectservice-f.md). <br>The value must be an integer. |
+| connectionId | number | Yes | Returned connection ID [connectService](arkts-ability-launchservicemanager-connectservice-f.md). <br>The value must be a positive integer. |
 
 **Return value:**
 

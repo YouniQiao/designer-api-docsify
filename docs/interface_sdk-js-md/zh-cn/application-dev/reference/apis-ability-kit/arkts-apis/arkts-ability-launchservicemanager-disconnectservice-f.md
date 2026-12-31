@@ -28,7 +28,7 @@ function disconnectService(connectionId: number): Promise<void>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| connectionId | number | 是 | 返回的连接ID [connectService](arkts-ability-launchservicemanager-connectservice-f.md)。<br>取值限定为整数。 |
+| connectionId | number | 是 | 返回的连接ID [connectService](arkts-ability-launchservicemanager-connectservice-f.md)。<br>取值限定为正整数。 |
 
 **返回值：**
 

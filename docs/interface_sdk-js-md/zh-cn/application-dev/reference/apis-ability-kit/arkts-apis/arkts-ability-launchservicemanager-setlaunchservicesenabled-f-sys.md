@@ -32,8 +32,8 @@ function setLaunchServicesEnabled(bundleName: string, userId: number, appIndex: 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | bundleName | string | 是 | 目标应用包名。 |
-| userId | number | 是 | 目标应用用户ID。<br>取值限定为整数。 |
-| appIndex | number | 是 | 目标应用分身索引。<br>取值限定为整数。 |
+| userId | number | 是 | 目标应用用户ID。<br>取值限定为非负整数。 |
+| appIndex | number | 是 | 目标应用分身索引。<br>取值限定为非负整数。 |
 | enabled | boolean | 是 | 设置的使能状态。true表示使能，false表示禁用。 |
 | token | Uint8Array | 否 | 用于批准该操作的身份验证令牌。若传递了该令牌，直接使用该令牌进行鉴权；未传递时将拉起用户授权界面。 |
 

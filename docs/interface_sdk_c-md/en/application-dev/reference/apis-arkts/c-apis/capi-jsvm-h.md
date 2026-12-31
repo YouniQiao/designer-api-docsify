@@ -26,7 +26,7 @@ Provides the JSVM API define.<br> Provides API to Provide independent, standard,
 | Name | Description |
 | -- | -- |
 | [JSVM_EXTERN JSVM_Status OH_JSVM_Init(const JSVM_InitOptions\* options)](#oh_jsvm_init) | Init a JavaScript vm. |
-| [JSVM_EXTERN JSVM_Status OH_JSVM_CreateVM(const JSVM_CreateVMOptions\* options, JSVM_VM\* result)](#oh_jsvm_createvm) | This API create a new VM instance. |
+| [JSVM_EXTERN JSVM_Status OH_JSVM_CreateVM(const JSVM_CreateVMOptions \*options, JSVM_VM \*result)](#oh_jsvm_createvm) | This API creates a new VM instance. |
 | [JSVM_EXTERN JSVM_Status OH_JSVM_SetMicrotaskPolicy(JSVM_VM vm, JSVM_MicrotaskPolicy policy)](#oh_jsvm_setmicrotaskpolicy) | This function controls how Microtasks are invoked of the vm. If the method is not called, the default microtask policy of vm is JSVM_MicrotaskPolicy::JSVM_MICROTASK_AUTO. |
 | [JSVM_EXTERN JSVM_Status OH_JSVM_DestroyVM(JSVM_VM vm)](#oh_jsvm_destroyvm) | Destroys VM instance. |
 | [JSVM_EXTERN JSVM_Status OH_JSVM_CreateProxy(JSVM_Env env, JSVM_Value target, JSVM_Value handler, JSVM_Value\* result)](#oh_jsvm_createproxy) | This API allocates a default JavaScript Proxy. It is the equivalent of doing new Proxy(target, handler) in JavaScript. |
@@ -206,24 +206,24 @@ Provides the JSVM API define.<br> Provides API to Provide independent, standard,
 | [JSVM_EXTERN JSVM_Status OH_JSVM_CoerceToBigInt(JSVM_Env env, JSVM_Value value, JSVM_Value\* result)](#oh_jsvm_coercetobigint) | This API implements the abstract operation ToBigInt(). |
 | [JSVM_EXTERN JSVM_Status OH_JSVM_IsRegExp(JSVM_Env env, JSVM_Value value, bool\* result)](#oh_jsvm_isregexp) | This API checks if the value passed in is a regExp. This equals to `value instanceof RegExp` in JS. |
 | [JSVM_EXTERN JSVM_Status OH_JSVM_IsConstructor(JSVM_Env env, JSVM_Value value, bool\* isConstructor)](#oh_jsvm_isconstructor) | This API checks if the value passed in is a constructor. |
-| [JSVM_EXTERN JSVM_Status OH_JSVM_CreateRegExp(JSVM_Env env, JSVM_Value value, JSVM_RegExpFlags flags, JSVM_Value\* result)](#oh_jsvm_createregexp) | This API returns the JavaScript value of the regular expression corresponding to the input. The interface may throw an exception. |
-| [JSVM_EXTERN JSVM_Status OH_JSVM_ObjectGetPrototypeOf(JSVM_Env env, JSVM_Value object, JSVM_Value\* result)](#oh_jsvm_objectgetprototypeof) | This API returns the Object prototype. |
-| [JSVM_EXTERN JSVM_Status OH_JSVM_ObjectSetPrototypeOf(JSVM_Env env, JSVM_Value object, JSVM_Value prototype)](#oh_jsvm_objectsetprototypeof) | This API set the prototype on the Object passed in. |
+| [JSVM_EXTERN JSVM_Status OH_JSVM_CreateRegExp(JSVM_Env env, JSVM_Value value, JSVM_RegExpFlags flags, JSVM_Value \*result)](#oh_jsvm_createregexp) | This API returns the JavaScript value of the regular expression corresponding to the input. The interface may throw an exception. |
+| [JSVM_EXTERN JSVM_Status OH_JSVM_ObjectGetPrototypeOf(JSVM_Env env, JSVM_Value object, JSVM_Value \*result)](#oh_jsvm_objectgetprototypeof) | This API returns the Object prototype. |
+| [JSVM_EXTERN JSVM_Status OH_JSVM_ObjectSetPrototypeOf(JSVM_Env env, JSVM_Value object, JSVM_Value prototype)](#oh_jsvm_objectsetprototypeof) | This API sets the prototype on the Object passed in. |
 | [JSVM_EXTERN JSVM_Status OH_JSVM_CreateFunctionWithScript(JSVM_Env env, const char\* funcName, size_t length, size_t argc, const JSVM_Value\* argv, JSVM_Value script, JSVM_Value\* result)](#oh_jsvm_createfunctionwithscript) | Creates a function with a given script as its body. |
 | [JSVM_EXTERN JSVM_Status OH_JSVM_RetainScript(JSVM_Env env, JSVM_Script script)](#oh_jsvm_retainscript) | This function keep persistently save a JSVM_Script and extend its lifecycle beyond the current scope. |
 | [JSVM_EXTERN JSVM_Status OH_JSVM_ReleaseScript(JSVM_Env env, JSVM_Script script)](#oh_jsvm_releasescript) | This function release the script retained by OH_JSVM_RetainScript |
 | [JSVM_EXTERN JSVM_Status OH_JSVM_OpenInspectorWithName(JSVM_Env env, int pid, const char\* name)](#oh_jsvm_openinspectorwithname) | This function activates insepctor with pid and alias it. |
-| [JSVM_EXTERN JSVM_Status OH_JSVM_CompileWasmModule(JSVM_Env env, const uint8_t \*wasmBytecode, size_t wasmBytecodeLength, const uint8_t \*cacheData, size_t cacheDataLength, bool \*cacheRejected, JSVM_Value \*wasmModule)](#oh_jsvm_compilewasmmodule) | Compile WebAssembly bytecode into a WebAssembly module. If WebAssembly cache provided, deserialization will be performed. |
+| [JSVM_EXTERN JSVM_Status OH_JSVM_CompileWasmModule(JSVM_Env env, const uint8_t \*wasmBytecode, size_t wasmBytecodeLength, const uint8_t \*cacheData, size_t cacheDataLength, bool \*cacheRejected, JSVM_Value \*wasmModule)](#oh_jsvm_compilewasmmodule) | Compile WebAssembly bytecode into a WebAssembly module. If a WebAssembly cache is provided, deserialization will be performed. |
 | [JSVM_EXTERN JSVM_Status OH_JSVM_CompileWasmFunction(JSVM_Env env, JSVM_Value wasmModule, uint32_t functionIndex, JSVM_WasmOptLevel optLevel)](#oh_jsvm_compilewasmfunction) | Compile the function with the specified index in the WebAssembly module into the specified optimization level. |
 | [JSVM_EXTERN JSVM_Status OH_JSVM_IsWasmModuleObject(JSVM_Env env, JSVM_Value value, bool\* result)](#oh_jsvm_iswasmmoduleobject) | Check whether the given JSVM_Value is a WebAssembly module. |
-| [JSVM_EXTERN JSVM_Status OH_JSVM_CreateWasmCache(JSVM_Env env, JSVM_Value wasmModule, const uint8_t\*\* data, size_t\* length)](#oh_jsvm_createwasmcache) | Create cache for compiled WebAssembly module. |
+| [JSVM_EXTERN JSVM_Status OH_JSVM_CreateWasmCache(JSVM_Env env, JSVM_Value wasmModule, const uint8_t \*\*data, size_t \*length)](#oh_jsvm_createwasmcache) | Creates a cache for a compiled WebAssembly module. |
 | [JSVM_EXTERN JSVM_Status OH_JSVM_ReleaseCache(JSVM_Env env, const uint8_t\* cacheData, JSVM_CacheType cacheType)](#oh_jsvm_releasecache) | Release cache data with specified cache type. |
 | [JSVM_EXTERN JSVM_Status OH_JSVM_CreateExternalStringLatin1(JSVM_Env env, char\* str, size_t length, JSVM_Finalize finalizeCallback, void\* finalizeHint, JSVM_Value\* result, bool\* copied)](#oh_jsvm_createexternalstringlatin1) | This API creates an external JavaScript string value from an ISO-8859-1-encoded C string. The native string is copied when failed to create external string. |
 | [JSVM_EXTERN JSVM_Status OH_JSVM_CreateExternalStringUtf16(JSVM_Env env, char16_t\* str, size_t length, JSVM_Finalize finalizeCallback, void\* finalizeHint, JSVM_Value\* result, bool\* copied)](#oh_jsvm_createexternalstringutf16) | This API creates an external JavaScript string value from an UTF16-LE-encoded C string. The native string is copied when failed to create external string. |
 | [JSVM_EXTERN JSVM_Status OH_JSVM_CreatePrivate(JSVM_Env env, JSVM_Value description, JSVM_Data\* result)](#oh_jsvm_createprivate) | This API creates a JavaScript private key. |
-| [JSVM_EXTERN JSVM_Status OH_JSVM_SetPrivate(JSVM_Env env, JSVM_Value object, JSVM_Data key, JSVM_Value value)](#oh_jsvm_setprivate) | This API set a private property on the Object passed in. |
+| [JSVM_EXTERN JSVM_Status OH_JSVM_SetPrivate(JSVM_Env env, JSVM_Value object, JSVM_Data key, JSVM_Value value)](#oh_jsvm_setprivate) | This API sets a private property on the Object passed in. |
 | [JSVM_EXTERN JSVM_Status OH_JSVM_GetPrivate(JSVM_Env env, JSVM_Value object, JSVM_Data key, JSVM_Value \*result)](#oh_jsvm_getprivate) | This API gets the requested private property from the Object passed in. |
-| [JSVM_EXTERN JSVM_Status OH_JSVM_DeletePrivate(JSVM_Env env, JSVM_Value object, JSVM_Data key)](#oh_jsvm_deleteprivate) | This API attempts to delete the property of the private key from object. |
+| [JSVM_EXTERN JSVM_Status OH_JSVM_DeletePrivate(JSVM_Env env, JSVM_Value object, JSVM_Data key)](#oh_jsvm_deleteprivate) | This API attempts to delete the property of the private key from the object. |
 | [JSVM_EXTERN JSVM_Status OH_JSVM_CreateDataReference(JSVM_Env env, JSVM_Data data, uint32_t initialRefcount, JSVM_Ref\* result)](#oh_jsvm_createdatareference) | This API creates a new reference with the specified reference count to the data passed in. |
 | [JSVM_EXTERN JSVM_Status OH_JSVM_GetReferenceData(JSVM_Env env, JSVM_Ref ref, JSVM_Data\* result)](#oh_jsvm_getreferencedata) | If still valid, this API returns the JSVM_Data representing the JavaScript data associated with the JSVM_Ref. Otherwise, result will be NULL. |
 | [JSVM_EXTERN JSVM_Status OH_JSVM_IsBigIntObject(JSVM_Env env, JSVM_Value value, bool\* result)](#oh_jsvm_isbigintobject) | Check whether the given JSVM_Value is a BigInt Object. |
@@ -296,14 +296,14 @@ Init a JavaScript vm.
 ### OH_JSVM_CreateVM()
 
 ```c
-JSVM_EXTERN JSVM_Status OH_JSVM_CreateVM(const JSVM_CreateVMOptions* options, JSVM_VM* result)
+JSVM_EXTERN JSVM_Status OH_JSVM_CreateVM(const JSVM_CreateVMOptions *options, JSVM_VM *result)
 ```
 
 **Description**
 
-This API create a new VM instance.
+This API creates a new VM instance.
 
-<!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_CreateVM(const JSVM_CreateVMOptions* options, JSVM_VM* result)--><!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_CreateVM(const JSVM_CreateVMOptions* options, JSVM_VM* result)-End-->
+<!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_CreateVM(const JSVM_CreateVMOptions *options, JSVM_VM *result)--><!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_CreateVM(const JSVM_CreateVMOptions *options, JSVM_VM *result)-End-->
 
 **System capability**: SystemCapability.ArkCompiler.JSVM
 
@@ -313,14 +313,14 @@ This API create a new VM instance.
 
 | Parameter | Description |
 | -- | -- |
-| [const JSVM_CreateVMOptions](capi-jsvm-jsvm-createvmoptions.md)\* options | The options for create the VM instance. |
-| [JSVM_VM](capi-jsvm-jsvm-vm--8h.md)\* result | The new VM instance. |
+| [const JSVM_CreateVMOptions](capi-jsvm-jsvm-createvmoptions.md) \*options | [in] The options for creating the VM instance. |
+| [JSVM_VM](capi-jsvm-jsvm-vm--8h.md) \*result | [out] The new VM instance. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| JSVM_EXTERN [JSVM_Status](capi-jsvm-types-h.md#jsvm_status) | Returns JSVM funtions result code. Returns [JSVM_OK](capi-jsvm-types-h.md#jsvm_status) If the function executed successfully.\n Returns [JSVM_INVALID_ARG](capi-jsvm-types-h.md#jsvm_status) if the any of the input arguments is NULL. \n |
+| JSVM_EXTERN [JSVM_Status](capi-jsvm-types-h.md#jsvm_status) | <ul> <li>[JSVM_OK](capi-jsvm-types-h.md#jsvm_status) if the function executed successfully.</li> <li>[JSVM_INVALID_ARG](capi-jsvm-types-h.md#jsvm_status) if the result is null or the snapshot provided in options does not match vm version.</li> </ul> |
 
 ### OH_JSVM_SetMicrotaskPolicy()
 
@@ -5750,14 +5750,14 @@ This API checks if the value passed in is a constructor.
 ### OH_JSVM_CreateRegExp()
 
 ```c
-JSVM_EXTERN JSVM_Status OH_JSVM_CreateRegExp(JSVM_Env env, JSVM_Value value, JSVM_RegExpFlags flags, JSVM_Value* result)
+JSVM_EXTERN JSVM_Status OH_JSVM_CreateRegExp(JSVM_Env env, JSVM_Value value, JSVM_RegExpFlags flags, JSVM_Value *result)
 ```
 
 **Description**
 
 This API returns the JavaScript value of the regular expression corresponding to the input. The interface may throw an exception.
 
-<!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_CreateRegExp(JSVM_Env env, JSVM_Value value, JSVM_RegExpFlags flags, JSVM_Value* result)--><!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_CreateRegExp(JSVM_Env env, JSVM_Value value, JSVM_RegExpFlags flags, JSVM_Value* result)-End-->
+<!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_CreateRegExp(JSVM_Env env, JSVM_Value value, JSVM_RegExpFlags flags, JSVM_Value *result)--><!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_CreateRegExp(JSVM_Env env, JSVM_Value value, JSVM_RegExpFlags flags, JSVM_Value *result)-End-->
 
 **System capability**: SystemCapability.ArkCompiler.JSVM
 
@@ -5767,28 +5767,28 @@ This API returns the JavaScript value of the regular expression corresponding to
 
 | Parameter | Description |
 | -- | -- |
-| [JSVM_Env](capi-jsvm-jsvm-env--8h.md) env | The environment that the API is invoked under. |
-| [JSVM_Value](capi-jsvm-jsvm-value--8h.md) value | The JavaScript string to convert to a regular expression. |
-| [JSVM_RegExpFlags](capi-jsvm-types-h.md#jsvm_regexpflags) flags | Regular expression flag bits. |
-| [JSVM_Value](capi-jsvm-jsvm-value--8h.md)\* result | A JSVM_Value representing a JavaScript RegExp. |
+| [JSVM_Env](capi-jsvm-jsvm-env--8h.md) env | [in] The environment that the API is invoked under. |
+| [JSVM_Value](capi-jsvm-jsvm-value--8h.md) value | [in] The JavaScript string to convert to a regular expression. |
+| [JSVM_RegExpFlags](capi-jsvm-types-h.md#jsvm_regexpflags) flags | [in] Regular expression flag bits. |
+| [JSVM_Value](capi-jsvm-jsvm-value--8h.md) \*result | [out] A JSVM_Value representing a JavaScript RegExp. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| JSVM_EXTERN [JSVM_Status](capi-jsvm-types-h.md#jsvm_status) | Only returns JSVM function's result code. [JSVM_OK](capi-jsvm-types-h.md#jsvm_status) If the API succeeded.\n [JSVM_INVALID_ARG](capi-jsvm-types-h.md#jsvm_status) If the input parameter is invalid.\n [JSVM_STRING_EXPECTED](capi-jsvm-types-h.md#jsvm_status) If the value of 'value' is not a string.\n [JSVM_GENERIC_FAILURE](capi-jsvm-types-h.md#jsvm_status) If create RegExp failed.\n [JSVM_PENDING_EXCEPTION](capi-jsvm-types-h.md#jsvm_status) If the API throws an exception during runtime.\n |
+| JSVM_EXTERN [JSVM_Status](capi-jsvm-types-h.md#jsvm_status) | <ul> <li>[JSVM_OK](capi-jsvm-types-h.md#jsvm_status) if the API succeeded.</li> <li>[JSVM_INVALID_ARG](capi-jsvm-types-h.md#jsvm_status) if the input parameter is invalid.</li> <li>[JSVM_STRING_EXPECTED](capi-jsvm-types-h.md#jsvm_status) if the value of 'value' is not a string.</li> <li>[JSVM_GENERIC_FAILURE](capi-jsvm-types-h.md#jsvm_status) if creating the RegExp failed.</li> <li>[JSVM_PENDING_EXCEPTION](capi-jsvm-types-h.md#jsvm_status) if the API throws an exception during runtime.</li> </ul> |
 
 ### OH_JSVM_ObjectGetPrototypeOf()
 
 ```c
-JSVM_EXTERN JSVM_Status OH_JSVM_ObjectGetPrototypeOf(JSVM_Env env, JSVM_Value object, JSVM_Value* result)
+JSVM_EXTERN JSVM_Status OH_JSVM_ObjectGetPrototypeOf(JSVM_Env env, JSVM_Value object, JSVM_Value *result)
 ```
 
 **Description**
 
 This API returns the Object prototype.
 
-<!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_ObjectGetPrototypeOf(JSVM_Env env, JSVM_Value object, JSVM_Value* result)--><!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_ObjectGetPrototypeOf(JSVM_Env env, JSVM_Value object, JSVM_Value* result)-End-->
+<!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_ObjectGetPrototypeOf(JSVM_Env env, JSVM_Value object, JSVM_Value *result)--><!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_ObjectGetPrototypeOf(JSVM_Env env, JSVM_Value object, JSVM_Value *result)-End-->
 
 **System capability**: SystemCapability.ArkCompiler.JSVM
 
@@ -5798,15 +5798,15 @@ This API returns the Object prototype.
 
 | Parameter | Description |
 | -- | -- |
-| [JSVM_Env](capi-jsvm-jsvm-env--8h.md) env | The environment that the API is invoked under. |
-| [JSVM_Value](capi-jsvm-jsvm-value--8h.md) object | JSVM_Value representing JavaScript Object whose prototype to return. This returns the equivalent of Object.getPrototypeOf (which is not the same as the function's prototype property). |
-| [JSVM_Value](capi-jsvm-jsvm-value--8h.md)\* result | JSVM_Value representing prototype of the given object. |
+| [JSVM_Env](capi-jsvm-jsvm-env--8h.md) env | [in] The environment that the API is invoked under. |
+| [JSVM_Value](capi-jsvm-jsvm-value--8h.md) object | [in] JSVM_Value representing JavaScript Object whose prototype to return. This returns the equivalent of Object.getPrototypeOf (which is not the same as the function's prototype property). |
+| [JSVM_Value](capi-jsvm-jsvm-value--8h.md) \*result | [out] JSVM_Value representing prototype of the given object. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| JSVM_EXTERN [JSVM_Status](capi-jsvm-types-h.md#jsvm_status) | Returns JSVM function's result code. [JSVM_OK](capi-jsvm-types-h.md#jsvm_status) If the API succeeded.\n [JSVM_INVALID_ARG](capi-jsvm-types-h.md#jsvm_status) If the input parameter is invalid.\n |
+| JSVM_EXTERN [JSVM_Status](capi-jsvm-types-h.md#jsvm_status) | <ul> <li>[JSVM_OK](capi-jsvm-types-h.md#jsvm_status) if the API succeeded.</li> <li>[JSVM_INVALID_ARG](capi-jsvm-types-h.md#jsvm_status) if the input parameter is invalid.</li> </ul> |
 
 ### OH_JSVM_ObjectSetPrototypeOf()
 
@@ -5816,7 +5816,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_ObjectSetPrototypeOf(JSVM_Env env, JSVM_Value ob
 
 **Description**
 
-This API set the prototype on the Object passed in.
+This API sets the prototype on the Object passed in.
 
 <!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_ObjectSetPrototypeOf(JSVM_Env env, JSVM_Value object, JSVM_Value prototype)--><!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_ObjectSetPrototypeOf(JSVM_Env env, JSVM_Value object, JSVM_Value prototype)-End-->
 
@@ -5828,15 +5828,15 @@ This API set the prototype on the Object passed in.
 
 | Parameter | Description |
 | -- | -- |
-| [JSVM_Env](capi-jsvm-jsvm-env--8h.md) env | The environment that the API is invoked under. |
-| [JSVM_Value](capi-jsvm-jsvm-value--8h.md) object | The object on which to set the prototype. |
-| [JSVM_Value](capi-jsvm-jsvm-value--8h.md) prototype | The prototype value. |
+| [JSVM_Env](capi-jsvm-jsvm-env--8h.md) env | [in] The environment that the API is invoked under. |
+| [JSVM_Value](capi-jsvm-jsvm-value--8h.md) object | [in] The object on which to set the prototype. |
+| [JSVM_Value](capi-jsvm-jsvm-value--8h.md) prototype | [in] The prototype value. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| JSVM_EXTERN [JSVM_Status](capi-jsvm-types-h.md#jsvm_status) | Returns JSVM function's result code. [JSVM_OK](capi-jsvm-types-h.md#jsvm_status) If the API succeeded.\n [JSVM_INVALID_ARG](capi-jsvm-types-h.md#jsvm_status) If the input parameter is invalid.\n |
+| JSVM_EXTERN [JSVM_Status](capi-jsvm-types-h.md#jsvm_status) | <ul> <li>[JSVM_OK](capi-jsvm-types-h.md#jsvm_status) if the API succeeded.</li> <li>[JSVM_INVALID_ARG](capi-jsvm-types-h.md#jsvm_status) if the input parameter is invalid.</li> </ul> |
 
 ### OH_JSVM_CreateFunctionWithScript()
 
@@ -5968,7 +5968,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_CompileWasmModule(JSVM_Env env, const uint8_t *w
 
 **Description**
 
-Compile WebAssembly bytecode into a WebAssembly module. If WebAssembly cache provided, deserialization will be performed.
+Compile WebAssembly bytecode into a WebAssembly module. If a WebAssembly cache is provided, deserialization will be performed.
 
 <!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_CompileWasmModule(JSVM_Env env, const uint8_t *wasmBytecode, size_t wasmBytecodeLength, const uint8_t *cacheData, size_t cacheDataLength, bool *cacheRejected, JSVM_Value *wasmModule)--><!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_CompileWasmModule(JSVM_Env env, const uint8_t *wasmBytecode, size_t wasmBytecodeLength, const uint8_t *cacheData, size_t cacheDataLength, bool *cacheRejected, JSVM_Value *wasmModule)-End-->
 
@@ -5980,19 +5980,19 @@ Compile WebAssembly bytecode into a WebAssembly module. If WebAssembly cache pro
 
 | Parameter | Description |
 | -- | -- |
-| [JSVM_Env](capi-jsvm-jsvm-env--8h.md) env | The environment that the API is invoked under. |
-| const uint8_t \*wasmBytecode | WebAssembly bytecode. |
-| size_t wasmBytecodeLength | WebAssembly bytecode length in byte. |
-| const uint8_t \*cacheData | Optional WebAssembly cache. |
-| size_t cacheDataLength | Optional WebAssembly cache length in byte. |
-| bool \*cacheRejected | Output parameter representing whether the provided cacheData is rejected. |
-| [JSVM_Value](capi-jsvm-jsvm-value--8h.md) \*wasmModule | Output parameter representing compiled WebAssembly module. |
+| [JSVM_Env](capi-jsvm-jsvm-env--8h.md) env | [in] The environment that the API is invoked under. |
+| const uint8_t \*wasmBytecode | [in] WebAssembly bytecode. |
+| size_t wasmBytecodeLength | [in] WebAssembly bytecode length in bytes. |
+| const uint8_t \*cacheData | [in] Optional WebAssembly cache. |
+| size_t cacheDataLength | [in] Optional WebAssembly cache length in bytes. |
+| bool \*cacheRejected | [out] Whether the provided cacheData is rejected. |
+| [JSVM_Value](capi-jsvm-jsvm-value--8h.md) \*wasmModule | [out] Compiled WebAssembly module. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| JSVM_EXTERN [JSVM_Status](capi-jsvm-types-h.md#jsvm_status) | Returns JSVM funtions result code. Returns [JSVM_OK](capi-jsvm-types-h.md#jsvm_status) if the function executed successfully.\n Returns [JSVM_INVALID_ARG](capi-jsvm-types-h.md#jsvm_status) if any of env, wasmBytecode is NULL, or data length is invalid.\n Returns [JSVM_GENERIC_FAILURE](capi-jsvm-types-h.md#jsvm_status) if compile failed.\n Returns [JSVM_PENDING_EXCEPTION](capi-jsvm-types-h.md#jsvm_status) if an exception occurs.\n Returns [JSVM_JIT_MODE_EXPECTED](capi-jsvm-types-h.md#jsvm_status) if run in jitless mode.\n |
+| JSVM_EXTERN [JSVM_Status](capi-jsvm-types-h.md#jsvm_status) | <ul> <li>[JSVM_OK](capi-jsvm-types-h.md#jsvm_status) if the function executed successfully. In jitless mode, this API still compiles the WebAssembly bytecode, but any provided cache will be rejected (cacheRejected is set to true).</li> <li>[JSVM_INVALID_ARG](capi-jsvm-types-h.md#jsvm_status) if any of env, wasmBytecode is NULL, or data length is invalid.</li> <li>[JSVM_GENERIC_FAILURE](capi-jsvm-types-h.md#jsvm_status) if compilation failed.</li> <li>[JSVM_PENDING_EXCEPTION](capi-jsvm-types-h.md#jsvm_status) if an exception occurs.</li> <li>[JSVM_JIT_MODE_EXPECTED](capi-jsvm-types-h.md#jsvm_status) if there is no JIT permission. Only returned in jitless mode before API version 26.0.0; from API version 26.0.0, JSVM_OK is returned in this scenario.</li> </ul> |
 
 ### OH_JSVM_CompileWasmFunction()
 
@@ -6014,16 +6014,16 @@ Compile the function with the specified index in the WebAssembly module into the
 
 | Parameter | Description |
 | -- | -- |
-| [JSVM_Env](capi-jsvm-jsvm-env--8h.md) env | The environment that the API is invoked under. |
-| [JSVM_Value](capi-jsvm-jsvm-value--8h.md) wasmModule | The WebAssembly module to which the function to compiled belongs. |
-| uint32_t functionIndex | The index of the function to be compiled, should never be out of range. |
-| [JSVM_WasmOptLevel](capi-jsvm-types-h.md#jsvm_wasmoptlevel) optLevel | Optimization level the function will be compiled with. |
+| [JSVM_Env](capi-jsvm-jsvm-env--8h.md) env | [in] The environment that the API is invoked under. |
+| [JSVM_Value](capi-jsvm-jsvm-value--8h.md) wasmModule | [in] The WebAssembly module to which the function to be compiled belongs. |
+| uint32_t functionIndex | [in] The index of the function to be compiled, should never be out of range. |
+| [JSVM_WasmOptLevel](capi-jsvm-types-h.md#jsvm_wasmoptlevel) optLevel | [in] Optimization level the function will be compiled with. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| JSVM_EXTERN [JSVM_Status](capi-jsvm-types-h.md#jsvm_status) | Returns JSVM funtions result code. Returns [JSVM_OK](capi-jsvm-types-h.md#jsvm_status) if the function executed successfully.\n Returns [JSVM_INVALID_ARG](capi-jsvm-types-h.md#jsvm_status) if env is NULL, or wasmModule is NULL or is not a WebAssembly module.\n Returns [JSVM_GENERIC_FAILURE](capi-jsvm-types-h.md#jsvm_status) if functionIndex out of range or compile failed.\n Returns [JSVM_PENDING_EXCEPTION](capi-jsvm-types-h.md#jsvm_status) if an exception occurs.\n Returns [JSVM_JIT_MODE_EXPECTED](capi-jsvm-types-h.md#jsvm_status) if run in jitless mode.\n |
+| JSVM_EXTERN [JSVM_Status](capi-jsvm-types-h.md#jsvm_status) | <ul> <li>[JSVM_OK](capi-jsvm-types-h.md#jsvm_status) if the function executed successfully. In jitless mode, this API directly returns JSVM_OK without performing function compilation.</li> <li>[JSVM_INVALID_ARG](capi-jsvm-types-h.md#jsvm_status) if env is NULL, or wasmModule is NULL or is not a WebAssembly module.</li> <li>[JSVM_GENERIC_FAILURE](capi-jsvm-types-h.md#jsvm_status) if functionIndex is out of range or compilation failed.</li> <li>[JSVM_PENDING_EXCEPTION](capi-jsvm-types-h.md#jsvm_status) if an exception occurs.</li> <li>[JSVM_JIT_MODE_EXPECTED](capi-jsvm-types-h.md#jsvm_status) if there is no JIT permission. Only returned in jitless mode before API version 26.0.0; from API version 26.0.0, JSVM_OK is returned in this scenario.</li> </ul> |
 
 ### OH_JSVM_IsWasmModuleObject()
 
@@ -6058,14 +6058,14 @@ Check whether the given JSVM_Value is a WebAssembly module.
 ### OH_JSVM_CreateWasmCache()
 
 ```c
-JSVM_EXTERN JSVM_Status OH_JSVM_CreateWasmCache(JSVM_Env env, JSVM_Value wasmModule, const uint8_t** data, size_t* length)
+JSVM_EXTERN JSVM_Status OH_JSVM_CreateWasmCache(JSVM_Env env, JSVM_Value wasmModule, const uint8_t **data, size_t *length)
 ```
 
 **Description**
 
-Create cache for compiled WebAssembly module.
+Creates a cache for a compiled WebAssembly module.
 
-<!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_CreateWasmCache(JSVM_Env env, JSVM_Value wasmModule, const uint8_t** data, size_t* length)--><!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_CreateWasmCache(JSVM_Env env, JSVM_Value wasmModule, const uint8_t** data, size_t* length)-End-->
+<!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_CreateWasmCache(JSVM_Env env, JSVM_Value wasmModule, const uint8_t **data, size_t *length)--><!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_CreateWasmCache(JSVM_Env env, JSVM_Value wasmModule, const uint8_t **data, size_t *length)-End-->
 
 **System capability**: SystemCapability.ArkCompiler.JSVM
 
@@ -6075,16 +6075,16 @@ Create cache for compiled WebAssembly module.
 
 | Parameter | Description |
 | -- | -- |
-| [JSVM_Env](capi-jsvm-jsvm-env--8h.md) env | The environment that the API is invoked under. |
-| [JSVM_Value](capi-jsvm-jsvm-value--8h.md) wasmModule | The compiled WebAssembly module. |
-| const uint8_t\*\* data | Output parameter representing generated WebAssembly module cache. |
-| size_t\* length | Output parameter representing byte length of generated WebAssembly module cache. |
+| [JSVM_Env](capi-jsvm-jsvm-env--8h.md) env | [in] The environment that the API is invoked under. |
+| [JSVM_Value](capi-jsvm-jsvm-value--8h.md) wasmModule | [in] The compiled WebAssembly module. |
+| const uint8_t \*\*data | [out] Generated WebAssembly module cache. |
+| size_t \*length | [out] Byte length of generated WebAssembly module cache. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| JSVM_EXTERN [JSVM_Status](capi-jsvm-types-h.md#jsvm_status) | Returns JSVM funtions result code. Returns [JSVM_OK](capi-jsvm-types-h.md#jsvm_status) if the function executed successfully.\n Returns [JSVM_INVALID_ARG](capi-jsvm-types-h.md#jsvm_status) if any of the input arguments is NULL.\n Returns [JSVM_GENERIC_FAILURE](capi-jsvm-types-h.md#jsvm_status) if create wasm cache failed.\n Returns [JSVM_JIT_MODE_EXPECTED](capi-jsvm-types-h.md#jsvm_status) if run in jitless mode.\n |
+| JSVM_EXTERN [JSVM_Status](capi-jsvm-types-h.md#jsvm_status) | <ul> <li>[JSVM_OK](capi-jsvm-types-h.md#jsvm_status) if the function executed successfully. In jitless mode, this API directly returns JSVM_OK, and the output data is set to NULL with length set to 0.</li> <li>[JSVM_INVALID_ARG](capi-jsvm-types-h.md#jsvm_status) if any of the input arguments is NULL.</li> <li>[JSVM_GENERIC_FAILURE](capi-jsvm-types-h.md#jsvm_status) if creating the WebAssembly cache failed.</li> <li>[JSVM_JIT_MODE_EXPECTED](capi-jsvm-types-h.md#jsvm_status) if there is no JIT permission. Only returned in jitless mode before API version 26.0.0; from API version 26.0.0, JSVM_OK is returned in this scenario.</li> </ul> |
 
 ### OH_JSVM_ReleaseCache()
 
@@ -6222,7 +6222,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_SetPrivate(JSVM_Env env, JSVM_Value object, JSVM
 
 **Description**
 
-This API set a private property on the Object passed in.
+This API sets a private property on the Object passed in.
 
 <!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_SetPrivate(JSVM_Env env, JSVM_Value object, JSVM_Data key, JSVM_Value value)--><!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_SetPrivate(JSVM_Env env, JSVM_Value object, JSVM_Data key, JSVM_Value value)-End-->
 
@@ -6234,16 +6234,16 @@ This API set a private property on the Object passed in.
 
 | Parameter | Description |
 | -- | -- |
-| [JSVM_Env](capi-jsvm-jsvm-env--8h.md) env | The environment that the API is invoked under. |
-| [JSVM_Value](capi-jsvm-jsvm-value--8h.md) object | The object on which to set the private property. |
-| [JSVM_Data](capi-jsvm-jsvm-data--8h.md) key | The private key of the property. |
-| [JSVM_Value](capi-jsvm-jsvm-value--8h.md) value | The private property value. |
+| [JSVM_Env](capi-jsvm-jsvm-env--8h.md) env | [in] The environment that the API is invoked under. |
+| [JSVM_Value](capi-jsvm-jsvm-value--8h.md) object | [in] The object on which to set the private property. |
+| [JSVM_Data](capi-jsvm-jsvm-data--8h.md) key | [in] The private key of the property. |
+| [JSVM_Value](capi-jsvm-jsvm-value--8h.md) value | [in] The private property value. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| JSVM_EXTERN [JSVM_Status](capi-jsvm-types-h.md#jsvm_status) | Returns JSVM funtions result code. [JSVM_OK](capi-jsvm-types-h.md#jsvm_status) if the function executed successfully.\n [JSVM_INVALID_ARG](capi-jsvm-types-h.md#jsvm_status) if any of the arguments is NULL or the key is not a private key.\n [JSVM_OBJECT_EXPECTED](capi-jsvm-types-h.md#jsvm_status) object passed in is not a real object.\n [JSVM_GENERIC_FAILURE](capi-jsvm-types-h.md#jsvm_status) if failed to set the private key but no exception is pending.\n JSVM_PENDING_EXCPTION if an exception occurs.\n |
+| JSVM_EXTERN [JSVM_Status](capi-jsvm-types-h.md#jsvm_status) | <ul> <li>[JSVM_OK](capi-jsvm-types-h.md#jsvm_status) if the function executed successfully.</li> <li>[JSVM_INVALID_ARG](capi-jsvm-types-h.md#jsvm_status) if any of the arguments is NULL or the key is not a private key.</li> <li>[JSVM_OBJECT_EXPECTED](capi-jsvm-types-h.md#jsvm_status) object passed in is not a real object.</li> <li>[JSVM_GENERIC_FAILURE](capi-jsvm-types-h.md#jsvm_status) if failed to set the private key but no exception is pending.</li> <li>[JSVM_PENDING_EXCEPTION](capi-jsvm-types-h.md#jsvm_status) if an exception occurs.</li> </ul> |
 
 ### OH_JSVM_GetPrivate()
 
@@ -6265,16 +6265,16 @@ This API gets the requested private property from the Object passed in.
 
 | Parameter | Description |
 | -- | -- |
-| [JSVM_Env](capi-jsvm-jsvm-env--8h.md) env | The environment that the API is invoked under. |
-| [JSVM_Value](capi-jsvm-jsvm-value--8h.md) object | The object from which to retrieve the private property. |
-| [JSVM_Data](capi-jsvm-jsvm-data--8h.md) key | The private key of the property. |
-| [JSVM_Value](capi-jsvm-jsvm-value--8h.md) \*result | The value of the private property. |
+| [JSVM_Env](capi-jsvm-jsvm-env--8h.md) env | [in] The environment that the API is invoked under. |
+| [JSVM_Value](capi-jsvm-jsvm-value--8h.md) object | [in] The object from which to retrieve the private property. |
+| [JSVM_Data](capi-jsvm-jsvm-data--8h.md) key | [in] The private key of the property. |
+| [JSVM_Value](capi-jsvm-jsvm-value--8h.md) \*result | [out] The value of the private property. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| JSVM_EXTERN [JSVM_Status](capi-jsvm-types-h.md#jsvm_status) | Returns JSVM funtions result code. [JSVM_OK](capi-jsvm-types-h.md#jsvm_status) if the function executed successfully.\n [JSVM_INVALID_ARG](capi-jsvm-types-h.md#jsvm_status) if any of the arguments is NULL or the key is not a private key.\n [JSVM_OBJECT_EXPECTED](capi-jsvm-types-h.md#jsvm_status) object passed in is not a real object.\n [JSVM_GENERIC_FAILURE](capi-jsvm-types-h.md#jsvm_status) if failed to get the private key but no exception is pending.\n JSVM_PENDING_EXCPTION if an exception occurs.\n |
+| JSVM_EXTERN [JSVM_Status](capi-jsvm-types-h.md#jsvm_status) | <ul> <li>[JSVM_OK](capi-jsvm-types-h.md#jsvm_status) if the function executed successfully.</li> <li>[JSVM_INVALID_ARG](capi-jsvm-types-h.md#jsvm_status) if any of the arguments is NULL or the key is not a private key.</li> <li>[JSVM_OBJECT_EXPECTED](capi-jsvm-types-h.md#jsvm_status) object passed in is not a real object.</li> <li>[JSVM_GENERIC_FAILURE](capi-jsvm-types-h.md#jsvm_status) if failed to get the private key but no exception is pending.</li> <li>[JSVM_PENDING_EXCEPTION](capi-jsvm-types-h.md#jsvm_status) if an exception occurs.</li> </ul> |
 
 ### OH_JSVM_DeletePrivate()
 
@@ -6284,7 +6284,7 @@ JSVM_EXTERN JSVM_Status OH_JSVM_DeletePrivate(JSVM_Env env, JSVM_Value object, J
 
 **Description**
 
-This API attempts to delete the property of the private key from object.
+This API attempts to delete the property of the private key from the object.
 
 <!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_DeletePrivate(JSVM_Env env, JSVM_Value object, JSVM_Data key)--><!--Device-JSVM_EXTERN JSVM_Status OH_JSVM_DeletePrivate(JSVM_Env env, JSVM_Value object, JSVM_Data key)-End-->
 
@@ -6296,15 +6296,15 @@ This API attempts to delete the property of the private key from object.
 
 | Parameter | Description |
 | -- | -- |
-| [JSVM_Env](capi-jsvm-jsvm-env--8h.md) env | The environment that the API is invoked under. |
-| [JSVM_Value](capi-jsvm-jsvm-value--8h.md) object | The object to query. |
-| [JSVM_Data](capi-jsvm-jsvm-data--8h.md) key | The private key of the property to delete. |
+| [JSVM_Env](capi-jsvm-jsvm-env--8h.md) env | [in] The environment that the API is invoked under. |
+| [JSVM_Value](capi-jsvm-jsvm-value--8h.md) object | [in] The object from which to delete the private property. |
+| [JSVM_Data](capi-jsvm-jsvm-data--8h.md) key | [in] The private key of the property to delete. |
 
 **Returns**:
 
 | Type | Description |
 | -- | -- |
-| JSVM_EXTERN [JSVM_Status](capi-jsvm-types-h.md#jsvm_status) | Returns JSVM funtions result code. [JSVM_OK](capi-jsvm-types-h.md#jsvm_status) if the function executed successfully.\n [JSVM_INVALID_ARG](capi-jsvm-types-h.md#jsvm_status) if any of the arguments is NULL or the key is not a private key.\n [JSVM_OBJECT_EXPECTED](capi-jsvm-types-h.md#jsvm_status) object passed in is not a real object.\n [JSVM_GENERIC_FAILURE](capi-jsvm-types-h.md#jsvm_status) if failed to delete the private key but no exception is pending.\n JSVM_PENDING_EXCPTION if an exception occurs.\n |
+| JSVM_EXTERN [JSVM_Status](capi-jsvm-types-h.md#jsvm_status) | <ul> <li>[JSVM_OK](capi-jsvm-types-h.md#jsvm_status) if the function executed successfully.</li> <li>[JSVM_INVALID_ARG](capi-jsvm-types-h.md#jsvm_status) if any of the arguments is NULL or the key is not a private key.</li> <li>[JSVM_OBJECT_EXPECTED](capi-jsvm-types-h.md#jsvm_status) object passed in is not a real object.</li> <li>[JSVM_GENERIC_FAILURE](capi-jsvm-types-h.md#jsvm_status) if failed to delete the private key but no exception is pending.</li> <li>[JSVM_PENDING_EXCEPTION](capi-jsvm-types-h.md#jsvm_status) if an exception occurs.</li> </ul> |
 
 ### OH_JSVM_CreateDataReference()
 

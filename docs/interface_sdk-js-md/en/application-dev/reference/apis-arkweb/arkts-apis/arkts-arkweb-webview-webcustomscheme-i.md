@@ -44,13 +44,13 @@ Default value: false.
 isCspBypassing?: boolean
 ```
 
-Whether the scheme with this option set can bypass Content Security Policy (CSP) checks.
+Whether to allow this custom scheme to bypass Content Security Policy (CSP) checks.
 
-**true** indicates that the scheme with this option set can bypass CSP checks, and **false** indicates that it cannot bypass CSP checks.
+**true** indicates that bypassing is allowed, and **false** indicates that it is not allowed.
 
-Default value: true.
+Default value: false.
 
-When **isStandard** is set to **true**, this value should not be set. If **isCspBypassing** is still set to **true** in this case, the CSP bypass behavior may not meet expectations.
+When **isStandard** is set to **true**, this item should not be set. If **isCspBypassing** is still set to **true**, CSP bypass may not work as expected.
 
 **Type:** boolean
 
@@ -72,7 +72,7 @@ Whether the content of the scheme with this option set can only be displayed or 
 
 **true** indicates that the content of the scheme with this option set can only be displayed or accessed from other content of the same scheme, and **false** indicates that the content of the scheme with this option set can be displayed or accessed from content of other schemes.
 
-Default value: true.
+Default value: false.
 
 **Type:** boolean
 
@@ -94,7 +94,7 @@ Whether the scheme is treated with the same security rules as those applied to f
 
 The value **true** indicates that the scheme is treated with the same security rules as those applied to file URLs, and the value **false** indicates the opposite.
 
-Default value: **true**.
+Default value: **false**.
 
 **Type:** boolean
 
@@ -112,9 +112,9 @@ Default value: **true**.
 isSecure?: boolean
 ```
 
-Whether the scheme is treated with the same security rules as those applied to HTTPS URLs. The value **true** indicates that the scheme is treated with the same security rules as those applied to HTTPS URLs, and **false** indicates the opposite.
+Whether to apply the same security rules as HTTPS to this custom scheme. The value **true** indicates that the rules are applied, and **false** indicates the opposite.
 
-Default value: **true**.
+Default value: **false**.
 
 **Type:** boolean
 
@@ -136,7 +136,9 @@ Whether the scheme with this option set is processed as a standard scheme. A sta
 
 **true** indicates that the scheme with this option set is processed as a standard scheme, and **false** indicates that it is not processed as a standard scheme.
 
-Default value: true.
+Default value: false.
+
+When **isStandard** is set to **true**, **isCspBypassing** should not be set to **true**; otherwise, CSP bypass may not work as expected.
 
 **Type:** boolean
 

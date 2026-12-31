@@ -140,7 +140,7 @@ resourceOverlimitPolicy?: ResourceOverlimitPolicy
 scrollJankPolicy?: ScrollJankPolicy
 ```
 
-滑动卡顿事件配置策略。
+滑动丢帧事件配置策略。
 
 **类型：** [ScrollJankPolicy](arkts-performanceanalysis-hiappevent-scrolljankpolicy-i.md)
 

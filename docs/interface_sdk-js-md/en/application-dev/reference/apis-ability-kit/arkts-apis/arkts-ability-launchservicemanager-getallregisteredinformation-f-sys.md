@@ -30,7 +30,7 @@ This method is used to obtain information about all registered LaunchServices.
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| userId | number | No | If the userId parameter is specified, the registered LaunchServices under the userId parameter are queried. If userId is not specified, the registered LaunchServices of all users are queried. <br>The value must be an integer. |
+| userId | number | No | If the userId parameter is specified, the registered LaunchServices under the userId parameter are queried. If userId is not specified, the registered LaunchServices of all users are queried. <br>The value must be a non-negative integer. |
 
 **Return value:**
 

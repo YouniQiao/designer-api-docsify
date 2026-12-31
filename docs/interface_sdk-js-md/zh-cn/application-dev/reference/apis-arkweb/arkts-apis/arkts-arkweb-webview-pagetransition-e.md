@@ -6,7 +6,7 @@ enum PageTransition
 
 页面跳转类型枚举。`PageTransition`值由两部分组成：
 
-**核心类型**（低字节，取值 0–10）：表示主要的导航原因，如[LINK](#link)、[TYPED](#typed)、[FORM_SUBMIT](#form_submit)、[RELOAD](#reload)、[AUTO_SUBFRAME](#auto_subframe)等。每次导航有且仅有一个核心类型。
+**核心类型**（低字节，本枚举已定义的取值为0、1、3、4、6、7、8；底层取值范围为0-10）：表示主要的导航原因，如[LINK](#link)、[TYPED](#typed)、[FORM_SUBMIT](#form_submit)、[RELOAD](#reload)、[AUTO_SUBFRAME](#auto_subframe)等。每次导航有且仅有一个核心类型。
 
 **修饰标志**（高位）：表示额外的导航特征，如[FORWARD_BACK](#forward_back)（前进/后退导航）、[FROM_API](#from_api)（API 触发）、[CLIENT_REDIRECT](#client_redirect)（JavaScript/meta 重定向）、[SERVER_REDIRECT](#server_redirect)（HTTP 重定向）等。一次导航可包含零个或多个修饰标志。
 

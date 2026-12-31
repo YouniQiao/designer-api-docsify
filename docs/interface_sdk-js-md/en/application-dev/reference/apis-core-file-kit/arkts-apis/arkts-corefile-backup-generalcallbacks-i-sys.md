@@ -26,7 +26,7 @@ import { backup } from '@kit.CoreFileKit';
 onProcess(bundleName: string, process: string): void
 ```
 
-Callback called when the backup_sa service return result information. The first return string parameter indicates the result of the bundle.
+Called when the backup service reports application progress or a file processing error.
 
 **Since:** 12
 
@@ -42,8 +42,8 @@ Callback called when the backup_sa service return result information. The first 
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| bundleName | string | Yes | the bundleName that triggers the callback. |
-| process | string | Yes | the process info of the bundle. |
+| bundleName | string | Yes | Bundle name of the application. |
+| process | string | Yes | A JSON string containing a top-level `processResult` object with the following fields. <br>`timeInfo` (string): Timestamp of the report in seconds since the Unix epoch. <br>`resultInfo` (string): For application progress, the original string returned by `BackupExtensionAbility.onProcess`. When the application uses the example format, parse `resultInfo` again to read the `progressInfo` array. <br>`errorInfo` (object): For file processing errors, contains `errorCode` (string) and `errorMessage` (string). The message may include a masked file path. |
 
 **Error codes:**
 

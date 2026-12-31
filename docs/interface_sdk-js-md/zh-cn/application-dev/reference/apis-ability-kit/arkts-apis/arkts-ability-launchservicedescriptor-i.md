@@ -18,7 +18,7 @@ declare interface LaunchServiceDescriptor
 appIndex?: number
 ```
 
-应用分身的索引。取值范围是[0,1000]，默认值0表示主应用。取值限定为整数。
+应用分身的索引。取值范围是[0,1000]，默认值0表示主应用。取值限定为非负整数。
 
 **类型：** number
 
@@ -90,7 +90,7 @@ LaunchService的名称。
 userId?: number
 ```
 
-用户ID。如果不指定该参数，则默认使用当前用户。取值限定为整数。
+用户ID。如果不指定该参数，则默认使用当前用户。取值限定为非负整数。
 
 **类型：** number
 

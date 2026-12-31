@@ -168,7 +168,7 @@ Checks whether a specific number of steps forward or backward can be performed o
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| step | number | Yes | Number of the steps to take. A positive number means to move forward, and a negative number means to move backward. |
+| step | number | Yes | Number of steps to move forward or backward. A positive number means to move forward, and a negative number means to move backward. |
 
 **Return value:**
 
@@ -368,7 +368,7 @@ Because the previously loaded web pages are used for the operation, no page relo
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| step | number | Yes | Number of the steps to take. |
+| step | number | Yes | Number of steps to move forward or backward. A positive value moves forward, and a negative value moves backward. |
 
 **Error codes:**
 
@@ -523,7 +523,7 @@ export default class EntryAbility extends UIAbility {
 clearClientAuthenticationCache(): void
 ```
 
-Clears the user operation corresponding to the client certificate request event recorded by the **Web** component.
+Clears the client certificate selection recorded by the **Web** component. For example, call this API after switching accounts so that the certificate can be selected again on the next client certificate request.
 
 **Since:** 9
 
@@ -881,7 +881,7 @@ struct WebComponent {
 clearSslCache(): void
 ```
 
-Clears the user operation corresponding to the SSL certificate error event recorded by the **Web** component.
+Clears the SSL certificate error handling decision recorded by the **Web** component. After clearing, the application can choose again whether to continue loading the next time the same certificate error occurs.
 
 **Since:** 9
 
@@ -3391,7 +3391,7 @@ Obtains the user data value associated with the specified key on the current nav
 getOriginalUrl(): string
 ```
 
-Obtains the original URL of the current page.
+Obtains the initially requested URL of the current page. When a redirect occurs, this API returns the URL before the redirect, whereas **getUrl** returns the current page URL.
 
 Risk warning: If you want to obtain the URL for JavaScriptProxy communication API authentication, use [getLastJavascriptProxyCallingFrameUrl<sup>12+</sup>](#getlastjavascriptproxycallingframeurl).
 
@@ -5149,11 +5149,11 @@ If **encoding** is not base64 (including null values), ASCII encoding is used fo
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| data | string | Yes | String obtained after being base64 or URL encoded. |
+| data | string | Yes | Data to load. When both **baseUrl** and **historyUrl** are empty, raw HTML or a Base64- or URL-encoded string can be passed. When **baseUrl** or **historyUrl** is not empty, raw HTML can be passed directly. |
 | mimeType | string | Yes | Media type (MIME). |
-| encoding | string | Yes | Encoding type, which can be base64 or URL. |
-| baseUrl | string | No | URL (HTTP/HTTPS/data compliant), which is assigned by the **Web** component to **window.origin**. If a large number of HTML files need to be loaded, set this parameter to **data**. <br>If **undefined** or **null** is passed, error code **401** will be thrown. |
-| historyUrl | string | No | URL used for historical records. If this parameter is not empty, historical records are managed based on this URL. This parameter is invalid when **baseUrl** is left empty. <br>If **undefined** or **null** is passed, error code **401** will be thrown. |
+| encoding | string | Yes | Encoding method of the data. When both **baseUrl** and **historyUrl** are empty, passing **base64** processes the data as Base64-encoded, and other values do not take effect as the charset (**data** is concatenated as-is into a data URL). When **baseUrl** or **historyUrl** is not empty, **encoding** is used as the charset value (such as **UTF-8**), and raw HTML can be passed in **data** to be converted into a Base64 data URL by the **Web** component. |
+| baseUrl | string | No | Base URL used to resolve relative paths, supporting **http**, **https**, **data**, and **file** protocols. When **baseUrl** does not start with **data:**, the **Web** component uses it to determine **window.origin** (when a **data:** URL is passed, **window.origin** is **null**). To load a large number of HTML files, set this parameter to **data**. To load images from the application sandbox, set **baseUrl** to the **file** protocol URL of the directory containing the images and enable **fileAccess**. <br>If **undefined** or **null** is passed, error code **401** will be thrown. |
+| historyUrl | string | No | URL used for displaying or navigating history. When **baseUrl** does not start with **data:** (including when **baseUrl** is empty and **historyUrl** is not empty), **getUrl()** returns this URL; however, **historyUrl** and **historyRawUrl** in history items returned by **getBackForwardEntries()** remain data URLs. <br>If **undefined** or **null** is passed, error code **401** will be thrown. |
 
 **Error codes:**
 
@@ -6323,7 +6323,7 @@ Sends a web message to an HTML window.
 | --- | --- | --- | --- |
 | name | string | Yes | Name of the message to send. |
 | ports | Array&lt;[WebMessagePort](arkts-arkweb-webview-webmessageport-i.md)&gt; | Yes | Message ports for sending the message. |
-| uri | string | Yes | URI for receiving the message. |
+| uri | string | Yes | Target web page origin for receiving the message, for example, **https://www.example.com**. Passing **\*** does not restrict the origin. To avoid sending messages to unintended pages, specify the target origin. |
 
 **Error codes:**
 
@@ -6568,7 +6568,7 @@ The API determines whether to update the existing bytecode cache based on the pr
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | url | string | Yes | Network address corresponding to the local JavaScript file, that is, the network address used when the service web page requests the server version of the file. The network address supports only the HTTP and HTTPS protocols and contains a maximum of 2048 characters. If the cache corresponding to the network address is invalid, the service web page requests the corresponding resource through the network. |
-| script | string &#124; Uint8Array | Yes | Text content of the local JavaScript. The content cannot be empty. |
+| script | string &#124; Uint8Array | Yes | JavaScript script content to precompile. When a **Uint8Array** is passed, it cannot be empty and contains the byte data of the script text (for example, UTF-8 encoded text). When a **string** is passed, emptiness is not checked. |
 | cacheOptions | [CacheOptions](arkts-arkweb-webview-cacheoptions-i.md) | Yes | Whether to update the bytecode cache. |
 
 **Return value:**
@@ -7164,7 +7164,7 @@ registerJavaScriptProxy(jsObject: object, name: string, methodList: Array<string
         asyncMethodList?: Array<string>, permission?: string): void
 ```
 
-Registers a proxy for interaction between the application and web pages loaded by the **Web** component. Registers a JavaScript object with the window. APIs of this object can then be invoked in the window.
+Registers an application-side JavaScript object on the web page's **window** object. The web page can invoke methods provided by the application through the registered object name.
 
 For the example, see [Invoking Application Functions on the Frontend Page](../../../web/web-in-page-app-function-invoking.md).
 
@@ -7180,7 +7180,7 @@ For the example, see [Invoking Application Functions on the Frontend Page](../..
 > 
 > - You should register **registerJavaScriptProxy** either in synchronous list or in asynchronous list.Otherwise, this API fails to be registered.
 > 
-> - After the HTML5 thread submits an asynchronous JavaScript task to the ETS main thread, the HTML5 thread can continue to execute subsequent tasks without waiting for the task execution to complete and return a result. In this way, scenarios where the HTML5 thread is blocked due to long-running JavaScript tasks or a congested ETS thread can be effectively reduced. However, an asynchronous JavaScript task cannot return a value, and a task execution sequence cannot be ensured. Therefore, you should determine whether to use a synchronous or asynchronous function based on a specific scenario.
+> - When an asynchronous method is called, the web thread submits the task to the application main thread and continues executing without waiting for the result. Asynchronous methods cannot return values and do not guarantee execution order. Use synchronous methods when a return value or execution order is required.
 > 
 > - The injected object does not appear in JavaScript until the page is reloaded.
 
@@ -7199,7 +7199,7 @@ For the example, see [Invoking Application Functions on the Frontend Page](../..
 | jsObject | object | Yes | Application-side JavaScript object to be registered. Methods and attributes can be declared separately, but cannot be registered and used at the same time. If an object contains only attributes, HTML5 can access the attributes in the object. If an object contains only methods, HTML5 can access the methods in the object. <br>1. The parameter and return value can be any of the following types: <br>string, number, boolean. <br>2. Dictionary or Array, with a maximum of 10 nested layers and 10,000 data records per layer. <br>3. Object, which must contain the **methodNameListForJsProxy:[fun1, fun2]** attribute, where **fun1** and **fun2** are methods that can be called. <br>4. The parameter also supports Function and Promise. Their callback cannot have return values. <br>5. The return value supports Promise. Its callback cannot have a return value. |
 | name | string | Yes | Name of the object to be registered, which is the same as that invoked in the window. After registration, the window can use this name to access the JavaScript object at the application side. |
 | methodList | Array&lt;string&gt; | Yes | Synchronous methods of the JavaScript object to be registered at the application side. |
-| asyncMethodList | Array&lt;string&gt; | No | Asynchronous methods of the JavaScript object to be registered at the application side. The default value is null. Asynchronous methods cannot obtain return values. <br>If **undefined** or **null** is passed, error code **401** will be thrown.<br>**Since:** 12 |
+| asyncMethodList | Array&lt;string&gt; | No | List of asynchronous method names. The default value is empty. The web page cannot obtain return values from asynchronous methods. <br>If **undefined** or **null** is passed, error code **401** will be thrown.<br>**Since:** 12 |
 | permission | string | No | JSON string, which is empty by default. This string is used to configure JSBridge permission control and define the URL trustlist at the object and method levels. <br>1. The **scheme** and **host** parameters cannot be empty. The **host** does not support wildcards and can contain only complete host names. <br>2. You can configure only the object-level trustlist, which takes effect for all JSBridge methods. <br>3. If method-level trustlists are configured for JSBridge method A, the intersection of object-level and method-level trustlists takes effect. <br>4. This parameter is a JSON string in the following format: <br>{<br> "javascriptProxyPermission": {<br> "urlPermissionList": [ // Object-level permission. If the URL matches, all methods are authorized. <br> {<br> "scheme": "https", // Exact match. Mandatory and cannot be empty. Supports resource, http, and <br> // https protocols, but does not support file. <br> "host": "xxx.com", // Exact match. Mandatory and cannot be empty. <br> "port": "8080", // Exact match. Mandatory. If the value is empty, the port is not checked. <br> "path": "a/b/c" // Prefix match. Mandatory. If the value is empty, the path is not checked. <br> } <br> ], <br> "methodList": [<br> {<br> "methodName": "test", // Name of the JSBridge method. <br> "urlPermissionList": [ // Method-level permission. <br> {<br> "scheme": "https", <br> "host": "xxx.com", <br> "port": "", <br> "path": ""<br> } <br> ] <br> } <br> ] <br> } <br>} <br>If **undefined** or **null** is passed, error code **401** will be thrown.<br>**Since:** 12 |
 
 **Error codes:**
@@ -8349,7 +8349,7 @@ Executes a JavaScript script asynchronously and returns the script execution res
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | script | string | Yes | JavaScript script.<br>**Since:** 10 - 11 |
-| script | string &#124; ArrayBuffer | Yes | JavaScript script.<br>**Since:** 12 |
+| script | string &#124; ArrayBuffer | Yes | JavaScript script to execute. When an **ArrayBuffer** is passed, it contains the byte data of the script text (for example, UTF-8 encoded text).<br>**Since:** 12 |
 
 **Return value:**
 
@@ -8576,7 +8576,7 @@ Executes a JavaScript script. This API uses an asynchronous callback to return t
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | script | string | Yes | JavaScript script.<br>**Since:** 10 - 11 |
-| script | string &#124; ArrayBuffer | Yes | JavaScript script.<br>**Since:** 12 |
+| script | string &#124; ArrayBuffer | Yes | JavaScript script to execute. When an **ArrayBuffer** is passed, it contains the byte data of the script text (for example, UTF-8 encoded text).<br>**Since:** 12 |
 | callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;[JsMessageExt](arkts-arkweb-webview-jsmessageext-c.md)&gt; | Yes | Callback used to return the result. |
 
 **Error codes:**
@@ -10231,7 +10231,7 @@ Sets the IP address of the host after domain name resolution.
 | --- | --- | --- | --- |
 | hostName | string | Yes | Domain name of the host whose DNS records are to be added. |
 | address | string | Yes | Host domain name resolution address (IPv4 and IPv6). |
-| aliveTime | number | Yes | Cache validity period, in seconds. |
+| aliveTime | number | Yes | Validity period of the DNS cache, in seconds. The value must be a positive integer. |
 
 **Error codes:**
 
@@ -10366,7 +10366,7 @@ Sets the NavigationThrottle that intercepts navigation requests from the **Web**
 setNetworkAvailable(enable: boolean): void
 ```
 
-Sets the **window.navigator.onLine** attribute in JavaScript.
+Sets the online status read by the web page through **window.navigator.onLine**. Applications can notify the web page of the detected network status. This API does not change the actual network connection of the device.
 
 **Since:** 9
 
@@ -11054,7 +11054,7 @@ Sets a URL trust list for the Web. Only URLs in the trust list are allowed to be
 | ---- | ---- | ---- | ---- | 
 | scheme | string | No | Optional parameter. The supported protocols are HTTP and HTTPS. | 
 | host | string | Yes | Mandatory parameter. Exact match: the request is allowed only when the host field of the URL exactly matches the rule field. Multiple rules can take effect simultaneously for the same host. | 
-| port | number | No | Optional parameter. If not set, this item is not matched. | 
+| port | number | No | Port number, ranging from 0 to 65535. If not set, the port number is not verified. | 
 | path | string | No | Optional parameter. If not set, this item is not matched. This field uses prefix matching.For example, in **pathA/pathB/pathC**, all level-3 directories such as **pathC** can be accessed, which must be a complete directory name or file name. Partial matching is not allowed. |
 
 **Since:** 12
@@ -11156,7 +11156,7 @@ Sets a URL trust list for the Web. Only URLs in the trust list are allowed to be
 | ---- | ---- | ---- | ---- | 
 | scheme | string | No | Optional parameter. The supported protocols are HTTP and HTTPS. | 
 | host | string | Yes | Mandatory parameter.<br>When **supportWildcard** is **false**, exact match is used,meaning the URL host field must exactly match the rule field for the request to be allowed. Multiple rules can take effect simultaneously for the same host.<br>When **supportWildcard** is **true**, the wildcard \* can be used for arbitrary string matching. The matching rules are as follows:<br>1. The host is segmented by ".". <br>2. A single wildcard \* matches only one segment. For example, `www.*.com` matches `www.example.com` but not `www.example1.example2.com`.<br>3. Multiple wildcards can be used to match multiple segments. For example, `www.*.*` matches `www.example.com` but not `www.example1.example2.com`. <br>4. Wildcards can only be used alone. Consecutive \* characters or combining \* with other strings is not supported, for example, `**.example.com` or `*ww.example.com`.<br>5. Wildcards cannot be used for IP address matching. For example, `127.0.0.*` cannot match `127.0.0.1`.<br>6. For non-ASCII hosts (such as Chinese domain names), IDN conversion must be performed in advance. | 
-| port | number | No | Optional field. If not set, this item is not matched. | 
+| port | number | No | Port number, ranging from 0 to 65535. If not set, the port number is not verified. | 
 | path | string | No | Optional field. If not set, this item is not matched.<br>When **supportWildcard** is 
 **false**, prefix matching is used. Taking `pathA/pathB/pathC` as an example: all content under the three-level directory `pathA/pathB/pathC` is allowed, where pathC must be a complete directory name or file name. Partial matching is not supported.<br>When **supportWildcard** is **true**, the wildcard \* can be used for arbitrary string matching. The matching rules are as follows:<br>1. The path is segmented by "/". <br>2. If the wildcard \* is not the last segment, it matches only one segment. For example, `pathA/*\/pathD` matches `pathA/pathB/pathD` but not `pathA/pathB/pathC/pathD`.<br>3. If the wildcard \* is the last segment, it can match multiple subsequent segments. For example, `pathA/*` matches `pathA/pathB` and also `pathA/pathB/pathC`; it can also match files such as `pathA/xxx.txt`.<br>4. Wildcards can only be used alone. Multiple \* characters or combining \* with other strings is not supported, for example, `**\/pathA/pathB` or `path*\/pathB/pathC`.<br>5. The URL part in the rule must be URL-encoded. |
 

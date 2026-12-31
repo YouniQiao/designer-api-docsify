@@ -18,7 +18,7 @@ Descriptor describing LaunchService.
 appIndex?: number
 ```
 
-Index of the application twin. The value ranges from 0 to 1000. The default value 0 indicates the main application. The value must be an integer.
+Index of the application twin. The value ranges from 0 to 1000. The default value 0 indicates the main application. The value must be a non-negative integer.
 
 **Type:** number
 
@@ -90,7 +90,7 @@ LaunchService name.
 userId?: number
 ```
 
-User ID. If this parameter is not specified, the current user is used by default. The value should be an integer.
+User ID. If this parameter is not specified, the current user is used by default. The value must be a non-negative integer.
 
 **Type:** number
 

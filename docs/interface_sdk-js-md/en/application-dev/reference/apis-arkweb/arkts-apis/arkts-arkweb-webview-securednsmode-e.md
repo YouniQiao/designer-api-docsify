@@ -18,7 +18,7 @@ Enumerates the modes in which the **Web** component uses HTTPDNS.
 AUTO = 1
 ```
 
-HTTPDNS is used in automatic mode. If the specified HTTPDNS server is unavailable for resolution, the component falls back to the system DNS server.
+Prefers the specified HTTPDNS server for DNS resolution. If that server is unavailable, automatically falls back to the system DNS server.
 
 **Since:** 10
 
@@ -50,7 +50,7 @@ HTTPDNS is not used. It can be used to revoke the previously used HTTPDNS config
 SECURE_ONLY = 2
 ```
 
-The specified HTTPDNS server is forcibly used for DNS resolution.
+Uses only the specified HTTPDNS server for DNS resolution. If that server is unavailable, resolution fails without falling back to the system DNS server.
 
 **Since:** 10
 

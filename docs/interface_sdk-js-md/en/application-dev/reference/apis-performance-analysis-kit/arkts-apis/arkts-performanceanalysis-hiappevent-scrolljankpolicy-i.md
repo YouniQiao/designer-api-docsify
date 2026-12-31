@@ -4,7 +4,7 @@
 interface ScrollJankPolicy
 ```
 
-Sliding frame freezing event configuration policy.
+Defines the configuration policy for the scrolling jank event.
 
 **Since:** 26.1.0
 
@@ -24,7 +24,7 @@ import { hiAppEvent } from '@kit.PerformanceAnalysisKit';
 scrollJankThreshold?: number
 ```
 
-Threshold for reporting flicking and frame freezing detection. The unit is millisecond. Value range: [33, 500]. Default value: 50. If the value of this parameter exceeds the value range, the value of this parameter will be inherited. If there is no last time, the default value 50 is used.
+Threshold for reporting the scrolling jank event. Unit: ms. The value range is [33, 500]. The default value is **50**. If the value is out of the range, the last configured value will be inherited. If there is no previous value, the default value **50** will be used.
 
 **Type:** number
 

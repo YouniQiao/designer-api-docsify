@@ -140,7 +140,7 @@ RESOURCE_OVERLIMIT event configuration policy.
 scrollJankPolicy?: ScrollJankPolicy
 ```
 
-Sliding frame freezing event configuration policy.
+Configuration policy for the scrolling jank event.
 
 **Type:** [ScrollJankPolicy](arkts-performanceanalysis-hiappevent-scrolljankpolicy-i.md)
 

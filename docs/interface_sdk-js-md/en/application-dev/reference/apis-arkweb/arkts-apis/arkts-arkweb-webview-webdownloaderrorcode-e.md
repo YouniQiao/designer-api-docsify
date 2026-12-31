@@ -34,7 +34,7 @@ The application crashes.
 ERROR_UNKNOWN = 0
 ```
 
-Unknown error.
+Unknown download error. Check the download task status and failure logs.
 
 **Since:** 11
 
@@ -50,7 +50,7 @@ Unknown error.
 FILE_ACCESS_DENIED = 2
 ```
 
-No permission to access the file.
+No permission to access the file (due to security restrictions). Check the access permissions and security restrictions on the target file or directory.
 
 **Since:** 11
 
@@ -82,7 +82,7 @@ Access to the file is blocked due to certain local policies.
 FILE_FAILED = 1
 ```
 
-Failed to operate the file.
+File operation failed. Check whether the download path is valid and whether the target file can be created or written.
 
 **Since:** 11
 
@@ -98,7 +98,7 @@ Failed to operate the file.
 FILE_HASH_MISMATCH = 14
 ```
 
-Hash mismatch.
+During resumable download, the hash of the partially downloaded file does not match the expected value. Delete the partial file and download again.
 
 **Since:** 11
 
@@ -226,7 +226,7 @@ Network disconnected.
 NETWORK_FAILED = 20
 ```
 
-Common network error.
+Generic network error. Check the network connection status and retry the download.
 
 **Since:** 11
 
@@ -354,7 +354,7 @@ An unexpected cross-site redirection occurs.
 SERVER_FAILED = 30
 ```
 
-The server returns a general error.
+The server returned a general error indicating that the download operation failed. Check the HTTP response status code and error information returned by the server.
 
 **Since:** 11
 

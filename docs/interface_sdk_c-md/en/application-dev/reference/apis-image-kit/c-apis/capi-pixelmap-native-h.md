@@ -23,7 +23,6 @@ Declares the APIs that can access a pixel map.
 | [OH_Pixelmap_HdrGainmapMetadata](capi-image-nativemodule-oh-pixelmap-hdrgainmapmetadata.md) | OH_Pixelmap_HdrGainmapMetadata | Value for HDR_GAINMAP_METADATA. |
 | [OH_Pixelmap_HdrMetadataValue](capi-image-nativemodule-oh-pixelmap-hdrmetadatavalue.md) | OH_Pixelmap_HdrMetadataValue | Value for HDR_METADATA_KEY. Corresponding relationship with HDR_METADATA_KEY. |
 | [OH_PixelmapNative](capi-image-nativemodule-oh-pixelmapnative.md) | - | Define a Pixelmap struct type, used for pixelmap pointer controls. |
-| [OH_NativeBuffer](capi-image-nativemodule-oh-nativebuffer.md) | - | Define a native buffer type, used for retrieving a native buffer. |
 | [OH_NativeColorSpaceManager](capi-image-nativemodule-oh-nativecolorspacemanager.md) | OH_NativeColorSpaceManager | Define a native ColorSpaceManager type, used for retrieving a native ColorSpaceManager. |
 | [OH_Pixelmap_InitializationOptions](capi-image-nativemodule-oh-pixelmap-initializationoptions.md) | - | Defines the options used for creating a pixel map. |
 | [OH_Pixelmap_ImageInfo](capi-image-nativemodule-oh-pixelmap-imageinfo.md) | - | Defines the pixel map information. |
@@ -2255,7 +2254,7 @@ Creates a PixelMap from a native buffer.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_NativeBuffer](capi-image-nativemodule-oh-nativebuffer.md) \*nativeBuffer | The native buffer. |
+| [OH_NativeBuffer](../../apis-arkgraphics2d/c-apis/capi-oh-nativebuffer-oh-nativebuffer.md) \*nativeBuffer | The native buffer. |
 | [OH_PixelmapNative](capi-image-nativemodule-oh-pixelmapnative.md) \*\*pixelmap | The PixelMap to be created. |
 
 **Returns**:
@@ -2360,7 +2359,7 @@ Get the native buffer from the PixelMap.
 | Parameter | Description |
 | -- | -- |
 | [OH_PixelmapNative](capi-image-nativemodule-oh-pixelmapnative.md) \*pixelmap | The PixelMap to get the native buffer from. |
-| [OH_NativeBuffer](capi-image-nativemodule-oh-nativebuffer.md) \*\*nativeBuffer | The native buffer to retrieve. |
+| [OH_NativeBuffer](../../apis-arkgraphics2d/c-apis/capi-oh-nativebuffer-oh-nativebuffer.md) \*\*nativeBuffer | The native buffer to retrieve. |
 
 **Returns**:
 

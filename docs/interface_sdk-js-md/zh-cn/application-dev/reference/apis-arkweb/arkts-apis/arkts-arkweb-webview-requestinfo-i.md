@@ -24,7 +24,7 @@ import { webview } from '@kit.ArkWeb';
 formData: string
 ```
 
-请求的表单数据。
+POST请求的表单数据，采用`application/x-www-form-urlencoded`格式，例如`key1=value1&key2=value2`。
 
 **类型：** string
 

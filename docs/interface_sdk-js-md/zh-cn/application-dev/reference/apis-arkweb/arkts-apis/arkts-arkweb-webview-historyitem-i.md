@@ -24,7 +24,7 @@ import { webview } from '@kit.ArkWeb';
 historyRawUrl: string
 ```
 
-历史记录项的原始url地址。
+历史记录项的原始URL地址，即导航初始请求的URL（若为空则回退为显示URL）。发生重定向时，historyRawUrl为重定向前的URL，historyUrl为重定向后的URL。
 
 **类型：** string
 

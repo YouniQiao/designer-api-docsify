@@ -36,7 +36,7 @@ LaunchService的描述符。
 pid: number
 ```
 
-LaunchService进程的pid。0表示进程未启动，大于0时表示正在运行的进程的pid。取值限定为整数。
+LaunchService进程的pid。0表示进程未启动，大于0时表示正在运行的进程的pid。取值限定为非负整数。
 
 **类型：** number
 

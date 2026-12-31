@@ -64,7 +64,6 @@
     - [OH_Pixelmap_HdrGainmapMetadata](capi-image-nativemodule-oh-pixelmap-hdrgainmapmetadata.md)
     - [OH_Pixelmap_HdrMetadataValue](capi-image-nativemodule-oh-pixelmap-hdrmetadatavalue.md)
     - [OH_PixelmapNative](capi-image-nativemodule-oh-pixelmapnative.md)
-    - [OH_NativeBuffer](capi-image-nativemodule-oh-nativebuffer.md)
     - [OH_NativeColorSpaceManager](capi-image-nativemodule-oh-nativecolorspacemanager.md)
     - [OH_Pixelmap_InitializationOptions](capi-image-nativemodule-oh-pixelmap-initializationoptions.md)
     - [OH_Pixelmap_ImageInfo](capi-image-nativemodule-oh-pixelmap-imageinfo.md)

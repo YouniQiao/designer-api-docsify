@@ -44,13 +44,13 @@ true表示设置了该选项的scheme的JavaScript资源支持生成code cache�
 isCspBypassing?: boolean
 ```
 
-设置了该选项的scheme可以绕过内容安全策略（CSP）检查。
+是否允许该自定义协议绕过内容安全策略（CSP）检查。
 
-true表示设置了该选项的scheme可以绕过内容安全策略（CSP）检查，false表示设置了该选项的scheme不可以绕过内容安全策略（CSP）检查。
+true表示允许，false表示不允许。
 
-默认值：true。
+默认值：false。
 
-当设置isStandard为true时，不应设置此值。若此时仍设置isCspBypassing为true，CSP检查绕过的行为可能不符合预期。
+当isStandard为true时，不应设置此项。若仍将isCspBypassing设置为true，可能无法按预期绕过CSP检查。
 
 **类型：** boolean
 
@@ -72,7 +72,7 @@ isDisplayIsolated?: boolean
 
 true表示设置了该选项的scheme的内容只能从相同scheme的其他内容中显示或访问，false表示设置了该选项的scheme的内容允许从其他scheme的内容中显示或访问。
 
-默认值：true。
+默认值：false。
 
 **类型：** boolean
 
@@ -94,7 +94,7 @@ isLocal?: boolean
 
 true表示设置了该选项的scheme将使用与“file”协议相同的安全规则来处理，false表示设置了该选项的scheme不使用与“file”协议相同的安全规则来处理。
 
-默认值：true。
+默认值：false。
 
 **类型：** boolean
 
@@ -112,9 +112,9 @@ true表示设置了该选项的scheme将使用与“file”协议相同的安全
 isSecure?: boolean
 ```
 
-设置了该选项的scheme是否将使用与应用于“https”的安全规则相同的安全规则来处理。true表示设置了该选项的scheme将使用与应用于“https”的安全规则相同的安全规则来处理，false表示设置了该选项的scheme不使用与应用于“https”的安全规则相同的安全规则来处理。
+是否对该自定义协议应用与HTTPS相同的安全规则。true表示应用，false表示不应用。
 
-默认值：true。
+默认值：false。
 
 **类型：** boolean
 
@@ -136,7 +136,9 @@ isStandard?: boolean
 
 true表示设置了该选项的scheme将作为标准scheme进行处理，false表示设置了该选项的scheme不作为标准scheme进行处理。
 
-默认值：true。
+默认值：false。
+
+当isStandard为true时，不应将isCspBypassing设置为true，否则可能无法按预期绕过CSP检查。
 
 **类型：** boolean
 

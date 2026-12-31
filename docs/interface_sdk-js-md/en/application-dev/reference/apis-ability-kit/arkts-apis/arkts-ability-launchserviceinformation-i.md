@@ -36,7 +36,7 @@ Descriptor of LaunchService.
 pid: number
 ```
 
-PID of the LaunchService process. The value 0 indicates that the process is not started. A value greater than 0 indicates the PID of the running process. The value must be an integer.
+PID of the LaunchService process. The value 0 indicates that the process is not started. A value greater than 0 indicates the PID of the running process. The value must be a non-negative integer.
 
 **Type:** number
 

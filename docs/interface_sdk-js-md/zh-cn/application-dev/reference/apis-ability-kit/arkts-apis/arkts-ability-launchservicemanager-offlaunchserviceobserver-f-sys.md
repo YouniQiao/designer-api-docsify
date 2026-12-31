@@ -30,7 +30,7 @@ function offLaunchServiceObserver(observerId: number): Promise<void>
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| observerId | number | 是 | 注册的观察者ID。<br>取值限定为整数。 |
+| observerId | number | 是 | 注册的观察者ID。<br>取值限定为正整数。 |
 
 **返回值：**
 

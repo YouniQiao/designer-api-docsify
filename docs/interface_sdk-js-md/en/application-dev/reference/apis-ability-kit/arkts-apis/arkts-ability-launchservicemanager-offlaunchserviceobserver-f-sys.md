@@ -30,7 +30,7 @@ Log off the watcher used to listen for LaunchService state and process state cha
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| observerId | number | Yes | ID of the observer registered. |
+| observerId | number | Yes | ID of the observer registered. <br>The value must be a positive integer. |
 
 **Return value:**
 

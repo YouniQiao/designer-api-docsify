@@ -24,7 +24,7 @@ import { webview } from '@kit.ArkWeb';
 formData: string
 ```
 
-Form data in the request body.
+Form data for a POST request in `application/x-www-form-urlencoded` format, for example, `key1=value1&key2=value2`.
 
 **Type:** string
 

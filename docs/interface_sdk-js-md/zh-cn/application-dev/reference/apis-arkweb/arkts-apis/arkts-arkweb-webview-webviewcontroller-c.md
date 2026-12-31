@@ -361,7 +361,7 @@ backOrForward(step: number): void
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| step | number | 是 | 需要前进或后退的步长。 |
+| step | number | 是 | 需要前进或后退的步长，正数代表前进，负数代表后退。 |
 
 **错误码：**
 
@@ -516,7 +516,7 @@ export default class EntryAbility extends UIAbility {
 clearClientAuthenticationCache(): void
 ```
 
-清除Web组件记录的客户端证书请求事件对应的用户操作行为。
+清除Web组件记录的客户端证书选择。例如，切换账号后可调用此接口，以便下次收到客户端证书请求时重新选择证书。
 
 **起始版本：** 9
 
@@ -874,7 +874,7 @@ struct WebComponent {
 clearSslCache(): void
 ```
 
-清除Web组件记录的SSL证书错误事件对应的用户操作行为。
+清除Web组件记录的SSL证书错误处理决定。清除后，应用可在下次遇到相同证书错误时重新选择是否继续加载。
 
 **起始版本：** 9
 
@@ -3360,7 +3360,7 @@ getNavigationEntryUserData(key: string): string
 getOriginalUrl(): string
 ```
 
-获取当前页面的原始URL地址。
+获取当前页面最初请求的URL。发生重定向时，该接口返回重定向前的URL，getUrl返回当前页面的URL。
 
 风险提示：如果想获取URL来做JavascriptProxy通信接口认证，请使用[getLastJavascriptProxyCallingFrameUrl<sup>12+</sup>](#getlastjavascriptproxycallingframeurl)
 
@@ -5120,11 +5120,11 @@ data数据必须使用base64编码或将内容中的任何#字符编码为%23。
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| data | string | 是 | 按照"base64"或者"URL"编码后的一段字符串。 |
+| data | string | 是 | 待加载的数据。baseUrl和historyUrl同时为空时，可传入原始HTML或按"base64"/URL编码后的字符串；baseUrl或historyUrl非空时，可直接传入原始HTML字符串。 |
 | mimeType | string | 是 | 媒体类型（MIME）。 |
-| encoding | string | 是 | 编码类型，具体为"base64"或者"URL"编码。 |
-| baseUrl | string | 否 | 指定的一个URL路径（"http"/"https"/"data"协议），并由Web组件赋值给`window.origin`。当加载大量html文件时，需设置为"data"。<br>传入undefined或null会抛出异常错误码401。 |
-| historyUrl | string | 否 | 用作历史记录所使用的URL。非空时，历史记录以此URL进行管理。当baseUrl为空时，此属性无效。<br>传入undefined或null会抛出异常错误码401。 |
+| encoding | string | 是 | 数据的编码方式。baseUrl和historyUrl同时为空时，传入"base64"按Base64编码处理，其他取值不作为charset生效（data按原样拼接为data URL加载）；baseUrl或historyUrl非空时，encoding作为charset值使用（如"UTF-8"），data可直接传入原始HTML，由Web组件转换为Base64格式的data URL后加载。 |
+| baseUrl | string | 否 | 用于解析相对路径的基础URL，支持"http"、"https"、"data"和"file"协议。当baseUrl不以"data:"开头时，Web组件据此确定`window.origin`（传入"data:"协议时`window.origin`为"null"）。加载大量HTML文件时，需将baseUrl设置为"data"。加载沙箱中的图片时，可将baseUrl设置为图片所在目录的"file"协议URL，并开启fileAccess。<br>传入undefined或null会抛出异常错误码401。 |
+| historyUrl | string | 否 | 用作历史记录显示或跳转的URL。当baseUrl不以"data:"开头时（含baseUrl为空且historyUrl非空的场景），getUrl()返回该URL；但getBackForwardEntries()历史记录项中的historyUrl和historyRawUrl仍为data URL。<br>传入undefined或null会抛出异常错误码401。 |
 
 **错误码：**
 
@@ -6293,7 +6293,7 @@ postMessage(name: string, ports: Array<WebMessagePort>, uri: string): void
 | --- | --- | --- | --- |
 | name | string | 是 | 要发送的消息名称。 |
 | ports | Array&lt;[WebMessagePort](arkts-arkweb-webview-webmessageport-i.md)&gt; | 是 | 要发送的消息端口。 |
-| uri | string | 是 | 接收该消息的URI。 |
+| uri | string | 是 | 接收消息的网页来源，例如`https://www.example.com`。传入`*`表示不限制来源。为避免消息发送给非预期的页面，建议指定目标来源。 |
 
 **错误码：**
 
@@ -6538,7 +6538,7 @@ precompileJavaScript(url: string, script: string | Uint8Array, cacheOptions: Cac
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | url | string | 是 | 本地JavaScript文件对应的网络地址，即业务网页请求该文件的服务器版本时使用的网络地址。网络地址仅支持http或https协议，长度不超过2048。如果该网络地址对应的缓存失效，则业务网页将通过网络请求对应的资源。 |
-| script | string &#124; Uint8Array | 是 | 本地JavaScript的文本内容。内容不能为空。 |
+| script | string &#124; Uint8Array | 是 | 待预编译的JavaScript脚本内容。传入Uint8Array时不能为空，内容为脚本文本的字节数据（例如使用UTF-8编码）；传入string时不校验是否为空。 |
 | cacheOptions | [CacheOptions](arkts-arkweb-webview-cacheoptions-i.md) | 是 | 用于控制字节码缓存更新。 |
 
 **返回值：**
@@ -7134,7 +7134,7 @@ registerJavaScriptProxy(jsObject: object, name: string, methodList: Array<string
         asyncMethodList?: Array<string>, permission?: string): void
 ```
 
-registerJavaScriptProxy提供了应用与Web组件加载的网页之间强大的交互能力。注入JavaScript对象到window对象中，并在window对象中调用该对象的方法。
+将应用侧的JavaScript对象注册到网页的`window`对象上。网页可以通过注册的对象名调用应用侧提供的方法。
 
 示例请参考[前端页面调用应用侧函数](../../../web/web-in-page-app-function-invoking.md)。
 
@@ -7150,7 +7150,7 @@ registerJavaScriptProxy提供了应用与Web组件加载的网页之间强大的
 > 
 > - 同步函数列表和异步函数列表不可同时为空，否则此次调用接口注册失败。
 > 
-> - 异步的作用在于：H5线程将异步JavaScript任务提交给ETS主线程后，无需等待任务执行完成并返回结果，H5线程即可继续执行后续任务。这在执行耗时较长的JavaScript任务或ETS线程较为拥堵的情况下，可以有效减少H5线程因JavaScript任务而被阻塞的情况。然而，异步JavaScript任务无法返回值，且任务执行的顺序无法保证，因此需要根据具体情境判断是否使用同步或异步方式。
+> - 调用异步方法时，网页线程将任务提交到应用主线程后即可继续执行，无需等待执行结果。异步方法无法返回结果，也不保证执行顺序。需要获取返回值或保证执行顺序时，请使用同步方法。
 > 
 > - 注入的对象在页面下一次（重新）加载前不会出现在JavaScript中。
 
@@ -7169,7 +7169,7 @@ registerJavaScriptProxy提供了应用与Web组件加载的网页之间强大的
 | jsObject | object | 是 | 参与注册的应用侧JavaScript对象。可以单独声明方法和属性，但无法同时进行注册与使用。对象只包含属性时，H5可以访问对象中的属性。对象只包含方法时，H5可以访问对象中的方法。<br>1. 方法的参数和返回类型可以为string，number，boolean。<br>2. 方法的参数和返回类型支持Dictionary，Array，最多嵌套10层，每层1w个数据。<br>3. 方法的参数和返回类型支持Object，需要在Object里添加属性methodNameListForJsProxy:[fun1, fun2]，fun1和fun2为可被调用的方法。<br>4. 方法的参数支持Function，Promise，它们的Callback不能有返回值。<br>5. 方法的返回类型支持Promise，Promise的Callback不能有返回值。 |
 | name | string | 是 | 注册对象的名称，与window中调用的对象名一致。注册后window对象可以通过此名字访问应用侧JavaScript对象。 |
 | methodList | Array&lt;string&gt; | 是 | 参与注册的应用侧JavaScript对象的同步方法。 |
-| asyncMethodList | Array&lt;string&gt; | 否 | 参与注册的应用侧JavaScript对象的异步方法，默认为空。异步方法无法获取返回值。<br>传入undefined或null会抛出异常错误码401。<br>**适用版本：** 12 |
+| asyncMethodList | Array&lt;string&gt; | 否 | 异步方法名列表，默认为空。网页无法获取异步方法的返回值。<br>传入undefined或null会抛出异常错误码401。<br>**适用版本：** 12 |
 | permission | string | 否 | JSON字符串，默认为空，通过该字符串配置JSBridge的权限管控，可以定义object和method级别的URL白名单。<br>1. scheme（协议）和host（域名）参数不可为空，且host不支持通配符，只能填写完整的host。<br>2. 可以仅配置object级别的白名单，该白名单对所有JSBridge方法生效。<br>3. 若JSBridge方法A设置了method级别的白名单，那么方法A最终的白名单是object级别白名单与method级别白名单的交集。<br>4. JSON字符串格式如下：<br>{<br> "javascriptProxyPermission": {<br> "urlPermissionList": [ // Object级权限，URL匹配时所有方法均授权。<br> {<br> "scheme": "https", // 精确匹配，不能为空，必填。支持resource、http、https协议，不支持file协议。<br> "host": "xxx.com", // 精确匹配，不能为空，必填。<br> "port": "8080", // 精确匹配，为空不检查，必填。<br> "path": "a/b/c" // 前缀匹配，为空不检查，必填。<br> } <br> ], <br> "methodList": [<br> {<br> "methodName": "test", // JSBridge方法名。<br> "urlPermissionList": [ // Method级权限。<br> {<br> "scheme": "https", <br> "host": "xxx.com", <br> "port": "", <br> "path": ""<br> } <br> ] <br> } <br> ] <br> } <br>} <br>传入undefined或null会抛出异常错误码401。<br>**适用版本：** 12 |
 
 **错误码：**
@@ -8321,7 +8321,7 @@ runJavaScriptExt(script: string | ArrayBuffer): Promise<JsMessageExt>
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | script | string | 是 | JavaScript script.<br>**适用版本：** 10 - 11 |
-| script | string &#124; ArrayBuffer | 是 | JavaScript脚本。<br>**适用版本：** 12 |
+| script | string &#124; ArrayBuffer | 是 | 要执行的JavaScript脚本。传入ArrayBuffer时，内容为脚本文本的字节数据，例如使用UTF-8编码的脚本文本。<br>**适用版本：** 12 |
 
 **返回值：**
 
@@ -8548,7 +8548,7 @@ runJavaScriptExt(script: string | ArrayBuffer, callback: AsyncCallback<JsMessage
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | script | string | 是 | JavaScript script.<br>**适用版本：** 10 - 11 |
-| script | string &#124; ArrayBuffer | 是 | JavaScript脚本。<br>**适用版本：** 12 |
+| script | string &#124; ArrayBuffer | 是 | 要执行的JavaScript脚本。传入ArrayBuffer时，内容为脚本文本的字节数据，例如使用UTF-8编码的脚本文本。<br>**适用版本：** 12 |
 | callback | [AsyncCallback](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-base-asynccallback-i.md)&lt;[JsMessageExt](arkts-arkweb-webview-jsmessageext-c.md)&gt; | 是 | 回调执行JavaScript脚本结果。 |
 
 **错误码：**
@@ -10203,7 +10203,7 @@ static setHostIP(hostName: string, address: string, aliveTime: number): void
 | --- | --- | --- | --- |
 | hostName | string | 是 | 要添加DNS记录的主机域名。 |
 | address | string | 是 | 主机域名解析地址（支持IPv4，IPv6）。 |
-| aliveTime | number | 是 | 缓存有效时间（秒）。 |
+| aliveTime | number | 是 | DNS缓存的有效时间，单位为秒，取值为正整数。 |
 
 **错误码：**
 
@@ -10338,7 +10338,7 @@ setNavigationThrottle(throttle: NavigationThrottle): void
 setNetworkAvailable(enable: boolean): void
 ```
 
-设置JavaScript中的`window.navigator.onLine`属性。
+设置网页通过`window.navigator.onLine`读取的在线状态。应用可将自行检测的网络状态通知网页。该接口不会改变设备的实际网络连接。
 
 **起始版本：** 9
 
@@ -11022,7 +11022,7 @@ setUrlTrustList(urlTrustList: string): void
 | ---- | ---- | ---- | ---- | 
 | scheme | string | 否 | 可选参数，不设置即不匹配该项，支持协议：http、https。 | 
 | host | string | 是 | 必选参数，精准匹配，即URL的host字段和规则字段完全一致才会放行，可允许同一host多条规则同时生效。 | 
-| port | number | 否 | 可选字段，不设置即不匹配该项。 | 
+| port | number | 否 | 端口号，取值范围为0到65535。未设置时，不校验端口号。 | 
 | path | string | 否 | 可选字段，不设置即不匹配该项，匹配方式为前缀匹配，以"pathA/pathB/pathC"为例：pathA/pathB/pathC三级目录下全部允许访问，其中pathC必须是完整的目录名或者文件名，不允许部分匹配。 |
 
 **起始版本：** 12
@@ -11124,7 +11124,7 @@ setUrlTrustList(urlTrustList: string, allowOpaqueOrigin: boolean, supportWildcar
 | ---- | ---- | ---- | ---- | 
 | scheme | string | 否 | 可选参数，不设置即不匹配该项，支持协议：http、https。 | 
 | host | string | 是 | 必选参数。<br>当supportWildcard为false时，精准匹配，即URL的host字段和规则字段完全一致才会放行，可允许同一host多条规则同时生效。<br>当supportWildcard为true时，允许使用通配符\*进行任意字符串匹配，匹配规则如下：<br>1. host以“.”进行分段。<br>2. 一个通配符\*只能匹配一个段。例如`www.*.com`只能匹配`www.example.com`，不能匹配`www.example1.example2.com`。<br>3. 可以使用多个通配符匹配多个段。例如`www.*.*`，可以匹配`www.example.com`，不能匹配`www.example1.example2.com`。<br>4. 通配符只能单独使用，不支持连续多个\*或者与其他的字符串一起使用，例如`**.example.com`，或者`*ww.example.com`是不支持的。<br>5. 通配符不能用在IP地址的匹配上。例如`127.0.0.*`无法匹配`127.0.0.1`。<br>6. 如果是非ASCII的host（例如中文域名等），需要提前进行IDN转换。 | 
-| port | number | 否 | 可选字段，不设置即不匹配该项。 | 
+| port | number | 否 | 端口号，取值范围为0到65535。未设置时，不校验端口号。 | 
 | path | string | 否 | 可选字段，不设置即不匹配该项。<br>当supportWildcard为false时，匹配方式为前缀匹配，以`pathA/pathB/pathC`为例：`pathA/pathB/pathC`三级目录下全部允许访问，其中pathC必须是完整的目录名或者文件名，不支持部分匹配。<br>当supportWildcard为true时，允许使用通配符\*进行任意字符串匹配，匹配规则如下：<br>1. path以“/”进行分段。<br>2. 如果通配符\*不是最后一段，那只能匹配一个段。例如`pathA/*\/pathD`，只能匹配`pathA/pathB/pathD`，不能匹配`pathA/pathB/pathC/pathD`。<br>3.如果通配符\*是最后一段，则可以匹配后续的多个段。例如`pathA/*`，可以匹配`pathA/pathB`，也可以匹配`pathA/pathB/pathC`；也可以匹配文件类例如`pathA/xxx.txt`。<br>4. 通配符只能单独使用，不支持多个\*或者与其他的字符串一起使用，例如`**\/pathA/pathB`，或者`path*\/pathB/pathC`是不支持的。<br>5.规则中URL部分需要做URL-encoded转换。 |
 
 **起始版本：** 24

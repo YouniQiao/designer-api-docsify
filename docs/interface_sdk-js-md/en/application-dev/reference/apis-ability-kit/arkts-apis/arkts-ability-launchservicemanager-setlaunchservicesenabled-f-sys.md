@@ -32,8 +32,8 @@ This method is used to set the enabling status of the LaunchService application.
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | bundleName | string | Yes | Name of the target application package. |
-| userId | number | Yes | ID of the target application user. <br>The value must be an integer. |
-| appIndex | number | Yes | Indicates the twin index of the target application. <br>The value must be an integer. |
+| userId | number | Yes | ID of the target application user. <br>The value must be a non-negative integer. |
+| appIndex | number | Yes | Indicates the twin index of the target application. <br>The value must be a non-negative integer. |
 | enabled | boolean | Yes | Indicates the enabling status of the. The value true indicates that the function is enabled, and the value false indicates that the function is disabled. |
 | token | Uint8Array | No | The authentication token used to approve the operation. If the token is transferred, the token is directly used for authentication. If this parameter is not transferred, the user authorization page is displayed. |
 

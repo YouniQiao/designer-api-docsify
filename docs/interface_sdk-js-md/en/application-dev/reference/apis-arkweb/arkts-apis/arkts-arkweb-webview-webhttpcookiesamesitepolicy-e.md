@@ -18,7 +18,7 @@ Enumerates the policies for sending cookies in cross-site requests.
 LAX = 1
 ```
 
-Cookies can be carried in specific cross-site requests, such as navigation scenarios of some GET requests.
+Cookies can be carried in top-level navigation cross-site requests that use safe HTTP methods (such as GET).
 
 **Since:** 23
 
@@ -32,7 +32,7 @@ Cookies can be carried in specific cross-site requests, such as navigation scena
 NONE = 0
 ```
 
-Cookies can be carried in cross-site requests, but the **secure** attribute must be set.
+Cookies can be carried in cross-site requests, but the **secure** attribute must be set; otherwise, the cookie is rejected when set and is not sent in requests.
 
 **Since:** 23
 

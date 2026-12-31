@@ -30,7 +30,7 @@ function getAllRegisteredInformation(userId?: number): Promise<Array<LaunchServi
 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
-| userId | number | 否 | 指定userId时，查询该userId下已注册的LaunchService；未指定userId时，查询所有用户下已注册的LaunchService。<br>取值限定为整数。 |
+| userId | number | 否 | 指定userId时，查询该userId下已注册的LaunchService；未指定userId时，查询所有用户下已注册的LaunchService。<br>取值限定为非负整数。 |
 
 **返回值：**
 

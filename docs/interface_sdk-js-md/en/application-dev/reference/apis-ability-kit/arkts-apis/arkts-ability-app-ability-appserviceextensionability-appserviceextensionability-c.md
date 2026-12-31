@@ -19,7 +19,7 @@ The AppServiceExtensionAbility module provides extended capabilities for backgro
 - AppServiceExtensionAbility is supported on PC/2-in-1 devices. Since API version 26.1.0, it is also supported 
 on phones and tablets, subject to product configuration. 
 - To integrate an AppServiceExtensionAbility, the application must be granted an ACL permission. On phones and 
-tablets, ohos.permission.SUPPORT_APP_SERVICE_EXTENSION_ADVANCED is required and is available only for MDM applications. On PC/2-in-1 devices, either this permission or ohos.permission.SUPPORT_APP_SERVICE_EXTENSION (available only for enterprise applications) is required.
+tablets, ohos.permission.SUPPORT_APP_SERVICE_EXTENSION_ADVANCED is required and is available only for MDM applications. On PC/2-in-1 devices, either this permission or ohos.permission.SUPPORT_APP_SERVICE_EXTENSION (available only for enterprise applications) is required. For details about how to apply for the permission, see [Declaring Permissions](../../../security/AccessToken/declare-permissions.md). Note that ohos.permission.SUPPORT_APP_SERVICE_EXTENSION is no longer open for application since API version 26.1.0; applications that have been granted this permission can continue to use it on PC/2-in-1 devices.
 
 ## Lifecycle
 

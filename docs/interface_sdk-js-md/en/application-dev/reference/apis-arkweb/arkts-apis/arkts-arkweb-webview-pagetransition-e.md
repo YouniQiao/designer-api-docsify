@@ -6,7 +6,7 @@ enum PageTransition
 
 Enumerates the page transition types. The `PageTransition` value consists of two parts:
 
-**Core type** (low byte, values 0–10): Represents the primary navigation cause, such as [LINK](#link), [TYPED](#typed), [FORM_SUBMIT](#form_submit), [RELOAD](#reload), [AUTO_SUBFRAME](#auto_subframe), etc. Each navigation has exactly one core type.
+**Core type** (low byte, defined values 0, 1, 3, 4, 6, 7, and 8 in this enum; underlying range 0–10): Represents the primary navigation cause, such as [LINK](#link), [TYPED](#typed), [FORM_SUBMIT](#form_submit), [RELOAD](#reload), [AUTO_SUBFRAME](#auto_subframe), etc. Each navigation has exactly one core type.
 
 **Qualifier flags** (high bits): Represent additional navigation characteristics, such as [FORWARD_BACK](#forward_back) (back/forward navigation), [FROM_API](#from_api) (API-triggered), [CLIENT_REDIRECT](#client_redirect) (JavaScript/meta redirect), [SERVER_REDIRECT](#server_redirect) (HTTP redirect), etc. A navigation can have zero or more qualifier flags.
 
