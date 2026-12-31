@@ -10,7 +10,7 @@
 
 **起始版本：** 11
 
-**相关模块：** [OH_Camera](capi-camera-kit-oh-camera.md)
+**相关模块：** [Camera](capi-camera-kit-camera.md)
 
 ## 汇总
 
@@ -18,13 +18,13 @@
 
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
-| [CameraManager_Callbacks](capi-oh-camera-cameramanager-callbacks.md) | CameraManager_Callbacks | 相机设备状态的回调。 |
+| [CameraManager_Callbacks](capi-camera-cameramanager-callbacks.md) | CameraManager_Callbacks | 相机设备状态的回调。 |
 
 ### 函数
 
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
-| [typedef void (\*OH_CameraManager_StatusCallback)(Camera_Manager\* cameraManager, Camera_StatusInfo\* status)](#oh_cameramanager_statuscallback) | OH_CameraManager_StatusCallback | 在[CameraManager_Callbacks](capi-oh-camera-cameramanager-callbacks.md)中被调用的相机管理器状态回调。 |
+| [typedef void (\*OH_CameraManager_StatusCallback)(Camera_Manager\* cameraManager, Camera_StatusInfo\* status)](#oh_cameramanager_statuscallback) | OH_CameraManager_StatusCallback | 在[CameraManager_Callbacks](capi-camera-cameramanager-callbacks.md)中被调用的相机管理器状态回调。 |
 | [typedef void (\*OH_CameraManager_TorchStatusCallback)(Camera_Manager\* cameraManager, Camera_TorchStatusInfo\* status)](#oh_cameramanager_torchstatuscallback) | OH_CameraManager_TorchStatusCallback | 手电筒状态变化回调。 |
 | [typedef void (\*OH_CameraManager_OnFoldStatusInfoChange)(Camera_Manager\* cameraManager, Camera_FoldStatusInfo\* foldStatusInfo)](#oh_cameramanager_onfoldstatusinfochange) | OH_CameraManager_OnFoldStatusInfoChange | 相机管理器折叠状态信息回调。 |
 | [Camera_ErrorCode OH_CameraManager_RegisterCallback(Camera_Manager\* cameraManager, CameraManager_Callbacks\* callback)](#oh_cameramanager_registercallback) | - | 注册相机状态更改事件回调。 |
@@ -75,7 +75,7 @@ typedef void (*OH_CameraManager_StatusCallback)(Camera_Manager* cameraManager, C
 
 **描述：**
 
-在[CameraManager_Callbacks](capi-oh-camera-cameramanager-callbacks.md)中被调用的相机管理器状态回调。
+在[CameraManager_Callbacks](capi-camera-cameramanager-callbacks.md)中被调用的相机管理器状态回调。
 
 <!--Device-typedef void (*OH_CameraManager_StatusCallback)(Camera_Manager* cameraManager, Camera_StatusInfo* status)--><!--Device-typedef void (*OH_CameraManager_StatusCallback)(Camera_Manager* cameraManager, Camera_StatusInfo* status)-End-->
 
@@ -157,7 +157,7 @@ Camera_ErrorCode OH_CameraManager_RegisterCallback(Camera_Manager* cameraManager
 | 参数项 | 描述 |
 | -- | -- |
 | [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | 相机管理器实例。 |
-| [CameraManager_Callbacks](capi-oh-camera-cameramanager-callbacks.md)\* callback | 要注册的相机设备状态回调。 |
+| [CameraManager_Callbacks](capi-camera-cameramanager-callbacks.md)\* callback | 要注册的相机设备状态回调。 |
 
 **返回值：**
 
@@ -186,7 +186,7 @@ Camera_ErrorCode OH_CameraManager_UnregisterCallback(Camera_Manager* cameraManag
 | 参数项 | 描述 |
 | -- | -- |
 | [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | 相机管理器实例。 |
-| [CameraManager_Callbacks](capi-oh-camera-cameramanager-callbacks.md)\* callback | 要注销的相机设备状态回调。 |
+| [CameraManager_Callbacks](capi-camera-cameramanager-callbacks.md)\* callback | 要注销的相机设备状态回调。 |
 
 **返回值：**
 
@@ -573,7 +573,7 @@ Camera_ErrorCode OH_CameraManager_CreateCameraInput(Camera_Manager* cameraManage
 | -- | -- |
 | [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | 相机管理器实例。 |
 | [const Camera_Device](capi-camera-camera-device.md)\* camera | 用于创建Camera_Input实例的Camera_Device。 |
-| [Camera_Input](capi-oh-camera-camera-input.md)\*\* cameraInput | 如果方法调用成功，将创建Camera_Input实例。 |
+| [Camera_Input](capi-camera-camera-input.md)\*\* cameraInput | 如果方法调用成功，将创建Camera_Input实例。 |
 
 **返回值：**
 
@@ -606,7 +606,7 @@ Camera_ErrorCode OH_CameraManager_CreateCameraInput_WithPositionAndType(Camera_M
 | [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | 相机管理器实例。 |
 | [Camera_Position](capi-camera-h.md#camera_position) position | 用于创建Camera_Input实例的相机位置。 |
 | [Camera_Type](capi-camera-h.md#camera_type) type | 用于创建Camera_Input实例的相机类型。 |
-| [Camera_Input](capi-oh-camera-camera-input.md)\*\* cameraInput | 如果方法调用成功，将创建Camera_Input实例。 |
+| [Camera_Input](capi-camera-camera-input.md)\*\* cameraInput | 如果方法调用成功，将创建Camera_Input实例。 |
 
 **返回值：**
 
@@ -637,7 +637,7 @@ Camera_ErrorCode OH_CameraManager_CreatePreviewOutput(Camera_Manager* cameraMana
 | [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | 相机管理器实例。 |
 | [const Camera_Profile](capi-camera-camera-profile.md)\* profile | 用于创建Camera_PreviewOutput实例的相机流配置文件。 |
 | const char\* surfaceId | 用于创建Camera_PreviewOutput实例的surfaceId。 |
-| [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\*\* previewOutput | 如果方法调用成功，将创建Camera_PreviewOutput实例。 |
+| [Camera_PreviewOutput](capi-camera-camera-previewoutput.md)\*\* previewOutput | 如果方法调用成功，将创建Camera_PreviewOutput实例。 |
 
 **返回值：**
 
@@ -667,7 +667,7 @@ Camera_ErrorCode OH_CameraManager_CreatePreviewOutputUsedInPreconfig(Camera_Mana
 | -- | -- |
 | [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | 相机管理器实例。 |
 | const char\* surfaceId | 用于创建Camera_PreviewOutput实例的surfaceId。 |
-| [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\*\* previewOutput | 如果方法调用成功，将创建Camera_PreviewOutput实例。 |
+| [Camera_PreviewOutput](capi-camera-camera-previewoutput.md)\*\* previewOutput | 如果方法调用成功，将创建Camera_PreviewOutput实例。 |
 
 **返回值：**
 
@@ -697,7 +697,7 @@ Camera_ErrorCode OH_CameraManager_CreateDeferredPreviewOutput(const Camera_Manag
 | -- | -- |
 | [const Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | 相机管理器实例。 |
 | [const Camera_Profile](capi-camera-camera-profile.md)\* profile | 用于创建Camera_PreviewOutput实例的相机流配置文件。 |
-| [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\*\* previewOutput | 如果方法调用成功，将创建Camera_PreviewOutput实例。 |
+| [Camera_PreviewOutput](capi-camera-camera-previewoutput.md)\*\* previewOutput | 如果方法调用成功，将创建Camera_PreviewOutput实例。 |
 
 **返回值：**
 
@@ -728,7 +728,7 @@ Camera_ErrorCode OH_CameraManager_CreatePhotoOutput(Camera_Manager* cameraManage
 | [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | 相机管理器实例。 |
 | [const Camera_Profile](capi-camera-camera-profile.md)\* profile | 用于创建Camera_PhotoOutput实例的相机流配置文件。 |
 | const char\* surfaceId | 用于创建Camera_PhotoOutput实例的surfaceId。 |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\*\* photoOutput | 如果方法调用成功，将创建Camera_PhotoOutput实例。 |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\*\* photoOutput | 如果方法调用成功，将创建Camera_PhotoOutput实例。 |
 
 **返回值：**
 
@@ -758,7 +758,7 @@ Camera_ErrorCode OH_CameraManager_CreatePhotoOutputUsedInPreconfig(Camera_Manage
 | -- | -- |
 | [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | 相机管理器实例。 |
 | const char\* surfaceId | 用于创建Camera_PhotoOutput实例的surfaceId。 |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\*\* photoOutput | 如果方法调用成功，将创建Camera_PhotoOutput实例。 |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\*\* photoOutput | 如果方法调用成功，将创建Camera_PhotoOutput实例。 |
 
 **返回值：**
 
@@ -788,7 +788,7 @@ Camera_ErrorCode OH_CameraManager_CreatePhotoOutputWithoutSurface(Camera_Manager
 | -- | -- |
 | [Camera_Manager](capi-camera-camera-manager.md) \*cameraManager | 相机管理器实例。 |
 | [const Camera_Profile](capi-camera-camera-profile.md) \*profile | 用于创建Camera_PhotoOutput实例的相机流配置文件。 |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md) \*\*photoOutput | 如果方法调用成功，将创建Camera_PhotoOutput实例。 |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md) \*\*photoOutput | 如果方法调用成功，将创建Camera_PhotoOutput实例。 |
 
 **返回值：**
 
@@ -879,7 +879,7 @@ Camera_ErrorCode OH_CameraManager_CreateMetadataOutput(Camera_Manager* cameraMan
 | -- | -- |
 | [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | 相机管理器实例。 |
 | [const Camera_MetadataObjectType](capi-camera-h.md#camera_metadataobjecttype)\* profile | 用于创建Camera_MetadataOutput实例的元数据对象类型。 |
-| [Camera_MetadataOutput](capi-oh-camera-camera-metadataoutput.md)\*\* metadataOutput | 如果方法调用成功，将创建Camera_MetadataOutput实例。 |
+| [Camera_MetadataOutput](capi-camera-camera-metadataoutput.md)\*\* metadataOutput | 如果方法调用成功，将创建Camera_MetadataOutput实例。 |
 
 **返回值：**
 
@@ -910,7 +910,7 @@ Camera_ErrorCode OH_CameraManager_CreateMetadataOutputWithObjectTypes(Camera_Man
 | [Camera_Manager](capi-camera-camera-manager.md)\* cameraManager | 相机管理器实例。 |
 | [const Camera_MetadataObjectType](capi-camera-h.md#camera_metadataobjecttype)\* metadataObjectTypes | 用于创建Camera_MetadataOutput实例的元数据对象类型数组。 |
 | uint32_t size | 元数据对象类型数组长度。 |
-| [Camera_MetadataOutput](capi-oh-camera-camera-metadataoutput.md)\*\* metadataOutput | 如果方法调用成功，将创建Camera_MetadataOutput实例。 |
+| [Camera_MetadataOutput](capi-camera-camera-metadataoutput.md)\*\* metadataOutput | 如果方法调用成功，将创建Camera_MetadataOutput实例。 |
 
 **返回值：**
 

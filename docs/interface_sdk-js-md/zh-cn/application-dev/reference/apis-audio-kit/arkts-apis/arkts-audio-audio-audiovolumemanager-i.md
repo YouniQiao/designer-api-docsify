@@ -58,7 +58,9 @@ audioVolumeManager.getAppVolumePercentage().then((value: number) => {
 getAppVolumePercentageSetByUser(): number
 ```
 
-获取系统为当前应用设置的音量百分比，取值范围为0到100。[getAppVolumePercentage](#getappvolumepercentage)返回的是应用自身设置的音量，而本方法返回的是系统音量条为应用设置的音量。
+获取用户在系统提供的应用音量条上设置的音量值。
+
+该方法与{@link@ohos.multimedia.audio:audio.AudioVolumeManager.getAppVolumePercentage}的区别在于：后者返回应用通过[setAppVolumePercentage](#setappvolumepercentage)设置的音量，本方法返回用户在系统提供的应用音量条上设置的音量值。
 
 **起始版本：** 26.1.0
 
@@ -72,7 +74,7 @@ getAppVolumePercentageSetByUser(): number
 
 | 类型 | 说明 |
 | --- | --- |
-| number | 系统为应用设置的音量百分比，取值范围为0到100。 |
+| number | 用户在系统提供的应用音量条上设置的音量值，取值范围为[0,100]，仅支持整数，单位为百分比（%）。 |
 
 ## getMaxVolumeByStream
 

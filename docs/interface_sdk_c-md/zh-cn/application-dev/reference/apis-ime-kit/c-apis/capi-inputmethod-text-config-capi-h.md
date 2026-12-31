@@ -39,8 +39,8 @@
 | [InputMethod_ErrorCode OH_TextConfig_GetInputType(InputMethod_TextConfig \*config, InputMethod_TextInputType \*inputType)](#oh_textconfig_getinputtype) | 获取文本配置信息中的输入框类型。 <br> <br>使用场景：当需要读取已设置的输入框类型时调用此函数。 |
 | [InputMethod_ErrorCode OH_TextConfig_GetEnterKeyType(InputMethod_TextConfig \*config, InputMethod_EnterKeyType \*enterKeyType)](#oh_textconfig_getenterkeytype) | 获取文本配置信息中的回车键功能类型。 <br> <br>使用场景：当需要读取已设置的回车键类型时调用此函数。 |
 | [InputMethod_ErrorCode OH_TextConfig_IsPreviewTextSupported(InputMethod_TextConfig \*config, bool \*supported)](#oh_textconfig_ispreviewtextsupported) | 获取文本配置中是否支持预上屏。 <br> <br>使用场景：当需要读取已设置的预上屏支持状态时调用此函数。 |
-| [InputMethod_ErrorCode OH_TextConfig_GetCursorInfo(InputMethod_TextConfig \*config, InputMethod_CursorInfo \*\*cursorInfo)](#oh_textconfig_getcursorinfo) | 获取文本配置信息中光标信息的可写借用视图，不分配新对象，不转移所有权。 <br> <br>使用场景：当需要读取已设置的光标信息时调用此函数。 <br> <br>使用后效果：cursorInfo指向config内嵌的光标信息，通过该视图修改信息会同步更新config。 <br>生命周期：视图仅在config有效期间有效。若config由回调提供，视图仅在该回调执行期间有效。 |
-| [InputMethod_ErrorCode OH_TextConfig_GetTextAvoidInfo(InputMethod_TextConfig \*config, InputMethod_TextAvoidInfo \*\*avoidInfo)](#oh_textconfig_gettextavoidinfo) | 获取文本配置信息中避让信息的可写借用视图，不分配新对象，不转移所有权。 <br> <br> 使用场景：当需要读取已设置的避让信息时调用此函数。 <br> <br> 使用后效果：avoidInfo指向config内嵌的避让信息，通过该视图修改信息会同步更新config。 <br> <br> 内存管理：avoidInfo返回config内嵌的[InputMethod_TextAvoidInfo](capi-inputmethod-inputmethod-textavoidinfo.md)的可写借用视图，不分配新对象， 不转移所有权。不可调用[OH_TextAvoidInfo_Destroy()](capi-inputmethod-text-avoid-info-capi-h.md#oh_textavoidinfo_destroy)或free释放该视图。 <br> <br> 生命周期：视图仅在config有效期间有效。若config由回调提供，视图仅在该回调执行期间有效。 不可调用[OH_TextAvoidInfo_Destroy()](capi-inputmethod-text-avoid-info-capi-h.md#oh_textavoidinfo_destroy)或free释放该视图。 |
+| [InputMethod_ErrorCode OH_TextConfig_GetCursorInfo(InputMethod_TextConfig \*config, InputMethod_CursorInfo \*\*cursorInfo)](#oh_textconfig_getcursorinfo) | 获取文本配置信息中的光标信息。此接口使用双指针参数，函数内部分配内存返回[InputMethod_CursorInfo](capi-inputmethod-inputmethod-cursorinfo.md)对象。 <br> <br>使用场景：当需要读取已设置的光标信息时调用此函数。 <br> <br>使用后效果：调用成功后，cursorInfo指向由函数内部分配的[InputMethod_CursorInfo](capi-inputmethod-inputmethod-cursorinfo.md)对象，包含光标位置和高度等信息。 <br> <br>内存管理：cursorInfo为双指针（输出指针），函数内部分配内存创建[InputMethod_CursorInfo](capi-inputmethod-inputmethod-cursorinfo.md)对象并通过此参数返回。 返回的[InputMethod_CursorInfo](capi-inputmethod-inputmethod-cursorinfo.md)对象必须在使用完毕后调用[OH_CursorInfo_Destroy()](capi-inputmethod-cursor-info-capi-h.md#oh_cursorinfo_destroy)释放，否则会造成内存泄漏。不可使用free直接释放。 |
+| [InputMethod_ErrorCode OH_TextConfig_GetTextAvoidInfo(InputMethod_TextConfig \*config, InputMethod_TextAvoidInfo \*\*avoidInfo)](#oh_textconfig_gettextavoidinfo) | 获取文本配置信息中的避让信息。此接口使用双指针参数，函数内部分配内存返回[InputMethod_TextAvoidInfo](capi-inputmethod-inputmethod-textavoidinfo.md)对象。 <br> <br> 使用场景：当需要读取已设置的避让信息时调用此函数。 <br> <br> 使用后效果：调用成功后，avoidInfo指向由函数内部分配的[InputMethod_TextAvoidInfo](capi-inputmethod-inputmethod-textavoidinfo.md)对象，包含避让区域的位置和尺寸等信息。 <br> <br> 内存管理：avoidInfo为双指针（输出指针），函数内部分配内存创建[InputMethod_TextAvoidInfo](capi-inputmethod-inputmethod-textavoidinfo.md)对象并通过此参数返回。 返回的[InputMethod_TextAvoidInfo](capi-inputmethod-inputmethod-textavoidinfo.md)对象必须在使用完毕后调用[OH_TextAvoidInfo_Destroy()](capi-inputmethod-text-avoid-info-capi-h.md#oh_textavoidinfo_destroy)释放，否则会造成内存泄漏。不可使用free直接释放。 |
 | [InputMethod_ErrorCode OH_TextConfig_GetSelection(InputMethod_TextConfig \*config, int32_t \*start, int32_t \*end)](#oh_textconfig_getselection) | 获取文本配置信息中的选区范围信息。 <br> <br>使用场景：当需要读取已设置的选区范围时调用此函数。 |
 | [InputMethod_ErrorCode OH_TextConfig_GetWindowId(InputMethod_TextConfig \*config, int32_t \*windowId)](#oh_textconfig_getwindowid) | 获取文本配置信息中所属窗口的窗口id。 <br> <br>使用场景：当需要读取已设置的窗口ID时调用此函数。 |
 | [InputMethod_ErrorCode OH_TextConfig_GetPlaceholder(InputMethod_TextConfig \*config, char16_t \*placeholder, size_t \*length)](#oh_textconfig_getplaceholder) | 获取文本配置信息中的占位符文本信息。此接口采用两步调用策略：第一次调用时以NULL作为placeholder参数，length将返回实际占 位文本长度；根据返回的长度分配足够内存后第二次调用获取完整内容。 <br> <br>使用场景：当需要读取已设置的占位符文本时调用此函数。 <br> <br>使用后效果：调用成功后，placeholder中将包含完整的占位文本内容，length返回实际长度。 |
@@ -427,7 +427,7 @@ InputMethod_ErrorCode OH_TextConfig_GetCursorInfo(InputMethod_TextConfig *config
 
 **描述：**
 
-获取文本配置信息中光标信息的可写借用视图，不分配新对象，不转移所有权。 <br> <br>使用场景：当需要读取已设置的光标信息时调用此函数。 <br> <br>使用后效果：cursorInfo指向config内嵌的光标信息，通过该视图修改信息会同步更新config。 <br>生命周期：视图仅在config有效期间有效。若config由回调提供，视图仅在该回调执行期间有效。
+获取文本配置信息中的光标信息。此接口使用双指针参数，函数内部分配内存返回[InputMethod_CursorInfo](capi-inputmethod-inputmethod-cursorinfo.md)对象。 <br> <br>使用场景：当需要读取已设置的光标信息时调用此函数。 <br> <br>使用后效果：调用成功后，cursorInfo指向由函数内部分配的[InputMethod_CursorInfo](capi-inputmethod-inputmethod-cursorinfo.md)对象，包含光标位置和高度等信息。 <br> <br>内存管理：cursorInfo为双指针（输出指针），函数内部分配内存创建[InputMethod_CursorInfo](capi-inputmethod-inputmethod-cursorinfo.md)对象并通过此参数返回。 返回的[InputMethod_CursorInfo](capi-inputmethod-inputmethod-cursorinfo.md)对象必须在使用完毕后调用[OH_CursorInfo_Destroy()](capi-inputmethod-cursor-info-capi-h.md#oh_cursorinfo_destroy)释放，否则会造成内存泄漏。不可使用free直接释放。
 
 <!--Device-InputMethod_ErrorCode OH_TextConfig_GetCursorInfo(InputMethod_TextConfig *config, InputMethod_CursorInfo **cursorInfo)--><!--Device-InputMethod_ErrorCode OH_TextConfig_GetCursorInfo(InputMethod_TextConfig *config, InputMethod_CursorInfo **cursorInfo)-End-->
 
@@ -440,7 +440,7 @@ InputMethod_ErrorCode OH_TextConfig_GetCursorInfo(InputMethod_TextConfig *config
 | 参数项 | 描述 |
 | -- | -- |
 | [InputMethod_TextConfig](capi-inputmethod-inputmethod-textconfig.md) \*config | [in] 输入指针，指向即将被获取值的TextConfig实例的指针。不可为NULL。 |
-| [InputMethod_CursorInfo](capi-inputmethod-inputmethod-cursorinfo.md) \*\*cursorInfo | [out] 输出双指针，不可为NULL。返回config内嵌的[InputMethod_CursorInfo](capi-inputmethod-inputmethod-cursorinfo.md)的可写借用视图。 不可调用[OH_CursorInfo_Destroy()](capi-inputmethod-cursor-info-capi-h.md#oh_cursorinfo_destroy)或free释放该视图，也不可在config失效后继续访问。 |
+| [InputMethod_CursorInfo](capi-inputmethod-inputmethod-cursorinfo.md) \*\*cursorInfo | [out] 输出双指针，不可为NULL。函数内部分配内存创建[InputMethod_CursorInfo](capi-inputmethod-inputmethod-cursorinfo.md)实例，并通过此双指针返回。 返回的对象必须在使用完毕后调用[OH_CursorInfo_Destroy()](capi-inputmethod-cursor-info-capi-h.md#oh_cursorinfo_destroy)释放，不可使用free直接释放，否则会造成内存泄漏。 |
 
 **返回值：**
 
@@ -456,7 +456,7 @@ InputMethod_ErrorCode OH_TextConfig_GetTextAvoidInfo(InputMethod_TextConfig *con
 
 **描述：**
 
-获取文本配置信息中避让信息的可写借用视图，不分配新对象，不转移所有权。 <br> <br> 使用场景：当需要读取已设置的避让信息时调用此函数。 <br> <br> 使用后效果：avoidInfo指向config内嵌的避让信息，通过该视图修改信息会同步更新config。 <br> <br> 内存管理：avoidInfo返回config内嵌的[InputMethod_TextAvoidInfo](capi-inputmethod-inputmethod-textavoidinfo.md)的可写借用视图，不分配新对象， 不转移所有权。不可调用[OH_TextAvoidInfo_Destroy()](capi-inputmethod-text-avoid-info-capi-h.md#oh_textavoidinfo_destroy)或free释放该视图。 <br> <br> 生命周期：视图仅在config有效期间有效。若config由回调提供，视图仅在该回调执行期间有效。 不可调用[OH_TextAvoidInfo_Destroy()](capi-inputmethod-text-avoid-info-capi-h.md#oh_textavoidinfo_destroy)或free释放该视图。
+获取文本配置信息中的避让信息。此接口使用双指针参数，函数内部分配内存返回[InputMethod_TextAvoidInfo](capi-inputmethod-inputmethod-textavoidinfo.md)对象。 <br> <br> 使用场景：当需要读取已设置的避让信息时调用此函数。 <br> <br> 使用后效果：调用成功后，avoidInfo指向由函数内部分配的[InputMethod_TextAvoidInfo](capi-inputmethod-inputmethod-textavoidinfo.md)对象，包含避让区域的位置和尺寸等信息。 <br> <br> 内存管理：avoidInfo为双指针（输出指针），函数内部分配内存创建[InputMethod_TextAvoidInfo](capi-inputmethod-inputmethod-textavoidinfo.md)对象并通过此参数返回。 返回的[InputMethod_TextAvoidInfo](capi-inputmethod-inputmethod-textavoidinfo.md)对象必须在使用完毕后调用[OH_TextAvoidInfo_Destroy()](capi-inputmethod-text-avoid-info-capi-h.md#oh_textavoidinfo_destroy)释放，否则会造成内存泄漏。不可使用free直接释放。
 
 <!--Device-InputMethod_ErrorCode OH_TextConfig_GetTextAvoidInfo(InputMethod_TextConfig *config, InputMethod_TextAvoidInfo **avoidInfo)--><!--Device-InputMethod_ErrorCode OH_TextConfig_GetTextAvoidInfo(InputMethod_TextConfig *config, InputMethod_TextAvoidInfo **avoidInfo)-End-->
 
@@ -469,7 +469,7 @@ InputMethod_ErrorCode OH_TextConfig_GetTextAvoidInfo(InputMethod_TextConfig *con
 | 参数项 | 描述 |
 | -- | -- |
 | [InputMethod_TextConfig](capi-inputmethod-inputmethod-textconfig.md) \*config | [in] 输入指针，表示文本配置信息。不可为NULL。 |
-| [InputMethod_TextAvoidInfo](capi-inputmethod-inputmethod-textavoidinfo.md) \*\*avoidInfo | [out] 输出双指针，不可为NULL。返回config内嵌的[InputMethod_TextAvoidInfo](capi-inputmethod-inputmethod-textavoidinfo.md)的可写借用视图。 不可调用[OH_TextAvoidInfo_Destroy()](capi-inputmethod-text-avoid-info-capi-h.md#oh_textavoidinfo_destroy)或free释放该视图，也不可在config失效后继续访问。 |
+| [InputMethod_TextAvoidInfo](capi-inputmethod-inputmethod-textavoidinfo.md) \*\*avoidInfo | [out] 输出双指针，不可为NULL。函数内部分配内存创建[InputMethod_TextAvoidInfo](capi-inputmethod-inputmethod-textavoidinfo.md)实例，并通过此双指针返回。 返回的对象必须在使用完毕后调用[OH_TextAvoidInfo_Destroy()](capi-inputmethod-text-avoid-info-capi-h.md#oh_textavoidinfo_destroy)释放，不可使用free直接释放，否则会造成内存泄漏。 |
 
 **返回值：**
 

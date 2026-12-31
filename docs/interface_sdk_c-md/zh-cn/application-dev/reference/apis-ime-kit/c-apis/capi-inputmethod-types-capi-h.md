@@ -225,7 +225,7 @@ enum InputMethod_ErrorCode
 | IME_ERR_IMMS = 12800008 | 输入法管理服务异常。可能是输入法管理服务未启动或异常终止，建议检查系统服务状态或重启输入法管理服务。该错误码在输入法 管理服务（IMMS）无法正常工作时返回。<br><!--Device-IME_ERR_IMMS = 12800008--><!--Device-IME_ERR_IMMS = 12800008-End--> |
 | IME_ERR_DETACHED = 12800009 | 输入框未绑定。可能是输入框与输入法服务未建立连接，请调用绑定接口重新建立连接。该错误码在编辑框未通过 [OH_InputMethodController_Attach()](capi-inputmethod-controller-capi-h.md#oh_inputmethodcontroller_attach)绑定输入法服务时调用需要绑定关系的接口时返回。<br><!--Device-IME_ERR_DETACHED = 12800009--><!--Device-IME_ERR_DETACHED = 12800009-End--> |
 | OH_INPUTMETHOD_ERR_NOT_DEFAULT_IME = 12800010 | 当前输入法应用非系统预置的默认输入法。<br>**起始版本：** 26.1.0<br><!--Device-OH_INPUTMETHOD_ERR_NOT_DEFAULT_IME = 12800010--><!--Device-OH_INPUTMETHOD_ERR_NOT_DEFAULT_IME = 12800010-End--> |
-| IME_ERR_EDITABLE = 12800016 | 输入框处于非编辑态。输入框可能仍已绑定，不能将此错误等同于已解绑。<br><!--Device-IME_ERR_EDITABLE = 12800016--><!--Device-IME_ERR_EDITABLE = 12800016-End--> |
+| OH_INPUTMETHOD_ERR_EDITABLE = 12800016 | 输入框处于非编辑态。输入框可能仍已绑定，不能将此错误等同于已解绑。<br>**起始版本：** 26.1.0<br><!--Device-OH_INPUTMETHOD_ERR_EDITABLE = 12800016--><!--Device-OH_INPUTMETHOD_ERR_EDITABLE = 12800016-End--> |
 | OH_INPUTMETHOD_ERR_INPUT_CAPABILITY_TYPE_NOT_SUPPORTED = 12800029 | 输入能力类型不支持。<br>**起始版本：** 26.1.0<br><!--Device-OH_INPUTMETHOD_ERR_INPUT_CAPABILITY_TYPE_NOT_SUPPORTED = 12800029--><!--Device-OH_INPUTMETHOD_ERR_INPUT_CAPABILITY_TYPE_NOT_SUPPORTED = 12800029-End--> |
 | OH_INPUTMETHOD_ERR_WINDOW_NOT_EXIST = 12800030 | 指定窗口不存在。 请检查传入的窗口ID是否正确。该错误码在目标窗口不存在时返回。<br>**起始版本：** 26.1.0<br><!--Device-OH_INPUTMETHOD_ERR_WINDOW_NOT_EXIST = 12800030--><!--Device-OH_INPUTMETHOD_ERR_WINDOW_NOT_EXIST = 12800030-End--> |
 | OH_INPUTMETHOD_ERR_WINDOW_NOT_SUPPORT_OPERATION = 12800031 | 指定窗口不支持此操作。可能原因：同一应用进程内存在多个窗口。<br>**起始版本：** 26.1.0<br><!--Device-OH_INPUTMETHOD_ERR_WINDOW_NOT_SUPPORT_OPERATION = 12800031--><!--Device-OH_INPUTMETHOD_ERR_WINDOW_NOT_SUPPORT_OPERATION = 12800031-End--> |
@@ -296,6 +296,6 @@ enum OH_InputMethod_InputCapabilityType
 
 | 枚举项 | 描述 |
 | -- | -- |
-| OH_INPUTMETHOD_INPUT_CAPABILITY_TYPE_SYSTEM = 0 | 系统输入能力。<br>**起始版本：** 26.1.0<br><!--Device-OH_INPUTMETHOD_INPUT_CAPABILITY_TYPE_SYSTEM = 0--><!--Device-OH_INPUTMETHOD_INPUT_CAPABILITY_TYPE_SYSTEM = 0-End--> |
+| OH_INPUTMETHOD_INPUT_CAPABILITY_TYPE_TRANSLATION = 0 | 翻译输入能力。<br>**起始版本：** 26.1.0<br><!--Device-OH_INPUTMETHOD_INPUT_CAPABILITY_TYPE_TRANSLATION = 0--><!--Device-OH_INPUTMETHOD_INPUT_CAPABILITY_TYPE_TRANSLATION = 0-End--> |
 
 

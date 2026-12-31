@@ -32,7 +32,7 @@ The page is automatically cleaned up by the system.
 ENTER_BACK_FORWARD_CACHE = 0
 ```
 
-The page enters the BFCache.
+The page enters the Back/Forward Cache (BFCache).
 
 **Since:** 12
 

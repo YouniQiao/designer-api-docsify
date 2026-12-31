@@ -120,18 +120,18 @@ This API is a synchronous API. Adding network images directly under poor network
 ## addRichEditorBuilderSpan
 
 ```TypeScript
-addRichEditorBuilderSpan(value: RichEditorBuilderSpan, info?: BuilderSpanInfo): number
+addRichEditorBuilderSpan(value: RichEditorBuilderSpan, info?: BuilderSpanInfo): number | undefined
 ```
 
-Adds a custom layout (BuilderSpan) in **RichEditor**, providing identity recognition and lifecycle awareness capabilities.
+Add a customized layout(BuilderSpan) to RichEditor to provide identity identification and lifecycle awareness capabilities.
 
-> **NOTE:** 
+> **Note:** 
 > 
-> - The [onAttach](arkts-arkui-richeditor-comp-richeditorbuilderspan-i.md#onattach) and [onDetach](arkts-arkui-richeditor-comp-richeditorbuilderspan-i.md#ondetach) callbacks in the BuilderSpan object receive a [BuilderSpanInfo](arkts-arkui-richeditor-comp-builderspaninfo-i.md) object containing the span's id and offset.
+> - [onAttach](arkts-arkui-richeditor-comp-richeditorbuilderspan-i.md#onattach) in BuilderSpan object and [onDetach](arkts-arkui-richeditor-comp-richeditorbuilderspan-i.md#ondetach)Callback to receive a [BuilderSpanInfo](arkts-arkui-richeditor-comp-builderspaninfo-i.md)Object, including the ID and offset of the span.
 > 
-> - This interface is not supported when the **RichEditor** component is constructed with [RichEditorStyledStringOptions](arkts-arkui-richeditor-comp-richeditorstyledstringoptions-i.md).
+> - When the RichEditor component uses the [RichEditorStyledStringOptions](arkts-arkui-richeditor-comp-richeditorstyledstringoptions-i.md)construct,This interface is not supported.
 > 
-> - Undo/redo does not restore BuilderSpan objects. When restored via undo, removed BuilderSpans degrade to whitespace text Spans.
+> - Undo/Redo does not restore BuilderSpan objects. When you restore by undo, the removed BuilderSpan is demoted to a space text Span.
 
 **Since:** 26.1.0
 
@@ -139,7 +139,7 @@ Adds a custom layout (BuilderSpan) in **RichEditor**, providing identity recogni
 
 **Atomic service API:** This API can be used in atomic services since API version 26.1.0.
 
-<!--Device-RichEditorController-addRichEditorBuilderSpan(value: RichEditorBuilderSpan, info?: BuilderSpanInfo): number--><!--Device-RichEditorController-addRichEditorBuilderSpan(value: RichEditorBuilderSpan, info?: BuilderSpanInfo): number-End-->
+<!--Device-RichEditorController-addRichEditorBuilderSpan(value: RichEditorBuilderSpan, info?: BuilderSpanInfo): number | undefined--><!--Device-RichEditorController-addRichEditorBuilderSpan(value: RichEditorBuilderSpan, info?: BuilderSpanInfo): number | undefined-End-->
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
 
@@ -147,14 +147,14 @@ Adds a custom layout (BuilderSpan) in **RichEditor**, providing identity recogni
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | [RichEditorBuilderSpan](arkts-arkui-richeditor-comp-richeditorbuilderspan-i.md) | Yes | BuilderSpan object, containing the builder, lifecycle callbacks, and accessibility configuration. |
-| info | [BuilderSpanInfo](arkts-arkui-richeditor-comp-builderspaninfo-i.md) | No | Identity and position information of the BuilderSpan. **info.id** is used to identify the BuilderSpan, **info.offset** specifies the insertion position. When omitted, the BuilderSpan is appended to the end with id as **undefined**. |
+| value | [RichEditorBuilderSpan](arkts-arkui-richeditor-comp-richeditorbuilderspan-i.md) | Yes | BuilderSpan object that contains constructors, lifecycle callbacks, and barrier-free configuration. |
+| info | [BuilderSpanInfo](arkts-arkui-richeditor-comp-builderspaninfo-i.md) | No | Identity and location information for BuilderSpan. info.id identifies BuilderSpan and info.offset specifies where to insert. When omitted, BuilderSpan is appended to the end and the id is undefined. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| number | Index position of the added BuilderSpan among all Spans. |
+| number &#124; undefined | Add the index position of the builderSpan in all spans. Undefined is returned when BuilderSpan cannot be added. For example, value.builder is not a function, or no custom node is generated after builder execution. |
 
 ## addSymbolSpan
 
@@ -313,18 +313,18 @@ Obtains the paragraph information within a specified range.
 ## getRichEditorBuilderSpans
 
 ```TypeScript
-getRichEditorBuilderSpans(value?: RichEditorRange): Array<BuilderSpanInfo>
+getRichEditorBuilderSpans(value?: RichEditorRange): Array<BuilderSpanInfo> | undefined
 ```
 
 Obtains the identity and position information of BuilderSpans within the specified range.
 
-> **NOTE:** 
+> **Note:** 
 > 
-> - This interface is not supported when the **RichEditor** component is constructed with [RichEditorStyledStringOptions](arkts-arkui-richeditor-comp-richeditorstyledstringoptions-i.md).
+> - When the RichEditor component uses the [RichEditorStyledStringOptions](arkts-arkui-richeditor-comp-richeditorstyledstringoptions-i.md)construct,This interface is not supported.
 > 
-> - BuilderSpans created via the legacy [addBuilderSpan](#addbuilderspan)interface have **undefined** as their id (anonymous) in the returned [BuilderSpanInfo](arkts-arkui-richeditor-comp-builderspaninfo-i.md).
+> - BuilderSpans created through interface [addBuilderSpan](#addbuilderspan),The value of id in [BuilderSpanInfo](arkts-arkui-richeditor-comp-builderspaninfo-i.md) is undefined (anonymous).
 > 
-> - The **offset** field in the returned [BuilderSpanInfo](arkts-arkui-richeditor-comp-builderspaninfo-i.md) reflects the current actual offset position and is dynamically updated as text content changes.
+> - The offset field in the returned [BuilderSpanInfo](arkts-arkui-richeditor-comp-builderspaninfo-i.md) indicates the actual offset position.Dynamically updated as the text content changes.
 
 **Since:** 26.1.0
 
@@ -332,7 +332,7 @@ Obtains the identity and position information of BuilderSpans within the specifi
 
 **Atomic service API:** This API can be used in atomic services since API version 26.1.0.
 
-<!--Device-RichEditorController-getRichEditorBuilderSpans(value?: RichEditorRange): Array<BuilderSpanInfo>--><!--Device-RichEditorController-getRichEditorBuilderSpans(value?: RichEditorRange): Array<BuilderSpanInfo>-End-->
+<!--Device-RichEditorController-getRichEditorBuilderSpans(value?: RichEditorRange): Array<BuilderSpanInfo> | undefined--><!--Device-RichEditorController-getRichEditorBuilderSpans(value?: RichEditorRange): Array<BuilderSpanInfo> | undefined-End-->
 
 **System capability:** SystemCapability.ArkUI.ArkUI.Full
 
@@ -340,13 +340,13 @@ Obtains the identity and position information of BuilderSpans within the specifi
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| value | [RichEditorRange](arkts-arkui-richeditor-comp-richeditorrange-i.md) | No | Range of target BuilderSpans. <br>When omitted, returns all BuilderSpan information. |
+| value | [RichEditorRange](arkts-arkui-richeditor-comp-richeditorrange-i.md) | No | Range of target BuilderSpans. <br>When omitted, all BuilderSpan information is returned. |
 
 **Return value:**
 
 | Type | Description |
 | --- | --- |
-| Array&lt;[BuilderSpanInfo](arkts-arkui-richeditor-comp-builderspaninfo-i.md)&gt; | Array of BuilderSpan identity and position information. <br>Returns **undefined** when the controller is not bound to a component or the component bound to the controller is released. |
+| Array&lt;[BuilderSpanInfo](arkts-arkui-richeditor-comp-builderspaninfo-i.md)&gt; &#124; undefined | BuilderSpan identity and location information array. <br>When the controller is not bound to any component or the component bound to the controller is released, undefined is returned. |
 
 ## getSelection
 

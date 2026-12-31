@@ -66,7 +66,7 @@ For soft keyboard avoidance, the visual viewport is resized, but not the layout 
 RETURN_TO_UICONTEXT = 3
 ```
 
-The soft keyboard avoidance behavior of the **Web** component follows the [KeyboardAvoidMode](../../apis-arkui/arkts-apis/arkts-arkui-arkui-uicontext-keyboardavoidmode-e.md) set by UIcontext. The **Web** component does not process the avoidance behavior of the component.
+The soft keyboard avoidance behavior of the **Web** component follows the [KeyboardAvoidMode](../../apis-arkui/arkts-apis/arkts-arkui-arkui-uicontext-keyboardavoidmode-e.md) set by UIContext. The **Web** component does not process the avoidance behavior of the component.
 
 **Since:** 22
 

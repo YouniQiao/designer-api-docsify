@@ -62,7 +62,9 @@ audioVolumeManager.getAppVolumePercentage().then((value: number) => {
 getAppVolumePercentageSetByUser(): number
 ```
 
-Obtains the volume percentage set by the system for the current application. The value ranges from 0 to 100. [getAppVolumePercentage](#getappvolumepercentage) returns the volume set by the application itself, while this API returns the volume set for the application via the system volume bar.
+Obtains the volume set by the user on the application volume bar provided by the system.
+
+The difference between this method and [getAppVolumePercentage](#getappvolumepercentage) is that the latter returns the volume set by the application using [setAppVolumePercentage](#setappvolumepercentage), while this method returns the volume set by the user on the application volume bar provided by the system.
 
 **Since:** 26.1.0
 
@@ -76,7 +78,7 @@ Obtains the volume percentage set by the system for the current application. The
 
 | Type | Description |
 | --- | --- |
-| number | Volume percentage set by the system for the application. The value ranges from 0 to 100. |
+| number | Volume set by the user on the application volume bar provided by the system. The value must be an integer within the range of [0,100], in percentage(%). |
 
 ## getMaxVolumeByStream
 

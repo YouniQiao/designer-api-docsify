@@ -1,14 +1,14 @@
 # FenceExtensionAbility
 
 ```TypeScript
-export default class FenceExtensionAbility
+declare class FenceExtensionAbility
 ```
 
 Class of fence extension ability.
 
 **Since:** 14
 
-<!--Device-unnamed-export default class FenceExtensionAbility--><!--Device-unnamed-export default class FenceExtensionAbility-End-->
+<!--Device-unnamed-declare class FenceExtensionAbility--><!--Device-unnamed-declare class FenceExtensionAbility-End-->
 
 **System capability:** SystemCapability.Location.Location.Geofence
 

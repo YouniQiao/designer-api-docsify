@@ -39,9 +39,9 @@ Gets the display name of the local device. The device display name involves user
 
 **System capability**: SystemCapability.DistributedHardware.DeviceManager
 
-**Required permission**: ohos.permission.READ_LOCAL_DEVICE_NAME
-
 **Since**: 20
+
+**Resource release**: delete[] {*localDeviceName}
 
 **Deprecated**: 26.0.0
 
@@ -51,7 +51,7 @@ Gets the display name of the local device. The device display name involves user
 
 | Parameter | Description |
 | -- | -- |
-| char \*\*localDeviceName | [out] indicates the address pointer of the display name string of the local device. Run delete[] to release memory(delete[] *localDeviceName;). If the application has the ohos.permission.READ_LOCAL_DEVICE_NAME permission, the device display name is returned. Otherwise, the default device name is returned. |
+| char \*\*localDeviceName | [out] indicates the address pointer of the display name string of the local device. Run delete[] to release the memory(delete[] *localDeviceName;). If the application has the ohos.permission.READ_LOCAL_DEVICE_NAME permission, the device display name is returned. Otherwise, the device model name is returned. |
 | unsigned int &len | [out] indicates the length of the display name of the local device, in bytes. |
 
 **Returns**:
@@ -74,15 +74,15 @@ Gets the display name of the local device. The device display name involves user
 
 **System capability**: SystemCapability.DistributedHardware.DeviceManager
 
-**Required permission**: ohos.permission.READ_LOCAL_DEVICE_NAME
-
 **Since**: 26.0.0
+
+**Resource release**: delete[] {*localDeviceName}
 
 **Parameters**:
 
 | Parameter | Description |
 | -- | -- |
-| char \*\*localDeviceName | [out] indicates the address pointer of the display name string of the local device. Run delete[] to release memory(delete[] *localDeviceName;). If the application has the ohos.permission.READ_LOCAL_DEVICE_NAME permission, the device display name is returned. Otherwise, the default device name is returned. |
+| char \*\*localDeviceName | [out] indicates the address pointer of the display name string of the local device. Run delete[] to release the memory(delete[] *localDeviceName;). If the application has the ohos.permission.READ_LOCAL_DEVICE_NAME permission, the device display name is returned. Otherwise, the device model name is returned. |
 | unsigned int \*len | [out] Pointer to the address of the display name of the local device, in bytes. |
 
 **Returns**:

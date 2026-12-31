@@ -4,7 +4,7 @@
 type OnCameraCaptureStateChangeCallback = (event: CameraCaptureStateChangeInfo) => void
 ```
 
-This callback is triggered when the camera device state of the page changes.
+This callback is triggered when the camera state of the web page changes.
 
 **Since:** 23
 

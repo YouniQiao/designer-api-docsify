@@ -16,7 +16,7 @@
 - [Background Tasks Kit (212)](interface_sdk-js-md/en/application-dev/reference/apis-background-tasks-kit/arkts-apis/arkts-backgroundtasks-reminderagentmanager.md)
 - [Basic Services Kit (1011)](interface_sdk-js-md/en/application-dev/reference/apis-basic-services-kit/arkts-apis/arkts-basicservices-account-appaccount.md)
 - [Calendar Kit (19)](interface_sdk-js-md/en/application-dev/reference/apis-calendar-kit/arkts-apis/arkts-calendar-calendarmanager.md)
-- [Camera Kit (311)](interface_sdk-js-md/en/application-dev/reference/apis-camera-kit/arkts-apis/arkts-camera-multimedia-camera.md)
+- [Camera Kit (310)](interface_sdk-js-md/en/application-dev/reference/apis-camera-kit/arkts-apis/arkts-camera-multimedia-camera.md)
 - [Connectivity Kit (939)](interface_sdk-js-md/en/application-dev/reference/apis-connectivity-kit/arkts-apis/arkts-connectivity-bluetooth-a2dp.md)
 - [Contacts Kit (55)](interface_sdk-js-md/en/application-dev/reference/apis-contacts-kit/arkts-apis/arkts-contacts-contact.md)
 - [Content Embed Kit (23)](interface_sdk_c-md/en/application-dev/reference/apis-content-embed-kit/c-apis/capi-content-embed-kit-contentembed.md)

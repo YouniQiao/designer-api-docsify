@@ -68,7 +68,7 @@ Optioanl: Yes
 disableNonProxyUDP?: boolean
 ```
 
-Whether to disable non-proxy UDP for WebRTC. true means disabled, and false means the opposite. Default value: false. When WebRTC is enabled, it may allow malicious traffic to bypass the proxy tunnel, exposing the user's real physical IP address and resulting in privacy leakage. Disabling it forces all traffic through the TCP proxy, increasing latency and potentially preventing connection establishment for features such as video calls and real-time intercom. It is recommended that this feature be disabled in scenarios such as anonymous social networking, global services, and forcible proxy.
+Whether to disable non-proxy UDP for Web Real-Time Communications (WebRTC). true means disabled, and false means the opposite. Default value: false. When WebRTC is enabled, it may allow malicious traffic to bypass the proxy tunnel, exposing the user's real physical IP address and resulting in privacy leakage. Disabling it forces all traffic through the TCP proxy, increasing latency and potentially preventing connection establishment for features such as video calls and real-time intercom. It is recommended that this feature be disabled in scenarios such as anonymous social networking, global services, and forcible proxy.
 
 Read-only: No
 

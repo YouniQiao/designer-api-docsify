@@ -11,9 +11,9 @@
 export declare function getInspectorTree(): Object
 ```
 
-获取当前组件树。
+获取组件树及组件属性。此接口仅用于对应用的测试，使用时建议等应用启动且布局完成后再调用此接口。由于耗时长，不建议使用。
 
-**起始版本：** 11
+**起始版本：** 9
 
 **原子化服务API：** 从API版本11开始，该接口支持在原子化服务中使用。
 
@@ -27,4 +27,4 @@ export declare function getInspectorTree(): Object
 
 | 类型 | 说明 |
 | --- | --- |
-| Object |  |
+| Object | 组件树及组件属性列表的JSON对象。组件中每个字段的含义请参考getInspectorInfo的返回值说明。 |

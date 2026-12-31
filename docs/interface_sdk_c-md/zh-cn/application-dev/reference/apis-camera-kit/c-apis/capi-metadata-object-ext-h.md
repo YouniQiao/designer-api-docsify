@@ -10,7 +10,7 @@
 
 **起始版本：** 26.0.0
 
-**相关模块：** [OH_Camera](capi-camera-kit-oh-camera.md)
+**相关模块：** [Camera](capi-camera-kit-camera.md)
 
 ## 汇总
 
@@ -18,7 +18,7 @@
 
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
-| [OH_Camera_MetadataObjectExt](capi-oh-camera-oh-camera-metadataobjectext.md) | OH_Camera_MetadataObjectExt | 元数据对象扩展结构体。 |
+| [OH_Camera_MetadataObjectExt](capi-camera-oh-camera-metadataobjectext.md) | OH_Camera_MetadataObjectExt | 元数据对象扩展结构体。 |
 
 ### 函数
 
@@ -58,7 +58,7 @@ Camera_ErrorCode OH_MetadataObjectExt_GetMetadataObjectType(const OH_Camera_Meta
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const OH_Camera_MetadataObjectExt](capi-oh-camera-oh-camera-metadataobjectext.md)\* metadataObjectExt | OH_Camera_MetadataObjectExt实例的指针。 |
+| [const OH_Camera_MetadataObjectExt](capi-camera-oh-camera-metadataobjectext.md)\* metadataObjectExt | OH_Camera_MetadataObjectExt实例的指针。 |
 | [Camera_MetadataObjectType](capi-camera-h.md#camera_metadataobjecttype)\* type | 元数据对象类型的指针，是一个Camera_MetadataObjectType实例。 |
 
 **返回值：**
@@ -87,7 +87,7 @@ Camera_ErrorCode OH_MetadataObjectExt_GetTimestamp(const OH_Camera_MetadataObjec
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const OH_Camera_MetadataObjectExt](capi-oh-camera-oh-camera-metadataobjectext.md)\* metadataObjectExt | OH_Camera_MetadataObjectExt实例的指针。 |
+| [const OH_Camera_MetadataObjectExt](capi-camera-oh-camera-metadataobjectext.md)\* metadataObjectExt | OH_Camera_MetadataObjectExt实例的指针。 |
 | int64_t\* timestamp | 存储时间戳的指针。 |
 
 **返回值：**
@@ -116,7 +116,7 @@ Camera_ErrorCode OH_MetadataObjectExt_GetBoundingBox(const OH_Camera_MetadataObj
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const OH_Camera_MetadataObjectExt](capi-oh-camera-oh-camera-metadataobjectext.md)\* metadataObjectExt | OH_Camera_MetadataObjectExt实例的指针。 |
+| [const OH_Camera_MetadataObjectExt](capi-camera-oh-camera-metadataobjectext.md)\* metadataObjectExt | OH_Camera_MetadataObjectExt实例的指针。 |
 | [OH_Camera_Rect_Ext](capi-camera-oh-camera-rect-ext.md)\* boundingBox | 元数据对象边界框的指针，是一个OH_Camera_Rect_Ext实例。 |
 
 **返回值：**
@@ -145,7 +145,7 @@ Camera_ErrorCode OH_MetadataObjectExt_GetPitchAngle(const OH_Camera_MetadataObje
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const OH_Camera_MetadataObjectExt](capi-oh-camera-oh-camera-metadataobjectext.md)\* metadataObjectExt | OH_Camera_MetadataObjectExt实例的指针。 |
+| [const OH_Camera_MetadataObjectExt](capi-camera-oh-camera-metadataobjectext.md)\* metadataObjectExt | OH_Camera_MetadataObjectExt实例的指针。 |
 | float\* pitchAngle | 存储俯仰角的指针。 |
 
 **返回值：**
@@ -174,7 +174,7 @@ Camera_ErrorCode OH_MetadataObjectExt_GetYawAngle(const OH_Camera_MetadataObject
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const OH_Camera_MetadataObjectExt](capi-oh-camera-oh-camera-metadataobjectext.md)\* metadataObjectExt | OH_Camera_MetadataObjectExt实例的指针。 |
+| [const OH_Camera_MetadataObjectExt](capi-camera-oh-camera-metadataobjectext.md)\* metadataObjectExt | OH_Camera_MetadataObjectExt实例的指针。 |
 | float\* yawAngle | 存储左右旋转角度的指针。 |
 
 **返回值：**
@@ -203,7 +203,7 @@ Camera_ErrorCode OH_MetadataObjectExt_GetRollAngle(const OH_Camera_MetadataObjec
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const OH_Camera_MetadataObjectExt](capi-oh-camera-oh-camera-metadataobjectext.md)\* metadataObjectExt | OH_Camera_MetadataObjectExt实例的指针。 |
+| [const OH_Camera_MetadataObjectExt](capi-camera-oh-camera-metadataobjectext.md)\* metadataObjectExt | OH_Camera_MetadataObjectExt实例的指针。 |
 | float\* rollAngle | 存储翻滚角的指针。 |
 
 **返回值：**
@@ -232,7 +232,7 @@ Camera_ErrorCode OH_MetadataObjectExt_GetLeftEyeBoundingBox(const OH_Camera_Meta
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const OH_Camera_MetadataObjectExt](capi-oh-camera-oh-camera-metadataobjectext.md)\* metadataObjectExt | OH_Camera_MetadataObjectExt实例的指针。 |
+| [const OH_Camera_MetadataObjectExt](capi-camera-oh-camera-metadataobjectext.md)\* metadataObjectExt | OH_Camera_MetadataObjectExt实例的指针。 |
 | [OH_Camera_Rect_Ext](capi-camera-oh-camera-rect-ext.md)\* boundingBox | 元数据对象边界框的指针，是一个OH_Camera_Rect_Ext实例。 |
 
 **返回值：**
@@ -261,7 +261,7 @@ Camera_ErrorCode OH_MetadataObjectExt_GetRightEyeBoundingBox(const OH_Camera_Met
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const OH_Camera_MetadataObjectExt](capi-oh-camera-oh-camera-metadataobjectext.md)\* metadataObjectExt | OH_Camera_MetadataObjectExt实例的指针。 |
+| [const OH_Camera_MetadataObjectExt](capi-camera-oh-camera-metadataobjectext.md)\* metadataObjectExt | OH_Camera_MetadataObjectExt实例的指针。 |
 | [OH_Camera_Rect_Ext](capi-camera-oh-camera-rect-ext.md)\* boundingBox | 元数据对象边界框的指针，是一个OH_Camera_Rect_Ext实例。 |
 
 **返回值：**
@@ -290,7 +290,7 @@ Camera_ErrorCode OH_MetadataObjectExt_GetEmotion(const OH_Camera_MetadataObjectE
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const OH_Camera_MetadataObjectExt](capi-oh-camera-oh-camera-metadataobjectext.md)\* metadataObjectExt | OH_Camera_MetadataObjectExt实例的指针。 |
+| [const OH_Camera_MetadataObjectExt](capi-camera-oh-camera-metadataobjectext.md)\* metadataObjectExt | OH_Camera_MetadataObjectExt实例的指针。 |
 | [OH_Camera_MetadataObjectEmotion](capi-camera-h.md#oh_camera_metadataobjectemotion)\* emotion | 存储情绪类型的指针。 |
 
 **返回值：**
@@ -319,7 +319,7 @@ void OH_MetadataObjectExt_Destroy(OH_Camera_MetadataObjectExt** metadataObjectEx
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_Camera_MetadataObjectExt](capi-oh-camera-oh-camera-metadataobjectext.md)\*\* metadataObjectExt | OH_Camera_MetadataObjectExt实例数组的指针。 |
+| [OH_Camera_MetadataObjectExt](capi-camera-oh-camera-metadataobjectext.md)\*\* metadataObjectExt | OH_Camera_MetadataObjectExt实例数组的指针。 |
 | uint32_t objectCount | 要销毁的元数据对象数量。 |
 
 ### OH_MetadataObjectExt_IsLockFocusTracked()
@@ -342,7 +342,7 @@ bool OH_MetadataObjectExt_IsLockFocusTracked(const OH_Camera_MetadataObjectExt* 
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const OH_Camera_MetadataObjectExt](capi-oh-camera-oh-camera-metadataobjectext.md)\* metadataObjectExt | OH_Camera_MetadataObjectExt实例指针。 |
+| [const OH_Camera_MetadataObjectExt](capi-camera-oh-camera-metadataobjectext.md)\* metadataObjectExt | OH_Camera_MetadataObjectExt实例指针。 |
 
 **返回值：**
 

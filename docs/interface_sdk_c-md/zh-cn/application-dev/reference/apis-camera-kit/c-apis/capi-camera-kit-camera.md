@@ -15,4 +15,12 @@
 | [camera.h](capi-camera-h.md) | 定义相机的基本接口和功能。 |
 | [scene_detection.h](capi-scene-detection-h.md) | 本文档提供场景检测相关的接口定义，相机场景检测是指在识别到对应场景后，可以通过监听接口获取对应的场景信息， 由应用按需启用针对该场景的功能增强，比如，在检测到暗光增强场景后，系统将该场景信息返回给应用，应用启用该增强特性后， 相机会拉长曝光时长，以提升暗光的拍摄效果。 |
 | [capture_session.h](capi-capture-session-h.md) | 声明捕获会话概念。 |
+| [photo_native.h](capi-photo-native-h.md) | 声明相机照片的概念。 |
+| [metadata_output.h](capi-metadata-output-h.md) | 声明元数据输出概念。 |
+| [metadata_object_ext.h](capi-metadata-object-ext-h.md) | 声明元数据对象扩展概念。 |
+| [camera_manager.h](capi-camera-manager-h.md) | 声明相机管理器的概念。 |
+| [camera_input.h](capi-camera-input-h.md) | 声明相机输入概念。 |
 | [video_output.h](capi-video-output-h.md) | 声明录像输出概念。 |
+| [photo_output.h](capi-photo-output-h.md) | 声明拍照输出概念。 |
+| [camera_device.h](capi-camera-device-h.md) | 定义相机的基本接口和功能。 |
+| [preview_output.h](capi-preview-output-h.md) | 声明预览输出概念。 |

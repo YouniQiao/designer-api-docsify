@@ -171,7 +171,7 @@ Web(value: WebOptions)
 | [MouseInfoCallback](arkts-arkweb-web-comp-mouseinfocallback-t.md) | This callback is triggered when a same-layer tag is clicked using the mouse or touchpad. |
 | [OnAdsBlockedCallback](arkts-arkweb-web-comp-onadsblockedcallback-t.md) | Defines a callback invoked when ads are blocked on the web page. |
 | [OnAISessionCallback](arkts-arkweb-web-comp-onaisessioncallback-t.md) | AI session operation result callback function type. Used to report the result of session creation or execution. |
-| [OnCameraCaptureStateChangeCallback](arkts-arkweb-web-comp-oncameracapturestatechangecallback-t.md) | This callback is triggered when the camera device state of the page changes. |
+| [OnCameraCaptureStateChangeCallback](arkts-arkweb-web-comp-oncameracapturestatechangecallback-t.md) | This callback is triggered when the camera state of the web page changes. |
 | [OnContextMenuHideCallback](arkts-arkweb-web-comp-oncontextmenuhidecallback-t.md) | Defines a callback invoked when the context menu is hidden. |
 | [OnContextMenuUpdateCallback](arkts-arkweb-web-comp-oncontextmenuupdatecallback-t.md) | Defines the callback type for context menu item status updates. |
 | [OnCreateAISession](arkts-arkweb-web-comp-oncreateaisession-t.md) | AI session creation callback function type. Allows custom model initialization and result processing. |
@@ -184,7 +184,7 @@ Web(value: WebOptions)
 | [OnInputmethodAttachedCallback](arkts-arkweb-web-comp-oninputmethodattachedcallback-t.md) | This callback is triggered when the input method is detected to be successfully attached. |
 | [OnIntelligentTrackingPreventionCallback](arkts-arkweb-web-comp-onintelligenttrackingpreventioncallback-t.md) | Defines a callback invoked when the tracker cookie is intercepted. |
 | [OnLargestContentfulPaintCallback](arkts-arkweb-web-comp-onlargestcontentfulpaintcallback-t.md) | Callback triggered when the largest content area is painted on the web page. Used to obtain performance measurement information for the largest content paint. Applicable to scenarios such as monitoring web page loading performance and optimizing page rendering speed. Compared with OnFirstMeaningfulPaintCallback, which focuses on the completion of main content loading, and OnFirstScreenPaintCallback, which focuses on the rendering completion of the first screen's visible content, this callback focuses on the paint time of the largest content element, making it suitable for evaluating page rendering completeness and performance bottlenecks. |
-| [OnMicrophoneCaptureStateChangeCallback](arkts-arkweb-web-comp-onmicrophonecapturestatechangecallback-t.md) | Defines a callback triggered when the microphone state of the page changes. |
+| [OnMicrophoneCaptureStateChangeCallback](arkts-arkweb-web-comp-onmicrophonecapturestatechangecallback-t.md) | Defines a callback triggered when the microphone state of the web page changes. |
 | [OnMonitorBlankScreenCallback](arkts-arkweb-web-comp-onmonitorblankscreencallback-t.md) | Defines a callback triggered when the Web component monitors a blank screen and completes root cause attribution. |
 | [OnNativeEmbedObjectParamChangeCallback](arkts-arkweb-web-comp-onnativeembedobjectparamchangecallback-t.md) | Defines a callback triggered when the **param** element embedded in the same-layer rendered **object** tag is added, modified, or deleted. |
 | [OnNativeEmbedVisibilityChangeCallback](arkts-arkweb-web-comp-onnativeembedvisibilitychangecallback-t.md) | Defines a callback invoked when the visibility of a same-layer tag changes. |

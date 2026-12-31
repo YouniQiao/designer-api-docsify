@@ -6,7 +6,7 @@ typedef struct OH_AudioSuite_ConverterOutputInfo {...} OH_AudioSuite_ConverterOu
 
 ## Overview
 
-Defines the output data struct of the audio converter, which is used to receive the audio data converted in direct processing mode.
+Defines the output data structure for receiving audio conversion results. This structure is used to receive audio data after format conversion in direct processing mode. The direct processing mode refers to the processing mode in which the input data is transferred directly(not in callback mode).
 
 <!--Device-struct OH_AudioSuite_ConverterOutputInfo {...}--><!--Device-struct OH_AudioSuite_ConverterOutputInfo {...}-End-->
 
@@ -26,8 +26,8 @@ Defines the output data struct of the audio converter, which is used to receive 
 
 | Name | Description |
 | -- | -- |
-| void \*data | Pointer to the output audio data buffer, which is allocated by the caller. The conversion result will be written to this buffer. The data type is specified by [OH_Audio_SampleFormat](capi-native-audio-suite-base-h.md#oh_audio_sampleformat). This pointer must remain valid when [OH_AudioSuite_ConverterDirectProcess()](capi-native-audio-converter-h-sys.md#oh_audiosuite_converterdirectprocess) is called. The value cannot be null.<br>**Since**: 26.1.0<br><!--Device-void *data--><!--Device-void *data-End--> |
-| uint32_t size | Capacity of the output buffer, in bytes. The value must be greater than 0.<br>**Since**: 26.1.0<br><!--Device-uint32_t size--><!--Device-uint32_t size-End--> |
+| void \*data | Pointer to the output audio data buffer, which is allocated by the caller. The conversion results are written to this buffer. The specific data type is determined by the sampling format [OH_Audio_SampleFormat](capi-native-audio-suite-base-h.md#oh_audio_sampleformat). Must remain valid during a call to [OH_AudioSuite_ConverterDirectProcess()](capi-native-audio-converter-h-sys.md#oh_audiosuite_converterdirectprocess). Cannot be NULL.<br>**Since**: 26.1.0<br><!--Device-void *data--><!--Device-void *data-End--> |
+| uint32_t size | Output buffer capacity, in bytes. The value must be greater than 0.<br>**Since**: 26.1.0<br><!--Device-uint32_t size--><!--Device-uint32_t size-End--> |
 | uint32_t writeSize | [out] Size of data actually written to the output buffer, in bytes. No initialization is required before this API is called. If the call fails, no content is written.<br>**Since**: 26.1.0<br><!--Device-uint32_t writeSize--><!--Device-uint32_t writeSize-End--> |
 
 

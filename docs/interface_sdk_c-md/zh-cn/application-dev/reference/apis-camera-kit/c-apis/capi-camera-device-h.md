@@ -10,7 +10,7 @@
 
 **起始版本：** 12
 
-**相关模块：** [OH_Camera](capi-camera-kit-oh-camera.md)
+**相关模块：** [Camera](capi-camera-kit-camera.md)
 
 ## 汇总
 

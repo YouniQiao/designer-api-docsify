@@ -699,6 +699,8 @@ Sets whether to enable the overlay fullscreen playback feature for the **Web** c
 > - Currently, only videos in H.264 and H.265 decoding formats are supported.
 > 
 > - Only fullscreen requests initiated by video elements are responded to.
+> 
+> - This API does not respond on 2-in-1 devices, but is supported on other device types.
 
 **Since:** 26.0.0
 
@@ -894,6 +896,10 @@ enableWebAVSession(enabled: boolean)
 ```
 
 Sets whether to support an application to connect to media controller. If this attribute is not explicitly set, the application can connect to media controller by default.
+
+> **NOTE:** 
+> 
+> - When **enabled** is **false**, Web audio and video are not connected to the media controller. If the application goes to the background and the webpage audio continues playing, the Web component applies for a continuous task of the AUDIO_PLAYBACK type on behalf of the application. In API version 26.0.0 and later,the system displays the corresponding [continuous task](../../../task-management/continuous-task.md)notification in the notification panel. Deleting the notification stops the corresponding continuous task.
 
 **Since:** 18
 
@@ -2888,7 +2894,9 @@ Called to notify the user that the PDF page has been scrolled to the bottom.
 onPermissionRequest(callback: Callback<OnPermissionRequestEvent>)
 ```
 
-Triggered when a permission request is received. To call this API, you need to declare the **ohos.permission.CAMERA** and **ohos.permission.MICROPHONE** permissions.
+Triggered when a permission request is received.
+
+**Required permissions**: ohos.permission.CAMERA and ohos.permission.MICROPHONE
 
 **Since:** 9
 

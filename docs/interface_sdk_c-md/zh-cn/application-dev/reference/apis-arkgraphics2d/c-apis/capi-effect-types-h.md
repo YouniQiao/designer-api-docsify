@@ -20,7 +20,7 @@
 
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
-| [OH_Filter_ColorMatrix](capi-effectkit-oh-filter-colormatrix.md) | - | 定义用于创建滤镜效果的矩阵，矩阵维度为4x5，元素类型为浮点数。 |
+| [OH_Filter_ColorMatrix](capi-effectkit-oh-filter-colormatrix.md) | OH_Filter_ColorMatrixParams | 定义用于创建滤镜效果的矩阵，矩阵维度为4x5，元素类型为浮点数。<br> **使用场景**： <br>- 图像编辑应用中的滤镜处理（如复古、黑白、暖色调等效果） <br>- 视频应用的实时滤镜效果 <br>- 相机应用的美颜、调色功能 <br>- 需要自定义颜色变换效果的图像处理场景<br> 颜色矩阵结构如下： <br>\| R' \| \| a00 a01 a02 a03 a04 \| \| R \| <br>\| G' \| = \| a10 a11 a12 a13 a14 \|\| G \| <br>\| B' \| \| a20 a21 a22 a23 a24 \| \| B \| <br>\| A' \| \| a30 a31 a32 a33 a34 \| \| A \| <br> \| 1 \|<br> 矩阵的4行依次对应输出颜色通道R（红）、G（绿）、B（蓝）、A（透明度）；前4列依次对应输入颜色通道R、G、B、A的变换系数，第5列为常量偏移值。 |
 | [OH_Filter](capi-effectkit-oh-filter.md) | OH_Filter | 滤镜结构体，用于配合effectKit模块相关接口实现滤镜效果处理。 |
 | [OH_PixelmapNative](capi-effectkit-oh-pixelmapnative.md) | OH_PixelmapNative | 声明由图像框架定义的像素图对象。 |
 

@@ -62,7 +62,7 @@ import { effectKit } from '@kit.ArkGraphics2D';
 | Name | Description |
 | --- | --- |
 | [EllipticalMaskCenter](arkts-arkgraphics2d-effectkit-ellipticalmaskcenter-t-sys.md) | Defines the center point of the elliptical mask. |
-| [EllipticalMaskRadius](arkts-arkgraphics2d-effectkit-ellipticalmaskradius-t-sys.md) | Defines the radius of the elliptical mask. |
+| [EllipticalMaskRadius](arkts-arkgraphics2d-effectkit-ellipticalmaskradius-t-sys.md) | Defines the radius of the elliptical mask, with values as ratios relative to the component's width and height. |
 <!--DelEnd-->
 
 ### Enums

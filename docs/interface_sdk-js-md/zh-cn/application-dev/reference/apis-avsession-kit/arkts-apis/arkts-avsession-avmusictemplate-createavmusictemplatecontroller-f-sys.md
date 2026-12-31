@@ -42,8 +42,8 @@ function createAVMusicTemplateController(sessionId: string): AVMusicTemplateCont
 
 | 错误码ID | 错误信息 |
 | --- | --- |
-| [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verify failed. |
-| [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Not System App. |
-| [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported.function createAVMusicTemplateController can not work correctly due to limited device capabilities. |
+| [201](../../errorcode-universal.md#201-api权限校验失败) | Permission verification failed. The application does not have the permission required to call the API. |
+| [202](../../errorcode-universal.md#202-非系统应用调用系统-api) | Permission verification failed. A non-system application calls a system API. |
+| [801](../../errorcode-universal.md#801-api功能在部分设备不支持) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000002](../errorcode-avmusictemplate.md#35000002-音频模板控制器创建失败) | Failed to create the AVMusicTemplate controller. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-音频模板不存在) | AVMusicTemplate does not exist. |

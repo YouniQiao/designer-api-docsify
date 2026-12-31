@@ -450,7 +450,7 @@ Camera_ErrorCode OH_CaptureSession_AddSecureOutput(Camera_CaptureSession* sessio
 | 参数项 | 描述 |
 | -- | -- |
 | [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Camera_CaptureSession实例。 |
-| [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | 要标记为安全输出的Camera_PreviewOutput。 |
+| [Camera_PreviewOutput](capi-camera-camera-previewoutput.md)\* previewOutput | 要标记为安全输出的Camera_PreviewOutput。 |
 
 **返回值：**
 
@@ -535,7 +535,7 @@ Camera_ErrorCode OH_CaptureSession_AddInput(Camera_CaptureSession* session, Came
 | 参数项 | 描述 |
 | -- | -- |
 | [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Camera_CaptureSession实例。 |
-| [Camera_Input](capi-oh-camera-camera-input.md)\* cameraInput | 要添加的相机输入实例。 |
+| [Camera_Input](capi-camera-camera-input.md)\* cameraInput | 要添加的相机输入实例。 |
 
 **返回值：**
 
@@ -564,7 +564,7 @@ Camera_ErrorCode OH_CaptureSession_RemoveInput(Camera_CaptureSession* session, C
 | 参数项 | 描述 |
 | -- | -- |
 | [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Camera_CaptureSession实例。 |
-| [Camera_Input](capi-oh-camera-camera-input.md)\* cameraInput | 要删除的相机输入实例。 |
+| [Camera_Input](capi-camera-camera-input.md)\* cameraInput | 要删除的相机输入实例。 |
 
 **返回值：**
 
@@ -593,7 +593,7 @@ Camera_ErrorCode OH_CaptureSession_AddPreviewOutput(Camera_CaptureSession* sessi
 | 参数项 | 描述 |
 | -- | -- |
 | [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Camera_CaptureSession实例。 |
-| [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | 要添加的预览输出实例。 |
+| [Camera_PreviewOutput](capi-camera-camera-previewoutput.md)\* previewOutput | 要添加的预览输出实例。 |
 
 **返回值：**
 
@@ -622,7 +622,7 @@ Camera_ErrorCode OH_CaptureSession_RemovePreviewOutput(Camera_CaptureSession* se
 | 参数项 | 描述 |
 | -- | -- |
 | [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Camera_CaptureSession实例。 |
-| [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | 要删除的预览输出实例。 |
+| [Camera_PreviewOutput](capi-camera-camera-previewoutput.md)\* previewOutput | 要删除的预览输出实例。 |
 
 **返回值：**
 
@@ -651,7 +651,7 @@ Camera_ErrorCode OH_CaptureSession_AddPhotoOutput(Camera_CaptureSession* session
 | 参数项 | 描述 |
 | -- | -- |
 | [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Camera_CaptureSession实例。 |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | 要添加的拍照输出实例。 |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | 要添加的拍照输出实例。 |
 
 **返回值：**
 
@@ -680,7 +680,7 @@ Camera_ErrorCode OH_CaptureSession_RemovePhotoOutput(Camera_CaptureSession* sess
 | 参数项 | 描述 |
 | -- | -- |
 | [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Camera_CaptureSession实例。 |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | 要删除的拍照输出实例。 |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | 要删除的拍照输出实例。 |
 
 **返回值：**
 
@@ -767,7 +767,7 @@ Camera_ErrorCode OH_CaptureSession_AddMetadataOutput(Camera_CaptureSession* sess
 | 参数项 | 描述 |
 | -- | -- |
 | [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Camera_CaptureSession实例。 |
-| [Camera_MetadataOutput](capi-oh-camera-camera-metadataoutput.md)\* metadataOutput | 要添加的元数据输出实例。 |
+| [Camera_MetadataOutput](capi-camera-camera-metadataoutput.md)\* metadataOutput | 要添加的元数据输出实例。 |
 
 **返回值：**
 
@@ -796,7 +796,7 @@ Camera_ErrorCode OH_CaptureSession_RemoveMetadataOutput(Camera_CaptureSession* s
 | 参数项 | 描述 |
 | -- | -- |
 | [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Camera_CaptureSession实例。 |
-| [Camera_MetadataOutput](capi-oh-camera-camera-metadataoutput.md)\* metadataOutput | 要删除的元数据输出实例。 |
+| [Camera_MetadataOutput](capi-camera-camera-metadataoutput.md)\* metadataOutput | 要删除的元数据输出实例。 |
 
 **返回值：**
 
@@ -2555,7 +2555,7 @@ Camera_ErrorCode OH_CaptureSession_CanAddInput(Camera_CaptureSession* session, C
 | 参数项 | 描述 |
 | -- | -- |
 | [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Camera_CaptureSession实例。 |
-| [Camera_Input](capi-oh-camera-camera-input.md)\* cameraInput | 要设置的相机输入实例。 |
+| [Camera_Input](capi-camera-camera-input.md)\* cameraInput | 要设置的相机输入实例。 |
 | bool\* isSuccessful | 是否可以将相机输入添加到会话中的结果。返回true表示可以将相机输入添加到会话中，返回false表示不可以。 |
 
 **返回值：**
@@ -2585,7 +2585,7 @@ Camera_ErrorCode OH_CaptureSession_CanAddPreviewOutput(Camera_CaptureSession* se
 | 参数项 | 描述 |
 | -- | -- |
 | [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Camera_CaptureSession实例。 |
-| [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* cameraOutput | 要设置的预览输出实例。 |
+| [Camera_PreviewOutput](capi-camera-camera-previewoutput.md)\* cameraOutput | 要设置的预览输出实例。 |
 | bool\* isSuccessful | 是否可以将相机预览输出添加到会话中的结果。返回true表示可以将相机预览输出添加到会话中，返回false表示不可以。 |
 
 **返回值：**
@@ -2615,7 +2615,7 @@ Camera_ErrorCode OH_CaptureSession_CanAddPhotoOutput(Camera_CaptureSession* sess
 | 参数项 | 描述 |
 | -- | -- |
 | [Camera_CaptureSession](capi-camera-camera-capturesession.md)\* session | Camera_CaptureSession实例。 |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* cameraOutput | 要设置的拍照输出实例。 |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* cameraOutput | 要设置的拍照输出实例。 |
 | bool\* isSuccessful | 拍照输出是否可以添加到会话中的结果。返回true表示拍照输出可以添加到会话中，返回false表示不可以。 |
 
 **返回值：**

@@ -39,9 +39,9 @@ int32_t OH_DeviceManager_GetLocalDeviceName(char **localDeviceName, unsigned int
 
 **系统能力：** SystemCapability.DistributedHardware.DeviceManager
 
-**需要权限：** ohos.permission.READ_LOCAL_DEVICE_NAME
-
 **起始版本：** 20
+
+**资源释放：** delete[] {*localDeviceName}
 
 **废弃版本：** 26.0.0
 
@@ -51,7 +51,7 @@ int32_t OH_DeviceManager_GetLocalDeviceName(char **localDeviceName, unsigned int
 
 | 参数项 | 描述 |
 | -- | -- |
-| char \*\*localDeviceName | [out] 表示本地设备显示名字符串的地址指针。 使用后需要使用delete[]释放内存（delete[] *localDeviceName;）。 应用具备 ohos.permission.READ_LOCAL_DEVICE_NAME 权限，返回设备显示名称；否则返回设备默认名称。 |
+| char \*\*localDeviceName | [out] 表示本地设备显示名字符串的地址指针。 使用后需要使用delete[]释放内存（delete[] *localDeviceName;）。 应用具备 ohos.permission.READ_LOCAL_DEVICE_NAME 权限，返回设备显示名称；否则返回设备型号名称。 |
 | unsigned int &len | [out] 表示本地设备显示名的长度，单位：字节。 |
 
 **返回值：**
@@ -74,15 +74,15 @@ int32_t OH_DeviceManager_GetLocalDeviceNameC(char **localDeviceName, unsigned in
 
 **系统能力：** SystemCapability.DistributedHardware.DeviceManager
 
-**需要权限：** ohos.permission.READ_LOCAL_DEVICE_NAME
-
 **起始版本：** 26.0.0
+
+**资源释放：** delete[] {*localDeviceName}
 
 **参数：**
 
 | 参数项 | 描述 |
 | -- | -- |
-| char \*\*localDeviceName | [out] 表示本地设备显示名字符串的地址指针。 使用后需要使用delete[]释放内存（delete[] *localDeviceName;）。 应用具备 ohos.permission.READ_LOCAL_DEVICE_NAME 权限，返回设备显示名称；否则返回设备默认名称。 |
+| char \*\*localDeviceName | [out] 表示本地设备显示名字符串的地址指针。 使用后需要使用delete[]释放内存（delete[] *localDeviceName;）。 应用具备 ohos.permission.READ_LOCAL_DEVICE_NAME 权限，返回设备显示名称；否则返回设备型号名称。 |
 | unsigned int \*len | [out] 表示本地设备显示名字符串长度的地址指针，单位：字节。 |
 
 **返回值：**

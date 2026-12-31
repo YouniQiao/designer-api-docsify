@@ -10,7 +10,7 @@
 
 **起始版本：** 12
 
-**相关模块：** [OH_Camera](capi-camera-kit-oh-camera.md)
+**相关模块：** [Camera](capi-camera-kit-camera.md)
 
 ## 汇总
 
@@ -18,7 +18,7 @@
 
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
-| [OH_PhotoNative](capi-oh-camera-oh-photonative.md) | OH_PhotoNative | 相机照片对象。<br> 全质量图对象。 |
+| [OH_PhotoNative](capi-camera-oh-photonative.md) | OH_PhotoNative | 相机照片对象。<br> 全质量图对象。 |
 
 ### 函数
 
@@ -54,7 +54,7 @@ Camera_ErrorCode OH_PhotoNative_GetMainImage(OH_PhotoNative* photo, OH_ImageNati
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_PhotoNative](capi-oh-camera-oh-photonative.md)\* photo | OH_PhotoNative实例。 |
+| [OH_PhotoNative](capi-camera-oh-photonative.md)\* photo | OH_PhotoNative实例。 |
 | [OH_ImageNative](../../apis-image-kit/c-apis/capi-image-nativemodule-oh-imagenative.md)\*\* mainImage | 用于获取全质量图的OH_ImageNative。 |
 
 **返回值：**
@@ -83,7 +83,7 @@ Camera_ErrorCode OH_PhotoNative_GetUncompressedImage(OH_PhotoNative* photo, OH_P
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_PhotoNative](capi-oh-camera-oh-photonative.md)\* photo | OH_PhotoNative实例。 |
+| [OH_PhotoNative](capi-camera-oh-photonative.md)\* photo | OH_PhotoNative实例。 |
 | [OH_PictureNative](../../apis-image-kit/c-apis/capi-image-nativemodule-oh-picturenative.md)\*\* picture | 用于获取非压缩图片的OH_PictureNative。 |
 
 **返回值：**
@@ -114,7 +114,7 @@ Camera_ErrorCode OH_PhotoNative_GetAuxiliaryImage(const OH_PhotoNative* photo, O
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const OH_PhotoNative](capi-oh-camera-oh-photonative.md)\* photo | 指向OH_PhotoNative实例的指针。 |
+| [const OH_PhotoNative](capi-camera-oh-photonative.md)\* photo | 指向OH_PhotoNative实例的指针。 |
 | [OH_Camera_AuxiliaryPhotoType](capi-camera-h.md#oh_camera_auxiliaryphototype) type | 辅助图类型。 |
 | [OH_ImageNative](../../apis-image-kit/c-apis/capi-image-nativemodule-oh-imagenative.md)\*\* outImage | 指向OH_ImageNative实例的双重指针，用于接收获取的辅助图。调用成功时，指向有效的辅助图实例；调用失败时，该参数返回NULL。 该实例由调用方管理，使用完成后应调用OH_PhotoNative_ReleaseImage()释放。 |
 
@@ -146,7 +146,7 @@ Camera_ErrorCode OH_PhotoNative_GetUncompressedAuxiliaryImage(const OH_PhotoNati
 
 | 参数项 | 描述 |
 | -- | -- |
-| [const OH_PhotoNative](capi-oh-camera-oh-photonative.md)\* photo | 指向OH_PhotoNative实例的指针。 |
+| [const OH_PhotoNative](capi-camera-oh-photonative.md)\* photo | 指向OH_PhotoNative实例的指针。 |
 | [OH_Camera_AuxiliaryPhotoType](capi-camera-h.md#oh_camera_auxiliaryphototype) type | 辅助图类型。 |
 | [OH_PictureNative](../../apis-image-kit/c-apis/capi-image-nativemodule-oh-picturenative.md)\*\* outImage | 指向OH_PictureNative实例的双重指针，用于接收获取的未压缩辅助图。调用成功时，指向有效的辅助图实例；调用失败时，该参数返回NULL。 该实例由调用方管理，使用完成后应调用OH_PhotoNative_ReleasePicture()释放。 |
 
@@ -176,7 +176,7 @@ Camera_ErrorCode OH_PhotoNative_Release(OH_PhotoNative* photo)
 
 | 参数项 | 描述 |
 | -- | -- |
-| [OH_PhotoNative](capi-oh-camera-oh-photonative.md)\* photo | 要被释放的OH_PhotoNative实例。 |
+| [OH_PhotoNative](capi-camera-oh-photonative.md)\* photo | 要被释放的OH_PhotoNative实例。 |
 
 **返回值：**
 

@@ -44,7 +44,7 @@ Destroy the AVMusicTemplate instance.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function destroy can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 
 ## offClearSearchHistory
 
@@ -72,7 +72,7 @@ Unregister clear search history callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function offClearSearchHistory can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -102,7 +102,7 @@ Unregister custom command callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function offCustomCommand can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -132,7 +132,7 @@ Unregister download media entity callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function offDownloadMediaEntity can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -162,7 +162,7 @@ Unregister execute action callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function offExecuteAction can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -192,7 +192,7 @@ Unregister favorite media entity callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function offFavoriteMediaEntity can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -222,7 +222,7 @@ Unregister handle member purchase callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function offHandleMemberPurchase can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -252,7 +252,7 @@ Unregister login callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function offLogin can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -282,7 +282,7 @@ Unregister play for search callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function offPlayForSearch can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -312,7 +312,7 @@ Unregister play media entity callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function offPlayMediaEntity can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -342,7 +342,7 @@ Unregister problem and advice callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function offProblemAndAdvice can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -372,7 +372,7 @@ Unregister query compilation callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function offQueryCompilation can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -402,7 +402,7 @@ Unregister query compilation by keyword callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function offQueryCompilationByKeyword can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -432,7 +432,7 @@ Unregister query current single callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function offQueryCurrentSingle can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -462,7 +462,7 @@ Unregister query custom content callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function offQueryCustomContent can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -492,7 +492,7 @@ Unregister query hot words callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function offQueryHotWords can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -522,7 +522,7 @@ Unregister query main tabs callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function offQueryMainTabs can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -552,7 +552,7 @@ Unregister query media entity callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function offQueryMediaEntity can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -582,7 +582,7 @@ Unregister query media entity by keyword callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function offQueryMediaEntityByKeyword can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -612,7 +612,7 @@ Unregister query media tab content callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function offQueryMediaTabContent can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -642,7 +642,7 @@ Unregister query member purchase callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function offQueryMemberPurchase can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -672,7 +672,7 @@ Unregister query playlist callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function offQueryPlaylist can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -702,7 +702,7 @@ Unregister query recommend media entity list callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function offQueryRecommendMediaEntityList can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -732,7 +732,7 @@ Unregister query search history callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function offQuerySearchHistory can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -762,7 +762,7 @@ Unregister request dialog info callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function offRequestDialogInfo can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -792,7 +792,7 @@ Unregister settings change callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function offSettingsChange can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -822,7 +822,7 @@ Register clear search history callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function onClearSearchHistory can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -852,7 +852,7 @@ Register custom command callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function onCustomCommand can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -882,7 +882,7 @@ Register download media entity callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function onDownloadMediaEntity can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -912,7 +912,7 @@ Register execute action callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function onExecuteAction can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -942,7 +942,7 @@ Register favorite media entity callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function onFavoriteMediaEntity can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -972,7 +972,7 @@ Register handle member purchase callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function onHandleMemberPurchase can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -1002,7 +1002,7 @@ Register login callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function onLogin can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -1032,7 +1032,7 @@ Register play for search callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function onPlayForSearch can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -1062,7 +1062,7 @@ Register play media entity callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function onPlayMediaEntity can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -1092,7 +1092,7 @@ Register problem and advice callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function onProblemAndAdvice can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -1122,7 +1122,7 @@ Register query compilation callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function onQueryCompilation can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -1152,7 +1152,7 @@ Register query compilation by keyword callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function onQueryCompilationByKeyword can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -1182,7 +1182,7 @@ Register query current single callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function onQueryCurrentSingle can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -1212,7 +1212,7 @@ Register query custom content callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function onQueryCustomContent can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -1242,7 +1242,7 @@ Register query hot words callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function onQueryHotWords can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -1272,7 +1272,7 @@ Register query main tabs callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function onQueryMainTabs can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -1302,7 +1302,7 @@ Register query media entity callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function onQueryMediaEntity can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -1332,7 +1332,7 @@ Register query media entity by keyword callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function onQueryMediaEntityByKeyword can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -1362,7 +1362,7 @@ Register query media tab content callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function onQueryMediaTabContent can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -1392,7 +1392,7 @@ Register query member purchase callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function onQueryMemberPurchase can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -1422,7 +1422,7 @@ Register query playlist callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function onQueryPlaylist can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -1452,7 +1452,7 @@ Register query recommend media entity list callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function onQueryRecommendMediaEntityList can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -1482,7 +1482,7 @@ Register query search history callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function onQuerySearchHistory can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -1512,7 +1512,7 @@ Register request dialog info callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function onRequestDialogInfo can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -1542,7 +1542,7 @@ Register settings change callback.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function onSettingsChange can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000012](../errorcode-avmusictemplate.md#35000012-audio-template-error) | AVMusicTemplate error. |
 
@@ -1579,7 +1579,7 @@ Report execute action information to MediaUI.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function reportExecuteAction can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000011](../errorcode-avmusictemplate.md#35000011-data-writing-error-invalid-data) | The data write error, data is invalid. |
 
@@ -1615,7 +1615,7 @@ Report current single song to MediaUI.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function setCurrentSingle can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000011](../errorcode-avmusictemplate.md#35000011-data-writing-error-invalid-data) | The data write error, data is invalid. |
 
@@ -1654,7 +1654,7 @@ Report custom elements change information to MediaUI.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function setCustomElements can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000011](../errorcode-avmusictemplate.md#35000011-data-writing-error-invalid-data) | The data write error, data is invalid. |
 
@@ -1691,7 +1691,7 @@ Report dialog command to MediaUI.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function setDialogCommand can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000011](../errorcode-avmusictemplate.md#35000011-data-writing-error-invalid-data) | The data write error, data is invalid. |
 
@@ -1727,7 +1727,7 @@ Report single download status information to MediaUI.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function setDownloadMediaEntityStatus can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000011](../errorcode-avmusictemplate.md#35000011-data-writing-error-invalid-data) | The data write error, data is invalid. |
 
@@ -1763,7 +1763,7 @@ Report execute extension ability to MediaUI.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | capability not supported. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000011](../errorcode-avmusictemplate.md#35000011-data-writing-error-invalid-data) | The data write error, data is invalid. |
 
@@ -1799,7 +1799,7 @@ Report media resource change information to MediaUI.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function setMediaEntities can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000011](../errorcode-avmusictemplate.md#35000011-data-writing-error-invalid-data) | The data write error, data is invalid. |
 
@@ -1835,7 +1835,7 @@ Report play list information to MediaUI.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function setPlaylist can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000011](../errorcode-avmusictemplate.md#35000011-data-writing-error-invalid-data) | The data write error, data is invalid. |
 
@@ -1871,7 +1871,7 @@ Report settings information to MediaUI.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function setSettings can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000011](../errorcode-avmusictemplate.md#35000011-data-writing-error-invalid-data) | The data write error, data is invalid. |
 
@@ -1908,7 +1908,7 @@ Report tab page content information to MediaUI.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function setTabContent can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000011](../errorcode-avmusictemplate.md#35000011-data-writing-error-invalid-data) | The data write error, data is invalid. |
 
@@ -1944,7 +1944,7 @@ Report user infomation to MediaUI.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported.function setUserInfo can not work correctly due to limited device capabilities. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 | [35000005](../errorcode-avmusictemplate.md#35000005-audio-template-does-not-exist) | AVMusicTemplate does not exist. |
 | [35000011](../errorcode-avmusictemplate.md#35000011-data-writing-error-invalid-data) | The data write error, data is invalid. |
 
@@ -1974,7 +1974,7 @@ Start media center template interface.
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [801](../../errorcode-universal.md#801-api-not-supported) | capability not supported. |
+| [801](../../errorcode-universal.md#801-api-not-supported) | Capability not supported. Possible causes: <br>1.The hardware does not support the capability; <br>2.The chip does not support the capability; <br>3.A dependent service feature is not supported. |
 
 ## sessionId
 

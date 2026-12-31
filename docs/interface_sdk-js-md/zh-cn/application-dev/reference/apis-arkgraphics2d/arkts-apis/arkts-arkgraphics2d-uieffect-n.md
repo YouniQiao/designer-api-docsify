@@ -9,6 +9,10 @@ declare namespace uiEffect
 - [Filter](arkts-arkgraphics2d-uieffect-filter-i.md)：用于添加指定Filter效果到组件上。 
 - [VisualEffect](arkts-arkgraphics2d-uieffect-visualeffect-i-sys.md)：用于添加指定VisualEffect效果到组件上。
 
+> **说明：** 
+> 
+> 本模块的接口均依赖画布上已有的内容进行绘制，如果与具有离屏功能的接口（如[blendMode<sup>11+</sup>](../../apis-arkui/arkts-components/arkts-arkui-common-comp-commonmethod-c.md#blendmode-1)的离屏模式）联合使用，可能会产生非预期效果。
+
 **起始版本：** 12
 
 <!--Device-unnamed-declare namespace uiEffect--><!--Device-unnamed-declare namespace uiEffect-End-->

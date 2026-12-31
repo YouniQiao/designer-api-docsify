@@ -10,7 +10,7 @@ The file declares the camera photo concepts.
 
 **Since**: 12
 
-**Related module**: [OH_Camera](capi-camera-kit-oh-camera.md)
+**Related module**: [Camera](capi-camera-kit-camera.md)
 
 ## Summary
 
@@ -18,7 +18,7 @@ The file declares the camera photo concepts.
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [OH_PhotoNative](capi-oh-camera-oh-photonative.md) | OH_PhotoNative | The struct describes the photo object, which is a full-quality image object. |
+| [OH_PhotoNative](capi-camera-oh-photonative.md) | OH_PhotoNative | The struct describes the photo object, which is a full-quality image object. |
 
 ### Functions
 
@@ -54,7 +54,7 @@ Obtains a full-quality image.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_PhotoNative](capi-oh-camera-oh-photonative.md)\* photo | Pointer to an **OH_PhotoNative** instance. |
+| [OH_PhotoNative](capi-camera-oh-photonative.md)\* photo | Pointer to an **OH_PhotoNative** instance. |
 | [OH_ImageNative](../../apis-image-kit/c-apis/capi-image-nativemodule-oh-imagenative.md)\*\* mainImage | Double pointer to the full-quality image, which is an **OH_ImageNative** instance. |
 
 **Returns**:
@@ -83,7 +83,7 @@ Obtains an uncompressed image.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_PhotoNative](capi-oh-camera-oh-photonative.md)\* photo | Pointer to an **OH_PhotoNative** instance. |
+| [OH_PhotoNative](capi-camera-oh-photonative.md)\* photo | Pointer to an **OH_PhotoNative** instance. |
 | [OH_PictureNative](../../apis-image-kit/c-apis/capi-image-nativemodule-oh-picturenative.md)\*\* picture | Double pointer to the uncompressed image, which is an **OH_PictureNative** instance. |
 
 **Returns**:
@@ -114,7 +114,7 @@ Obtains an auxiliary image.
 
 | Parameter | Description |
 | -- | -- |
-| [const OH_PhotoNative](capi-oh-camera-oh-photonative.md)\* photo | [in] Pointer to an **OH_PhotoNative** instance. |
+| [const OH_PhotoNative](capi-camera-oh-photonative.md)\* photo | [in] Pointer to an **OH_PhotoNative** instance. |
 | [OH_Camera_AuxiliaryPhotoType](capi-camera-h.md#oh_camera_auxiliaryphototype) type | [in] The auxiliary photo type. |
 | [OH_ImageNative](../../apis-image-kit/c-apis/capi-image-nativemodule-oh-imagenative.md)\*\* outImage | [out] Double pointer to the auxiliary image, which is an **OH_ImageNative** instance. On success, points to a valid image instance. On failure, may be set to NULLThe caller is responsible for releasing the allocated memory using the appropriate release function. |
 
@@ -146,7 +146,7 @@ Obtains an uncompressed auxiliary image.
 
 | Parameter | Description |
 | -- | -- |
-| [const OH_PhotoNative](capi-oh-camera-oh-photonative.md)\* photo | [in] Pointer to an **OH_PhotoNative** instance. |
+| [const OH_PhotoNative](capi-camera-oh-photonative.md)\* photo | [in] Pointer to an **OH_PhotoNative** instance. |
 | [OH_Camera_AuxiliaryPhotoType](capi-camera-h.md#oh_camera_auxiliaryphototype) type | [in] The auxiliary photo type. |
 | [OH_PictureNative](../../apis-image-kit/c-apis/capi-image-nativemodule-oh-picturenative.md)\*\* outImage | [out] Double pointer to the uncompressed auxiliary image, which is an **OH_PictureNative** instance. On success, points to a valid image instance. On failure, may be set to NULL. The caller is responsible for releasing the allocated memory using the appropriate release function. |
 
@@ -176,7 +176,7 @@ Releases a full-quality image.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_PhotoNative](capi-oh-camera-oh-photonative.md)\* photo | Pointer to the **OH_PhotoNative** instance to release. |
+| [OH_PhotoNative](capi-camera-oh-photonative.md)\* photo | Pointer to the **OH_PhotoNative** instance to release. |
 
 **Returns**:
 

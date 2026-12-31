@@ -7878,7 +7878,9 @@ HTML file to be loaded:
 resumeMicrophone(): void
 ```
 
-Resumes microphone capture on the current web page. Before using the microphone , add the **ohos.permission.MICROPHONE** permission to **module.json5**. For details about how to add the permission, see [Declaring Permissions in the Configuration File](../../../security/AccessToken/declare-permissions.md).
+Resumes microphone capture on the current web page.
+
+**Required permission**: ohos.permission.MICROPHONE
 
 **Since:** 23
 
@@ -9408,7 +9410,7 @@ Mutes the web page. Typical use cases include: the app needs to control the web 
 
 | Error Code ID | Error Message |
 | --- | --- |
-| [401](../../errorcode-universal.md#401-parameter-check-failed) | Parameter error. Possible causes: 1. Mandatory parameters are left unspecified. <br>2. Incorrect parameter types. |
+| [401](../../errorcode-universal.md#401-parameter-check-failed) | [Sync] Parameter error. Possible causes: 1. Mandatory parameters are left unspecified; <br>2. Incorrect parameter types; 3. Parameter verification failed. |
 | [17100001](../errorcode-webview.md#17100001-webviewcontroller-not-associated-with-a-web-component) | Init error. The WebviewController must be associated with a Web component. |
 
 **Examples**
@@ -11848,7 +11850,9 @@ Scroll Test
 startCamera(): void
 ```
 
-Enables the camera capture of the current web page. Before using the camera, add the **ohos.permission.CAMERA** permission to **module.json5**. For details about how to add the permission, see [Declaring Permissions in the Configuration File](../../../security/AccessToken/declare-permissions.md).
+Enables the camera capture of the current web page.
+
+**Required permission**: ohos.permission.CAMERA
 
 **Since:** 12
 

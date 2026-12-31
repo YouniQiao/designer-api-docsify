@@ -20,7 +20,7 @@ Declares the data types for filter effects, used to define the matrices, status 
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [OH_Filter_ColorMatrix](capi-effectkit-oh-filter-colormatrix.md) | - | Defines a 4x5 matrix for creating a filter effect, with elements of floating-point numbers. |
+| [OH_Filter_ColorMatrix](capi-effectkit-oh-filter-colormatrix.md) | OH_Filter_ColorMatrixParams | Defines a 4x5 matrix for creating a filter effect, with elements of floating-point numbers.<br> **Usage scenarios**: <br>- Filter processing in image editing apps (such as vintage, black and white, warm tone, and other effects) <br>- Real-time filter effects in video apps <br>- Beautification and color adjustment features in camera apps <br>- Image processing scenarios that require custom color transformation effects<br> The color matrix structure is as follows: <br>\| R' \| \| a00 a01 a02 a03 a04 \| \| R \| <br>\| G' \| = \| a10 a11 a12 a13 a14 \|\| G \| <br>\| B' \| \| a20 a21 a22 a23 a24 \| \| B \| <br>\| A' \| \| a30 a31 a32 a33 a34 \| \| A \| <br> \| 1 \|<br> The four rows of the matrix correspond to the output color channels R (red), G (green), B (blue), and A (alpha) in sequence; the first four columns correspond to the transformation coefficients of the input color channels R, G, B, and A in sequence, and the fifth column is the constant offset value. |
 | [OH_Filter](capi-effectkit-oh-filter.md) | OH_Filter | Defines a filter struct used with EffectKit module APIs to implement filter effect processing. |
 | [OH_PixelmapNative](capi-effectkit-oh-pixelmapnative.md) | OH_PixelmapNative | Declares a pixel map object defined by the image framework. |
 

@@ -276,7 +276,7 @@ Pre-screen text underline style enumeration.
 | OH_INPUTMETHOD_UNDERLINE_STYLE_NONE = 0 | No underline.<br>**Since**: 26.1.0<br><!--Device-OH_INPUTMETHOD_UNDERLINE_STYLE_NONE = 0--><!--Device-OH_INPUTMETHOD_UNDERLINE_STYLE_NONE = 0-End--> |
 | OH_INPUTMETHOD_UNDERLINE_STYLE_SOLID = 1 | Solid underline.<br>**Since**: 26.1.0<br><!--Device-OH_INPUTMETHOD_UNDERLINE_STYLE_SOLID = 1--><!--Device-OH_INPUTMETHOD_UNDERLINE_STYLE_SOLID = 1-End--> |
 | OH_INPUTMETHOD_UNDERLINE_STYLE_WAVY = 2 | Wavy lines underline.<br>**Since**: 26.1.0<br><!--Device-OH_INPUTMETHOD_UNDERLINE_STYLE_WAVY = 2--><!--Device-OH_INPUTMETHOD_UNDERLINE_STYLE_WAVY = 2-End--> |
-| OH_INPUTMETHOD_UNDERLINE_STYLE_DASHED = 3 | Dotted underline.<br>**Since**: 26.1.0<br><!--Device-OH_INPUTMETHOD_UNDERLINE_STYLE_DASHED = 3--><!--Device-OH_INPUTMETHOD_UNDERLINE_STYLE_DASHED = 3-End--> |
+| OH_INPUTMETHOD_UNDERLINE_STYLE_DASHED = 3 | Dashed underline.<br>**Since**: 26.1.0<br><!--Device-OH_INPUTMETHOD_UNDERLINE_STYLE_DASHED = 3--><!--Device-OH_INPUTMETHOD_UNDERLINE_STYLE_DASHED = 3-End--> |
 
 ### OH_InputMethod_InputCapabilityType
 

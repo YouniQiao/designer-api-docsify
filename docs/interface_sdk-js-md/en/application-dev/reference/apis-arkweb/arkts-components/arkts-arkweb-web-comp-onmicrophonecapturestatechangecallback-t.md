@@ -4,7 +4,7 @@
 type OnMicrophoneCaptureStateChangeCallback = (event: MicrophoneCaptureStateChangeInfo) => void
 ```
 
-Defines a callback triggered when the microphone state of the page changes.
+Defines a callback triggered when the microphone state of the web page changes.
 
 **Since:** 23
 

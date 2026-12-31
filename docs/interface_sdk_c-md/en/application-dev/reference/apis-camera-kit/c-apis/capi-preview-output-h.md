@@ -10,7 +10,7 @@ The file declares the preview output concepts.
 
 **Since**: 11
 
-**Related module**: [OH_Camera](capi-camera-kit-oh-camera.md)
+**Related module**: [Camera](capi-camera-kit-camera.md)
 
 ## Summary
 
@@ -18,16 +18,16 @@ The file declares the preview output concepts.
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [PreviewOutput_Callbacks](capi-oh-camera-previewoutput-callbacks.md) | PreviewOutput_Callbacks | The struct describes the callbacks related to preview output. |
-| [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md) | Camera_PreviewOutput | The struct describes the preview output object. |
+| [PreviewOutput_Callbacks](capi-camera-previewoutput-callbacks.md) | PreviewOutput_Callbacks | The struct describes the callbacks related to preview output. |
+| [Camera_PreviewOutput](capi-camera-camera-previewoutput.md) | Camera_PreviewOutput | The struct describes the preview output object. |
 
 ### Functions
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [typedef void (\*OH_PreviewOutput_OnFrameStart)(Camera_PreviewOutput\* previewOutput)](#oh_previewoutput_onframestart) | OH_PreviewOutput_OnFrameStart | Defines the callback defined in the [PreviewOutput_Callbacks](capi-oh-camera-previewoutput-callbacks.md) struct and used to report preview output frame start events. |
-| [typedef void (\*OH_PreviewOutput_OnFrameEnd)(Camera_PreviewOutput\* previewOutput, int32_t frameCount)](#oh_previewoutput_onframeend) | OH_PreviewOutput_OnFrameEnd | Defines the callback defined in the [PreviewOutput_Callbacks](capi-oh-camera-previewoutput-callbacks.md) struct and used to report preview output frame end events. |
-| [typedef void (\*OH_PreviewOutput_OnError)(Camera_PreviewOutput\* previewOutput, Camera_ErrorCode errorCode)](#oh_previewoutput_onerror) | OH_PreviewOutput_OnError | Defines the callback defined in the [PreviewOutput_Callbacks](capi-oh-camera-previewoutput-callbacks.md) struct and used to report preview output errors. |
+| [typedef void (\*OH_PreviewOutput_OnFrameStart)(Camera_PreviewOutput\* previewOutput)](#oh_previewoutput_onframestart) | OH_PreviewOutput_OnFrameStart | Defines the callback defined in the [PreviewOutput_Callbacks](capi-camera-previewoutput-callbacks.md) struct and used to report preview output frame start events. |
+| [typedef void (\*OH_PreviewOutput_OnFrameEnd)(Camera_PreviewOutput\* previewOutput, int32_t frameCount)](#oh_previewoutput_onframeend) | OH_PreviewOutput_OnFrameEnd | Defines the callback defined in the [PreviewOutput_Callbacks](capi-camera-previewoutput-callbacks.md) struct and used to report preview output frame end events. |
+| [typedef void (\*OH_PreviewOutput_OnError)(Camera_PreviewOutput\* previewOutput, Camera_ErrorCode errorCode)](#oh_previewoutput_onerror) | OH_PreviewOutput_OnError | Defines the callback defined in the [PreviewOutput_Callbacks](capi-camera-previewoutput-callbacks.md) struct and used to report preview output errors. |
 | [Camera_ErrorCode OH_PreviewOutput_RegisterCallback(Camera_PreviewOutput\* previewOutput, PreviewOutput_Callbacks\* callback)](#oh_previewoutput_registercallback) | - | Registers a callback to listen for preview output events. |
 | [Camera_ErrorCode OH_PreviewOutput_UnregisterCallback(Camera_PreviewOutput\* previewOutput, PreviewOutput_Callbacks\* callback)](#oh_previewoutput_unregistercallback) | - | Unregisters the callback used to listen for preview output events. |
 | [Camera_ErrorCode OH_PreviewOutput_Start(Camera_PreviewOutput\* previewOutput)](#oh_previewoutput_start) | - | Starts preview output. |
@@ -58,7 +58,7 @@ typedef void (*OH_PreviewOutput_OnFrameStart)(Camera_PreviewOutput* previewOutpu
 
 **Description**
 
-Defines the callback defined in the [PreviewOutput_Callbacks](capi-oh-camera-previewoutput-callbacks.md) struct and used to report preview output frame start events.
+Defines the callback defined in the [PreviewOutput_Callbacks](capi-camera-previewoutput-callbacks.md) struct and used to report preview output frame start events.
 
 <!--Device-typedef void (*OH_PreviewOutput_OnFrameStart)(Camera_PreviewOutput* previewOutput)--><!--Device-typedef void (*OH_PreviewOutput_OnFrameStart)(Camera_PreviewOutput* previewOutput)-End-->
 
@@ -70,7 +70,7 @@ Defines the callback defined in the [PreviewOutput_Callbacks](capi-oh-camera-pre
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | Pointer to the PreviewOutput instance that transfers the callback. |
+| [Camera_PreviewOutput](capi-camera-camera-previewoutput.md)\* previewOutput | Pointer to the PreviewOutput instance that transfers the callback. |
 
 ### OH_PreviewOutput_OnFrameEnd()
 
@@ -80,7 +80,7 @@ typedef void (*OH_PreviewOutput_OnFrameEnd)(Camera_PreviewOutput* previewOutput,
 
 **Description**
 
-Defines the callback defined in the [PreviewOutput_Callbacks](capi-oh-camera-previewoutput-callbacks.md) struct and used to report preview output frame end events.
+Defines the callback defined in the [PreviewOutput_Callbacks](capi-camera-previewoutput-callbacks.md) struct and used to report preview output frame end events.
 
 <!--Device-typedef void (*OH_PreviewOutput_OnFrameEnd)(Camera_PreviewOutput* previewOutput, int32_t frameCount)--><!--Device-typedef void (*OH_PreviewOutput_OnFrameEnd)(Camera_PreviewOutput* previewOutput, int32_t frameCount)-End-->
 
@@ -92,7 +92,7 @@ Defines the callback defined in the [PreviewOutput_Callbacks](capi-oh-camera-pre
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | Pointer to the PreviewOutput instance that transfers the callback. |
+| [Camera_PreviewOutput](capi-camera-camera-previewoutput.md)\* previewOutput | Pointer to the PreviewOutput instance that transfers the callback. |
 | int32_t frameCount | Number of frames to be included in the callback. |
 
 ### OH_PreviewOutput_OnError()
@@ -103,7 +103,7 @@ typedef void (*OH_PreviewOutput_OnError)(Camera_PreviewOutput* previewOutput, Ca
 
 **Description**
 
-Defines the callback defined in the [PreviewOutput_Callbacks](capi-oh-camera-previewoutput-callbacks.md) struct and used to report preview output errors.
+Defines the callback defined in the [PreviewOutput_Callbacks](capi-camera-previewoutput-callbacks.md) struct and used to report preview output errors.
 
 <!--Device-typedef void (*OH_PreviewOutput_OnError)(Camera_PreviewOutput* previewOutput, Camera_ErrorCode errorCode)--><!--Device-typedef void (*OH_PreviewOutput_OnError)(Camera_PreviewOutput* previewOutput, Camera_ErrorCode errorCode)-End-->
 
@@ -115,7 +115,7 @@ Defines the callback defined in the [PreviewOutput_Callbacks](capi-oh-camera-pre
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | Pointer to the PreviewOutput instance that transfers the callback. |
+| [Camera_PreviewOutput](capi-camera-camera-previewoutput.md)\* previewOutput | Pointer to the PreviewOutput instance that transfers the callback. |
 | [Camera_ErrorCode](capi-camera-h.md#camera_errorcode) errorCode | Error code reported during preview output. |
 
 **Reference**:
@@ -143,8 +143,8 @@ Registers a callback to listen for preview output events.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | Pointer to the target PreviewOutput instance. |
-| [PreviewOutput_Callbacks](capi-oh-camera-previewoutput-callbacks.md)\* callback | Pointer to the target callback. |
+| [Camera_PreviewOutput](capi-camera-camera-previewoutput.md)\* previewOutput | Pointer to the target PreviewOutput instance. |
+| [PreviewOutput_Callbacks](capi-camera-previewoutput-callbacks.md)\* callback | Pointer to the target callback. |
 
 **Returns**:
 
@@ -172,8 +172,8 @@ Unregisters the callback used to listen for preview output events.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | Pointer to the target PreviewOutput instance. |
-| [PreviewOutput_Callbacks](capi-oh-camera-previewoutput-callbacks.md)\* callback | Pointer to the target callback. |
+| [Camera_PreviewOutput](capi-camera-camera-previewoutput.md)\* previewOutput | Pointer to the target PreviewOutput instance. |
+| [PreviewOutput_Callbacks](capi-camera-previewoutput-callbacks.md)\* callback | Pointer to the target callback. |
 
 **Returns**:
 
@@ -201,7 +201,7 @@ Starts preview output.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | Pointer to the PreviewOutput instance to start. |
+| [Camera_PreviewOutput](capi-camera-camera-previewoutput.md)\* previewOutput | Pointer to the PreviewOutput instance to start. |
 
 **Returns**:
 
@@ -229,7 +229,7 @@ Stops preview output.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | Pointer to the PreviewOutput instance to stop. |
+| [Camera_PreviewOutput](capi-camera-camera-previewoutput.md)\* previewOutput | Pointer to the PreviewOutput instance to stop. |
 
 **Returns**:
 
@@ -257,7 +257,7 @@ Releases a PreviewOutput instance.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | Pointer to the PreviewOutput instance to release. |
+| [Camera_PreviewOutput](capi-camera-camera-previewoutput.md)\* previewOutput | Pointer to the PreviewOutput instance to release. |
 
 **Returns**:
 
@@ -285,7 +285,7 @@ Obtains the profile of a PreviewOutput instance.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | Pointer to the PreviewOutput instance for which the profile is to be obtained. |
+| [Camera_PreviewOutput](capi-camera-camera-previewoutput.md)\* previewOutput | Pointer to the PreviewOutput instance for which the profile is to be obtained. |
 | [Camera_Profile](capi-camera-camera-profile.md)\*\* profile | Double pointer to the preview output profile obtained. |
 
 **Returns**:
@@ -342,7 +342,7 @@ Obtains the preview rotation angle.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | Pointer to the PreviewOutput instance used to obtain the rotation angle. |
+| [Camera_PreviewOutput](capi-camera-camera-previewoutput.md)\* previewOutput | Pointer to the PreviewOutput instance used to obtain the rotation angle. |
 | int displayRotation | Rotation angle of the display. |
 | [Camera_ImageRotation](capi-camera-h.md#camera_imagerotation)\* imageRotation | Pointer to the preview rotation angle. |
 
@@ -372,7 +372,7 @@ Obtains the preview rotation angle.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | Pointer to the PreviewOutput instance used to obtain the rotation angle. |
+| [Camera_PreviewOutput](capi-camera-camera-previewoutput.md)\* previewOutput | Pointer to the PreviewOutput instance used to obtain the rotation angle. |
 | [Camera_ImageRotation](capi-camera-h.md#camera_imagerotation)\* imageRotation | Pointer to the preview rotation angle. |
 
 **Returns**:
@@ -401,7 +401,7 @@ Sets the preview rotation angle.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | Pointer to the PreviewOutput instance used to set the rotation angle. |
+| [Camera_PreviewOutput](capi-camera-camera-previewoutput.md)\* previewOutput | Pointer to the PreviewOutput instance used to set the rotation angle. |
 | [Camera_ImageRotation](capi-camera-h.md#camera_imagerotation) previewRotation | Preview rotation angle. |
 | bool isDisplayLocked | Whether the orientation of the surface is locked when the screen rotates. If this parameter is not set, the default value **false** is used, indicating that the orientation is not locked. **true** if locked, *<br>*false** otherwise. For details, see SurfaceRotationOptions. |
 
@@ -431,7 +431,7 @@ Obtains the list of frame rates supported by a PreviewOutput instance.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | Pointer to the PreviewOutput instance used to obtain the frame rates. |
+| [Camera_PreviewOutput](capi-camera-camera-previewoutput.md)\* previewOutput | Pointer to the PreviewOutput instance used to obtain the frame rates. |
 | [Camera_FrameRateRange](capi-camera-camera-frameraterange.md)\*\* frameRateRange | Double pointer to the list of frame rates, if the function is successfully called. |
 | uint32_t\* size | Pointer to the size of the list of frame rates. |
 
@@ -461,7 +461,7 @@ Deletes the frame rate list.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | Pointer to the target PreviewOutput instance. |
+| [Camera_PreviewOutput](capi-camera-camera-previewoutput.md)\* previewOutput | Pointer to the target PreviewOutput instance. |
 | [Camera_FrameRateRange](capi-camera-camera-frameraterange.md)\* frameRateRange | Pointer to the list of frame rates to delete. |
 
 **Returns**:
@@ -490,7 +490,7 @@ Sets the frame rates for a PreviewOutput instance.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | Pointer to the PreviewOutput instance used to set the frame rates. |
+| [Camera_PreviewOutput](capi-camera-camera-previewoutput.md)\* previewOutput | Pointer to the PreviewOutput instance used to set the frame rates. |
 | int32_t minFps | Minimum frame rate. |
 | int32_t maxFps | Maximum frame rate. |
 
@@ -520,7 +520,7 @@ Obtains the active frame rates of a PreviewOutput instance.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | Pointer to the PreviewOutput instance used to obtain the active frame rates. |
+| [Camera_PreviewOutput](capi-camera-camera-previewoutput.md)\* previewOutput | Pointer to the PreviewOutput instance used to obtain the active frame rates. |
 | [Camera_FrameRateRange](capi-camera-camera-frameraterange.md)\* frameRateRange | Pointer to the frame rate range, which is defined in the [Camera_FrameRateRange](capi-camera-camera-frameraterange.md) struct, if the function is successfully called. |
 
 **Returns**:
@@ -550,7 +550,7 @@ Checks whether preview bandwidth compression is supported. This involves reducin
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | Pointer to the target PreviewOutput instance. |
+| [Camera_PreviewOutput](capi-camera-camera-previewoutput.md)\* previewOutput | Pointer to the target PreviewOutput instance. |
 | bool\* isSupported | Pointer to the check result for the support of bandwidth compression. **true** if supported, **<br>false** otherwise. |
 
 **Returns**:
@@ -579,7 +579,7 @@ Enables preview bandwidth compression. This function must be called prior to OH_
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | Pointer to the target PreviewOutput instance. |
+| [Camera_PreviewOutput](capi-camera-camera-previewoutput.md)\* previewOutput | Pointer to the target PreviewOutput instance. |
 | bool enabled | Whether to enable preview bandwidth compression. **true** to enable, **false** otherwise. |
 
 **Returns**:
@@ -608,7 +608,7 @@ Checks whether log video view assistance is supported.
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | Pointer to the target PreviewOutput instance. |
+| [const Camera_PreviewOutput](capi-camera-camera-previewoutput.md)\* previewOutput | Pointer to the target PreviewOutput instance. |
 
 **Returns**:
 
@@ -636,7 +636,7 @@ Log video view assistance toggle.Before enabling this feature, you can call [isL
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | Pointer to the target PreviewOutput instance. |
+| [Camera_PreviewOutput](capi-camera-camera-previewoutput.md)\* previewOutput | Pointer to the target PreviewOutput instance. |
 | bool enable | Whether to enable log video view assistance. **true** to enable, **false** otherwise. |
 
 **Returns**:
@@ -665,8 +665,8 @@ add surface for preview output.
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md)\* previewOutput | the [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md) instance to add surfaceId. |
-| const char\* surfaceId | the which use to create [Camera_PreviewOutput](capi-oh-camera-camera-previewoutput.md). |
+| [const Camera_PreviewOutput](capi-camera-camera-previewoutput.md)\* previewOutput | the [Camera_PreviewOutput](capi-camera-camera-previewoutput.md) instance to add surfaceId. |
+| const char\* surfaceId | the which use to create [Camera_PreviewOutput](capi-camera-camera-previewoutput.md). |
 
 **Returns**:
 

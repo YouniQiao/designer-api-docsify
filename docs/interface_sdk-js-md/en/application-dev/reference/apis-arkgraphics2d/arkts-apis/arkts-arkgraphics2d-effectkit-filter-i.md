@@ -519,7 +519,7 @@ struct Index {
 invert(): Filter
 ```
 
-Adds the invert effect to the effect chain and returns the instance of the chain. This method inverts the RGB color values of the image. It is commonly used in scenarios such as negative film effect, image artistic processing, and night mode adaptation.
+Adds the invert effect to the effect chain and returns the instance of the chain. This method inverts the RGB color values of the image (that is, new RGB value = 255 - original RGB value). It is commonly used in scenarios such as negative film effect, image artistic processing, and night mode adaptation.
 
 **Since:** 12
 
@@ -621,7 +621,7 @@ Performs color transformation on the image using a custom color matrix, adds the
 
 | Type | Description |
 | --- | --- |
-| [Filter](arkts-arkgraphics2d-effectkit-filter-i.md) | Filter instance with effects added, which can be used to add more effects or obtain the processed image. |
+| [Filter](arkts-arkgraphics2d-effectkit-filter-i.md) | Filter instance with effects added, which can be used to add more effects or obtain the processed image. If the array length is not 20, null is returned. |
 
 **Error codes:**
 

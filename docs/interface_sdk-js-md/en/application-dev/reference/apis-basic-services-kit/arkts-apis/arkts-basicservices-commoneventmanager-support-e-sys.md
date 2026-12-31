@@ -970,6 +970,8 @@ Indicates the common event that the VPN connection status has changed.
 
 This common event is sent when a VPN connection is established or disconnected.
 
+To subscribe to this common event, your application must have the ohos.permission.GET_NETWORK_INFO permission.
+
 **Since:** 12
 
 <!--Device-Support-COMMON_EVENT_VPN_CONNECTION_STATUS_CHANGED = 'usual.event.VPN_CONNECTION_STATUS_CHANGED'--><!--Device-Support-COMMON_EVENT_VPN_CONNECTION_STATUS_CHANGED = 'usual.event.VPN_CONNECTION_STATUS_CHANGED'-End-->

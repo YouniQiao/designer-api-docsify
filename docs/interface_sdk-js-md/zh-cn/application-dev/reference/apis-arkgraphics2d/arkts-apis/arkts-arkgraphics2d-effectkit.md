@@ -61,7 +61,7 @@ import { effectKit } from '@kit.ArkGraphics2D';
 | 名称 | 说明 |
 | --- | --- |
 | [EllipticalMaskCenter](arkts-arkgraphics2d-effectkit-ellipticalmaskcenter-t-sys.md) | 定义椭圆形遮罩的中心点。 |
-| [EllipticalMaskRadius](arkts-arkgraphics2d-effectkit-ellipticalmaskradius-t-sys.md) | 定义椭圆形遮罩的半径。 |
+| [EllipticalMaskRadius](arkts-arkgraphics2d-effectkit-ellipticalmaskradius-t-sys.md) | 定义椭圆形遮罩的半径，取值为相对于组件宽和高的比例值。 |
 <!--DelEnd-->
 
 ### 枚举

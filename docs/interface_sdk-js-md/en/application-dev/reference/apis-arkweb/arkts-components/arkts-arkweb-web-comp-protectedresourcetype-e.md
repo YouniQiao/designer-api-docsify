@@ -20,6 +20,8 @@ AUDIO_CAPTURE = "TYPE_AUDIO_CAPTURE"
 
 Audio capture resource, such as a microphone.
 
+**Required permission**: ohos.permission.MICROPHONE
+
 **Since:** 10
 
 **Atomic service API:** This API can be used in atomic services since API version 11.
@@ -54,6 +56,8 @@ SENSOR = 'TYPE_SENSOR'
 
 Sensor resource, such as an acceleration sensor.
 
+**Required permissions**: ohos.permission.ACCELEROMETER and ohos.permission.GYROSCOPE
+
 **Since:** 12
 
 **Atomic service API:** This API can be used in atomic services since API version 12.
@@ -69,6 +73,8 @@ VIDEO_CAPTURE = "TYPE_VIDEO_CAPTURE"
 ```
 
 Video capture resource, such as a camera.
+
+**Required permission**: ohos.permission.CAMERA
 
 **Since:** 10
 

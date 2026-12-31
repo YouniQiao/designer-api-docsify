@@ -52,6 +52,8 @@ InputMethod_ErrorCode OH_InputMethodController_Attach(InputMethod_TextEditorProx
 
 **起始版本：** 12
 
+**资源释放：** [OH_InputMethodController_Detach()](#oh_inputmethodcontroller_detach)
+
 **参数：**
 
 | 参数项 | 描述 |
@@ -88,6 +90,8 @@ InputMethod_ErrorCode OH_InputMethodController_AttachWithUIContext(ArkUI_Context
 **系统能力：** SystemCapability.MiscServices.InputMethodFramework
 
 **起始版本：** 23
+
+**资源释放：** [OH_InputMethodController_Detach()](#oh_inputmethodcontroller_detach)
 
 **参数：**
 
@@ -159,6 +163,8 @@ InputMethod_ErrorCode OH_InputMethod_InputMethodController_GetCurrentInputMethod
 
 **起始版本：** 26.1.0
 
+**资源释放：** free {abilityName}
+
 **参数：**
 
 | 参数项 | 描述 |
@@ -203,7 +209,7 @@ InputMethod_ErrorCode OH_InputMethodController_InjectText(const char *text, uint
 
 | 类型 | 说明 |
 | -- | -- |
-| InputMethod_ErrorCode | 返回一个特定的错误码。<ul> <li>[IME_ERR_OK](capi-inputmethod-types-capi-h.md#inputmethod_errorcode) - 表示成功。请求发送成功，不确认编辑完成。</li> <li>[IME_ERR_PARAMCHECK](capi-inputmethod-types-capi-h.md#inputmethod_errorcode) - 参数错误，text为空指针或textLen不合法。</li> <li>[OH_INPUTMETHOD_ERR_PERMISSION_DENIED](capi-inputmethod-types-capi-h.md#inputmethod_errorcode) - 权限验证失败。缺少注入文本所需权限时返回此错误，请申请相应权限后再试。</li> <li>[OH_INPUTMETHOD_ERR_DEVICE_NOT_SUPPORTED](capi-inputmethod-types-capi-h.md#inputmethod_errorcode) - 表示设备不支持。</li> <li>[IME_ERR_IMCLIENT](capi-inputmethod-types-capi-h.md#inputmethod_errorcode) - 表示输入法客户端错误。可能是无合法获焦且绑定的目标，或目标失效。</li> <li>OH_INPUTMETHOD_ERR_EDITABLE - 表示输入法客户端不可编辑。可能是不可编辑的目标客户端。</li> <li>[IME_ERR_IMMS](capi-inputmethod-types-capi-h.md#inputmethod_errorcode) - 表示输入法服务错误。可能是服务端异常。</li> </ul> |
+| InputMethod_ErrorCode | 返回一个特定的错误码。<ul> <li>[IME_ERR_OK](capi-inputmethod-types-capi-h.md#inputmethod_errorcode) - 表示成功。请求发送成功，不确认编辑完成。</li> <li>[IME_ERR_PARAMCHECK](capi-inputmethod-types-capi-h.md#inputmethod_errorcode) - 参数错误，text为空指针或textLen不合法。</li> <li>[OH_INPUTMETHOD_ERR_PERMISSION_DENIED](capi-inputmethod-types-capi-h.md#inputmethod_errorcode) - 权限验证失败。缺少注入文本所需权限时返回此错误，请申请相应权限后再试。</li> <li>[OH_INPUTMETHOD_ERR_DEVICE_NOT_SUPPORTED](capi-inputmethod-types-capi-h.md#inputmethod_errorcode) - 表示设备不支持。</li> <li>[IME_ERR_IMCLIENT](capi-inputmethod-types-capi-h.md#inputmethod_errorcode) - 表示输入法客户端错误。可能是无合法获焦且绑定的目标，或目标失效。</li> <li>[OH_INPUTMETHOD_ERR_EDITABLE](capi-inputmethod-types-capi-h.md#inputmethod_errorcode) - 表示输入法客户端不可编辑。可能是不可编辑的目标客户端。</li> <li>[IME_ERR_IMMS](capi-inputmethod-types-capi-h.md#inputmethod_errorcode) - 表示输入法服务错误。可能是服务端异常。</li> </ul> |
 
 ### OH_InputMethodController_InjectTextWithWindowId()
 
@@ -238,6 +244,6 @@ InputMethod_ErrorCode OH_InputMethodController_InjectTextWithWindowId(int32_t wi
 
 | 类型 | 说明 |
 | -- | -- |
-| InputMethod_ErrorCode | 返回一个特定的错误码。<ul> <li>[IME_ERR_OK](capi-inputmethod-types-capi-h.md#inputmethod_errorcode) - 表示成功。请求发送成功，不确认编辑完成。</li> <li>[IME_ERR_PARAMCHECK](capi-inputmethod-types-capi-h.md#inputmethod_errorcode) - 参数错误，text为空指针或textLen不合法。</li> <li>[OH_INPUTMETHOD_ERR_PERMISSION_DENIED](capi-inputmethod-types-capi-h.md#inputmethod_errorcode) - 权限验证失败。缺少注入文本所需权限时返回此错误，请申请相应权限后再试。</li> <li>[OH_INPUTMETHOD_ERR_DEVICE_NOT_SUPPORTED](capi-inputmethod-types-capi-h.md#inputmethod_errorcode) - 表示设备不支持。</li> <li>[IME_ERR_IMCLIENT](capi-inputmethod-types-capi-h.md#inputmethod_errorcode) - 表示输入法客户端错误。可能是无合法获焦且绑定的目标，或目标失效。</li> <li>OH_INPUTMETHOD_ERR_EDITABLE - 表示输入法客户端不可编辑。可能是不可编辑的目标客户端。</li> <li>[IME_ERR_IMMS](capi-inputmethod-types-capi-h.md#inputmethod_errorcode) - 表示输入法服务错误。可能是服务端异常。</li> <li>[OH_INPUTMETHOD_ERR_WINDOW_NOT_EXIST](capi-inputmethod-types-capi-h.md#inputmethod_errorcode) - 指定窗口不存在。 请检查传入的窗口ID是否正确。</li> <li>[OH_INPUTMETHOD_ERR_WINDOW_NOT_SUPPORT_OPERATION](capi-inputmethod-types-capi-h.md#inputmethod_errorcode) - 指定窗口不支持此操作。可能原因：同一应用进程内存在多个窗口。</li> </ul> |
+| InputMethod_ErrorCode | 返回一个特定的错误码。<ul> <li>[IME_ERR_OK](capi-inputmethod-types-capi-h.md#inputmethod_errorcode) - 表示成功。请求发送成功，不确认编辑完成。</li> <li>[IME_ERR_PARAMCHECK](capi-inputmethod-types-capi-h.md#inputmethod_errorcode) - 参数错误，text为空指针或textLen不合法。</li> <li>[OH_INPUTMETHOD_ERR_PERMISSION_DENIED](capi-inputmethod-types-capi-h.md#inputmethod_errorcode) - 权限验证失败。缺少注入文本所需权限时返回此错误，请申请相应权限后再试。</li> <li>[OH_INPUTMETHOD_ERR_DEVICE_NOT_SUPPORTED](capi-inputmethod-types-capi-h.md#inputmethod_errorcode) - 表示设备不支持。</li> <li>[IME_ERR_IMCLIENT](capi-inputmethod-types-capi-h.md#inputmethod_errorcode) - 表示输入法客户端错误。可能是无合法获焦且绑定的目标，或目标失效。</li> <li>[OH_INPUTMETHOD_ERR_EDITABLE](capi-inputmethod-types-capi-h.md#inputmethod_errorcode) - 表示输入法客户端不可编辑。可能是不可编辑的目标客户端。</li> <li>[IME_ERR_IMMS](capi-inputmethod-types-capi-h.md#inputmethod_errorcode) - 表示输入法服务错误。可能是服务端异常。</li> <li>[OH_INPUTMETHOD_ERR_WINDOW_NOT_EXIST](capi-inputmethod-types-capi-h.md#inputmethod_errorcode) - 指定窗口不存在。 请检查传入的窗口ID是否正确。</li> <li>[OH_INPUTMETHOD_ERR_WINDOW_NOT_SUPPORT_OPERATION](capi-inputmethod-types-capi-h.md#inputmethod_errorcode) - 指定窗口不支持此操作。可能原因：同一应用进程内存在多个窗口。</li> </ul> |
 
 

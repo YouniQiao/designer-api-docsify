@@ -3383,6 +3383,54 @@ struct Index {
 }
 ```
 
+## isWindowInfoInitialized
+
+```TypeScript
+isWindowInfoInitialized(): boolean
+```
+
+检查窗口信息是否已初始化。
+
+**起始版本：** 26.1.0
+
+**模型约束：** 此接口仅可在Stage模型下使用。
+
+**原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
+
+<!--Device-UIContext-isWindowInfoInitialized(): boolean--><!--Device-UIContext-isWindowInfoInitialized(): boolean-End-->
+
+**系统能力：** SystemCapability.ArkUI.ArkUI.Full
+
+**返回值：**
+
+| 类型 | 说明 |
+| --- | --- |
+| boolean | 有效的窗口宽高信息已初始化时，返回true；否则返回false。 |
+
+**示例**
+
+```TypeScript
+import { UIContext } from '@kit.ArkUI';
+
+@Entry
+@Component
+struct Index {
+  private uiContext: UIContext = this.getUIContext();
+
+  build() {
+    Column() {
+      Button('Check window information')
+        .onClick(() => {
+          const initialized = this.uiContext.isWindowInfoInitialized();
+          console.info(`Window information initialized: ${initialized}`);
+        })
+    }
+    .width('100%')
+    .height('100%')
+  }
+}
+```
+
 ## keyframeAnimateTo
 
 ```TypeScript

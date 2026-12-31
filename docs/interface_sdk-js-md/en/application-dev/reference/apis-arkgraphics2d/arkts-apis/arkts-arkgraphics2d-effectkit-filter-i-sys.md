@@ -27,6 +27,10 @@ ellipticalGradientBlur(blurRadius: number, center: EllipticalMaskCenter,
 
 Adds the elliptical gradient blur effect to the filter linked list, and returns the head node of the linked list.
 
+> **NOTE:** 
+> 
+> This API is a static image processing API, providing a gradient blur effect with an elliptical mask for static images.
+
 **Since:** 23
 
 **Model restriction:** This API can be used only in the stage model.
@@ -41,7 +45,7 @@ Adds the elliptical gradient blur effect to the filter linked list, and returns 
 
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
-| blurRadius | number | Yes | Blur radius, in pixels. The blur effect is proportional to the configured value. A larger value indicates a more obvious effect. |
+| blurRadius | number | Yes | Blur radius, a positive integer in px. If the blur radius is greater than 60 px, it is automatically truncated. If the blur radius is less than or equal to 0 px, no effect is applied. The blur effect is proportional to the set blur radius value. A larger value indicates a more obvious effect. |
 | center | [EllipticalMaskCenter](arkts-arkgraphics2d-effectkit-ellipticalmaskcenter-t-sys.md) | Yes | Set the center point of the ellipse. [0, 0] represents the top-left corner of the component, and floating-point numbers are allowed. Values exceeding the boundary will be automatically truncated during implementation. |
 | maskRadius | [EllipticalMaskRadius](arkts-arkgraphics2d-effectkit-ellipticalmaskradius-t-sys.md) | Yes | Set the major axis and minor axis of the ellipse. A radius of 1 is equal to the height of the component. The value range is [0, 10], and floating-point numbers are allowed. Values exceeding the boundary will be automatically truncated during implementation. |
 | fractionStops | FractionStop[] | Yes | Gradient blur position and intensity array. The position values must be strictly increasing. The array length cannot be less than 2, and the maximum is 12. Both position and intensity values are between 0 and 1. Position 0 corresponds to the ellipse center, and position 1 corresponds to the ellipse boundary. Intensity 0 means no blur, while intensity 1 equals the blur effect of the input blur radius. |

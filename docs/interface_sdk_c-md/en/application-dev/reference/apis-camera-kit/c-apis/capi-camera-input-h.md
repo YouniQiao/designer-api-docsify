@@ -10,7 +10,7 @@ The file declares the camera input concepts.
 
 **Since**: 11
 
-**Related module**: [OH_Camera](capi-camera-kit-oh-camera.md)
+**Related module**: [Camera](capi-camera-kit-camera.md)
 
 ## Summary
 
@@ -18,14 +18,14 @@ The file declares the camera input concepts.
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [CameraInput_Callbacks](capi-oh-camera-camerainput-callbacks.md) | CameraInput_Callbacks | The struct describes the callbacks used to listen for camera input errors. |
-| [Camera_Input](capi-oh-camera-camera-input.md) | Camera_Input | The struct describes the camera input object. |
+| [CameraInput_Callbacks](capi-camera-camerainput-callbacks.md) | CameraInput_Callbacks | The struct describes the callbacks used to listen for camera input errors. |
+| [Camera_Input](capi-camera-camera-input.md) | Camera_Input | The struct describes the camera input object. |
 
 ### Functions
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [typedef void (\*OH_CameraInput_OnError)(const Camera_Input\* cameraInput, Camera_ErrorCode errorCode)](#oh_camerainput_onerror) | OH_CameraInput_OnError | Defines the callback defined in the [CameraInput_Callbacks](capi-oh-camera-camerainput-callbacks.md) struct and used to report camera input errors. |
+| [typedef void (\*OH_CameraInput_OnError)(const Camera_Input\* cameraInput, Camera_ErrorCode errorCode)](#oh_camerainput_onerror) | OH_CameraInput_OnError | Defines the callback defined in the [CameraInput_Callbacks](capi-camera-camerainput-callbacks.md) struct and used to report camera input errors. |
 | [Camera_ErrorCode OH_CameraInput_RegisterCallback(Camera_Input\* cameraInput, CameraInput_Callbacks\* callback)](#oh_camerainput_registercallback) | - | Registers a callback to listen for camera input events. |
 | [Camera_ErrorCode OH_CameraInput_UnregisterCallback(Camera_Input\* cameraInput, CameraInput_Callbacks\* callback)](#oh_camerainput_unregistercallback) | - | Unregisters the callback used to listen for camera input events. |
 | [Camera_ErrorCode OH_CameraInput_Open(Camera_Input\* cameraInput)](#oh_camerainput_open) | - | Opens a camera. |
@@ -50,7 +50,7 @@ typedef void (*OH_CameraInput_OnError)(const Camera_Input* cameraInput, Camera_E
 
 **Description**
 
-Defines the callback defined in the [CameraInput_Callbacks](capi-oh-camera-camerainput-callbacks.md) struct and used to report camera input errors.
+Defines the callback defined in the [CameraInput_Callbacks](capi-camera-camerainput-callbacks.md) struct and used to report camera input errors.
 
 <!--Device-typedef void (*OH_CameraInput_OnError)(const Camera_Input* cameraInput, Camera_ErrorCode errorCode)--><!--Device-typedef void (*OH_CameraInput_OnError)(const Camera_Input* cameraInput, Camera_ErrorCode errorCode)-End-->
 
@@ -62,7 +62,7 @@ Defines the callback defined in the [CameraInput_Callbacks](capi-oh-camera-camer
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_Input](capi-oh-camera-camera-input.md)\* cameraInput | Pointer to the target Camera_Input instance. |
+| [const Camera_Input](capi-camera-camera-input.md)\* cameraInput | Pointer to the target Camera_Input instance. |
 | [Camera_ErrorCode](capi-camera-h.md#camera_errorcode) errorCode | Error code reported during camera input and defined in the Camera_ErrorCode struct. |
 
 **Reference**:
@@ -93,8 +93,8 @@ Registers a callback to listen for camera input events.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Input](capi-oh-camera-camera-input.md)\* cameraInput | Pointer to the target Camera_Input instance. |
-| [CameraInput_Callbacks](capi-oh-camera-camerainput-callbacks.md)\* callback | Pointer to the target callback. |
+| [Camera_Input](capi-camera-camera-input.md)\* cameraInput | Pointer to the target Camera_Input instance. |
+| [CameraInput_Callbacks](capi-camera-camerainput-callbacks.md)\* callback | Pointer to the target callback. |
 
 **Returns**:
 
@@ -122,8 +122,8 @@ Unregisters the callback used to listen for camera input events.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Input](capi-oh-camera-camera-input.md)\* cameraInput | Pointer to the target Camera_Input instance. |
-| [CameraInput_Callbacks](capi-oh-camera-camerainput-callbacks.md)\* callback | Pointer to the target callback. |
+| [Camera_Input](capi-camera-camera-input.md)\* cameraInput | Pointer to the target Camera_Input instance. |
+| [CameraInput_Callbacks](capi-camera-camerainput-callbacks.md)\* callback | Pointer to the target callback. |
 
 **Returns**:
 
@@ -151,7 +151,7 @@ Opens a camera.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Input](capi-oh-camera-camera-input.md)\* cameraInput | Pointer to the target Camera_Input instance. |
+| [Camera_Input](capi-camera-camera-input.md)\* cameraInput | Pointer to the target Camera_Input instance. |
 
 **Returns**:
 
@@ -179,7 +179,7 @@ Opens a camera in secure mode.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Input](capi-oh-camera-camera-input.md)\* cameraInput | Pointer to the target Camera_Input instance. |
+| [Camera_Input](capi-camera-camera-input.md)\* cameraInput | Pointer to the target Camera_Input instance. |
 | uint64_t\* secureSeqId | Pointer to the sequence ID of the camera. |
 
 **Returns**:
@@ -208,7 +208,7 @@ Closes a camera.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Input](capi-oh-camera-camera-input.md)\* cameraInput | Pointer to the target Camera_Input instance. |
+| [Camera_Input](capi-camera-camera-input.md)\* cameraInput | Pointer to the target Camera_Input instance. |
 
 **Returns**:
 
@@ -236,7 +236,7 @@ Releases a Camera_Input instance. Either this function or [OH_CameraInput_Close(
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Input](capi-oh-camera-camera-input.md)\* cameraInput | Pointer to the target Camera_Input instance. |
+| [Camera_Input](capi-camera-camera-input.md)\* cameraInput | Pointer to the target Camera_Input instance. |
 
 **Returns**:
 
@@ -264,7 +264,7 @@ Checks whether the physical camera orientation is adjustable in different fold s
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Input](capi-oh-camera-camera-input.md)\* cameraInput | the [Camera_Input](capi-oh-camera-camera-input.md) instance. |
+| [Camera_Input](capi-camera-camera-input.md)\* cameraInput | the [Camera_Input](capi-camera-camera-input.md) instance. |
 | bool\* isVariable | the result of whether physical camera orientation is variable. |
 
 **Returns**:
@@ -293,7 +293,7 @@ Obtains the physical camera orientation in the current fold state of the device.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Input](capi-oh-camera-camera-input.md)\* cameraInput | Pointer to the target Camera_Input instance. |
+| [Camera_Input](capi-camera-camera-input.md)\* cameraInput | Pointer to the target Camera_Input instance. |
 | uint32_t\* orientation | Pointer to the physical camera orientation if the operation is successful. |
 
 **Returns**:
@@ -322,7 +322,7 @@ Enables or disables the use of the physical camera orientation.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Input](capi-oh-camera-camera-input.md)\* cameraInput | Pointer to the target Camera_Input instance. |
+| [Camera_Input](capi-camera-camera-input.md)\* cameraInput | Pointer to the target Camera_Input instance. |
 | bool isUsed | Whether to enable the use of the physical camera orientation. **true** to enable, **false** otherwise. |
 
 **Returns**:
@@ -351,7 +351,7 @@ Defines a callback used to return the check result for whether a camera lens is 
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_Input](capi-oh-camera-camera-input.md)\* cameraInput | Pointer to the target Camera_Input instance. |
+| [const Camera_Input](capi-camera-camera-input.md)\* cameraInput | Pointer to the target Camera_Input instance. |
 | [Camera_OcclusionDetectionResult](capi-camera-camera-occlusiondetectionresult.md) occlusionDetectionResult | Check result for whether a camera lens is blocked or dirty. |
 
 ### OH_CameraInput_RegisterOcclusionDetectionCallback()
@@ -374,7 +374,7 @@ Registers a callback used to check whether a camera lens is blocked or dirty.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Input](capi-oh-camera-camera-input.md)\* cameraInput | Pointer to the target Camera_Input instance. |
+| [Camera_Input](capi-camera-camera-input.md)\* cameraInput | Pointer to the target Camera_Input instance. |
 | [OH_CameraInput_OnOcclusionDetectionCallback](capi-camera-input-h.md#oh_camerainput_onocclusiondetectioncallback) occlusionDetectionCallback | Callback used to check whether a camera lens is blocked or dirty. |
 
 **Returns**:
@@ -403,7 +403,7 @@ Unregisters the callback used to check whether a camera lens is blocked or dirty
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Input](capi-oh-camera-camera-input.md)\* cameraInput | Pointer to the target Camera_Input instance. |
+| [Camera_Input](capi-camera-camera-input.md)\* cameraInput | Pointer to the target Camera_Input instance. |
 | [OH_CameraInput_OnOcclusionDetectionCallback](capi-camera-input-h.md#oh_camerainput_onocclusiondetectioncallback) occlusionDetectionCallback | Callback used to check whether a camera lens is blocked or dirty. |
 
 **Returns**:
@@ -432,7 +432,7 @@ Opens the camera based on the specified concurrency type.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_Input](capi-oh-camera-camera-input.md)\* cameraInput | Pointer to the target Camera_Input instance. |
+| [Camera_Input](capi-camera-camera-input.md)\* cameraInput | Pointer to the target Camera_Input instance. |
 | [Camera_ConcurrentType](capi-camera-h.md#camera_concurrenttype) type | Concurrency type. |
 
 **Returns**:

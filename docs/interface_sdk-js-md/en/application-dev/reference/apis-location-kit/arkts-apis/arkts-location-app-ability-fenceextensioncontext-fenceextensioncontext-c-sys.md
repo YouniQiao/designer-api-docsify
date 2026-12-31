@@ -1,7 +1,7 @@
 # FenceExtensionContext (System API)
 
 ```TypeScript
-export default class FenceExtensionContext extends ExtensionContext
+declare class FenceExtensionContext extends ExtensionContext
 ```
 
 class of static subscriber extension context.
@@ -10,7 +10,7 @@ class of static subscriber extension context.
 
 **Since:** 14
 
-<!--Device-unnamed-export default class FenceExtensionContext extends ExtensionContext--><!--Device-unnamed-export default class FenceExtensionContext extends ExtensionContext-End-->
+<!--Device-unnamed-declare class FenceExtensionContext extends ExtensionContext--><!--Device-unnamed-declare class FenceExtensionContext extends ExtensionContext-End-->
 
 **System capability:** SystemCapability.Location.Location.Geofence
 

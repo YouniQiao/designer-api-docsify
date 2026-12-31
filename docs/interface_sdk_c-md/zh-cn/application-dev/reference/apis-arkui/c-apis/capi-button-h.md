@@ -18,7 +18,7 @@
 
 | 名称 | typedef关键字 | 描述 |
 | -- | -- | -- |
-| [ArkUI_ButtonType](#arkui_buttontype) | ArkUI_ButtonType | 定义按钮样式枚举值。 |
+| [ArkUI_ButtonType](#arkui_buttontype) | ArkUI_ButtonType | 定义按钮类型枚举值。 |
 
 ## 枚举类型说明
 
@@ -30,7 +30,7 @@ enum ArkUI_ButtonType
 
 **描述：**
 
-定义按钮样式枚举值。
+定义按钮类型枚举值。
 
 <!--Device-enum ArkUI_ButtonType--><!--Device-enum ArkUI_ButtonType-End-->
 

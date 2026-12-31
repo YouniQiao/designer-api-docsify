@@ -6472,7 +6472,7 @@ on(type: 'windowWillClose', callback: Callback<void, Promise<boolean>>): void
 
 开启主窗口或子窗口关闭事件的监听。此监听仅能通过系统提供的窗口标题栏关闭按键触发，其余关闭窗口的方式不触发回调。
 
-该接口触发的回调函数是异步执行。子窗口的同步关闭事件监听参考[on('subWindowClose')](#onsubwindowclose)方法。主窗口的同步关闭事件监听参考on('windowStageClose')方法。
+该接口触发的回调函数是异步执行。子窗口的同步关闭事件监听参考[on('subWindowClose')](#onsubwindowclose)方法。主窗口的同步关闭事件监听参考[on('windowStageClose')](arkts-arkui-window-windowstage-i.md#on3)方法。
 
 **起始版本：** 15
 

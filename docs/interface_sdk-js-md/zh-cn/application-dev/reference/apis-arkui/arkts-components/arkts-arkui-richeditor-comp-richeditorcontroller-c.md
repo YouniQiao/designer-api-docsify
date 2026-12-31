@@ -119,16 +119,16 @@ addImageSpan(value: PixelMap | ResourceStr, options?: RichEditorImageSpanOptions
 ## addRichEditorBuilderSpan
 
 ```TypeScript
-addRichEditorBuilderSpan(value: RichEditorBuilderSpan, info?: BuilderSpanInfo): number
+addRichEditorBuilderSpan(value: RichEditorBuilderSpan, info?: BuilderSpanInfo): number | undefined
 ```
 
-在**RichEditor**中添加自定义布局（BuilderSpan），提供身份识别与生命周期感知能力。
+在RichEditor中添加自定义布局（BuilderSpan），提供身份识别与生命周期感知能力。
 
 > **说明：** 
 > 
 > - BuilderSpan对象中的[onAttach](arkts-arkui-richeditor-comp-richeditorbuilderspan-i.md#onattach)和[onDetach](arkts-arkui-richeditor-comp-richeditorbuilderspan-i.md#ondetach)回调接收一个[BuilderSpanInfo](arkts-arkui-richeditor-comp-builderspaninfo-i.md)对象，包含span的id和offset。
 > 
-> - 当**RichEditor**组件使用[RichEditorStyledStringOptions](arkts-arkui-richeditor-comp-richeditorstyledstringoptions-i.md)构造时，不支持此接口。
+> - 当RichEditor组件使用[RichEditorStyledStringOptions](arkts-arkui-richeditor-comp-richeditorstyledstringoptions-i.md)构造时，不支持此接口。
 > 
 > - 撤销/重做不会还原BuilderSpan对象。通过撤销还原时，被移除的BuilderSpan会降级为空格文本Span。
 
@@ -138,7 +138,7 @@ addRichEditorBuilderSpan(value: RichEditorBuilderSpan, info?: BuilderSpanInfo): 
 
 **原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
 
-<!--Device-RichEditorController-addRichEditorBuilderSpan(value: RichEditorBuilderSpan, info?: BuilderSpanInfo): number--><!--Device-RichEditorController-addRichEditorBuilderSpan(value: RichEditorBuilderSpan, info?: BuilderSpanInfo): number-End-->
+<!--Device-RichEditorController-addRichEditorBuilderSpan(value: RichEditorBuilderSpan, info?: BuilderSpanInfo): number | undefined--><!--Device-RichEditorController-addRichEditorBuilderSpan(value: RichEditorBuilderSpan, info?: BuilderSpanInfo): number | undefined-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -147,13 +147,13 @@ addRichEditorBuilderSpan(value: RichEditorBuilderSpan, info?: BuilderSpanInfo): 
 | 参数名 | 类型 | 必填 | 说明 |
 | --- | --- | --- | --- |
 | value | [RichEditorBuilderSpan](arkts-arkui-richeditor-comp-richeditorbuilderspan-i.md) | 是 | BuilderSpan对象，包含构造器、生命周期回调和无障碍配置。 |
-| info | [BuilderSpanInfo](arkts-arkui-richeditor-comp-builderspaninfo-i.md) | 否 | BuilderSpan的身份与位置信息。**info.id**用于标识BuilderSpan，**info.offset**用于指定插入位置。省略时，BuilderSpan追加到末尾且id为undefined。 |
+| info | [BuilderSpanInfo](arkts-arkui-richeditor-comp-builderspaninfo-i.md) | 否 | BuilderSpan的身份与位置信息。info.id用于标识BuilderSpan，info.offset用于指定插入位置。省略时，BuilderSpan追加到末尾且id为undefined。 |
 
 **返回值：**
 
 | 类型 | 说明 |
 | --- | --- |
-| number | 添加完成的builderSpan在所有Span中的索引位置。 |
+| number &#124; undefined | 添加完成的builderSpan在所有Span中的索引位置。无法添加BuilderSpan时返回undefined，例如value.builder不是函数，或builder执行后未生成自定义节点。 |
 
 ## addSymbolSpan
 
@@ -312,18 +312,18 @@ getParagraphs(value?: RichEditorRange): Array<RichEditorParagraphResult>
 ## getRichEditorBuilderSpans
 
 ```TypeScript
-getRichEditorBuilderSpans(value?: RichEditorRange): Array<BuilderSpanInfo>
+getRichEditorBuilderSpans(value?: RichEditorRange): Array<BuilderSpanInfo> | undefined
 ```
 
 获取指定范围内BuilderSpan的身份与位置信息。
 
 > **说明：** 
 > 
-> - 当**RichEditor**组件使用[RichEditorStyledStringOptions](arkts-arkui-richeditor-comp-richeditorstyledstringoptions-i.md)构造时，不支持此接口。
+> - 当RichEditor组件使用[RichEditorStyledStringOptions](arkts-arkui-richeditor-comp-richeditorstyledstringoptions-i.md)构造时，不支持此接口。
 > 
-> - 通过接口[addBuilderSpan](#addbuilderspan)创建的BuilderSpan，返回的[BuilderSpanInfo](arkts-arkui-richeditor-comp-builderspaninfo-i.md)中id为**undefined**（匿名）。
+> - 通过接口[addBuilderSpan](#addbuilderspan)创建的BuilderSpan，返回的[BuilderSpanInfo](arkts-arkui-richeditor-comp-builderspaninfo-i.md)中id为undefined（匿名）。
 > 
-> - 返回的[BuilderSpanInfo](arkts-arkui-richeditor-comp-builderspaninfo-i.md)中的**offset**字段反映当前实际偏移位置，随文本内容变化动态更新。
+> - 返回的[BuilderSpanInfo](arkts-arkui-richeditor-comp-builderspaninfo-i.md)中的offset字段反映当前实际偏移位置，随文本内容变化动态更新。
 
 **起始版本：** 26.1.0
 
@@ -331,7 +331,7 @@ getRichEditorBuilderSpans(value?: RichEditorRange): Array<BuilderSpanInfo>
 
 **原子化服务API：** 从API版本26.1.0开始，该接口支持在原子化服务中使用。
 
-<!--Device-RichEditorController-getRichEditorBuilderSpans(value?: RichEditorRange): Array<BuilderSpanInfo>--><!--Device-RichEditorController-getRichEditorBuilderSpans(value?: RichEditorRange): Array<BuilderSpanInfo>-End-->
+<!--Device-RichEditorController-getRichEditorBuilderSpans(value?: RichEditorRange): Array<BuilderSpanInfo> | undefined--><!--Device-RichEditorController-getRichEditorBuilderSpans(value?: RichEditorRange): Array<BuilderSpanInfo> | undefined-End-->
 
 **系统能力：** SystemCapability.ArkUI.ArkUI.Full
 
@@ -345,7 +345,7 @@ getRichEditorBuilderSpans(value?: RichEditorRange): Array<BuilderSpanInfo>
 
 | 类型 | 说明 |
 | --- | --- |
-| Array&lt;[BuilderSpanInfo](arkts-arkui-richeditor-comp-builderspaninfo-i.md)&gt; | BuilderSpan身份与位置信息数组。<br>当controller未绑定组件或绑定controller的组件被释放时，返回**undefined**。 |
+| Array&lt;[BuilderSpanInfo](arkts-arkui-richeditor-comp-builderspaninfo-i.md)&gt; &#124; undefined | BuilderSpan身份与位置信息数组。<br>当controller未绑定组件或绑定controller的组件被释放时，返回undefined。 |
 
 ## getSelection
 

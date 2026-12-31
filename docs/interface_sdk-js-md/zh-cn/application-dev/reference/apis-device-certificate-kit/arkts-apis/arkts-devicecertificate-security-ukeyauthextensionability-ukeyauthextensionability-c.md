@@ -247,7 +247,7 @@ UkeyAuthExtensionAbility不支持以下模块的引用。
 | Basic Services Kit | [@ohos.scan](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-scan.md) |
 | Basic Services Kit | [screenLock](../../apis-basic-services-kit/arkts-apis/arkts-screenlock.md) |
 | ArkUI | [@ohos.screenshot](../../apis-arkui/arkts-apis/arkts-arkui-screenshot.md) |
-| Basic Services Kit | [settings](../../apis-basic-services-kit/arkts-apis/arkts-settings.md) |
+| Basic Services Kit | [@ohos.settings](../../apis-basic-services-kit/arkts-apis/arkts-basicservices-settings.md) |
 | Telephony Kit | [@ohos.telephony.call](../../apis-telephony-kit/arkts-apis/arkts-telephony-telephony-call.md) |
 | Telephony Kit | [@ohos.telephony.data](../../apis-telephony-kit/arkts-apis/arkts-telephony-telephony-data.md) |
 | Telephony Kit | [@ohos.telephony.esim](../../apis-telephony-kit/arkts-apis/arkts-telephony-telephony-esim.md) |

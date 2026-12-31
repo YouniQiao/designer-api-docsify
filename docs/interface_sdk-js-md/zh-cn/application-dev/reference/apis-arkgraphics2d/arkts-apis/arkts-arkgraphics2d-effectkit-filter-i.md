@@ -571,7 +571,7 @@ struct Index {
 invert(): Filter
 ```
 
-将反转效果添加到效果链表中，返回链表的实例。该方法将图像的RGB颜色值进行反转，常用于实现底片效果、图片艺术处理、夜间模式适配等场景。
+将反转效果添加到效果链表中，返回链表的实例。该方法将图像的RGB颜色值进行反转（即新RGB值=255-原RGB值），常用于实现底片效果、图片艺术处理、夜间模式适配等场景。
 
 **起始版本：** 12
 
@@ -685,7 +685,7 @@ setColorMatrix(colorMatrix: Array<number>): Filter
 
 | 类型 | 说明 |
 | --- | --- |
-| [Filter](arkts-arkgraphics2d-effectkit-filter-i.md) | 返回已添加效果的Filter实例，用于继续添加效果或获取处理后的图像。 |
+| [Filter](arkts-arkgraphics2d-effectkit-filter-i.md) | 返回已添加效果的Filter实例，用于继续添加效果或获取处理后的图像；数组长度不为20时返回null。 |
 
 **错误码：**
 

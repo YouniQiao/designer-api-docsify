@@ -10,7 +10,7 @@ The file declares the photo output concepts.
 
 **Since**: 11
 
-**Related module**: [OH_Camera](capi-camera-kit-oh-camera.md)
+**Related module**: [Camera](capi-camera-kit-camera.md)
 
 ## Summary
 
@@ -18,19 +18,19 @@ The file declares the photo output concepts.
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [PhotoOutput_Callbacks](capi-oh-camera-photooutput-callbacks.md) | PhotoOutput_Callbacks | The struct describes the callbacks related to photo output. |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md) | Camera_PhotoOutput | The struct describes the photo output object. |
-| [OH_Camera_C2PASignatureConfig](capi-oh-camera-oh-camera-c2pasignatureconfig.md) | OH_Camera_C2PASignatureConfig | Defines the C2PA signature configuration. |
-| [OH_Camera_PhotoCaptureSettingExt](capi-oh-camera-oh-camera-photocapturesettingext.md) | OH_Camera_PhotoCaptureSettingExt | The struct describes the photo capture setting ext. |
+| [PhotoOutput_Callbacks](capi-camera-photooutput-callbacks.md) | PhotoOutput_Callbacks | The struct describes the callbacks related to photo output. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md) | Camera_PhotoOutput | The struct describes the photo output object. |
+| [OH_Camera_C2PASignatureConfig](capi-camera-oh-camera-c2pasignatureconfig.md) | OH_Camera_C2PASignatureConfig | Defines the C2PA signature configuration. |
+| [OH_Camera_PhotoCaptureSettingExt](capi-camera-oh-camera-photocapturesettingext.md) | OH_Camera_PhotoCaptureSettingExt | The struct describes the photo capture setting ext. |
 
 ### Functions
 
 | Name | typedef keyword | Description |
 | -- | -- | -- |
-| [typedef void (\*OH_PhotoOutput_OnFrameStart)(Camera_PhotoOutput\* photoOutput)](#oh_photooutput_onframestart) | OH_PhotoOutput_OnFrameStart | Defines the callback defined in the [PhotoOutput_Callbacks](capi-oh-camera-photooutput-callbacks.md) struct and used to report photo output frame start events. |
-| [typedef void (\*OH_PhotoOutput_OnFrameShutter)(Camera_PhotoOutput\* photoOutput, Camera_FrameShutterInfo\* info)](#oh_photooutput_onframeshutter) | OH_PhotoOutput_OnFrameShutter | Defines the callback defined in the [PhotoOutput_Callbacks](capi-oh-camera-photooutput-callbacks.md) struct and used to report frame shutter events. |
-| [typedef void (\*OH_PhotoOutput_OnFrameEnd)(Camera_PhotoOutput\* photoOutput, int32_t frameCount)](#oh_photooutput_onframeend) | OH_PhotoOutput_OnFrameEnd | Defines the callback defined in the [PhotoOutput_Callbacks](capi-oh-camera-photooutput-callbacks.md) struct and used to report photo output frame end events. |
-| [typedef void (\*OH_PhotoOutput_OnError)(Camera_PhotoOutput\* photoOutput, Camera_ErrorCode errorCode)](#oh_photooutput_onerror) | OH_PhotoOutput_OnError | Defines the callback defined in the [PhotoOutput_Callbacks](capi-oh-camera-photooutput-callbacks.md) struct and used to report photo output errors. |
+| [typedef void (\*OH_PhotoOutput_OnFrameStart)(Camera_PhotoOutput\* photoOutput)](#oh_photooutput_onframestart) | OH_PhotoOutput_OnFrameStart | Defines the callback defined in the [PhotoOutput_Callbacks](capi-camera-photooutput-callbacks.md) struct and used to report photo output frame start events. |
+| [typedef void (\*OH_PhotoOutput_OnFrameShutter)(Camera_PhotoOutput\* photoOutput, Camera_FrameShutterInfo\* info)](#oh_photooutput_onframeshutter) | OH_PhotoOutput_OnFrameShutter | Defines the callback defined in the [PhotoOutput_Callbacks](capi-camera-photooutput-callbacks.md) struct and used to report frame shutter events. |
+| [typedef void (\*OH_PhotoOutput_OnFrameEnd)(Camera_PhotoOutput\* photoOutput, int32_t frameCount)](#oh_photooutput_onframeend) | OH_PhotoOutput_OnFrameEnd | Defines the callback defined in the [PhotoOutput_Callbacks](capi-camera-photooutput-callbacks.md) struct and used to report photo output frame end events. |
+| [typedef void (\*OH_PhotoOutput_OnError)(Camera_PhotoOutput\* photoOutput, Camera_ErrorCode errorCode)](#oh_photooutput_onerror) | OH_PhotoOutput_OnError | Defines the callback defined in the [PhotoOutput_Callbacks](capi-camera-photooutput-callbacks.md) struct and used to report photo output errors. |
 | [typedef void (\*OH_PhotoOutput_CaptureEnd)(Camera_PhotoOutput\* photoOutput, int32_t frameCount)](#oh_photooutput_captureend) | OH_PhotoOutput_CaptureEnd | Defines the callback invoked when the capture ends. |
 | [typedef void (\*OH_PhotoOutput_CaptureStartWithInfo)(Camera_PhotoOutput\* photoOutput, Camera_CaptureStartInfo\* Info)](#oh_photooutput_capturestartwithinfo) | OH_PhotoOutput_CaptureStartWithInfo | Defines the callback invoked when the capture starts. |
 | [typedef void (\*OH_PhotoOutput_OnFrameShutterEnd)(Camera_PhotoOutput\* photoOutput, Camera_FrameShutterInfo\* Info)](#oh_photooutput_onframeshutterend) | OH_PhotoOutput_OnFrameShutterEnd | Defines the callback invoked when frame shutter ends. |
@@ -79,8 +79,8 @@ The file declares the photo output concepts.
 | [Camera_ErrorCode OH_PhotoOutput_IsAutoAuxiliaryPhotoDeliverySupported(const Camera_PhotoOutput\* photoOutput, OH_Camera_AuxiliaryPhotoType auxPhotoType, bool\* isSupported)](#oh_photooutput_isautoauxiliaryphotodeliverysupported) | - | Check if the automatic auxiliary photo delivery is supported. |
 | [Camera_ErrorCode OH_PhotoOutput_SetAutoAuxiliaryPhotosDeliveryEnabled(Camera_PhotoOutput\* photoOutput, const OH_Camera_AuxiliaryPhotoType\* auxPhotoTypes, uint32_t size, bool enable)](#oh_photooutput_setautoauxiliaryphotosdeliveryenabled) | - | Enable or disable auto auxiliary photo delivery. |
 | [Camera_ErrorCode OH_PhotoOutput_IsC2PASignatureSupported(const Camera_PhotoOutput\* photoOutput, bool\* isSupported)](#oh_photooutput_isc2pasignaturesupported) | - | Checks whether C2PA signature is supported. |
-| [OH_Camera_C2PASignatureConfig\* OH_Camera_C2PASignatureConfig_Create(void)](#oh_camera_c2pasignatureconfig_create) | - | Creates an [OH_Camera_C2PASignatureConfig](capi-oh-camera-oh-camera-c2pasignatureconfig.md) instance. Release the C2PA signature configuration by calling [OH_Camera_C2PASignatureConfig_Destroy()](capi-photo-output-h.md#oh_camera_c2pasignatureconfig_destroy). |
-| [void OH_Camera_C2PASignatureConfig_Destroy(OH_Camera_C2PASignatureConfig\* config)](#oh_camera_c2pasignatureconfig_destroy) | - | Destroys an [OH_Camera_C2PASignatureConfig](capi-oh-camera-oh-camera-c2pasignatureconfig.md) instance. |
+| [OH_Camera_C2PASignatureConfig\* OH_Camera_C2PASignatureConfig_Create(void)](#oh_camera_c2pasignatureconfig_create) | - | Creates an [OH_Camera_C2PASignatureConfig](capi-camera-oh-camera-c2pasignatureconfig.md) instance. Release the C2PA signature configuration by calling [OH_Camera_C2PASignatureConfig_Destroy()](capi-photo-output-h.md#oh_camera_c2pasignatureconfig_destroy). |
+| [void OH_Camera_C2PASignatureConfig_Destroy(OH_Camera_C2PASignatureConfig\* config)](#oh_camera_c2pasignatureconfig_destroy) | - | Destroys an [OH_Camera_C2PASignatureConfig](capi-camera-oh-camera-c2pasignatureconfig.md) instance. |
 | [Camera_ErrorCode OH_Camera_C2PASignatureConfig_SetAuthorName(OH_Camera_C2PASignatureConfig\* config, const char\* authorName)](#oh_camera_c2pasignatureconfig_setauthorname) | - | Sets the author name for the C2PA signature configuration. |
 | [Camera_ErrorCode OH_Camera_C2PASignatureConfig_SetAuthorID(OH_Camera_C2PASignatureConfig\* config, const char\* authorID)](#oh_camera_c2pasignatureconfig_setauthorid) | - | Sets the author ID for the C2PA signature configuration. |
 | [Camera_ErrorCode OH_PhotoOutput_ConfigureC2PASignature(Camera_PhotoOutput\* photoOutput, bool enableC2PA, OH_Camera_C2PASignatureConfig\* config)](#oh_photooutput_configurec2pasignature) | - | Configures the C2PA signature settings. This function enables or disables C2PA signature and optionally sets the author information for the C2PA signature.<br> Before calling this function, check whether C2PA signature is supported by calling [OH_PhotoOutput_IsC2PASignatureSupported()](capi-photo-output-h.md#oh_photooutput_isc2pasignaturesupported). |
@@ -95,7 +95,7 @@ typedef void (*OH_PhotoOutput_OnFrameStart)(Camera_PhotoOutput* photoOutput)
 
 **Description**
 
-Defines the callback defined in the [PhotoOutput_Callbacks](capi-oh-camera-photooutput-callbacks.md) struct and used to report photo output frame start events.
+Defines the callback defined in the [PhotoOutput_Callbacks](capi-camera-photooutput-callbacks.md) struct and used to report photo output frame start events.
 
 <!--Device-typedef void (*OH_PhotoOutput_OnFrameStart)(Camera_PhotoOutput* photoOutput)--><!--Device-typedef void (*OH_PhotoOutput_OnFrameStart)(Camera_PhotoOutput* photoOutput)-End-->
 
@@ -107,7 +107,7 @@ Defines the callback defined in the [PhotoOutput_Callbacks](capi-oh-camera-photo
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the PhotoOutput instance that transfers the callback. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the PhotoOutput instance that transfers the callback. |
 
 ### OH_PhotoOutput_OnFrameShutter()
 
@@ -117,7 +117,7 @@ typedef void (*OH_PhotoOutput_OnFrameShutter)(Camera_PhotoOutput* photoOutput, C
 
 **Description**
 
-Defines the callback defined in the [PhotoOutput_Callbacks](capi-oh-camera-photooutput-callbacks.md) struct and used to report frame shutter events.
+Defines the callback defined in the [PhotoOutput_Callbacks](capi-camera-photooutput-callbacks.md) struct and used to report frame shutter events.
 
 <!--Device-typedef void (*OH_PhotoOutput_OnFrameShutter)(Camera_PhotoOutput* photoOutput, Camera_FrameShutterInfo* info)--><!--Device-typedef void (*OH_PhotoOutput_OnFrameShutter)(Camera_PhotoOutput* photoOutput, Camera_FrameShutterInfo* info)-End-->
 
@@ -129,7 +129,7 @@ Defines the callback defined in the [PhotoOutput_Callbacks](capi-oh-camera-photo
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the PhotoOutput instance that transfers the callback. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the PhotoOutput instance that transfers the callback. |
 | [Camera_FrameShutterInfo](capi-camera-camera-frameshutterinfo.md)\* info | Pointer to the frame shutter information. |
 
 ### OH_PhotoOutput_OnFrameEnd()
@@ -140,7 +140,7 @@ typedef void (*OH_PhotoOutput_OnFrameEnd)(Camera_PhotoOutput* photoOutput, int32
 
 **Description**
 
-Defines the callback defined in the [PhotoOutput_Callbacks](capi-oh-camera-photooutput-callbacks.md) struct and used to report photo output frame end events.
+Defines the callback defined in the [PhotoOutput_Callbacks](capi-camera-photooutput-callbacks.md) struct and used to report photo output frame end events.
 
 <!--Device-typedef void (*OH_PhotoOutput_OnFrameEnd)(Camera_PhotoOutput* photoOutput, int32_t frameCount)--><!--Device-typedef void (*OH_PhotoOutput_OnFrameEnd)(Camera_PhotoOutput* photoOutput, int32_t frameCount)-End-->
 
@@ -152,7 +152,7 @@ Defines the callback defined in the [PhotoOutput_Callbacks](capi-oh-camera-photo
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the PhotoOutput instance that transfers the callback. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the PhotoOutput instance that transfers the callback. |
 | int32_t frameCount | Number of frames to be included in the callback. |
 
 ### OH_PhotoOutput_OnError()
@@ -163,7 +163,7 @@ typedef void (*OH_PhotoOutput_OnError)(Camera_PhotoOutput* photoOutput, Camera_E
 
 **Description**
 
-Defines the callback defined in the [PhotoOutput_Callbacks](capi-oh-camera-photooutput-callbacks.md) struct and used to report photo output errors.
+Defines the callback defined in the [PhotoOutput_Callbacks](capi-camera-photooutput-callbacks.md) struct and used to report photo output errors.
 
 <!--Device-typedef void (*OH_PhotoOutput_OnError)(Camera_PhotoOutput* photoOutput, Camera_ErrorCode errorCode)--><!--Device-typedef void (*OH_PhotoOutput_OnError)(Camera_PhotoOutput* photoOutput, Camera_ErrorCode errorCode)-End-->
 
@@ -175,7 +175,7 @@ Defines the callback defined in the [PhotoOutput_Callbacks](capi-oh-camera-photo
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the PhotoOutput instance that transfers the callback. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the PhotoOutput instance that transfers the callback. |
 | [Camera_ErrorCode](capi-camera-h.md#camera_errorcode) errorCode | Error code reported during photo output. |
 
 **Reference**:
@@ -203,7 +203,7 @@ Defines the callback invoked when the capture ends.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the PhotoOutput instance that transfers the callback. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the PhotoOutput instance that transfers the callback. |
 | int32_t frameCount | Number of frames to be included in the callback. |
 
 ### OH_PhotoOutput_CaptureStartWithInfo()
@@ -226,7 +226,7 @@ Defines the callback invoked when the capture starts.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the PhotoOutput instance that transfers the callback. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the PhotoOutput instance that transfers the callback. |
 | [Camera_CaptureStartInfo](capi-camera-camera-capturestartinfo.md)\* Info | the [Camera_CaptureStartInfo](capi-camera-camera-capturestartinfo.md) which is delivered by the callback. |
 
 ### OH_PhotoOutput_OnFrameShutterEnd()
@@ -249,7 +249,7 @@ Defines the callback invoked when frame shutter ends.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the PhotoOutput instance that transfers the callback. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the PhotoOutput instance that transfers the callback. |
 | [Camera_FrameShutterInfo](capi-camera-camera-frameshutterinfo.md)\* Info | the [Camera_CaptureStartInfo](capi-camera-camera-capturestartinfo.md) which is delivered by the callback. |
 
 ### OH_PhotoOutput_CaptureReady()
@@ -272,7 +272,7 @@ Defines the callback invoked when the camera is ready to take photos. When the c
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the PhotoOutput instance that transfers the callback. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the PhotoOutput instance that transfers the callback. |
 
 ### OH_PhotoOutput_EstimatedCaptureDuration()
 
@@ -294,7 +294,7 @@ Defines the callback for the estimated capture duration.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the PhotoOutput instance that transfers the callback. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the PhotoOutput instance that transfers the callback. |
 | int64_t duration | Estimated capture duration passed by the callback, measured in milliseconds. |
 
 ### OH_PhotoOutput_PhotoAvailable()
@@ -317,8 +317,8 @@ Defines the callback invoked when a high-resolution photo is available.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the PhotoOutput instance that transfers the callback. |
-| [OH_PhotoNative](capi-oh-camera-oh-photonative.md)\* photo | Pointer to OH_PhotoNative passed by the callback. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the PhotoOutput instance that transfers the callback. |
+| [OH_PhotoNative](capi-camera-oh-photonative.md)\* photo | Pointer to OH_PhotoNative passed by the callback. |
 
 ### OH_PhotoOutput_PhotoAssetAvailable()
 
@@ -340,7 +340,7 @@ Defines the callback invoked when a photo asset is available.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the PhotoOutput instance that transfers the callback. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the PhotoOutput instance that transfers the callback. |
 | [OH_MediaAsset](../../apis-media-library-kit/c-apis/capi-mediaassetmanager-oh-mediaasset.md)\* photoAsset | Pointer to the media asset passed by the callback. |
 
 ### OH_PhotoOutput_RegisterCallback()
@@ -363,8 +363,8 @@ Registers a callback to listen for photo output events.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
-| [PhotoOutput_Callbacks](capi-oh-camera-photooutput-callbacks.md)\* callback | Pointer to the target callback. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [PhotoOutput_Callbacks](capi-camera-photooutput-callbacks.md)\* callback | Pointer to the target callback. |
 
 **Returns**:
 
@@ -392,8 +392,8 @@ Unregisters the callback used to listen for photo output events.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
-| [PhotoOutput_Callbacks](capi-oh-camera-photooutput-callbacks.md)\* callback | Pointer to the target callback. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [PhotoOutput_Callbacks](capi-camera-photooutput-callbacks.md)\* callback | Pointer to the target callback. |
 
 **Returns**:
 
@@ -421,7 +421,7 @@ Registers a callback to listen for capture start events.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
 | [OH_PhotoOutput_CaptureStartWithInfo](capi-photo-output-h.md#oh_photooutput_capturestartwithinfo) callback | Target callback. |
 
 **Returns**:
@@ -450,7 +450,7 @@ Obtains the photo rotation angle.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
 | int deviceDegree | Rotation angle of the device. |
 | [Camera_ImageRotation](capi-camera-h.md#camera_imagerotation)\* imageRotation | Pointer to the rotation angle of the photo. |
 
@@ -480,7 +480,7 @@ Obtains the photo rotation angle.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
 | [Camera_ImageRotation](capi-camera-h.md#camera_imagerotation)\* imageRotation | Pointer to the rotation angle of the photo. |
 
 **Returns**:
@@ -509,7 +509,7 @@ Unregisters the callback used to listen for capture start events.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
 | [OH_PhotoOutput_CaptureStartWithInfo](capi-photo-output-h.md#oh_photooutput_capturestartwithinfo) callback | Target callback. |
 
 **Returns**:
@@ -538,7 +538,7 @@ Registers a callback to listen for capture end events.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
 | [OH_PhotoOutput_CaptureEnd](capi-photo-output-h.md#oh_photooutput_captureend) callback | Target callback. |
 
 **Returns**:
@@ -567,7 +567,7 @@ Unregisters the callback used to listen for capture end events.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
 | [OH_PhotoOutput_CaptureEnd](capi-photo-output-h.md#oh_photooutput_captureend) callback | Target callback. |
 
 **Returns**:
@@ -596,7 +596,7 @@ Registers a callback to listen for frame shutter end events.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
 | [OH_PhotoOutput_OnFrameShutterEnd](capi-photo-output-h.md#oh_photooutput_onframeshutterend) callback | Target callback. |
 
 **Returns**:
@@ -625,7 +625,7 @@ Unregisters the callback used to listen for frame shutter end events.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
 | [OH_PhotoOutput_OnFrameShutterEnd](capi-photo-output-h.md#oh_photooutput_onframeshutterend) callback | Target callback. |
 
 **Returns**:
@@ -654,7 +654,7 @@ Registers a callback to listen for camera ready events. When the callback is rec
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
 | [OH_PhotoOutput_CaptureReady](capi-photo-output-h.md#oh_photooutput_captureready) callback | Target callback. |
 
 **Returns**:
@@ -683,7 +683,7 @@ Unregisters the callback used to listen for camera ready events.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
 | [OH_PhotoOutput_CaptureReady](capi-photo-output-h.md#oh_photooutput_captureready) callback | Target callback. |
 
 **Returns**:
@@ -712,7 +712,7 @@ Registers a callback to listen for estimated capture duration events.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
 | [OH_PhotoOutput_EstimatedCaptureDuration](capi-photo-output-h.md#oh_photooutput_estimatedcaptureduration) callback | Target callback. |
 
 **Returns**:
@@ -741,7 +741,7 @@ Unregisters the callback used to listen for estimated capture duration events.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
 | [OH_PhotoOutput_EstimatedCaptureDuration](capi-photo-output-h.md#oh_photooutput_estimatedcaptureduration) callback | Target callback. |
 
 **Returns**:
@@ -770,7 +770,7 @@ Registers a callback to listen for photo availability events.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
 | [OH_PhotoOutput_PhotoAvailable](capi-photo-output-h.md#oh_photooutput_photoavailable) callback | Target callback. |
 
 **Returns**:
@@ -799,7 +799,7 @@ Unregisters the callback used to listen for photo availability events.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
 | [OH_PhotoOutput_PhotoAvailable](capi-photo-output-h.md#oh_photooutput_photoavailable) callback | Target callback. |
 
 **Returns**:
@@ -828,7 +828,7 @@ Registers a callback to listen for photo asset availability events.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
 | [OH_PhotoOutput_PhotoAssetAvailable](capi-photo-output-h.md#oh_photooutput_photoassetavailable) callback | Target callback. |
 
 **Returns**:
@@ -857,7 +857,7 @@ Unregisters the callback used to listen for photo asset availability events.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
 | [OH_PhotoOutput_PhotoAssetAvailable](capi-photo-output-h.md#oh_photooutput_photoassetavailable) callback | Target callback. |
 
 **Returns**:
@@ -886,7 +886,7 @@ Captures a photo. This function must be called in prior to [OH_PreviewOutput_Rel
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
 
 **Returns**:
 
@@ -914,7 +914,7 @@ Captures a photo with photographing parameters.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
 | [Camera_PhotoCaptureSetting](capi-camera-camera-photocapturesetting.md) setting | Photographing parameters, which are defined in the [Camera_PhotoCaptureSetting](capi-camera-camera-photocapturesetting.md) struct. |
 
 **Returns**:
@@ -943,7 +943,7 @@ Releases a PhotoOutput instance.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
 
 **Returns**:
 
@@ -971,7 +971,7 @@ Checks whether mirroring is supported.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
 | bool\* isSupported | Pointer to the check result for the support of mirroring. **true** if supported, **false**<br>otherwise. |
 
 **Returns**:
@@ -1000,7 +1000,7 @@ Enables dynamic photo capture.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
 | bool enabled | Whether to enable or disable dynamic photo capture. **true** to enable, **false** otherwise. |
 
 **Returns**:
@@ -1029,7 +1029,7 @@ Obtains the profile of a PhotoOutput instance.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
 | [Camera_Profile](capi-camera-camera-profile.md)\*\* profile | Double pointer to the photo output profile obtained. |
 
 **Returns**:
@@ -1086,7 +1086,7 @@ Checks whether moving photos are supported.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
 | bool\* isSupported | Pointer to the check result for the support of moving photos. **true** if supported, **false**<br>otherwise. |
 
 **Returns**:
@@ -1115,7 +1115,7 @@ Enables or disables moving photos.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
 | bool enabled | Whether to enable moving photos. **true** to enable, **false** otherwise. |
 
 **Returns**:
@@ -1144,7 +1144,7 @@ Checks whether the specified photo quality prioritization strategy is supported.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
 | [Camera_PhotoQualityPrioritization](capi-camera-h.md#camera_photoqualityprioritization) qualityPrioritization | Photo quality prioritization strategy. |
 | bool\* isSupported | Pointer to the check result for the support of the specified photo quality prioritization strategy. **true** if supported, **false** otherwise. |
 
@@ -1174,7 +1174,7 @@ Sets the photo quality prioritization strategy.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
 | [Camera_PhotoQualityPrioritization](capi-camera-h.md#camera_photoqualityprioritization) qualityPrioritization | Photo quality prioritization strategy. |
 
 **Returns**:
@@ -1203,8 +1203,8 @@ Captures a photo with photo capture setting extension.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
-| [OH_Camera_PhotoCaptureSettingExt](capi-oh-camera-oh-camera-photocapturesettingext.md)\* setting | Pointer to the target OH_Camera_PhotoCaptureSettingExt instance.. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [OH_Camera_PhotoCaptureSettingExt](capi-camera-oh-camera-photocapturesettingext.md)\* setting | Pointer to the target OH_Camera_PhotoCaptureSettingExt instance.. |
 
 **Returns**:
 
@@ -1232,8 +1232,8 @@ Creates a **OH_Camera_PhotoCaptureSettingExt** instance. Release the photo captu
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
-| [OH_Camera_PhotoCaptureSettingExt](capi-oh-camera-oh-camera-photocapturesettingext.md)\*\* setting | Double pointer to the **OH_Camera_PhotoCaptureSettingExt** instance created, if the function is successfully called. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [OH_Camera_PhotoCaptureSettingExt](capi-camera-oh-camera-photocapturesettingext.md)\*\* setting | Double pointer to the **OH_Camera_PhotoCaptureSettingExt** instance created, if the function is successfully called. |
 
 **Returns**:
 
@@ -1261,7 +1261,7 @@ Sets the image compression quality for the photo capture extension configuration
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Camera_PhotoCaptureSettingExt](capi-oh-camera-oh-camera-photocapturesettingext.md)\* photoCaptureSettingExt | Pointer to the photo capture extension settings object. |
+| [OH_Camera_PhotoCaptureSettingExt](capi-camera-oh-camera-photocapturesettingext.md)\* photoCaptureSettingExt | Pointer to the photo capture extension settings object. |
 | uint8_t compressionQuality | Image compression quality. |
 
 **Returns**:
@@ -1290,7 +1290,7 @@ Sets the image rotation for the photo capture extension configuration.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Camera_PhotoCaptureSettingExt](capi-oh-camera-oh-camera-photocapturesettingext.md)\* photoCaptureSettingExt | Pointer to the photo capture extension settings object. |
+| [OH_Camera_PhotoCaptureSettingExt](capi-camera-oh-camera-photocapturesettingext.md)\* photoCaptureSettingExt | Pointer to the photo capture extension settings object. |
 | [Camera_ImageRotation](capi-camera-h.md#camera_imagerotation) rotation | Image rotation, defined in the Camera_ImageRotation enumeration. |
 
 **Returns**:
@@ -1319,7 +1319,7 @@ Sets the image mirror for the photo capture extension configuration.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Camera_PhotoCaptureSettingExt](capi-oh-camera-oh-camera-photocapturesettingext.md)\* photoCaptureSettingExt | Pointer to the photo capture extension settings object. |
+| [OH_Camera_PhotoCaptureSettingExt](capi-camera-oh-camera-photocapturesettingext.md)\* photoCaptureSettingExt | Pointer to the photo capture extension settings object. |
 | bool mirror | The switch of the mirror effect. **true** for enabled, **false** for disabled. |
 
 **Returns**:
@@ -1348,7 +1348,7 @@ Destroy the photo capture setting ext.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Camera_PhotoCaptureSettingExt](capi-oh-camera-oh-camera-photocapturesettingext.md)\* setting | The target [OH_Camera_PhotoCaptureSettingExt](capi-oh-camera-oh-camera-photocapturesettingext.md) list to be destoryed if the method call succeeds. |
+| [OH_Camera_PhotoCaptureSettingExt](capi-camera-oh-camera-photocapturesettingext.md)\* setting | The target [OH_Camera_PhotoCaptureSettingExt](capi-camera-oh-camera-photocapturesettingext.md) list to be destoryed if the method call succeeds. |
 
 **Returns**:
 
@@ -1376,7 +1376,7 @@ Sets the image location for the photo capture extension configuration.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Camera_PhotoCaptureSettingExt](capi-oh-camera-oh-camera-photocapturesettingext.md)\* photoCaptureSettingExt | Pointer to the photo capture extension settings object. |
+| [OH_Camera_PhotoCaptureSettingExt](capi-camera-oh-camera-photocapturesettingext.md)\* photoCaptureSettingExt | Pointer to the photo capture extension settings object. |
 | [Camera_Location](capi-camera-camera-location.md) location | Image location, defined in the Camera_Location enumeration. |
 
 **Returns**:
@@ -1405,7 +1405,7 @@ Enables auto extended gainmap delivery.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
 | bool enabled | Whether to enable or disable auto extended gainmap delivery. **true** to enable, **false** otherwise. |
 
 **Returns**:
@@ -1434,7 +1434,7 @@ Checks whether the auto extended gainmap delivery is supported.
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [const Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
 
 **Returns**:
 
@@ -1462,7 +1462,7 @@ Check if the automatic auxiliary photo delivery is supported.
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | [in] Pointer to the target PhotoOutput instance. |
+| [const Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | [in] Pointer to the target PhotoOutput instance. |
 | [OH_Camera_AuxiliaryPhotoType](capi-camera-h.md#oh_camera_auxiliaryphototype) auxPhotoType | [in] Target auxiliary photo type. |
 | bool\* isSupported | [out] Pointer to the check result for the support of capturing auxiliary photo. **true** if supported, **false** otherwise. |
 
@@ -1492,7 +1492,7 @@ Enable or disable auto auxiliary photo delivery.
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | [in] Pointer to the target PhotoOutput instance. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | [in] Pointer to the target PhotoOutput instance. |
 | [const OH_Camera_AuxiliaryPhotoType](capi-camera-h.md#oh_camera_auxiliaryphototype)\* auxPhotoTypes | [in] Pointer to the target auxiliary photo types array. |
 | uint32_t size | [in] The size of the auxiliary photo types array(number of elements). |
 | bool enable | [in] Whether to enable or disable auxiliary photo delivery. **true** to enable, **false** otherwise. |
@@ -1523,7 +1523,7 @@ Checks whether C2PA signature is supported.
 
 | Parameter | Description |
 | -- | -- |
-| [const Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [const Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
 | bool\* isSupported | Pointer to the check result for the support of C2PA signature. **true** if supported, **false**<br>otherwise. |
 
 **Returns**:
@@ -1540,7 +1540,7 @@ OH_Camera_C2PASignatureConfig* OH_Camera_C2PASignatureConfig_Create(void)
 
 **Description**
 
-Creates an [OH_Camera_C2PASignatureConfig](capi-oh-camera-oh-camera-c2pasignatureconfig.md) instance. Release the C2PA signature configuration by calling [OH_Camera_C2PASignatureConfig_Destroy()](capi-photo-output-h.md#oh_camera_c2pasignatureconfig_destroy).
+Creates an [OH_Camera_C2PASignatureConfig](capi-camera-oh-camera-c2pasignatureconfig.md) instance. Release the C2PA signature configuration by calling [OH_Camera_C2PASignatureConfig_Destroy()](capi-photo-output-h.md#oh_camera_c2pasignatureconfig_destroy).
 
 <!--Device-OH_Camera_C2PASignatureConfig* OH_Camera_C2PASignatureConfig_Create(void)--><!--Device-OH_Camera_C2PASignatureConfig* OH_Camera_C2PASignatureConfig_Create(void)-End-->
 
@@ -1554,7 +1554,7 @@ Creates an [OH_Camera_C2PASignatureConfig](capi-oh-camera-oh-camera-c2pasignatur
 
 | Type | Description |
 | -- | -- |
-| [OH_Camera_C2PASignatureConfig\*](capi-oh-camera-oh-camera-c2pasignatureconfig.md) | Returns the pointer to the [OH_Camera_C2PASignatureConfig](capi-oh-camera-oh-camera-c2pasignatureconfig.md) instance created, or **NULL** if the creation fails. |
+| [OH_Camera_C2PASignatureConfig\*](capi-camera-oh-camera-c2pasignatureconfig.md) | Returns the pointer to the [OH_Camera_C2PASignatureConfig](capi-camera-oh-camera-c2pasignatureconfig.md) instance created, or **NULL** if the creation fails. |
 
 ### OH_Camera_C2PASignatureConfig_Destroy()
 
@@ -1564,7 +1564,7 @@ void OH_Camera_C2PASignatureConfig_Destroy(OH_Camera_C2PASignatureConfig* config
 
 **Description**
 
-Destroys an [OH_Camera_C2PASignatureConfig](capi-oh-camera-oh-camera-c2pasignatureconfig.md) instance.
+Destroys an [OH_Camera_C2PASignatureConfig](capi-camera-oh-camera-c2pasignatureconfig.md) instance.
 
 <!--Device-void OH_Camera_C2PASignatureConfig_Destroy(OH_Camera_C2PASignatureConfig* config)--><!--Device-void OH_Camera_C2PASignatureConfig_Destroy(OH_Camera_C2PASignatureConfig* config)-End-->
 
@@ -1576,7 +1576,7 @@ Destroys an [OH_Camera_C2PASignatureConfig](capi-oh-camera-oh-camera-c2pasignatu
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Camera_C2PASignatureConfig](capi-oh-camera-oh-camera-c2pasignatureconfig.md)\* config | Pointer to the [OH_Camera_C2PASignatureConfig](capi-oh-camera-oh-camera-c2pasignatureconfig.md) instance to destroy. |
+| [OH_Camera_C2PASignatureConfig](capi-camera-oh-camera-c2pasignatureconfig.md)\* config | Pointer to the [OH_Camera_C2PASignatureConfig](capi-camera-oh-camera-c2pasignatureconfig.md) instance to destroy. |
 
 ### OH_Camera_C2PASignatureConfig_SetAuthorName()
 
@@ -1598,7 +1598,7 @@ Sets the author name for the C2PA signature configuration.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Camera_C2PASignatureConfig](capi-oh-camera-oh-camera-c2pasignatureconfig.md)\* config | Pointer to the target [OH_Camera_C2PASignatureConfig](capi-oh-camera-oh-camera-c2pasignatureconfig.md) instance. |
+| [OH_Camera_C2PASignatureConfig](capi-camera-oh-camera-c2pasignatureconfig.md)\* config | Pointer to the target [OH_Camera_C2PASignatureConfig](capi-camera-oh-camera-c2pasignatureconfig.md) instance. |
 | const char\* authorName | Pointer to the author name string to set. |
 
 **Returns**:
@@ -1627,7 +1627,7 @@ Sets the author ID for the C2PA signature configuration.
 
 | Parameter | Description |
 | -- | -- |
-| [OH_Camera_C2PASignatureConfig](capi-oh-camera-oh-camera-c2pasignatureconfig.md)\* config | Pointer to the target [OH_Camera_C2PASignatureConfig](capi-oh-camera-oh-camera-c2pasignatureconfig.md) instance. |
+| [OH_Camera_C2PASignatureConfig](capi-camera-oh-camera-c2pasignatureconfig.md)\* config | Pointer to the target [OH_Camera_C2PASignatureConfig](capi-camera-oh-camera-c2pasignatureconfig.md) instance. |
 | const char\* authorID | Pointer to the author ID string to set. |
 
 **Returns**:
@@ -1656,9 +1656,9 @@ Configures the C2PA signature settings. This function enables or disables C2PA s
 
 | Parameter | Description |
 | -- | -- |
-| [Camera_PhotoOutput](capi-oh-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
+| [Camera_PhotoOutput](capi-camera-camera-photooutput.md)\* photoOutput | Pointer to the target PhotoOutput instance. |
 | bool enableC2PA | Whether to enable C2PA signature. **true** to enable, **false** to disable. |
-| [OH_Camera_C2PASignatureConfig](capi-oh-camera-oh-camera-c2pasignatureconfig.md)\* config | Pointer to the [OH_Camera_C2PASignatureConfig](capi-oh-camera-oh-camera-c2pasignatureconfig.md) instance, which includes the author name and author ID. If **NULL**, the C2PA signature will be generated without author information. |
+| [OH_Camera_C2PASignatureConfig](capi-camera-oh-camera-c2pasignatureconfig.md)\* config | Pointer to the [OH_Camera_C2PASignatureConfig](capi-camera-oh-camera-c2pasignatureconfig.md) instance, which includes the author name and author ID. If **NULL**, the C2PA signature will be generated without author information. |
 
 **Returns**:
 

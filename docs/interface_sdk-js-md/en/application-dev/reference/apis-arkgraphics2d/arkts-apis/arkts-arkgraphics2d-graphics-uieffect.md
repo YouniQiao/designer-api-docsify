@@ -5,6 +5,11 @@ This module provides basic capabilities for component effects, including blur, b
 - [Filter](arkts-arkgraphics2d-uieffect-filter-i.md): Used to add specified Filter effects to a component. 
 - [VisualEffect](arkts-arkgraphics2d-uieffect-visualeffect-i-sys.md): Used to add specified VisualEffect effects to a component.
 
+> **NOTE:** 
+> 
+> The APIs of this module all rely on existing content on the canvas for rendering.
+> If used in conjunction with APIs that have offscreen capabilities (such as the offscreen mode of [blendMode<sup>11+</sup>](../../apis-arkui/arkts-components/arkts-arkui-common-comp-commonmethod-c.md#blendmode-1)), unexpected effects may occur.
+
 ## Modules to Import
 
 ```TypeScript
