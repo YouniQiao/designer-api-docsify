@@ -739,7 +739,7 @@ Obtains the index of the last occurrence of the specified value in this ArkTS In
 | Name | Type | Mandatory | Description |
 | --- | --- | --- | --- |
 | searchElement | number | Yes | Value to search for. |
-| fromIndex | number | No | Index from which the search starts. The default value is the ArkTS Int32Array length minus 1 (i.e., starting from the end). If the index is greater than or equal to the length of the ArkTS Int32Array, **-1** is returned. If a negative number is passed in, the search starts from the end of the ArkTS Int32Array. |
+| fromIndex | number | No | Index from which the search starts, searching backward from that position. The default value is the ArkTS Int32Array length minus 1 (i.e., starting from the end). If the index is greater than or equal to the length of the ArkTS Int32Array, the search starts from the end and proceeds backward. If the provided index value is negative, it is regarded as an offset from the end of the array, and the search proceeds from back to front. |
 
 **Return value:**
 
